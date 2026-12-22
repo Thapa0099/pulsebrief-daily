@@ -281,6 +281,40 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
       });
     });
   
+    // Jobs by category filter + job search (homepage Jobs section and /jobs/)
+    document.querySelectorAll("[data-job-filter]").forEach(function (bar) {
+      var section = bar.closest("section") || bar.parentElement;
+      var grid = section.querySelector("[data-job-grid]") || bar.parentElement.querySelector("[data-job-grid]");
+      if (!grid) return;
+      var cards = Array.prototype.slice.call(grid.querySelectorAll(".job-card"));
+      var pillsJ = Array.prototype.slice.call(bar.querySelectorAll(".job-cat-pill"));
+      var q = bar.querySelector(".job-search-input");
+      var st = bar.querySelector(".job-filter-status");
+      var cur = "all";
+      function run() {
+        var text = q ? q.value.trim().toLowerCase() : "";
+        var terms = text ? text.split(/\\s+/) : [];
+        var n = 0;
+        cards.forEach(function (c) {
+          var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
+          var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
+          var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
+          var show = okC && okQ;
+          c.classList.toggle("job-hide", !show);
+          if (show) n++;
+        });
+        if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
+      }
+      pillsJ.forEach(function (b) {
+        b.addEventListener("click", function () {
+          cur = b.getAttribute("data-job-filter-value");
+          pillsJ.forEach(function (x) { var on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
+          run();
+        });
+      });
+      if (q) q.addEventListener("input", run);
+    });
+
     // Homepage category filter + instant search
     var pills = Array.prototype.slice.call(document.querySelectorAll(".filter-pill"));
     var input = document.getElementById("site-search");
@@ -290,7 +324,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
       var none = document.getElementById("no-results");
       var apply = function () {
         var q = input ? input.value.trim().toLowerCase() : "";
-        var terms = q ? q.split(/\s+/) : [];
+        var terms = q ? q.split(/\\s+/) : [];
         var shown = 0;
         document.querySelectorAll("[data-cat]").forEach(function (el) {
           var okCat = current === "all" || el.getAttribute("data-cat") === current;
@@ -363,24 +397,52 @@ function renderArticleCard(a, depth = 0) {
 </article>`;
 }
 
+const JOB_CATEGORIES = ["All India Govt Jobs", "State Govt Jobs", "Bank Jobs", "Teaching Jobs", "Engineering Jobs", "Railway Jobs", "Police/Defence Jobs", "IT Jobs"];
+
+function jobCatSlug(c = "") {
+  return String(c).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+
+function renderJobFilterBar(depth = 0, withSearch = true) {
+  const counts = {};
+  for (const j of jobs) counts[j.jobCategory] = (counts[j.jobCategory] || 0) + 1;
+  return `<div class="job-filter" data-job-filter>
+    <div class="job-filter-head">
+      <span class="job-filter-label" id="job-filter-label-${depth}">Jobs by category:</span>
+      ${withSearch ? `<label class="job-search"><span class="sr-only">Search jobs</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" class="job-search-input" placeholder="Search jobs, boards, posts…" autocomplete="off" /></label>` : ""}
+    </div>
+    <div class="job-cat-pills" role="group" aria-labelledby="job-filter-label-${depth}">
+      <button type="button" class="job-cat-pill active" data-job-filter-value="all" aria-pressed="true">All Jobs <span class="job-cat-count">${jobs.length}</span></button>
+      ${JOB_CATEGORIES.map((c) => `<button type="button" class="job-cat-pill" data-job-filter-value="${esc(c)}" data-jc="${jobCatSlug(c)}" aria-pressed="false">${esc(c)} <span class="job-cat-count">${counts[c] || 0}</span></button>`).join("\n      ")}
+    </div>
+    <p class="job-filter-status" aria-live="polite"></p>
+  </div>`;
+}
+
+function jobMetaTags(j) {
+  const tags = [`<span class="job-tag">${esc(j.location)}</span>`];
+  if (j.vacancies) tags.push(`<span class="job-tag job-tag-vac">${esc(j.vacancies)} ${/^\d/.test(String(j.vacancies)) && !/slot|tentative/i.test(String(j.vacancies)) ? "vacancies" : ""}</span>${/tentative/i.test(String(j.vacancies)) ? "" : ""}`.replace(/ \(/, " vacancies (").replace(/ $/, ""));
+  if (j.lastDate) tags.push(`<span class="job-tag job-tag-date">Last date: ${esc(j.lastDate)}</span>`);
+  tags.push(`<span class="job-tag">${esc(j.typeLabel)}</span>`);
+  return tags.join("\n    ");
+}
+
 function renderJobCard(j, depth = 0) {
   const p = relPrefix(depth);
-  return `<article class="job-card" data-cat="jobs" data-search="${searchText(j.title, j.company, j.location, j.summary, j.category, "jobs job")}">
+  return `<article class="job-card" data-cat="jobs" data-jobcat="${esc(j.jobCategory || j.category)}" data-search="${searchText(j.title, j.company, j.location, j.summary, j.category, j.jobCategory, j.qualification, "jobs job")}">
   <div class="job-top">
     <div>
-      <span class="pill pill-jobs">${esc(j.category)}</span>
+      <span class="pill pill-jobs jc-${jobCatSlug(j.jobCategory || j.category)}">${esc(j.jobCategory || j.category)}</span>
       <h3 class="job-title" style="margin-top:8px;"><a href="${p}jobs/${esc(j.slug)}/index.html">${esc(j.title)}</a></h3>
       <div class="job-company">${esc(j.company)}</div>
     </div>
   </div>
   <div class="job-meta">
-    <span class="job-tag">${esc(j.location)}</span>
-    <span class="job-tag">${esc(j.typeLabel)}</span>
-    <span class="job-tag">Posted ${esc(j.postedDate)}</span>
+    ${jobMetaTags(j)}
   </div>
   <p class="job-summary">${esc(j.summary)}</p>
   <div class="job-actions">
-    <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">Apply on Official Site &rarr;</a>
+    <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">${j.sourceUrl ? "Apply / Official Site" : "Apply on Official Site"} &rarr;</a>
     <a class="btn btn-outline" href="${p}jobs/${esc(j.slug)}/index.html">Job Details</a>
   </div>
 </article>`;
@@ -497,10 +559,11 @@ const homeBody = `
 
   <section class="section" aria-labelledby="jobs-heading" data-section="jobs">
     <div class="section-header section-jobs">
-      <h2 id="jobs-heading" class="section-title">Verified Job Alerts (India &amp; Remote)</h2>
+      <h2 id="jobs-heading" class="section-title">Verified Job Alerts (Govt, Bank, Railway, Defence &amp; IT)</h2>
       <a class="section-more" href="jobs/index.html">All ${jobs.length} Open Roles &rarr;</a>
     </div>
-    <div class="job-grid">
+    ${renderJobFilterBar(0, false)}
+    <div class="job-grid" data-job-grid>
       ${jobs.map((j) => renderJobCard(j, 0)).join("")}
     </div>
   </section>
@@ -566,15 +629,17 @@ const jobsBody = `
 <section class="cat-banner">
   <div class="container">
     <span class="pill pill-jobs">Live Openings</span>
-    <h1>Verified Job Alerts (India &amp; Remote)</h1>
-    <p>${esc(jobsCat.description)} Every role below links directly to the hiring company's official career portal.</p>
+    <h1>Verified Job Alerts: Govt, Bank, Railway, Defence, Teaching &amp; IT</h1>
+    <p>${jobs.length} active openings: government job notifications sourced from FreeJobAlert.com and linked to the official recruiting board, plus verified IT jobs linked to each employer's official careers page.</p>
   </div>
 </section>
 <div class="container">
-  <div style="border-radius:10px;overflow:hidden;margin-bottom:24px;max-height:300px;">
-    <img src="../assets/images/job-alerts.jpg" alt="Modern remote workspace editorial illustration" style="width:100%;height:100%;object-fit:cover;" />
+  <div class="cat-hero-img jobs-hero-img">
+    <img src="../assets/images/job-alerts.jpg" alt="North Block of the Central Secretariat, seat of the Government of India, New Delhi" width="1280" height="427" decoding="async" />
+    <p class="img-credit-line">Photo: BhuyanBhaskar · CC BY-SA 4.0, via Wikimedia Commons</p>
   </div>
-  <div class="job-grid">
+  ${renderJobFilterBar(1, true)}
+  <div class="job-grid" data-job-grid>
     ${jobs.map((j) => renderJobCard(j, 1)).join("")}
   </div>
   ${renderAdSlot("Jobs Board · AdSense Ready")}
@@ -582,7 +647,7 @@ const jobsBody = `
 </div>`;
 
 writeOut("jobs/index.html", renderLayout({
-  title: `Verified Job Alerts (India & Remote) — ${site.name}`,
+  title: `Verified Govt, Bank, Railway & IT Job Alerts (India) — ${site.name}`,
   description: jobsCat.description,
   canonicalPath: "jobs/",
   ogImage: "assets/images/job-alerts.jpg",
@@ -739,12 +804,13 @@ for (const j of jobs) {
     title: j.title,
     description: `${j.summary} Requirements: ${j.requirements.join(" ")}`,
     datePosted: j.postedDate,
+    ...(j.lastDateIso ? { validThrough: `${j.lastDateIso}T23:59:00+05:30` } : {}),
     employmentType: j.type,
     hiringOrganization: {
       "@type": "Organization",
       name: j.company
     },
-    jobLocationType: j.locationType,
+    ...(j.locationType ? { jobLocationType: j.locationType } : { jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", addressRegion: j.location, addressCountry: "IN" } } }),
     applicantLocationRequirements: {
       "@type": "Country",
       name: j.country === "IN" ? "India" : "Global"
@@ -762,29 +828,37 @@ for (const j of jobs) {
     </nav>
 
     <article class="article-shell">
-      <span class="pill pill-jobs">${esc(j.category)}</span>
+      <span class="pill pill-jobs jc-${jobCatSlug(j.jobCategory || j.category)}">${esc(j.jobCategory || j.category)}</span>${j.jobCategory === "IT Jobs" && j.category !== "IT Jobs" ? ` <span class="pill pill-jobs">${esc(j.category)}</span>` : ""}
       <h1>${esc(j.title)} — ${esc(j.company)}</h1>
       <div class="job-meta" style="margin-bottom:18px;">
-        <span class="job-tag">${esc(j.location)}</span>
-        <span class="job-tag">${esc(j.typeLabel)}</span>
-        <span class="job-tag">Verified ${esc(j.postedDate)}</span>
+    ${jobMetaTags(j)}
+        <span class="job-tag">Updated ${esc(j.postedDate)}</span>
       </div>
+      ${j.lastDate ? `<dl class="job-facts">
+        <div><dt>Organisation</dt><dd>${esc(j.company)}</dd></div>
+        ${j.vacancies ? `<div><dt>Vacancies</dt><dd>${esc(j.vacancies)}</dd></div>` : ""}
+        ${j.qualification ? `<div><dt>Eligibility</dt><dd>${esc(j.qualification)}</dd></div>` : ""}
+        ${j.startDate ? `<div><dt>Application Start</dt><dd>${esc(j.startDate)}</dd></div>` : ""}
+        <div><dt>Last Date</dt><dd>${esc(j.lastDate)}</dd></div>
+        ${j.applyMode ? `<div><dt>Application Mode</dt><dd>${esc(j.applyMode)}</dd></div>` : ""}
+        <div><dt>Location</dt><dd>${esc(j.location)}</dd></div>
+      </dl>` : ""}
       <p class="article-lead">${esc(j.summary)}</p>
 
       <div class="takeaways" style="border-left-color: var(--jobs);">
-        <h2 style="color: var(--jobs);">Key Responsibilities &amp; Requirements</h2>
+        <h2 style="color: var(--jobs);">${j.sourceUrl ? "Eligibility &amp; Key Details" : "Key Responsibilities &amp; Requirements"}</h2>
         <ul>
           ${j.requirements.map((r) => `<li>${esc(r)}</li>`).join("")}
         </ul>
       </div>
 
       <div style="margin:24px 0;">
-        <a class="btn btn-jobs" style="padding:12px 22px;font-size:1rem;" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">Apply on Official Site (${esc(j.company)}) &rarr;</a>
+        <a class="btn btn-jobs" style="padding:12px 22px;font-size:1rem;" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">${j.sourceUrl ? "Official Notification / Apply" : "Apply on Official Site"} (${esc(j.company)}) &rarr;</a>
       </div>
 
       <div class="source-box">
-        <span><strong>Official Listing Source:</strong> ${esc(j.sourceName)}</span>
-        <a href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">Open Official Application Portal &rarr;</a>
+        <span><strong>${j.sourceUrl ? "Source:" : "Official Listing Source:"}</strong> ${esc(j.sourceName)}</span>
+        <span class="source-links">${j.sourceUrl ? `<a href="${esc(j.sourceUrl)}" target="_blank" rel="noopener noreferrer">FreeJobAlert notification page &rarr;</a> · ` : ""}<a href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">Open Official ${j.sourceUrl ? "Website" : "Application Portal"} &rarr;</a></span>
       </div>
     </article>
 
