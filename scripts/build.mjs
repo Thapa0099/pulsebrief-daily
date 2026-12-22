@@ -184,6 +184,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         <a href="${p}entertainment/index.html"${activeNav === "entertainment" ? ' class="active"' : ""}>Entertainment</a>
         <a href="${p}jobs/index.html"${activeNav === "jobs" ? ' class="active"' : ""}>Job Alerts</a>
         <a href="${p}index.html#newsletter" class="nav-cta">Subscribe</a>
+        ${site.youtubeChannelUrl ? `<a href="${esc(site.youtubeChannelUrl)}" class="nav-yt" target="_blank" rel="noopener noreferrer" aria-label="Subscribe to ${esc(site.youtubeChannelName || "YouTube")} on YouTube"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span>YouTube</span></a>` : ""}
       </nav>
       <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
         <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5z"/></svg>
@@ -212,6 +213,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         <div>
           <div class="footer-brand">PulseBrief Daily</div>
           <p>${esc(site.description)}</p>
+          ${site.youtubeChannelUrl ? `<a href="${esc(site.youtubeChannelUrl)}" class="footer-yt-btn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span>Subscribe to ${esc(site.youtubeChannelName || "YouTube")} on YouTube</span></a>` : ""}
         </div>
         <div>
           <h4>Sections</h4>
