@@ -225,7 +225,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 ${esc(site.name)}. All stories link directly to verified primary sources.</span>
+        <span>&copy; 2026 ${esc(site.name)}. Independent daily coverage of AI &amp; Tech, Sports, Entertainment, and verified career openings.</span>
         <span>Edition: ${esc(site.editionDate)} · Asia/Kolkata (IST)</span>
       </div>
     </div>
@@ -390,11 +390,25 @@ function renderArticleCard(a, depth = 0) {
       <span>${fmtDate(a.date)}</span>
       <span>&middot;</span>
       <span>${esc(a.readTime)}</span>
-      <span>&middot;</span>
-      <span>${esc(a.sourceName)}</span>
     </div>
   </div>
 </article>`;
+}
+
+const JOB_CAT_ICON_PATHS = {
+  "all": '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
+  "all-india-govt-jobs": '<path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z"/>',
+  "state-govt-jobs": '<path d="M4 21V4h11l-1.5 4L15 12H4"/>',
+  "bank-jobs": '<path d="M3 21h18M4 10h16M12 3 3 8h18zM6 10v8M10 10v8M14 10v8M18 10v8"/>',
+  "teaching-jobs": '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/>',
+  "engineering-jobs": '<circle cx="12" cy="12" r="3"/><path d="M12 19v3M5 12H2M22 12h-3M12 5V2"/>',
+  "railway-jobs": '<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l-2-4M15 21l2-4"/>',
+  "police-defence-jobs": '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
+  "it-jobs": '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20M9 9l-2 2 2 2M15 9l2 2-2 2"/>'
+};
+function jobCatIcon(slug) {
+  const d = JOB_CAT_ICON_PATHS[slug] || JOB_CAT_ICON_PATHS.all;
+  return `<svg class="job-cat-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 }
 
 const JOB_CATEGORIES = ["All India Govt Jobs", "State Govt Jobs", "Bank Jobs", "Teaching Jobs", "Engineering Jobs", "Railway Jobs", "Police/Defence Jobs", "IT Jobs"];
@@ -408,12 +422,12 @@ function renderJobFilterBar(depth = 0, withSearch = true) {
   for (const j of jobs) counts[j.jobCategory] = (counts[j.jobCategory] || 0) + 1;
   return `<div class="job-filter" data-job-filter>
     <div class="job-filter-head">
-      <span class="job-filter-label" id="job-filter-label-${depth}">Jobs by category:</span>
+      <span class="job-filter-label" id="job-filter-label-${depth}"><span class="job-filter-label-icon" aria-hidden="true">&#128188;</span> Jobs by category</span>
       ${withSearch ? `<label class="job-search"><span class="sr-only">Search jobs</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" class="job-search-input" placeholder="Search jobs, boards, posts…" autocomplete="off" /></label>` : ""}
     </div>
     <div class="job-cat-pills" role="group" aria-labelledby="job-filter-label-${depth}">
-      <button type="button" class="job-cat-pill active" data-job-filter-value="all" aria-pressed="true">All Jobs <span class="job-cat-count">${jobs.length}</span></button>
-      ${JOB_CATEGORIES.map((c) => `<button type="button" class="job-cat-pill" data-job-filter-value="${esc(c)}" data-jc="${jobCatSlug(c)}" aria-pressed="false">${esc(c)} <span class="job-cat-count">${counts[c] || 0}</span></button>`).join("\n      ")}
+      <button type="button" class="job-cat-pill active" data-job-filter-value="all" data-jc="all" aria-pressed="true">${jobCatIcon("all")}<span>All Jobs</span></button>
+      ${JOB_CATEGORIES.map((c) => `<button type="button" class="job-cat-pill" data-job-filter-value="${esc(c)}" data-jc="${jobCatSlug(c)}" aria-pressed="false">${jobCatIcon(jobCatSlug(c))}<span>${esc(c)}</span></button>`).join("\n      ")}
     </div>
     <p class="job-filter-status" aria-live="polite"></p>
   </div>`;
@@ -442,7 +456,7 @@ function renderJobCard(j, depth = 0) {
   </div>
   <p class="job-summary">${esc(j.summary)}</p>
   <div class="job-actions">
-    <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">${j.sourceUrl ? "Apply / Official Site" : "Apply on Official Site"} &rarr;</a>
+    <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">Apply on Official Site &rarr;</a>
     <a class="btn btn-outline" href="${p}jobs/${esc(j.slug)}/index.html">Job Details</a>
   </div>
 </article>`;
@@ -474,8 +488,6 @@ const homeBody = `
           <span>${fmtDate(featured.date)}</span>
           <span>&middot;</span>
           <span>${esc(featured.readTime)}</span>
-          <span>&middot;</span>
-          <span>Via ${esc(featured.sourceName)}</span>
           <a class="hero-cta" href="articles/${esc(featured.slug)}/index.html">${hasVideo(featured) ? "Read &amp; Watch" : "Read Story"} &rarr;</a>
         </div>
       </div>
@@ -560,7 +572,7 @@ const homeBody = `
   <section class="section" aria-labelledby="jobs-heading" data-section="jobs">
     <div class="section-header section-jobs">
       <h2 id="jobs-heading" class="section-title">Verified Job Alerts (Govt, Bank, Railway, Defence &amp; IT)</h2>
-      <a class="section-more" href="jobs/index.html">All ${jobs.length} Open Roles &rarr;</a>
+      <a class="section-more" href="jobs/index.html">All Open Roles &rarr;</a>
     </div>
     ${renderJobFilterBar(0, false)}
     <div class="job-grid" data-job-grid>
@@ -630,7 +642,7 @@ const jobsBody = `
   <div class="container">
     <span class="pill pill-jobs">Live Openings</span>
     <h1>Verified Job Alerts: Govt, Bank, Railway, Defence, Teaching &amp; IT</h1>
-    <p>${jobs.length} active openings: government job notifications sourced from FreeJobAlert.com and linked to the official recruiting board, plus verified IT jobs linked to each employer's official careers page.</p>
+    <p>Latest government, bank, railway, defence, teaching and IT job openings, each with eligibility, vacancy details, important dates and direct links to the official notification and application portal.</p>
   </div>
 </section>
 <div class="container">
@@ -731,8 +743,6 @@ for (const a of articles) {
         <span>Published ${fmtDate(a.date)}</span>
         <span>&middot;</span>
         <span>${esc(a.readTime)}</span>
-        <span>&middot;</span>
-        <span>Primary Source: ${esc(a.sourceName)}</span>
       </div>
 
       ${shareRow}
@@ -754,11 +764,6 @@ for (const a of articles) {
 ${videoBlock}
       <div class="article-body">
         ${a.body.map((para) => `<p>${esc(para)}</p>`).join("")}
-      </div>
-
-      <div class="source-box">
-        <span><strong>Verified Source:</strong> ${esc(a.sourceName)}</span>
-        <a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener noreferrer">Read Original Report &rarr;</a>
       </div>
 
       ${shareRow}
@@ -795,76 +800,173 @@ ${videoBlock}
   }));
 }
 
-// 5. Individual Job Pages with JobPosting JSON-LD (only verified fields)
+// 5. Individual Job Pages with JobPosting JSON-LD and structured recruitment details
+const listHtml = (items, tag = "ul") => (items && items.length ? "<" + tag + ">" + items.map((x) => "<li>" + esc(x) + "</li>").join("") + "</" + tag + ">" : "");
+const parasHtml = (items) => (items && items.length ? items.map((x) => "<p>" + esc(x) + "</p>").join("") : "");
+
+function jobTable(t) {
+  if (!t || !t.rows || !t.rows.length) return "";
+  return '<div class="job-table-wrap"><table class="job-table"><thead><tr>' +
+    t.headers.map((h) => '<th scope="col">' + esc(h) + "</th>").join("") +
+    "</tr></thead><tbody>" +
+    t.rows.map((r) => "<tr>" + r.map((c, i) => (i === 0 ? '<th scope="row">' + esc(c) + "</th>" : "<td>" + esc(c) + "</td>")).join("") + "</tr>").join("") +
+    "</tbody></table></div>" + (t.note ? '<p class="job-table-note">' + esc(t.note) + "</p>" : "");
+}
+
+function jobSection(id, heading, inner) {
+  if (!inner) return "";
+  return '<section class="job-section" id="' + id + '"><h2>' + heading + "</h2>" + inner + "</section>";
+}
+
+function jobLdDescription(j) {
+  const parts = ["<p>" + esc(j.summary) + "</p>"];
+  const sec = (h, inner) => { if (inner) parts.push("<h2>" + h + "</h2>" + inner); };
+  sec("About " + esc(j.company), parasHtml(j.about));
+  sec("Vacancy Details", jobTable(j.vacancyTable));
+  sec("Eligibility", (j.eligibilityIntro ? "<p>" + esc(j.eligibilityIntro) + "</p>" : "") + jobTable(j.eligibilityTable) + listHtml(j.eligibilityNotes));
+  sec("Experience", listHtml(j.experience));
+  sec("Age Limit and Relaxation", listHtml(j.ageLimit));
+  sec("Pay Scale / Salary &amp; Tenure", listHtml(j.payAndTenure));
+  sec("Selection Process", listHtml(j.selectionProcess, "ol"));
+  sec("Application Fee", listHtml(j.applicationFee));
+  sec("How to Apply", listHtml(j.howToApply, "ol"));
+  sec("Important Dates", jobTable(j.importantDatesTable));
+  if (parts.length === 1) sec("Key Details", listHtml(j.requirements));
+  return parts.join("");
+}
+
 for (const j of jobs) {
-  const otherJobs = jobs.filter((x) => x.slug !== j.slug).slice(0, 4);
+  const isIT = j.jobCategory === "IT Jobs";
+  const sameCat = jobs.filter((x) => x.slug !== j.slug && x.jobCategory === j.jobCategory);
+  const rest = jobs.filter((x) => x.slug !== j.slug && x.jobCategory !== j.jobCategory);
+  const otherJobs = sameCat.concat(rest).slice(0, 4);
+  const officialSite = j.orgSite || (j.officialLinks && j.officialLinks.length ? j.officialLinks[j.officialLinks.length - 1].url : j.applyUrl);
   const jobLd = {
     "@context": "https://schema.org",
     "@type": "JobPosting",
     title: j.title,
-    description: `${j.summary} Requirements: ${j.requirements.join(" ")}`,
+    description: jobLdDescription(j),
     datePosted: j.postedDate,
-    ...(j.lastDateIso ? { validThrough: `${j.lastDateIso}T23:59:00+05:30` } : {}),
+    ...(j.lastDateIso ? { validThrough: j.lastDateIso + "T23:59:00+05:30" } : {}),
     employmentType: j.type,
     hiringOrganization: {
       "@type": "Organization",
-      name: j.company
+      name: j.company,
+      sameAs: officialSite
     },
-    ...(j.locationType ? { jobLocationType: j.locationType } : { jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", addressRegion: j.location, addressCountry: "IN" } } }),
-    applicantLocationRequirements: {
-      "@type": "Country",
-      name: j.country === "IN" ? "India" : "Global"
-    },
-    directApply: false,
-    url: `${BASE}/jobs/${j.slug}/`
+    ...(j.locationType
+      ? { jobLocationType: j.locationType, applicantLocationRequirements: { "@type": "Country", name: j.country === "IN" ? "India" : "Worldwide" } }
+      : { jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", addressLocality: j.location, addressCountry: "IN" } } }),
+    ...(j.salaryLd ? { baseSalary: j.salaryLd } : {}),
+    ...(j.advtNo ? { identifier: { "@type": "PropertyValue", name: j.company, value: j.advtNo } } : {}),
+    directApply: true,
+    url: BASE + "/jobs/" + j.slug + "/"
   };
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: BASE + "/" },
+      { "@type": "ListItem", position: 2, name: "Job Alerts", item: BASE + "/jobs/" },
+      { "@type": "ListItem", position: 3, name: j.title, item: BASE + "/jobs/" + j.slug + "/" }
+    ]
+  };
+
+  const facts = [
+    ["Organisation", j.company],
+    ...(j.advtNo ? [["Advertisement No.", j.advtNo]] : []),
+    ["Post Name", j.title],
+    ...(j.vacancies ? [["Total Vacancies", j.vacancies]] : []),
+    ...(j.qualification ? [["Eligibility", j.qualification]] : []),
+    ...(j.startDate ? [["Application Start", j.startDate]] : []),
+    ...(j.lastDate ? [["Last Date", j.lastDate]] : []),
+    ["Location", j.location],
+    ...(j.applyMode ? [["Application Mode", j.applyMode]] : [])
+  ];
+
+  const eligibilityInner = (j.eligibilityIntro ? "<p>" + esc(j.eligibilityIntro) + "</p>" : "") +
+    (j.eligibilityTable ? "<h3>Educational Qualification</h3>" + jobTable(j.eligibilityTable) : "") +
+    listHtml(j.eligibilityNotes) +
+    (j.experience ? "<h3>Experience</h3>" + listHtml(j.experience) : "") +
+    (j.ageLimit ? "<h3>Age Limit and Relaxation</h3>" + listHtml(j.ageLimit) : "");
+
+  const applyInner = (j.applicationFee ? "<h3>Application Fee</h3>" + listHtml(j.applicationFee) : "") +
+    (j.howToApply ? "<h3>How to Apply</h3>" + listHtml(j.howToApply, "ol") : "") +
+    (j.documentsRequired ? "<h3>Documents Required</h3>" + listHtml(j.documentsRequired) : "");
+
+  const linksInner = j.officialLinks && j.officialLinks.length
+    ? '<div class="job-table-wrap"><table class="job-table job-links-table"><thead><tr><th scope="col">Link</th><th scope="col">Details</th></tr></thead><tbody>' +
+      j.officialLinks.map((l) => '<tr><th scope="row"><a href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">' + esc(l.label) + ' &rarr;</a></th><td>' + esc(l.detail || "") + "</td></tr>").join("") +
+      "</tbody></table></div>"
+    : "";
+
+  const toc = [
+    ["about", "About"],
+    ["vacancy", "Vacancy Details"],
+    ["eligibility", isIT ? "Requirements" : "Eligibility"],
+    ["pay", "Pay & Tenure"],
+    ["selection", "Selection Process"],
+    ["apply", "Fee & How to Apply"],
+    ["dates", "Important Dates"],
+    ["instructions", "Important Instructions"],
+    ["links", "Official Links"]
+  ];
+  const has = { about: !!j.about, vacancy: !!j.vacancyTable, eligibility: !!(j.eligibilityIntro || j.eligibilityTable || j.experience || j.ageLimit), pay: !!j.payAndTenure, selection: !!j.selectionProcess, apply: !!(j.applicationFee || j.howToApply || j.documentsRequired), dates: !!j.importantDatesTable, instructions: !!j.importantInstructions, links: !!(j.officialLinks && j.officialLinks.length) };
+
+  const orgShort = j.company.replace(/\s*\(.*?\)\s*/g, " ").trim();
 
   const jobBody = `
   <div class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="../../index.html">Home</a> <span>/</span>
       <a href="../../jobs/index.html">Job Alerts</a> <span>/</span>
-      <span>${esc(j.title)} at ${esc(j.company)}</span>
+      <span>${esc(j.title)}</span>
     </nav>
 
-    <article class="article-shell">
-      <span class="pill pill-jobs jc-${jobCatSlug(j.jobCategory || j.category)}">${esc(j.jobCategory || j.category)}</span>${j.jobCategory === "IT Jobs" && j.category !== "IT Jobs" ? ` <span class="pill pill-jobs">${esc(j.category)}</span>` : ""}
-      <h1>${esc(j.title)} — ${esc(j.company)}</h1>
+    <article class="article-shell job-detail">
+      <div class="job-detail-kicker"><span class="pill pill-jobs jc-${jobCatSlug(j.jobCategory || j.category)}">${esc(j.jobCategory || j.category)}</span>${isIT && j.category !== "IT Jobs" ? ` <span class="pill pill-jobs">${esc(j.category)}</span>` : ""}</div>
+      <h1>${esc(j.title)}${isIT ? " &mdash; " + esc(j.company) : ""}</h1>
       <div class="job-meta" style="margin-bottom:18px;">
     ${jobMetaTags(j)}
         <span class="job-tag">Updated ${esc(j.postedDate)}</span>
       </div>
-      ${j.lastDate ? `<dl class="job-facts">
-        <div><dt>Organisation</dt><dd>${esc(j.company)}</dd></div>
-        ${j.vacancies ? `<div><dt>Vacancies</dt><dd>${esc(j.vacancies)}</dd></div>` : ""}
-        ${j.qualification ? `<div><dt>Eligibility</dt><dd>${esc(j.qualification)}</dd></div>` : ""}
-        ${j.startDate ? `<div><dt>Application Start</dt><dd>${esc(j.startDate)}</dd></div>` : ""}
-        <div><dt>Last Date</dt><dd>${esc(j.lastDate)}</dd></div>
-        ${j.applyMode ? `<div><dt>Application Mode</dt><dd>${esc(j.applyMode)}</dd></div>` : ""}
-        <div><dt>Location</dt><dd>${esc(j.location)}</dd></div>
-      </dl>` : ""}
+
+      <div class="job-hero-card">
+        <dl class="job-facts">
+          ${facts.map(([k, v]) => "<div><dt>" + esc(k) + "</dt><dd>" + esc(v) + "</dd></div>").join("")}
+        </dl>
+        <div class="job-hero-cta">
+          <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">${isIT ? "Apply on Official Careers Page" : "Apply Online (Official)"} &rarr;</a>
+          ${(() => { const pdf = (j.officialLinks || []).find((l) => /pdf/i.test(l.label)); return pdf ? `<a class="btn btn-outline" href="${esc(pdf.url)}" target="_blank" rel="noopener noreferrer">Official Notification PDF</a>` : ""; })()}
+        </div>
+      </div>
+
       <p class="article-lead">${esc(j.summary)}</p>
 
-      <div class="takeaways" style="border-left-color: var(--jobs);">
-        <h2 style="color: var(--jobs);">${j.sourceUrl ? "Eligibility &amp; Key Details" : "Key Responsibilities &amp; Requirements"}</h2>
-        <ul>
-          ${j.requirements.map((r) => `<li>${esc(r)}</li>`).join("")}
-        </ul>
-      </div>
+      <nav class="job-toc" aria-label="On this page">
+        ${toc.filter(([id]) => has[id]).map(([id, label]) => `<a href="#${id}">${label}</a>`).join("")}
+      </nav>
 
-      <div style="margin:24px 0;">
-        <a class="btn btn-jobs" style="padding:12px 22px;font-size:1rem;" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">${j.sourceUrl ? "Official Notification / Apply" : "Apply on Official Site"} (${esc(j.company)}) &rarr;</a>
-      </div>
+      ${jobSection("about", "About " + esc(orgShort) + (isIT ? " Job" : " Recruitment"), parasHtml(j.about))}
+      ${jobSection("vacancy", "Vacancy Details", jobTable(j.vacancyTable))}
+      ${jobSection("eligibility", isIT ? "Key Requirements" : "Eligibility &mdash; Who Can Apply", eligibilityInner)}
+      ${jobSection("pay", isIT ? "Role Details" : "Pay Scale / Salary &amp; Tenure", listHtml(j.payAndTenure))}
+      ${jobSection("selection", "Selection Process", listHtml(j.selectionProcess, "ol"))}
+      ${jobSection("apply", "Application Fee &amp; How to Apply", applyInner)}
+      ${jobSection("dates", "Important Dates", jobTable(j.importantDatesTable))}
+      ${jobSection("instructions", "Important Instructions", listHtml(j.importantInstructions))}
+      ${jobSection("links", isIT ? "Official Application Link" : "Important Official Links", linksInner)}
 
-      <div class="source-box">
-        <span><strong>${j.sourceUrl ? "Source:" : "Official Listing Source:"}</strong> ${esc(j.sourceName)}</span>
-        <span class="source-links">${j.sourceUrl ? `<a href="${esc(j.sourceUrl)}" target="_blank" rel="noopener noreferrer">FreeJobAlert notification page &rarr;</a> · ` : ""}<a href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">Open Official ${j.sourceUrl ? "Website" : "Application Portal"} &rarr;</a></span>
+      <div class="job-bottom-cta">
+        <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">${isIT ? "Apply on Official Careers Page" : "Apply Online on the Official Portal"} &rarr;</a>
+        <a class="btn btn-outline" href="../../jobs/index.html">Browse More Jobs</a>
       </div>
+      ${isIT ? "" : '<p class="job-disclaimer-note">Details above are compiled from the official recruitment notification. Candidates should read the official notification carefully before applying, as dates and vacancies may be revised by the recruiting organisation.</p>'}
     </article>
 
     <section class="section">
       <div class="section-header">
-        <h2 class="section-title">More Verified Open Roles</h2>
+        <h2 class="section-title">More ${esc(j.jobCategory || "Job")} Openings</h2>
         <a class="section-more" href="../../jobs/index.html">All Jobs &rarr;</a>
       </div>
       <div class="job-grid">
@@ -873,18 +975,20 @@ for (const j of jobs) {
     </section>
   </div>`;
 
-  writeOut(`jobs/${j.slug}/index.html`, renderLayout({
-    title: `${j.title} at ${j.company} (${j.location}) — ${site.name}`,
-    description: j.summary,
-    canonicalPath: `jobs/${j.slug}/`,
+  const seoTitle = j.seoTitle || (isIT ? j.title + " at " + j.company + " (" + j.location + ") | " + site.name : j.title + ": Vacancies, Eligibility, Apply Online & Last Date | " + site.name);
+  const seoDesc = j.seoDescription || (j.summary + (j.lastDate ? " Last date: " + j.lastDate + "." : "")).slice(0, 300);
+
+  writeOut("jobs/" + j.slug + "/index.html", renderLayout({
+    title: seoTitle,
+    description: seoDesc,
+    canonicalPath: "jobs/" + j.slug + "/",
     ogImage: "assets/images/job-alerts.jpg",
     depth: 2,
     activeNav: "jobs",
-    jsonLd: jobLd,
+    jsonLd: [jobLd, breadcrumbLd],
     bodyHtml: jobBody
   }));
 }
-
 
 // 5b. Trust & legal pages (About, Contact, Privacy Policy, Disclaimer)
 const CONTACT = site.contactEmail || "apnastylerule@gmail.com";
@@ -1050,7 +1154,7 @@ const urls = [
   ...site.categories.map((c) => ({ loc: `${BASE}/${c.id}/`, lastmod: site.editionDate, priority: "0.8" })),
   ...staticPages.map((pg) => ({ loc: `${BASE}/${pg.slug}/`, lastmod: site.editionDate, priority: "0.5" })),
   ...articles.map((a) => ({ loc: `${BASE}/articles/${a.slug}/`, lastmod: a.date, priority: "0.9" })),
-  ...jobs.map((j) => ({ loc: `${BASE}/jobs/${j.slug}/`, lastmod: j.postedDate, priority: "0.8" }))
+  ...jobs.map((j) => ({ loc: `${BASE}/jobs/${j.slug}/`, lastmod: j.postedDate, priority: "0.9" }))
 ];
 
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
