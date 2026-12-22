@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thapa0099.github.io/pulsebrief-daily/sitemap.xml
+Sitemap: https://pulsebriefdaily.com/sitemap.xml

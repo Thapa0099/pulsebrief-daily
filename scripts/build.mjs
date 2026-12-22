@@ -796,4 +796,12 @@ writeOut("rss.xml", rssXml);
 // 9. .nojekyll so GitHub Pages serves static output directly
 writeOut(".nojekyll", "");
 
+// 10. CNAME so the GitHub Pages custom domain survives every daily rebuild.
+// Derived from baseUrl when it is a custom domain; otherwise keep pulsebriefdaily.com.
+{
+  const host = new URL(BASE).hostname;
+  const customDomain = host.endsWith(".github.io") ? "pulsebriefdaily.com" : host.replace(/^www\./, "");
+  writeOut("CNAME", customDomain + "\n");
+}
+
 console.log(`Built PulseBrief Daily: ${articles.length} articles, ${jobs.length} job alerts, 4 category pages, sitemap.xml, robots.txt, rss.xml.`);
