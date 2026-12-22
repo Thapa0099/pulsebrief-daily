@@ -18,8 +18,8 @@
     "date": "2026-12-22",
     "publishedIso": "2026-12-22T14:30:00+05:30",
     "readTime": "3 min read",
-    "image": "assets/images/ai-news.jpg",
-    "imageAlt": "Abstract editorial illustration representing artificial intelligence policy and technology",
+    "image": "assets/images/ai-giants-shape-us-rules-ahead-of-new-congress.jpg",
+    "imageAlt": "The west front of the United States Capitol building in Washington, D.C., under a blue sky",
     "sourceName": "Reuters",
     "sourceUrl": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
     "tags": [
@@ -30,7 +30,8 @@
       "Google",
       "Microsoft"
     ],
-    "featured": true
+    "featured": true,
+    "imageCredit": "Photo: Architect of the Capitol · Public domain, via Wikimedia Commons"
   },
   {
     "slug": "anthropic-claude-5-6-release-and-self-improving-ai-timeline",
@@ -51,8 +52,8 @@
     "date": "2026-12-22",
     "publishedIso": "2026-12-22T12:15:00+05:30",
     "readTime": "3 min read",
-    "image": "assets/images/ai-news.jpg",
-    "imageAlt": "Editorial illustration of neural network architecture for AI model releases",
+    "image": "assets/images/anthropic-claude-5-6-release-and-self-improving-ai-timeline.jpg",
+    "imageAlt": "Illustration of a glowing AI chat interface on a curved monitor in a modern research lab at sunset",
     "sourceName": "Reuters / AI.info",
     "sourceUrl": "https://www.reuters.com/technology/anthropic-expects-self-improving-ai-arrive-by-next-summer-ft-reports-2026-12-22/",
     "tags": [
@@ -61,7 +62,8 @@
       "Frontier AI",
       "AI Safety"
     ],
-    "featured": false
+    "featured": false,
+    "imageCredit": "Illustration: PulseBrief Daily"
   },
   {
     "slug": "nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise",
@@ -82,8 +84,8 @@
     "date": "2026-12-22",
     "publishedIso": "2026-12-22T11:00:00+05:30",
     "readTime": "3 min read",
-    "image": "assets/images/ai-news.jpg",
-    "imageAlt": "Editorial illustration of secure AI agent systems and glowing geometric nodes",
+    "image": "assets/images/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise.jpg",
+    "imageAlt": "Illustration of a GPU server shielded by glowing green security layers and padlocks while AI agents work at computers, with a red warning sign",
     "sourceName": "AI.info",
     "sourceUrl": "https://ai.info/daily/2026-12-22",
     "tags": [
@@ -92,7 +94,8 @@
       "Cybersecurity",
       "OpenAI"
     ],
-    "featured": false
+    "featured": false,
+    "imageCredit": "Illustration: PulseBrief Daily"
   },
   {
     "slug": "india-vs-sri-lanka-1st-t20i-rajkot-young-stars-take-center-stage",
@@ -113,8 +116,8 @@
     "date": "2026-12-22",
     "publishedIso": "2026-12-22T10:30:00+05:30",
     "readTime": "3 min read",
-    "image": "assets/images/sports-news.jpg",
-    "imageAlt": "Floodlit cricket and sports stadium editorial illustration at dusk",
+    "image": "assets/images/india-vs-sri-lanka-1st-t20i-rajkot-young-stars-take-center-stage.jpg",
+    "imageAlt": "Illustration of an India batsman in blue playing a shot under floodlights in a packed stadium with fans waving tricolour flags",
     "sourceName": "The Hindu",
     "sourceUrl": "https://www.thehindu.com/sport/cricket/india-and-sri-lanka-brace-for-a-tempestuous-ride/article71842707.ece",
     "tags": [
@@ -123,7 +126,10 @@
       "T20I",
       "Indian Cricket"
     ],
-    "featured": false
+    "featured": false,
+    "imageCredit": "Illustration: PulseBrief Daily",
+    "videoUrl": "https://www.youtube.com/embed/IEh56cuUtUA",
+    "videoTitle": "India vs Sri Lanka 1st T20I Highlights | Sri Lanka tour of India, 2026 (Willow by Cricbuzz)"
   },
   {
     "slug": "aston-villa-10-men-beat-chelsea-alysson-brace-premier-league",
@@ -144,8 +150,8 @@
     "date": "2026-12-22",
     "publishedIso": "2026-12-22T13:10:00+05:30",
     "readTime": "2 min read",
-    "image": "assets/images/sports-news.jpg",
-    "imageAlt": "Dynamic editorial illustration of stadium lights and athletic motion",
+    "image": "assets/images/aston-villa-10-men-beat-chelsea-alysson-brace-premier-league.jpg",
+    "imageAlt": "Fans packed into the stands inside Stamford Bridge, home of Chelsea, during a Premier League match",
     "sourceName": "Reuters Sports",
     "sourceUrl": "https://www.reuters.com/sports/",
     "tags": [
@@ -154,7 +160,10 @@
       "Chelsea",
       "Football"
     ],
-    "featured": false
+    "featured": false,
+    "imageCredit": "Photo: Richard Humphrey / geograph.org.uk · CC BY-SA 2.0, via Wikimedia Commons",
+    "videoUrl": "https://www.youtube.com/embed/9pAWYR5ZCxk",
+    "videoTitle": "A GOOOOD NIGHT AT THE BRIDGE | Chelsea 0-2 Villa (Aston Villa official highlights)"
   },
   {
     "slug": "manchester-city-appeal-hearing-ends-decision-due-next-month",
@@ -175,8 +184,8 @@
     "date": "2026-12-22",
     "publishedIso": "2026-12-22T09:45:00+05:30",
     "readTime": "2 min read",
-    "image": "assets/images/sports-news.jpg",
-    "imageAlt": "Modern sports arena editorial artwork",
+    "image": "assets/images/manchester-city-appeal-hearing-ends-decision-due-next-month.jpg",
+    "imageAlt": "Aerial view of the Etihad Stadium, home of Manchester City, filled with spectators",
     "sourceName": "Reuters Sports",
     "sourceUrl": "https://www.reuters.com/sports/",
     "tags": [
@@ -184,7 +193,10 @@
       "Premier League",
       "Football News"
     ],
-    "featured": false
+    "featured": false,
+    "imageCredit": "Photo: Cléria De Souza · CC BY 2.0, via Wikimedia Commons",
+    "videoUrl": "https://www.youtube.com/embed/HIDzVjyNB6s",
+    "videoTitle": "BREAKING: The Manchester City Appeal Board hearing has finished (Sky Sports News)"
   },
   {
     "slug": "avengers-doomsday-nears-400-crore-india-dune-3-box-office-clash",
@@ -205,8 +217,8 @@
     "date": "2026-12-22",
     "publishedIso": "2026-12-22T11:45:00+05:30",
     "readTime": "3 min read",
-    "image": "assets/images/entertainment-news.jpg",
-    "imageAlt": "Cinema projector light ribbons editorial illustration for box office news",
+    "image": "assets/images/avengers-doomsday-nears-400-crore-india-dune-3-box-office-clash.jpg",
+    "imageAlt": "Illustration of a cinema audience watching a giant split screen showing a green cosmic battle beside a fiery desert of sand dunes",
     "sourceName": "BusinessToday",
     "sourceUrl": "https://www.businesstoday.in/trending/box-office/story/box-office-clash-avengers-doomsday-nears-rs400-crore-in-india-dune-3-stays-the-course-574859-2026-12-22",
     "tags": [
@@ -215,7 +227,10 @@
       "Dune 3",
       "Movies"
     ],
-    "featured": false
+    "featured": false,
+    "imageCredit": "Illustration: PulseBrief Daily",
+    "videoUrl": "https://www.youtube.com/embed/Wb8Tq_HD4E8",
+    "videoTitle": "Avengers: Doomsday | Final Trailer (Marvel Entertainment)"
   },
   {
     "slug": "david-fincher-cliff-booth-leads-holiday-streaming-releases-dec-2026",
@@ -236,8 +251,8 @@
     "date": "2026-12-22",
     "publishedIso": "2026-12-22T10:10:00+05:30",
     "readTime": "2 min read",
-    "image": "assets/images/entertainment-news.jpg",
-    "imageAlt": "Art deco theater and streaming editorial illustration",
+    "image": "assets/images/david-fincher-cliff-booth-leads-holiday-streaming-releases-dec-2026.jpg",
+    "imageAlt": "Illustration of a vintage yellow 1960s sports car outside a retro Los Angeles bungalow at golden hour, with a clapperboard and film reels",
     "sourceName": "Tom's Guide",
     "sourceUrl": "https://www.tomsguide.com/entertainment/streaming/12-new-movies-on-netflix-paramount-and-hulu-this-week-5-must-watch-picks-led-by-brad-pitts-cliff-booth",
     "tags": [
@@ -246,7 +261,10 @@
       "Brad Pitt",
       "David Fincher"
     ],
-    "featured": false
+    "featured": false,
+    "imageCredit": "Illustration: PulseBrief Daily",
+    "videoUrl": "https://www.youtube.com/embed/RjEZaUBbUvU",
+    "videoTitle": "The Further Mis-Adventures of Cliff Booth | Official Trailer (Netflix)"
   },
   {
     "slug": "taylor-swift-noah-kahan-lady-gaga-oscar-shortlist-best-original-song",
@@ -267,8 +285,8 @@
     "date": "2026-12-22",
     "publishedIso": "2026-12-22T09:00:00+05:30",
     "readTime": "2 min read",
-    "image": "assets/images/entertainment-news.jpg",
-    "imageAlt": "Warm magenta and amber editorial stage lighting illustration",
+    "image": "assets/images/taylor-swift-noah-kahan-lady-gaga-oscar-shortlist-best-original-song.jpg",
+    "imageAlt": "Illustration of a golden spotlight on an awards-night stage with a vintage microphone, grand piano and acoustic guitar framed by red velvet curtains",
     "sourceName": "ABC News",
     "sourceUrl": "https://abcnews.com/GMA/Culture/taylor-swift-noah-kahan-lady-gaga-make-oscar-shortlist/story?id=138950688",
     "tags": [
@@ -278,6 +296,9 @@
       "Lady Gaga",
       "Noah Kahan"
     ],
-    "featured": false
+    "featured": false,
+    "imageCredit": "Illustration: PulseBrief Daily",
+    "videoUrl": "https://www.youtube.com/embed/hDU4GB1PTxc",
+    "videoTitle": "Taylor Swift - I Knew It, I Knew You (from Toy Story 5) (Official)"
   }
 ]

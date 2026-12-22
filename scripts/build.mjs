@@ -37,6 +37,26 @@ function pillClass(cat) {
   return "pill-jobs";
 }
 
+const PLAY_SVG = `<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>`;
+
+function hasVideo(a) {
+  return typeof a.videoUrl === "string" && /^https:\/\/(www\.)?(youtube\.com|youtube-nocookie\.com)\/embed\/[\w-]{6,}/.test(a.videoUrl);
+}
+
+function videoBadge(a, label = "Video") {
+  return hasVideo(a) ? `<span class="video-badge">${PLAY_SVG}<span>${esc(label)}</span></span>` : "";
+}
+
+function searchText(...parts) {
+  return esc(parts.flat().filter(Boolean).join(" ").toLowerCase());
+}
+
+function fmtDate(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return esc(iso);
+  return d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Kolkata" });
+}
+
 function renderAdSlot(label = "Sponsored / AdSense Slot") {
   if (site.adsensePublisherId) {
     return `<div class="ad-slot" aria-label="Advertisement">
@@ -67,7 +87,20 @@ function renderNewsletter() {
 </section>`;
 }
 
-function renderLayout({ title, description, canonicalPath, ogType = "website", ogImage, depth = 0, activeNav = "", jsonLd = null, bodyHtml }) {
+function trendingItems(p) {
+  const sorted = [...articles].sort((a, b) => new Date(b.publishedIso) - new Date(a.publishedIso));
+  const picks = [];
+  for (const cat of ["ai", "sports", "entertainment"]) {
+    const a = sorted.find((x) => x.category === cat);
+    if (a) picks.push(a);
+  }
+  for (const a of sorted) if (picks.length < 5 && !picks.includes(a)) picks.push(a);
+  const items = picks.map((a) => `<a class="trending-item" href="${p}articles/${esc(a.slug)}/index.html"><span class="trending-cat cat-${esc(a.category)}">${esc(a.categoryLabel)}</span>${esc(a.title)}${hasVideo(a) ? ` <span class="trending-video" title="Includes video">${PLAY_SVG}</span>` : ""}</a>`);
+  if (jobs[0]) items.push(`<a class="trending-item" href="${p}jobs/${esc(jobs[0].slug)}/index.html"><span class="trending-cat cat-jobs">Jobs</span>${esc(jobs[0].title)} · ${esc(jobs[0].company)}</a>`);
+  return items.join("\n        ");
+}
+
+function renderLayout({ title, description, canonicalPath, ogType = "website", ogImage, depth = 0, activeNav = "", jsonLd = null, bodyHtml, pageType = "" }) {
   const p = relPrefix(depth);
   const canonicalUrl = canonicalPath ? `${BASE}/${canonicalPath.replace(/^\/+/, "")}` : `${BASE}/`;
   const imageUrl = ogImage ? `${BASE}/${ogImage.replace(/^\/+/, "")}` : `${BASE}/assets/images/ai-news.jpg`;
@@ -80,10 +113,13 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
     : "";
 
   return `<!DOCTYPE html>
-<html lang="${esc(site.language)}">
+<html lang="${esc(site.language)}" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>(function(){try{var t=localStorage.getItem("pb-theme");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(e){document.documentElement.setAttribute("data-theme","light");}})();<\/script>
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="color-scheme" content="light dark" />
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}" />
   <link rel="canonical" href="${esc(canonicalUrl)}" />
@@ -103,7 +139,8 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
   ${adsenseHead}
   ${ldScript}
 </head>
-<body>
+<body${pageType === "article" ? ' class="is-article"' : ""}>
+  ${pageType === "article" ? '<div class="read-progress" aria-hidden="true"><span id="read-progress-bar"></span></div>' : ""}
   <div class="topbar">
     <div class="container topbar-inner">
       <div>
@@ -132,8 +169,22 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         <a href="${p}jobs/index.html"${activeNav === "jobs" ? ' class="active"' : ""}>Job Alerts</a>
         <a href="${p}index.html#newsletter" class="nav-cta">Subscribe</a>
       </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+        <span class="theme-label">Dark</span>
+      </button>
     </div>
   </header>
+
+  <div class="trending-strip" aria-label="Trending today">
+    <div class="container trending-inner">
+      <span class="trending-label"><span class="trending-dot" aria-hidden="true"></span>Trending Today</span>
+      <div class="trending-track">
+        ${trendingItems(p)}
+      </div>
+    </div>
+  </div>
 
   <main>
     ${bodyHtml}
@@ -179,6 +230,112 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
       </div>
     </div>
   </footer>
+  <script>(function () {
+    var root = document.documentElement;
+    var btn = document.getElementById("theme-toggle");
+    function sync() {
+      var dark = root.getAttribute("data-theme") === "dark";
+      if (btn) {
+        btn.setAttribute("aria-pressed", dark ? "true" : "false");
+        btn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+        btn.setAttribute("title", dark ? "Switch to light mode" : "Switch to dark mode");
+        var lbl = btn.querySelector(".theme-label");
+        if (lbl) lbl.textContent = dark ? "Light" : "Dark";
+      }
+      var mc = document.querySelector('meta[name="theme-color"]');
+      if (mc) mc.setAttribute("content", dark ? "#0d1117" : "#ffffff");
+    }
+    sync();
+    if (btn) btn.addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("pb-theme", next); } catch (e) {}
+      sync();
+    });
+  
+    // Reading progress bar (article pages)
+    var bar = document.getElementById("read-progress-bar");
+    var art = document.getElementById("article-main");
+    if (bar && art) {
+      var tick = function () {
+        var top = art.getBoundingClientRect().top + window.scrollY;
+        var h = art.offsetHeight - window.innerHeight * 0.6;
+        var p = h > 0 ? (window.scrollY - top + window.innerHeight * 0.2) / h : 1;
+        p = Math.max(0, Math.min(1, p));
+        bar.style.width = (p * 100).toFixed(2) + "%";
+      };
+      window.addEventListener("scroll", tick, { passive: true });
+      window.addEventListener("resize", tick);
+      tick();
+    }
+  
+    // Share: copy link
+    document.querySelectorAll("[data-copy-url]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var url = b.getAttribute("data-copy-url") || location.href;
+        var label = b.querySelector(".share-copy-label");
+        var done = function () { if (label) { var old = label.textContent; label.textContent = "Copied!"; setTimeout(function () { label.textContent = old; }, 1800); } };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(done, function () { window.prompt("Copy this link:", url); });
+        } else { window.prompt("Copy this link:", url); }
+      });
+    });
+  
+    // Homepage category filter + instant search
+    var pills = Array.prototype.slice.call(document.querySelectorAll(".filter-pill"));
+    var input = document.getElementById("site-search");
+    if (pills.length) {
+      var current = "all";
+      var status = document.getElementById("filter-status");
+      var none = document.getElementById("no-results");
+      var apply = function () {
+        var q = input ? input.value.trim().toLowerCase() : "";
+        var terms = q ? q.split(/\s+/) : [];
+        var shown = 0;
+        document.querySelectorAll("[data-cat]").forEach(function (el) {
+          var okCat = current === "all" || el.getAttribute("data-cat") === current;
+          var hay = el.getAttribute("data-search") || "";
+          var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
+          var show = okCat && okQ;
+          el.hidden = !show;
+          if (show && !el.classList.contains("rail-item")) shown++;
+        });
+        document.querySelectorAll("[data-section]").forEach(function (sec) {
+          var any = Array.prototype.some.call(sec.querySelectorAll("[data-cat]"), function (el) { return !el.hidden; });
+          sec.hidden = !any;
+        });
+        var hero = document.querySelector('[data-filter-block="hero"]');
+        if (hero) {
+          var heroVisible = Array.prototype.some.call(hero.querySelectorAll("[data-cat]"), function (el) { return !el.hidden; });
+          hero.hidden = !heroVisible;
+          var rail = hero.querySelector(".hero-rail");
+          if (rail) rail.hidden = !Array.prototype.some.call(rail.querySelectorAll("[data-cat]"), function (el) { return !el.hidden; });
+          var hc = hero.querySelector(".hero-card");
+          hero.classList.toggle("hero-single", !!(hc && !hc.hidden && rail && rail.hidden) || !!(hc && hc.hidden));
+        }
+        if (none) none.hidden = shown !== 0;
+        if (status) {
+          if (current === "all" && !q) status.textContent = "";
+          else status.textContent = shown + (shown === 1 ? " result" : " results") + (q ? ' for "' + input.value.trim() + '"' : "");
+        }
+      };
+      var setFilter = function (f) {
+        current = f;
+        pills.forEach(function (p) {
+          var on = p.getAttribute("data-filter") === f;
+          p.classList.toggle("active", on);
+          p.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        apply();
+      };
+      pills.forEach(function (p) { p.addEventListener("click", function () { setFilter(p.getAttribute("data-filter")); }); });
+      document.querySelectorAll(".linklike[data-filter]").forEach(function (b) {
+        b.addEventListener("click", function () { if (input) input.value = ""; setFilter("all"); });
+      });
+      if (input) input.addEventListener("input", apply);
+    }
+  })();
+  </script>
 </body>
 </html>
 `;
@@ -186,20 +343,21 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
 
 function renderArticleCard(a, depth = 0) {
   const p = relPrefix(depth);
-  return `<article class="card">
-  <a class="card-img" href="${p}articles/${esc(a.slug)}/index.html">
-    <img src="${p}${esc(a.image)}" alt="${esc(a.imageAlt)}" loading="lazy" width="640" height="360" />
+  return `<article class="card" data-cat="${esc(a.category)}" data-search="${searchText(a.title, a.summary, a.categoryLabel, a.tags || [], a.sourceName)}">
+  <a class="card-img" href="${p}articles/${esc(a.slug)}/index.html" tabindex="-1" aria-hidden="true">
+    <img src="${p}${esc(a.image)}" alt="${esc(a.imageAlt)}" loading="lazy" decoding="async" width="640" height="360" />
+    ${videoBadge(a)}
   </a>
   <div class="card-body">
-    <div><span class="pill ${pillClass(a.category)}">${esc(a.categoryLabel)}</span></div>
+    <div class="card-kicker"><span class="pill ${pillClass(a.category)}">${esc(a.categoryLabel)}</span>${hasVideo(a) ? '<span class="watch-chip">&#9654; Watch</span>' : ""}</div>
     <h3 class="card-title"><a href="${p}articles/${esc(a.slug)}/index.html">${esc(a.title)}</a></h3>
     <p class="card-summary">${esc(a.summary)}</p>
     <div class="meta-row">
-      <span>${esc(a.date)}</span>
+      <span>${fmtDate(a.date)}</span>
       <span>&middot;</span>
       <span>${esc(a.readTime)}</span>
       <span>&middot;</span>
-      <span>Source: ${esc(a.sourceName)}</span>
+      <span>${esc(a.sourceName)}</span>
     </div>
   </div>
 </article>`;
@@ -207,7 +365,7 @@ function renderArticleCard(a, depth = 0) {
 
 function renderJobCard(j, depth = 0) {
   const p = relPrefix(depth);
-  return `<article class="job-card">
+  return `<article class="job-card" data-cat="jobs" data-search="${searchText(j.title, j.company, j.location, j.summary, j.category, "jobs job")}">
   <div class="job-top">
     <div>
       <span class="pill pill-jobs">${esc(j.category)}</span>
@@ -237,21 +395,26 @@ const entArticles = articles.filter((a) => a.category === "entertainment");
 
 const homeBody = `
 <section class="hero-section">
-  <div class="container hero-grid">
-    <article class="hero-card">
-      <a class="hero-img-wrap" href="articles/${esc(featured.slug)}/index.html">
-        <img src="${esc(featured.image)}" alt="${esc(featured.imageAlt)}" width="960" height="540" fetchpriority="high" />
+  <div class="container hero-grid" data-filter-block="hero">
+    <article class="hero-card" data-cat="${esc(featured.category)}" data-search="${searchText(featured.title, featured.summary, featured.categoryLabel, featured.tags || [])}">
+      <a class="hero-img-wrap" href="articles/${esc(featured.slug)}/index.html" tabindex="-1" aria-hidden="true">
+        <img src="${esc(featured.image)}" alt="${esc(featured.imageAlt)}" width="1280" height="720" fetchpriority="high" decoding="async" />
+        <span class="hero-img-shade" aria-hidden="true"></span>
+        <span class="hero-img-badges">
+          <span class="pill ${pillClass(featured.category)}">Top Story · ${esc(featured.categoryLabel)}</span>
+          ${videoBadge(featured, "Watch Video")}
+        </span>
       </a>
       <div class="hero-body">
-        <div><span class="pill ${pillClass(featured.category)}">Lead Story · ${esc(featured.categoryLabel)}</span></div>
         <h1 class="hero-title"><a href="articles/${esc(featured.slug)}/index.html">${esc(featured.title)}</a></h1>
         <p class="hero-summary">${esc(featured.summary)}</p>
         <div class="meta-row">
-          <span>${esc(featured.date)}</span>
+          <span>${fmtDate(featured.date)}</span>
           <span>&middot;</span>
           <span>${esc(featured.readTime)}</span>
           <span>&middot;</span>
           <span>Via ${esc(featured.sourceName)}</span>
+          <a class="hero-cta" href="articles/${esc(featured.slug)}/index.html">${hasVideo(featured) ? "Read &amp; Watch" : "Read Story"} &rarr;</a>
         </div>
       </div>
     </article>
@@ -259,10 +422,16 @@ const homeBody = `
     <aside class="hero-rail" aria-label="Latest Headlines">
       <h2 class="rail-heading">Today's Top Briefs</h2>
       <ul class="rail-list">
-        ${railStories.map((a) => `<li class="rail-item">
-          <span class="pill ${pillClass(a.category)}">${esc(a.categoryLabel)}</span>
-          <h3><a href="articles/${esc(a.slug)}/index.html">${esc(a.title)}</a></h3>
-          <p>${esc(a.summary)}</p>
+        ${railStories.map((a) => `<li class="rail-item" data-cat="${esc(a.category)}" data-search="${searchText(a.title, a.summary, a.categoryLabel, a.tags || [])}">
+          <a class="rail-thumb" href="articles/${esc(a.slug)}/index.html" tabindex="-1" aria-hidden="true">
+            <img src="${esc(a.image)}" alt="" loading="lazy" decoding="async" width="160" height="90" />
+            ${hasVideo(a) ? `<span class="rail-play">${PLAY_SVG}</span>` : ""}
+          </a>
+          <div class="rail-text">
+            <span class="pill ${pillClass(a.category)}">${esc(a.categoryLabel)}</span>
+            <h3><a href="articles/${esc(a.slug)}/index.html">${esc(a.title)}</a></h3>
+            <span class="rail-meta">${esc(a.readTime)}${hasVideo(a) ? " · &#9654; Video" : ""}</span>
+          </div>
         </li>`).join("")}
       </ul>
     </aside>
@@ -270,10 +439,32 @@ const homeBody = `
 </section>
 
 <div class="container">
+  <section class="discover-bar" aria-label="Find stories">
+    <div class="discover-head">
+      <div>
+        <h2 class="discover-title">Explore Today's Edition</h2>
+        <p class="discover-sub">AI &amp; Tech · Sports · Entertainment · Active Jobs — pick a topic or search.</p>
+      </div>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <label for="site-search" class="sr-only">Search stories and jobs</label>
+        <input type="search" id="site-search" placeholder="Search news, teams, movies, jobs…" autocomplete="off" />
+      </div>
+    </div>
+    <div class="filter-pills" role="group" aria-label="Filter by category">
+      <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-pill fp-ai" data-filter="ai" aria-pressed="false">AI &amp; Tech</button>
+      <button type="button" class="filter-pill fp-sports" data-filter="sports" aria-pressed="false">Sports</button>
+      <button type="button" class="filter-pill fp-entertainment" data-filter="entertainment" aria-pressed="false">Entertainment</button>
+      <button type="button" class="filter-pill fp-jobs" data-filter="jobs" aria-pressed="false">Jobs</button>
+    </div>
+    <p class="filter-status" id="filter-status" aria-live="polite"></p>
+  </section>
+
   ${renderAdSlot("Top Leaderboard · AdSense Ready")}
 
-  <section class="section" aria-labelledby="ai-heading">
-    <div class="section-header">
+  <section class="section" aria-labelledby="ai-heading" data-section="ai">
+    <div class="section-header section-ai">
       <h2 id="ai-heading" class="section-title">AI &amp; Technology</h2>
       <a class="section-more" href="ai/index.html">All AI News &rarr;</a>
     </div>
@@ -282,8 +473,8 @@ const homeBody = `
     </div>
   </section>
 
-  <section class="section" aria-labelledby="sports-heading">
-    <div class="section-header">
+  <section class="section" aria-labelledby="sports-heading" data-section="sports">
+    <div class="section-header section-sports">
       <h2 id="sports-heading" class="section-title">Sports &amp; Cricket</h2>
       <a class="section-more" href="sports/index.html">All Sports News &rarr;</a>
     </div>
@@ -292,8 +483,8 @@ const homeBody = `
     </div>
   </section>
 
-  <section class="section" aria-labelledby="ent-heading">
-    <div class="section-header">
+  <section class="section" aria-labelledby="ent-heading" data-section="entertainment">
+    <div class="section-header section-entertainment">
       <h2 id="ent-heading" class="section-title">Entertainment &amp; Streaming</h2>
       <a class="section-more" href="entertainment/index.html">All Entertainment &rarr;</a>
     </div>
@@ -304,8 +495,8 @@ const homeBody = `
 
   ${renderAdSlot("In-Feed Sponsor / AdSense Slot")}
 
-  <section class="section" aria-labelledby="jobs-heading">
-    <div class="section-header">
+  <section class="section" aria-labelledby="jobs-heading" data-section="jobs">
+    <div class="section-header section-jobs">
       <h2 id="jobs-heading" class="section-title">Verified Job Alerts (India &amp; Remote)</h2>
       <a class="section-more" href="jobs/index.html">All ${jobs.length} Open Roles &rarr;</a>
     </div>
@@ -313,6 +504,8 @@ const homeBody = `
       ${jobs.map((j) => renderJobCard(j, 0)).join("")}
     </div>
   </section>
+
+  <p class="no-results" id="no-results" hidden>No stories match your search. Try another keyword or tap <button type="button" class="linklike" data-filter="all">All</button>.</p>
 
   ${renderNewsletter()}
 </div>
@@ -349,6 +542,7 @@ for (const cat of site.categories.filter((c) => c.id !== "jobs")) {
     </div>
   </section>
   <div class="container">
+    ${list.length ? `<a class="cat-hero-img" href="../articles/${esc(list[0].slug)}/index.html" aria-label="${esc(list[0].title)}"><img src="../${esc(list[0].image)}" alt="${esc(list[0].imageAlt)}" width="1280" height="427" decoding="async" /></a>` : ""}
     <div class="card-grid">
       ${list.map((a) => renderArticleCard(a, 1)).join("")}
     </div>
@@ -399,7 +593,13 @@ writeOut("jobs/index.html", renderLayout({
 
 // 4. Individual Article Pages with NewsArticle JSON-LD
 for (const a of articles) {
-  const related = articles.filter((x) => x.slug !== a.slug && x.category === a.category).slice(0, 3);
+  const sameCat = articles.filter((x) => x.slug !== a.slug && x.category === a.category);
+  const others = articles.filter((x) => x.slug !== a.slug && x.category !== a.category)
+    .sort((x, y) => new Date(y.publishedIso) - new Date(x.publishedIso));
+  const related = [...sameCat, ...others].slice(0, 3);
+  const pageUrl = `${BASE}/articles/${a.slug}/`;
+  const shareText = encodeURIComponent(a.title);
+  const shareUrl = encodeURIComponent(pageUrl);
   const articleLd = {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
@@ -414,6 +614,41 @@ for (const a of articles) {
     articleSection: a.categoryLabel,
     keywords: a.tags.join(", ")
   };
+  if (hasVideo(a)) {
+    const vid = a.videoUrl.split("/embed/")[1].split(/[?&]/)[0];
+    articleLd.video = {
+      "@type": "VideoObject",
+      name: a.videoTitle || a.title,
+      thumbnailUrl: [`https://i.ytimg.com/vi/${vid}/hqdefault.jpg`],
+      uploadDate: a.publishedIso,
+      embedUrl: a.videoUrl
+    };
+  }
+
+  const shareRow = `<div class="share-row" aria-label="Share this story">
+        <span class="share-label">Share</span>
+        <button type="button" class="share-btn share-copy" data-copy-url="${esc(pageUrl)}">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>
+          <span class="share-copy-label">Copy Link</span>
+        </button>
+        <a class="share-btn share-wa" href="https://wa.me/?text=${shareText}%20${shareUrl}" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg>
+          WhatsApp
+        </a>
+        <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=${shareText}&amp;url=${shareUrl}" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-7.3 8.3L23 22h-6.6l-5.2-6.8L5.3 22H2.2l7.8-8.9L1.5 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.7L7 3.8H5.1L17.7 20z"/></svg>
+          X / Twitter
+        </a>
+      </div>`;
+
+  const videoBlock = hasVideo(a) ? `
+      <section class="video-block" aria-labelledby="watch-heading">
+        <h2 id="watch-heading" class="video-heading"><span class="video-heading-icon">${PLAY_SVG}</span>Watch: ${esc(a.videoTitle || a.title)}</h2>
+        <div class="video-frame">
+          <iframe src="${esc(a.videoUrl)}" title="${esc(a.videoTitle || a.title)}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <p class="video-note">Official video via YouTube. <a href="${esc(a.videoUrl.replace("/embed/", "/watch?v="))}" target="_blank" rel="noopener noreferrer">Open on YouTube &rarr;</a></p>
+      </section>` : "";
 
   const articleBody = `
   <div class="container">
@@ -423,29 +658,35 @@ for (const a of articles) {
       <span>${esc(a.title)}</span>
     </nav>
 
-    <article class="article-shell">
-      <span class="pill ${pillClass(a.category)}">${esc(a.categoryLabel)}</span>
+    <article class="article-shell" id="article-main">
+      <div class="article-kicker"><span class="pill ${pillClass(a.category)}">${esc(a.categoryLabel)}</span>${hasVideo(a) ? `<a class="watch-chip" href="#watch-heading">&#9654; Watch Video</a>` : ""}</div>
       <h1>${esc(a.title)}</h1>
       <p class="article-lead">${esc(a.summary)}</p>
-      <div class="meta-row">
-        <span>Published ${esc(a.date)}</span>
+      <div class="meta-row article-meta">
+        <span>Published ${fmtDate(a.date)}</span>
         <span>&middot;</span>
         <span>${esc(a.readTime)}</span>
         <span>&middot;</span>
         <span>Primary Source: ${esc(a.sourceName)}</span>
       </div>
 
-      <div class="article-hero-img">
-        <img src="../../${esc(a.image)}" alt="${esc(a.imageAlt)}" width="960" height="540" />
-      </div>
+      ${shareRow}
+
+      <figure class="article-hero-img">
+        <img src="../../${esc(a.image)}" alt="${esc(a.imageAlt)}" width="1280" height="720" fetchpriority="high" decoding="async" />
+        <figcaption>
+          <span class="caption-text">${esc(a.imageAlt)}</span>
+          ${a.imageCredit ? `<span class="caption-credit">${esc(a.imageCredit)}</span>` : ""}
+        </figcaption>
+      </figure>
 
       <div class="takeaways">
-        <h2>Key Takeaways</h2>
+        <h2><span aria-hidden="true">&#9889;</span> Key Takeaways</h2>
         <ul>
           ${a.keyTakeaways.map((t) => `<li>${esc(t)}</li>`).join("")}
         </ul>
       </div>
-
+${videoBlock}
       <div class="article-body">
         ${a.body.map((para) => `<p>${esc(para)}</p>`).join("")}
       </div>
@@ -455,6 +696,8 @@ for (const a of articles) {
         <a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener noreferrer">Read Original Report &rarr;</a>
       </div>
 
+      ${shareRow}
+
       <div class="tag-list">
         ${a.tags.map((t) => `<span class="tag-chip">#${esc(t)}</span>`).join("")}
       </div>
@@ -462,10 +705,10 @@ for (const a of articles) {
 
     ${renderAdSlot("In-Article · AdSense Ready")}
 
-    ${related.length ? `<section class="section">
+    ${related.length ? `<section class="section keep-reading">
       <div class="section-header">
-        <h2 class="section-title">More in ${esc(a.categoryLabel)}</h2>
-        <a class="section-more" href="../../${esc(a.category)}/index.html">View All &rarr;</a>
+        <h2 class="section-title">Keep Reading · More Stories</h2>
+        <a class="section-more" href="../../${esc(a.category)}/index.html">More in ${esc(a.categoryLabel)} &rarr;</a>
       </div>
       <div class="card-grid">
         ${related.map((r) => renderArticleCard(r, 2)).join("")}
@@ -481,6 +724,7 @@ for (const a of articles) {
     ogImage: a.image,
     depth: 2,
     activeNav: a.category,
+    pageType: "article",
     jsonLd: articleLd,
     bodyHtml: articleBody
   }));
