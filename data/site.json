@@ -1,0 +1,39 @@
+{
+  "name": "PulseBrief Daily",
+  "tagline": "AI, Sports, Entertainment & Verified Job Alerts — Updated Daily",
+  "description": "PulseBrief Daily delivers fast, SEO-optimized daily coverage of artificial intelligence, cricket and global sports, cinema and streaming, plus verified India and remote tech job alerts.",
+  "baseUrl": "https://thapa0099.github.io/pulsebrief-daily",
+  "language": "en-IN",
+  "timezone": "Asia/Kolkata",
+  "lastUpdated": "2026-12-22T18:35:00+05:30",
+  "lastUpdatedLabel": "Tuesday, Dec 22, 2026 · 6:35 PM IST",
+  "editionDate": "2026-12-22",
+  "adsensePublisherId": "",
+  "newsletterAction": "",
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI & Tech",
+      "path": "ai/",
+      "description": "Frontier AI releases, regulation, chips, and developer tools."
+    },
+    {
+      "id": "sports",
+      "label": "Sports",
+      "path": "sports/",
+      "description": "Indian cricket, Premier League football, and major global fixtures."
+    },
+    {
+      "id": "entertainment",
+      "label": "Entertainment",
+      "path": "entertainment/",
+      "description": "Box office milestones, streaming premieres, and awards buzz."
+    },
+    {
+      "id": "jobs",
+      "label": "Job Alerts",
+      "path": "jobs/",
+      "description": "Verified active engineering, AI, and remote roles across India and worldwide."
+    }
+  ]
+}

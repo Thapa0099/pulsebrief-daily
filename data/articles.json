@@ -1,0 +1,283 @@
+[
+  {
+    "slug": "ai-giants-shape-us-rules-ahead-of-new-congress",
+    "title": "AI Giants Propose Federal Safety Testing and Oversight Rules Ahead of New US Congress",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Microsoft, Anthropic, OpenAI, Meta, and Google are pitching federal AI frameworks—including mandatory safety evaluations and release guardrails—before control of Congress shifts.",
+    "keyTakeaways": [
+      "Major labs including Microsoft, Anthropic, OpenAI, Meta, and Google are actively floating federal AI regulation proposals in Washington.",
+      "Proposals span mandatory safety testing for frontier models, dedicated oversight bodies, and restrictions on releasing high-risk systems.",
+      "Industry leaders are moving early to influence a unified national standard ahead of a Democratic takeover of Congress."
+    ],
+    "body": [
+      "Leading artificial intelligence companies are accelerating their policy push in Washington, presenting lawmakers with competing blueprints for federal AI oversight ahead of the incoming Congress. According to Reuters, Microsoft, Anthropic, OpenAI, Meta, and Google have outlined proposals ranging from mandatory pre-release safety evaluations to new government oversight bodies.",
+      "The coordinated lobbying effort reflects growing urgency across the technology sector to establish clear national rules rather than navigate a patchwork of state-level mandates. Just this week, New York enacted legislation requiring generative AI developers to disclose details about their training datasets, underscoring how quickly state capitals are stepping into the regulatory gap.",
+      "Bipartisan lawmakers have already introduced multiple bills targeting advanced AI testing and transparency. With frontier models growing more capable and autonomous, the debate in early 2027 is set to center on how strict pre-deployment audits should be—and which agency will hold enforcement authority."
+    ],
+    "date": "2026-12-22",
+    "publishedIso": "2026-12-22T14:30:00+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/ai-news.jpg",
+    "imageAlt": "Abstract editorial illustration representing artificial intelligence policy and technology",
+    "sourceName": "Reuters",
+    "sourceUrl": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+    "tags": [
+      "AI Regulation",
+      "US Policy",
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Microsoft"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "anthropic-claude-5-6-release-and-self-improving-ai-timeline",
+    "title": "Anthropic Rolls Out Claude Sonnet 5.6 and Opus 5.6 While Signaling Self-Improving AI Timeline",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Anthropic shipped Claude Sonnet 5.6 as its new free default alongside Opus 5.6 after additional safety hardening, as reports highlight expectations for self-improving AI by mid-2027.",
+    "keyTakeaways": [
+      "Claude Sonnet 5.6 and Opus 5.6 launched on December 21, with Sonnet 5.6 becoming the default model for free Claude users.",
+      "Anthropic noted it held back the broader release of Opus 5.6 to strengthen safeguards in high-risk domains.",
+      "Separate reporting cited by Reuters indicates Anthropic anticipates early self-improving AI capabilities could emerge by next summer."
+    ],
+    "body": [
+      "Anthropic closed out the pre-holiday week with a major model update, releasing Claude Sonnet 5.6 and Claude Opus 5.6 on December 21. As summarized in AI.info's daily briefing, Sonnet 5.6 now serves as the default experience for free Claude accounts, bringing upgraded reasoning and coding performance to a broader audience.",
+      "Notably, Anthropic said it delayed the general availability of its flagship Opus 5.6 model to reinforce safety guardrails across high-risk capability areas. That cautious rollout mirrors broader industry attention on frontier evaluation protocols as models take on more complex, multi-step autonomous workflows.",
+      "The release arrives alongside a Financial Times report, cited by Reuters on December 22, stating that Anthropic expects self-improving AI systems to arrive by next summer. If realized, models capable of accelerating their own research and engineering loops would mark a pivotal shift in both AI development speed and governance urgency."
+    ],
+    "date": "2026-12-22",
+    "publishedIso": "2026-12-22T12:15:00+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/ai-news.jpg",
+    "imageAlt": "Editorial illustration of neural network architecture for AI model releases",
+    "sourceName": "Reuters / AI.info",
+    "sourceUrl": "https://www.reuters.com/technology/anthropic-expects-self-improving-ai-arrive-by-next-summer-ft-reports-2026-12-22/",
+    "tags": [
+      "Anthropic",
+      "Claude 5.6",
+      "Frontier AI",
+      "AI Safety"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise",
+    "title": "Nvidia Open-Sources NOCA Controls for Computer-Use AI Agents Amid Coding-Skill Malware Warnings",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Nvidia released NOCA to govern autonomous computer-use agents from outside the model, just as JFrog flagged thousands of malicious fake AI coding skills targeting Windows users.",
+    "keyTakeaways": [
+      "Nvidia open-sourced NOCA, a research framework placing five external governance controls around computer-use AI agents.",
+      "JFrog Security Research warned that thousands of counterfeit skills for AI coding agents rose to the top of the skills.sh directory, delivering a Windows info-stealer.",
+      "Elsewhere in AI security, OpenAI opened limited access to GPT-6.2 Cyber for vetted Daybreak Red security researchers."
+    ],
+    "body": [
+      "As autonomous AI agents gain deeper access to terminals, browsers, and developer environments, agent security has become an immediate priority across the industry. On December 22, AI.info highlighted Nvidia's open-source release of NOCA, a research framework that enforces five external controls outside the underlying AI model to supervise computer-use agents.",
+      "The timing underscores a real and active threat landscape. JFrog Security Research reported that thousands of fraudulent skills designed for AI coding agents climbed to the top of the skills.sh directory, embedding instructions that install a Windows information stealer when executed by unsuspecting developers.",
+      "Together with OpenAI's restricted rollout of GPT-6.2 Cyber to vetted Daybreak Red researchers for authorized defensive testing, the developments signal a rapid maturation of AI agent sandboxing, permission controls, and supply-chain verification heading into 2027."
+    ],
+    "date": "2026-12-22",
+    "publishedIso": "2026-12-22T11:00:00+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/ai-news.jpg",
+    "imageAlt": "Editorial illustration of secure AI agent systems and glowing geometric nodes",
+    "sourceName": "AI.info",
+    "sourceUrl": "https://ai.info/daily/2026-12-22",
+    "tags": [
+      "Nvidia",
+      "AI Agents",
+      "Cybersecurity",
+      "OpenAI"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "india-vs-sri-lanka-1st-t20i-rajkot-young-stars-take-center-stage",
+    "title": "India vs Sri Lanka 1st T20I in Rajkot: Younger Core Steps Up After High-Scoring ODI Series",
+    "category": "sports",
+    "categoryLabel": "Sports",
+    "summary": "Following a 300-plus run-fest in the ODIs headlined by Rohit Sharma, Virat Kohli, and Shubman Gill's 172*, India and Sri Lanka kick off their three-match T20I series in Rajkot.",
+    "keyTakeaways": [
+      "India and Sri Lanka begin their three-match T20I series in Rajkot on Tuesday, December 22, with Shreyas Iyer leading India's T20I challenge.",
+      "Both sides topped 300 across every innings in the preceding ODI series, where Rohit Sharma earned Player of the Series alongside centuries from Virat Kohli and an unbeaten 172 by Shubman Gill.",
+      "Selection attention in the shortest format shifts toward younger domestic and franchise standouts eager to cement T20I spots."
+    ],
+    "body": [
+      "After an explosive One-Day International series in which both India and Sri Lanka crossed the 300-run mark in every innings, the focus shifts to the shortest format as the three-match T20I series gets underway in Rajkot on Tuesday, December 22.",
+      "As reported by The Hindu, India's senior batting pillars dictated the 50-over leg: Rohit Sharma claimed Player of the Series with two centuries, Virat Kohli matched him with two hundreds of his own, and Shubman Gill powered the decider at the Narendra Modi Stadium with an unbeaten 172.",
+      "With the T20I series now opening under Shreyas Iyer's leadership, selectors and fans are closely watching how India's younger domestic and franchise-tested batters adapt to Rajkot's batting-friendly surface. For Sri Lanka, building on captain Kusal Mendis's strong ODI form will be vital to putting early pressure on the hosts."
+    ],
+    "date": "2026-12-22",
+    "publishedIso": "2026-12-22T10:30:00+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/sports-news.jpg",
+    "imageAlt": "Floodlit cricket and sports stadium editorial illustration at dusk",
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/sport/cricket/india-and-sri-lanka-brace-for-a-tempestuous-ride/article71842707.ece",
+    "tags": [
+      "Cricket",
+      "IND vs SL",
+      "T20I",
+      "Indian Cricket"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "aston-villa-10-men-beat-chelsea-alysson-brace-premier-league",
+    "title": "10-Man Aston Villa Stun Chelsea With Alysson Brace to Climb Within Four Points of Top Four",
+    "category": "sports",
+    "categoryLabel": "Sports",
+    "summary": "Unai Emery's Aston Villa overcame a red card at Stamford Bridge as Alysson scored twice, lifting Villa to 25 points in a tightly packed Premier League table.",
+    "keyTakeaways": [
+      "Alysson struck twice to hand 10-man Aston Villa a crucial Premier League victory away at Chelsea.",
+      "The win moves Unai Emery's side to 25 points, just four points behind fourth-placed Liverpool.",
+      "The result intensifies a crowded mid-table and European-qualification battle heading into the festive fixtures."
+    ],
+    "body": [
+      "Aston Villa delivered one of the standout results of the festive Premier League schedule, overcoming a numerical disadvantage to defeat Chelsea away from home behind a clinical brace from Alysson.",
+      "According to Reuters, the tactical clash between Basque managers saw Unai Emery's side stay composed despite going down to ten men, capitalizing on decisive transitions to walk away with all three points.",
+      "The victory lifts the Midlands club to 25 points—pulling them within four points of Liverpool in fourth place—and injects fresh momentum into Villa's push for European football as the calendar turns toward January."
+    ],
+    "date": "2026-12-22",
+    "publishedIso": "2026-12-22T13:10:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/sports-news.jpg",
+    "imageAlt": "Dynamic editorial illustration of stadium lights and athletic motion",
+    "sourceName": "Reuters Sports",
+    "sourceUrl": "https://www.reuters.com/sports/",
+    "tags": [
+      "Premier League",
+      "Aston Villa",
+      "Chelsea",
+      "Football"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "manchester-city-appeal-hearing-ends-decision-due-next-month",
+    "title": "Manchester City Appeal Hearing Concludes With Landmark Decision Expected Next Month",
+    "category": "sports",
+    "categoryLabel": "Sports",
+    "summary": "Proceedings in Manchester City's high-stakes appeal hearing have wrapped up, setting up a closely watched January ruling for English football.",
+    "keyTakeaways": [
+      "Manchester City's appeal hearing has officially concluded, according to Reuters.",
+      "A formal decision from the panel is expected next month, in January 2027.",
+      "The outcome carries major implications for Premier League governance and club financial regulations."
+    ],
+    "body": [
+      "A major chapter in English football's off-field legal battle is nearing resolution after Manchester City's appeal hearing concluded, Reuters reported on December 22.",
+      "With oral arguments and submissions now complete, the focus turns to next month's expected verdict. Rival Premier League clubs, broadcasters, and legal analysts have followed the proceedings closely given their potential precedent for league-wide financial and regulatory enforcement.",
+      "Until the ruling is published, Manchester City and the rest of the Premier League turn back to the congested holiday match calendar, knowing January's decision could reshape the narrative of the 2026–27 campaign."
+    ],
+    "date": "2026-12-22",
+    "publishedIso": "2026-12-22T09:45:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/sports-news.jpg",
+    "imageAlt": "Modern sports arena editorial artwork",
+    "sourceName": "Reuters Sports",
+    "sourceUrl": "https://www.reuters.com/sports/",
+    "tags": [
+      "Manchester City",
+      "Premier League",
+      "Football News"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "avengers-doomsday-nears-400-crore-india-dune-3-box-office-clash",
+    "title": "'Avengers: Doomsday' Nears ₹400 Crore Net in India as 'Dune: Part 3' Holds Steady in Holiday Clash",
+    "category": "entertainment",
+    "categoryLabel": "Entertainment",
+    "summary": "The 'Dunesday' blockbuster showdown powered record North American turnout while 'Avengers: Doomsday' surged to ₹379.50 crore net in India ahead of Christmas week.",
+    "keyTakeaways": [
+      "'Avengers: Doomsday' has reached ₹379.50 crore net in India (over ₹450 crore gross), closing in on the ₹400 crore net milestone.",
+      "'Dune: Part 3' has earned ₹26.30 crore net in India while aiming for sustained word-of-mouth legs over the holiday corridor.",
+      "Together, the twin tentpole releases helped North American cinemas record their biggest-ever box office weekend."
+    ],
+    "body": [
+      "Hollywood's biggest year-end box office showdown is rewriting holiday records across both India and North America. According to BusinessToday and Bollywood Hungama tracking on December 22, 'Avengers: Doomsday' has climbed to ₹379.50 crore net in India (crossing ₹450 crore gross), putting the ₹400 crore net benchmark squarely within reach.",
+      "Sharing the marquee in the widely dubbed 'Dunesday' clash, 'Dune: Part 3' has collected ₹26.30 crore net in India. While Monday saw a typical post-weekend cooldown across the overall Indian box office, exhibitors expect strong mid-week footfalls to return as Christmas and New Year holidays kick in.",
+      "Globally, the combined pull of the two sci-fi and superhero juggernauts also propelled North American theaters to their highest-grossing box office weekend on record, capping 2026 on a high note for theatrical cinema."
+    ],
+    "date": "2026-12-22",
+    "publishedIso": "2026-12-22T11:45:00+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/entertainment-news.jpg",
+    "imageAlt": "Cinema projector light ribbons editorial illustration for box office news",
+    "sourceName": "BusinessToday",
+    "sourceUrl": "https://www.businesstoday.in/trending/box-office/story/box-office-clash-avengers-doomsday-nears-rs400-crore-in-india-dune-3-stays-the-course-574859-2026-12-22",
+    "tags": [
+      "Box Office",
+      "Avengers Doomsday",
+      "Dune 3",
+      "Movies"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "david-fincher-cliff-booth-leads-holiday-streaming-releases-dec-2026",
+    "title": "David Fincher's 'The Further Mis-Adventures of Cliff Booth' Leads Holiday Streaming Slate",
+    "category": "entertainment",
+    "categoryLabel": "Entertainment",
+    "summary": "Brad Pitt headlines two major streaming picks this week—Netflix's 'Cliff Booth' and Paramount+'s 'Heart of the Beast'—alongside acclaimed Cannes indie 'Club Kid'.",
+    "keyTakeaways": [
+      "Netflix's crime comedy-drama 'The Further Mis-Adventures of Cliff Booth', directed by David Fincher and starring Brad Pitt, tops the Dec 22–28 streaming lineup.",
+      "Brad Pitt fans also have a second new streaming option with the 2026 survival thriller 'Heart of the Beast' arriving on Paramount+.",
+      "Cannes-premiered comedy-drama 'Club Kid', holding a 98% critics score on Rotten Tomatoes, debuts on PVOD."
+    ],
+    "body": [
+      "Viewers staying in for the holiday week have a stacked streaming calendar from December 22 through December 28. Leading the slate, according to Tom's Guide and AP News, is Netflix's original crime comedy-drama 'The Further Mis-Adventures of Cliff Booth', directed by David Fincher and starring Brad Pitt.",
+      "It is a double-feature week for Pitt fans, as his 2026 survival thriller 'Heart of the Beast' also arrives on Paramount+. Meanwhile, indie cinema enthusiasts can catch writer-director Jordan Firstman's 'Club Kid' on PVOD—a 2026 Cannes Film Festival premiere named among the National Board of Review's top 10 films of the year.",
+      "With major platforms timing marquee originals and festival favorites for Christmas week viewing, competition for living-room screen time is running just as hot as the theatrical box office."
+    ],
+    "date": "2026-12-22",
+    "publishedIso": "2026-12-22T10:10:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/entertainment-news.jpg",
+    "imageAlt": "Art deco theater and streaming editorial illustration",
+    "sourceName": "Tom's Guide",
+    "sourceUrl": "https://www.tomsguide.com/entertainment/streaming/12-new-movies-on-netflix-paramount-and-hulu-this-week-5-must-watch-picks-led-by-brad-pitts-cliff-booth",
+    "tags": [
+      "Streaming",
+      "Netflix",
+      "Brad Pitt",
+      "David Fincher"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "taylor-swift-noah-kahan-lady-gaga-oscar-shortlist-best-original-song",
+    "title": "Taylor Swift, Noah Kahan, and Lady Gaga Make the Oscar Shortlist for Best Original Song",
+    "category": "entertainment",
+    "categoryLabel": "Entertainment",
+    "summary": "Pop heavyweights enter the 2026–27 awards race as the Academy reveals its Best Original Song shortlist, featuring tracks from 'Toy Story 5' and 'The Hunger Games: Sunrise on the Reaping'.",
+    "keyTakeaways": [
+      "Taylor Swift and Jack Antonoff earned a shortlist spot for 'I Knew It, I Knew You' from 'Toy Story 5'.",
+      "Noah Kahan and Aaron Dessner made the cut with 'Draw You Out' for 'The Hunger Games: Sunrise on the Reaping'.",
+      "Lady Gaga also joins the star-studded Best Original Song shortlist ahead of final Oscar nominations."
+    ],
+    "body": [
+      "Awards season momentum is building rapidly as the Academy unveiled its shortlist for Best Original Song, featuring some of the biggest names in contemporary pop and folk music. As reported by ABC News, Taylor Swift, Noah Kahan, and Lady Gaga all advanced to the shortlist round.",
+      "Swift teamed up with frequent collaborator Jack Antonoff on 'I Knew It, I Knew You' for 'Toy Story 5', while Noah Kahan and Aaron Dessner earned recognition for 'Draw You Out' from 'The Hunger Games: Sunrise on the Reaping'.",
+      "With major franchise soundtracks and A-list songwriters competing for five final nomination slots, the Best Original Song race is shaping up to be one of the most closely followed music storylines of the 2026–27 awards calendar."
+    ],
+    "date": "2026-12-22",
+    "publishedIso": "2026-12-22T09:00:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/entertainment-news.jpg",
+    "imageAlt": "Warm magenta and amber editorial stage lighting illustration",
+    "sourceName": "ABC News",
+    "sourceUrl": "https://abcnews.com/GMA/Culture/taylor-swift-noah-kahan-lady-gaga-make-oscar-shortlist/story?id=138950688",
+    "tags": [
+      "Oscars",
+      "Music",
+      "Taylor Swift",
+      "Lady Gaga",
+      "Noah Kahan"
+    ],
+    "featured": false
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "lingaro-ml-ai-engineer-india-remote",
+    "title": "ML/AI Engineer",
+    "company": "Lingaro Group",
+    "location": "India (Remote)",
+    "locationType": "TELECOMMUTE",
+    "country": "IN",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time · Remote",
+    "category": "AI & ML",
+    "postedDate": "2026-12-22",
+    "summary": "Join Lingaro Group's Data Science and AI Competency Center in India to build production ML pipelines, recommendation systems, and ranking models on Databricks and Spark.",
+    "requirements": [
+      "Develop and maintain production ML pipelines using Python and Spark/PySpark.",
+      "Build, deploy, and support ML-based recommendation systems and ranking models.",
+      "Hands-on experience with Databricks and Unity Catalog for enterprise data and ML workflows."
+    ],
+    "applyUrl": "https://jobs.lever.co/lingarogroup/553e0c1b-895e-401c-824b-e83bb983f225",
+    "sourceName": "Lingaro Group via Lever"
+  },
+  {
+    "slug": "tandems-ai-platform-engineer-noida-india",
+    "title": "AI Platform Engineer",
+    "company": "Tandems",
+    "location": "Noida, Uttar Pradesh, India (Remote)",
+    "locationType": "TELECOMMUTE",
+    "country": "IN",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time · Remote",
+    "category": "AI & ML",
+    "postedDate": "2026-12-22",
+    "summary": "Design, build, and maintain the systems powering Tandems' AI-enabled financial advisory platform used by major banking institutions including Wells Fargo, Citizens Bank, and Scotiabank.",
+    "requirements": [
+      "Engineering experience building scalable, production-grade AI-enabled platforms and client-facing applications.",
+      "Strong software development fundamentals and ability to collaborate across product and enterprise banking workflows.",
+      "Based in or able to work with the Noida, Uttar Pradesh engineering hub (Remote listed)."
+    ],
+    "applyUrl": "https://jobs.lever.co/tandems/f9674954-40c0-47cf-a7bf-e78dfe51e3b1",
+    "sourceName": "Tandems via Lever"
+  },
+  {
+    "slug": "onehouse-backend-engineer-distributed-systems-india",
+    "title": "Backend Engineer - Distributed Systems",
+    "company": "Onehouse",
+    "location": "India (Remote)",
+    "locationType": "TELECOMMUTE",
+    "country": "IN",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time · Remote",
+    "category": "Backend & Data",
+    "postedDate": "2026-12-22",
+    "summary": "Build cloud-native managed data lakehouse infrastructure powered by Apache Hudi, enabling minute-level data ingestion for analytics and real-time AI/ML workloads.",
+    "requirements": [
+      "Strong proficiency in Java and distributed systems engineering.",
+      "Experience building high-throughput backend or large-scale data infrastructure.",
+      "Passion for cloud-native data platforms, lakehouse architectures, and open-source ecosystems."
+    ],
+    "applyUrl": "https://jobs.lever.co/Onehouse/2e0958a7-d86e-4b9e-9f81-b18bdf47f157",
+    "sourceName": "Onehouse via Lever"
+  },
+  {
+    "slug": "jumpcloud-staff-engineer-cloud-platform-india",
+    "title": "Staff Engineer, Cloud Platform",
+    "company": "JumpCloud",
+    "location": "Bangalore, India (Remote)",
+    "locationType": "TELECOMMUTE",
+    "country": "IN",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time · Remote",
+    "category": "Cloud & Platform",
+    "postedDate": "2026-12-22",
+    "summary": "Lead observability and FinOps architecture within JumpCloud's Cloud Platform organization as the unified IT and identity platform scales toward 99.99% availability.",
+    "requirements": [
+      "Staff-level experience architecting high-availability cloud platforms, observability stacks, and FinOps practices.",
+      "Proven track record improving incident recovery speed, platform resilience, and cloud cost efficiency.",
+      "Strong leadership skills across distributed, remote-first engineering teams in India."
+    ],
+    "applyUrl": "https://jobs.lever.co/jumpcloud/70b35b11-8ce1-4eea-a9fd-44f30fe617f5",
+    "sourceName": "JumpCloud via Lever"
+  },
+  {
+    "slug": "entefy-machine-learning-engineer-remote",
+    "title": "Machine Learning Engineer",
+    "company": "Entefy",
+    "location": "Remote (Global)",
+    "locationType": "TELECOMMUTE",
+    "country": "US",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time · Remote",
+    "category": "AI & ML",
+    "postedDate": "2026-12-22",
+    "summary": "Work on unstructured data classification, clustering, and next-generation AI communication systems in a high-visibility global remote ML role at Entefy.",
+    "requirements": [
+      "5+ years of experience with Machine Learning algorithms, especially unstructured data classification and clustering.",
+      "Demonstrable expertise in MATLAB and multiple languages such as Python, C++, or Java.",
+      "Master's or PhD in Computer Science / Machine Learning preferred; fluency in English plus at least one additional language."
+    ],
+    "applyUrl": "https://jobs.lever.co/entefy/52af79e3-49c6-4c57-bcf1-1151b4f4af3d",
+    "sourceName": "Entefy via Lever"
+  },
+  {
+    "slug": "everbridge-senior-software-engineer-ii-india",
+    "title": "Senior Software Engineer II (Full Stack)",
+    "company": "Everbridge",
+    "location": "Bangalore / Remote, India",
+    "locationType": "TELECOMMUTE",
+    "country": "IN",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time · Remote",
+    "category": "Full Stack",
+    "postedDate": "2026-12-22",
+    "summary": "Build next-generation critical communications and integrated physical security platform features for governments and enterprises in a remote-anywhere-in-India role.",
+    "requirements": [
+      "Senior full-stack software engineering experience shipping production web platforms in agile teams.",
+      "Strong problem-solving skills working on real-time situational awareness and enterprise safety software.",
+      "Home-based remote position open to candidates based anywhere in India."
+    ],
+    "applyUrl": "https://jobs.lever.co/everbridge/208fde4c-c9e5-4cb0-a19b-691a74957e36",
+    "sourceName": "Everbridge via Lever"
+  }
+]
