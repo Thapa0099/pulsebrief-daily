@@ -1,5 +1,6 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
+import { existsSync, unlinkSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -57,18 +58,20 @@ function fmtDate(iso) {
   return d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Kolkata" });
 }
 
-function renderAdSlot(label = "Sponsored / AdSense Slot") {
-  if (site.adsensePublisherId) {
-    return `<div class="ad-slot" aria-label="Advertisement">
+// Google AdSense: everything stays OFF (no ad script, no ad boxes, no ads.txt)
+// until adsenseClientId (e.g. "ca-pub-1234567890123456") is filled in data/site.json.
+const ADSENSE_RAW = String(site.adsenseClientId || site.adsensePublisherId || "").trim();
+const ADSENSE_CLIENT = /^(ca-)?pub-\d{10,20}$/.test(ADSENSE_RAW)
+  ? (ADSENSE_RAW.startsWith("ca-") ? ADSENSE_RAW : "ca-" + ADSENSE_RAW)
+  : "";
+
+function renderAdSlot(placement = "infeed") {
+  if (!ADSENSE_CLIENT) return "";
+  return `<aside class="ad-slot ad-${esc(placement)}" aria-label="Advertisement">
   <span class="ad-slot-label">Advertisement</span>
-  <ins class="adsbygoogle" style="display:block" data-ad-client="${esc(site.adsensePublisherId)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
-</div>`;
-  }
-  return `<!-- AdSense-ready slot: add adsensePublisherId in data/site.json to activate -->
-<div class="ad-slot" aria-label="Advertisement placeholder">
-  <span class="ad-slot-label">${esc(label)}</span>
-  <span>Responsive Ad Unit Ready · Connect Google AdSense or Direct Sponsorship in <code>data/site.json</code></span>
-</div>`;
+  <ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADSENSE_CLIENT)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});<\/script>
+</aside>`;
 }
 
 function renderNewsletter() {
@@ -100,16 +103,20 @@ function trendingItems(p) {
   return items.join("\n        ");
 }
 
-function renderLayout({ title, description, canonicalPath, ogType = "website", ogImage, depth = 0, activeNav = "", jsonLd = null, bodyHtml, pageType = "" }) {
+function renderLayout({ title, description, canonicalPath, ogType = "website", ogImage, depth = 0, activeNav = "", jsonLd = null, bodyHtml, pageType = "", articleMeta = null, noindex = false }) {
   const p = relPrefix(depth);
   const canonicalUrl = canonicalPath ? `${BASE}/${canonicalPath.replace(/^\/+/, "")}` : `${BASE}/`;
   const imageUrl = ogImage ? `${BASE}/${ogImage.replace(/^\/+/, "")}` : `${BASE}/assets/images/ai-news.jpg`;
-  const adsenseHead = site.adsensePublisherId
-    ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(site.adsensePublisherId)}" crossorigin="anonymous"></script>`
+  const adsenseHead = ADSENSE_CLIENT
+    ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADSENSE_CLIENT)}" crossorigin="anonymous"></script>`
     : "";
 
-  const ldScript = jsonLd
-    ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`
+  const ldList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+  const ldScript = ldList.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/<\//g, "\\u003c")}</script>`).join("\n  ");
+  const articleOg = articleMeta
+    ? `<meta property="article:published_time" content="${esc(articleMeta.published)}" />
+  <meta property="article:modified_time" content="${esc(articleMeta.modified || articleMeta.published)}" />
+  <meta property="article:section" content="${esc(articleMeta.section)}" />`
     : "";
 
   return `<!DOCTYPE html>
@@ -122,6 +129,10 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
   <meta name="color-scheme" content="light dark" />
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}" />
+  <meta name="robots" content="${noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}" />
+  <meta name="googlebot" content="${noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}" />
+  <link rel="icon" type="image/png" sizes="96x96" href="${p}favicon-96.png" />
+  <link rel="apple-touch-icon" href="${BASE}/assets/images/logo.png" />
   <link rel="canonical" href="${esc(canonicalUrl)}" />
   <link rel="alternate" type="application/rss+xml" title="${esc(site.name)} RSS Feed" href="${BASE}/rss.xml" />
   <meta property="og:site_name" content="${esc(site.name)}" />
@@ -130,6 +141,11 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
   <meta property="og:description" content="${esc(description)}" />
   <meta property="og:url" content="${esc(canonicalUrl)}" />
   <meta property="og:image" content="${esc(imageUrl)}" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
+  <meta property="og:image:alt" content="${esc(title)}" />
+  <meta property="og:locale" content="en_IN" />
+  ${articleOg}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(description)}" />
@@ -211,6 +227,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
           <ul>
             <li><a href="${p}rss.xml">RSS 2.0 Feed</a></li>
             <li><a href="${p}sitemap.xml">XML Sitemap</a></li>
+            <li><a href="${p}news-sitemap.xml">Google News Sitemap</a></li>
             <li><a href="${p}robots.txt">Robots.txt</a></li>
           </ul>
         </div>
@@ -220,6 +237,8 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
             <li><a href="${p}about/index.html">About Us</a></li>
             <li><a href="${p}contact/index.html">Contact</a></li>
             <li><a href="${p}privacy-policy/index.html">Privacy Policy</a></li>
+            <li><a href="${p}terms/index.html">Terms &amp; Conditions</a></li>
+            <li><a href="${p}editorial-policy/index.html">Editorial &amp; Fact-Checking Policy</a></li>
             <li><a href="${p}disclaimer/index.html">Disclaimer &amp; Disclosure</a></li>
           </ul>
         </div>
@@ -367,6 +386,10 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         b.addEventListener("click", function () { if (input) input.value = ""; setFilter("all"); });
       });
       if (input) input.addEventListener("input", apply);
+      try {
+        var qp = new URLSearchParams(window.location.search).get("q");
+        if (input && qp) { input.value = qp; apply(); }
+      } catch (e) {}
     }
   })();
   </script>
@@ -462,6 +485,46 @@ function renderJobCard(j, depth = 0) {
 </article>`;
 }
 
+// ---- Structured-data helpers (schema.org) ----
+const LOGO_URL = `${BASE}/assets/images/logo.png`;
+const ORG_ID = `${BASE}/#organization`;
+const PUBLISHER_LD = {
+  "@type": "NewsMediaOrganization",
+  "@id": ORG_ID,
+  name: site.name,
+  url: BASE + "/",
+  logo: { "@type": "ImageObject", url: LOGO_URL, width: 512, height: 512 }
+};
+function absUrl(path) {
+  return `${BASE}/${String(path || "").replace(/^\/+/, "")}`;
+}
+function breadcrumbLd(items) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, item: it.url }))
+  };
+}
+function collectionLd({ name, description, path, items }) {
+  const url = absUrl(path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": url,
+    name,
+    description,
+    url,
+    inLanguage: site.language,
+    isPartOf: { "@type": "WebSite", "@id": `${BASE}/#website`, name: site.name, url: BASE + "/" },
+    publisher: { "@id": ORG_ID },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: items.length,
+      itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, url: it.url, name: it.name }))
+    }
+  };
+}
+
 // 1. Homepage
 const featured = articles.find((a) => a.featured) || articles[0];
 const railStories = articles.filter((a) => a.slug !== featured.slug).slice(0, 4);
@@ -535,7 +598,7 @@ const homeBody = `
     <p class="filter-status" id="filter-status" aria-live="polite"></p>
   </section>
 
-  ${renderAdSlot("Top Leaderboard · AdSense Ready")}
+  ${renderAdSlot("below-lead")}
 
   <section class="section" aria-labelledby="ai-heading" data-section="ai">
     <div class="section-header section-ai">
@@ -567,7 +630,7 @@ const homeBody = `
     </div>
   </section>
 
-  ${renderAdSlot("In-Feed Sponsor / AdSense Slot")}
+  ${renderAdSlot("in-feed")}
 
   <section class="section" aria-labelledby="jobs-heading" data-section="jobs">
     <div class="section-header section-jobs">
@@ -586,14 +649,41 @@ const homeBody = `
 </div>
 `;
 
-const homeLd = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: site.name,
-  url: BASE + "/",
-  description: site.description,
-  inLanguage: site.language
-};
+const homeLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "@id": ORG_ID,
+    name: site.name,
+    alternateName: "PulseBrief",
+    url: BASE + "/",
+    logo: { "@type": "ImageObject", url: LOGO_URL, width: 512, height: 512 },
+    description: site.description,
+    email: site.contactEmail || "apnastylerule@gmail.com",
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "editorial",
+      email: site.contactEmail || "apnastylerule@gmail.com",
+      availableLanguage: ["English", "Hindi"]
+    },
+    publishingPrinciples: `${BASE}/editorial-policy/`
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${BASE}/#website`,
+    name: site.name,
+    url: BASE + "/",
+    description: site.description,
+    inLanguage: site.language,
+    publisher: { "@id": ORG_ID },
+    potentialAction: {
+      "@type": "SearchAction",
+      target: { "@type": "EntryPoint", urlTemplate: `${BASE}/?q={search_term_string}` },
+      "query-input": "required name=search_term_string"
+    }
+  }
+];
 
 writeOut("index.html", renderLayout({
   title: `${site.name} — AI, Sports, Entertainment News & Verified Job Alerts`,
@@ -617,20 +707,25 @@ for (const cat of site.categories.filter((c) => c.id !== "jobs")) {
     </div>
   </section>
   <div class="container">
-    ${list.length ? `<a class="cat-hero-img" href="../articles/${esc(list[0].slug)}/index.html" aria-label="${esc(list[0].title)}"><img src="../${esc(list[0].image)}" alt="${esc(list[0].imageAlt)}" width="1280" height="427" decoding="async" /></a>` : ""}
+    ${list.length ? `<a class="cat-hero-img" href="../articles/${esc(list[0].slug)}/index.html" aria-label="${esc(list[0].title)}"><img src="../${esc(list[0].image)}" alt="${esc(list[0].imageAlt)}" width="1280" height="720" fetchpriority="high" decoding="async" /></a>` : ""}
     <div class="card-grid">
       ${list.map((a) => renderArticleCard(a, 1)).join("")}
     </div>
-    ${renderAdSlot("Category Banner · AdSense Ready")}
+    ${renderAdSlot("category-bottom")}
     ${renderNewsletter()}
   </div>`;
 
   writeOut(`${cat.id}/index.html`, renderLayout({
-    title: `${cat.label} News — ${site.name}`,
-    description: cat.description,
+    title: `${cat.label} News — Latest ${cat.label} Headlines & Updates | ${site.name}`,
+    description: `${cat.description} Read the latest ${cat.label} news, explained in clear, original articles by ${site.name}.`,
     canonicalPath: `${cat.id}/`,
+    ogImage: list.length ? list[0].image : undefined,
     depth: 1,
     activeNav: cat.id,
+    jsonLd: [
+      collectionLd({ name: `${cat.label} News`, description: cat.description, path: `${cat.id}/`, items: list.map((a) => ({ url: `${BASE}/articles/${a.slug}/`, name: a.title })) }),
+      breadcrumbLd([{ name: "Home", url: BASE + "/" }, { name: cat.label, url: `${BASE}/${cat.id}/` }])
+    ],
     bodyHtml: catBody
   }));
 }
@@ -647,14 +742,14 @@ const jobsBody = `
 </section>
 <div class="container">
   <div class="cat-hero-img jobs-hero-img">
-    <img src="../assets/images/job-alerts.jpg" alt="North Block of the Central Secretariat, seat of the Government of India, New Delhi" width="1280" height="427" decoding="async" />
+    <img src="../assets/images/job-alerts.jpg" alt="North Block of the Central Secretariat, seat of the Government of India, New Delhi" width="1280" height="720" fetchpriority="high" decoding="async" />
     <p class="img-credit-line">Photo: BhuyanBhaskar · CC BY-SA 4.0, via Wikimedia Commons</p>
   </div>
   ${renderJobFilterBar(1, true)}
   <div class="job-grid" data-job-grid>
     ${jobs.map((j) => renderJobCard(j, 1)).join("")}
   </div>
-  ${renderAdSlot("Jobs Board · AdSense Ready")}
+  ${renderAdSlot("jobs-bottom")}
   ${renderNewsletter()}
 </div>`;
 
@@ -665,6 +760,10 @@ writeOut("jobs/index.html", renderLayout({
   ogImage: "assets/images/job-alerts.jpg",
   depth: 1,
   activeNav: "jobs",
+  jsonLd: [
+    collectionLd({ name: "Job Alerts", description: jobsCat.description, path: "jobs/", items: jobs.map((j) => ({ url: `${BASE}/jobs/${j.slug}/`, name: j.title })) }),
+    breadcrumbLd([{ name: "Home", url: BASE + "/" }, { name: "Job Alerts", url: BASE + "/jobs/" }])
+  ],
   bodyHtml: jobsBody
 }));
 
@@ -677,29 +776,48 @@ for (const a of articles) {
   const pageUrl = `${BASE}/articles/${a.slug}/`;
   const shareText = encodeURIComponent(a.title);
   const shareUrl = encodeURIComponent(pageUrl);
+  const modifiedIso = a.modifiedIso || a.publishedIso;
   const articleLd = {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
-    headline: a.title,
+    "@id": `${pageUrl}#article`,
+    headline: a.title.slice(0, 110),
     description: a.summary,
-    image: [`${BASE}/${a.image}`],
+    image: [{
+      "@type": "ImageObject",
+      url: `${BASE}/${a.image}`,
+      width: 1280,
+      height: 720,
+      ...(a.imageAlt ? { caption: a.imageAlt } : {})
+    }],
+    thumbnailUrl: `${BASE}/${a.image}`,
     datePublished: a.publishedIso,
-    dateModified: a.publishedIso,
-    author: { "@type": "Organization", name: site.name, url: BASE + "/" },
-    publisher: { "@type": "Organization", name: site.name, url: BASE + "/" },
-    mainEntityOfPage: { "@type": "WebPage", "@id": `${BASE}/articles/${a.slug}/` },
+    dateModified: modifiedIso,
+    author: { "@type": "Organization", name: "PulseBrief Editorial Desk", url: `${BASE}/editorial-policy/` },
+    publisher: PUBLISHER_LD,
+    mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
     articleSection: a.categoryLabel,
-    keywords: a.tags.join(", ")
+    keywords: a.tags.join(", "),
+    inLanguage: site.language,
+    isAccessibleForFree: true
   };
+  const articleLdList = [articleLd, breadcrumbLd([
+    { name: "Home", url: BASE + "/" },
+    { name: a.categoryLabel, url: `${BASE}/${a.category}/` },
+    { name: a.title, url: pageUrl }
+  ])];
   if (hasVideo(a)) {
     const vid = a.videoUrl.split("/embed/")[1].split(/[?&]/)[0];
-    articleLd.video = {
+    const videoLd = {
       "@type": "VideoObject",
       name: a.videoTitle || a.title,
-      thumbnailUrl: [`https://i.ytimg.com/vi/${vid}/hqdefault.jpg`],
+      description: a.summary,
+      thumbnailUrl: [`https://i.ytimg.com/vi/${vid}/hqdefault.jpg`, `${BASE}/${a.image}`],
       uploadDate: a.publishedIso,
       embedUrl: a.videoUrl
     };
+    articleLd.video = videoLd;
+    articleLdList.push({ "@context": "https://schema.org", ...videoLd });
   }
 
   const shareRow = `<div class="share-row" aria-label="Share this story">
@@ -740,7 +858,9 @@ for (const a of articles) {
       <h1>${esc(a.title)}</h1>
       <p class="article-lead">${esc(a.summary)}</p>
       <div class="meta-row article-meta">
-        <span>Published ${fmtDate(a.date)}</span>
+        <span>By <a href="../../editorial-policy/index.html" class="byline-link">PulseBrief Editorial Desk</a></span>
+        <span>&middot;</span>
+        <span>Published <time datetime="${esc(a.publishedIso)}">${fmtDate(a.publishedIso)}</time></span>
         <span>&middot;</span>
         <span>${esc(a.readTime)}</span>
       </div>
@@ -762,6 +882,7 @@ for (const a of articles) {
         </ul>
       </div>
 ${videoBlock}
+      ${renderAdSlot("article-mid")}
       <div class="article-body">
         ${a.body.map((para) => `<p>${esc(para)}</p>`).join("")}
       </div>
@@ -773,7 +894,7 @@ ${videoBlock}
       </div>
     </article>
 
-    ${renderAdSlot("In-Article · AdSense Ready")}
+    ${renderAdSlot("article-bottom")}
 
     ${related.length ? `<section class="section keep-reading">
       <div class="section-header">
@@ -795,7 +916,8 @@ ${videoBlock}
     depth: 2,
     activeNav: a.category,
     pageType: "article",
-    jsonLd: articleLd,
+    articleMeta: { published: a.publishedIso, modified: modifiedIso, section: a.categoryLabel },
+    jsonLd: articleLdList,
     bodyHtml: articleBody
   }));
 }
@@ -835,6 +957,73 @@ function jobLdDescription(j) {
   return parts.join("");
 }
 
+// Quick FAQ for job pages: answers are built ONLY from verified fields in data/jobs.json.
+const endDot = (s) => { s = String(s || "").trim(); return /[.!?]$/.test(s) ? s : s + "."; };
+function jobFaqs(j) {
+  const isIT = j.jobCategory === "IT Jobs";
+  const name = isIT ? `${j.title} role at ${j.company}` : j.title;
+  const faqs = [];
+  if (!isIT && j.lastDate) {
+    faqs.push({
+      q: `What is the last date to apply for ${j.title}?`,
+      a: `The last date to apply for ${j.title} is ${endDot(j.lastDate)}${j.startDate ? ` Applications ${/online/i.test(j.applyMode || "") ? "open online" : "start"} on ${endDot(j.startDate)}` : ""}`
+    });
+  }
+  if (!isIT && j.vacancies && !/not specified|to be|tba/i.test(j.vacancies)) {
+    const v = String(j.vacancies).trim();
+    faqs.push({
+      q: `How many vacancies are available in ${j.title}?`,
+      a: /^\d[\d,]*$/.test(v) ? `${j.title} has ${v} vacancies.` : `${j.title}: ${endDot(v)}`
+    });
+  }
+  if (!isIT && (j.qualification || (j.ageLimit && j.ageLimit.length))) {
+    const parts = [];
+    if (j.qualification) parts.push(`Eligibility: ${endDot(j.qualification)}`);
+    if (j.ageLimit && j.ageLimit.length) parts.push(`Age limit: ${j.ageLimit.map(endDot).join(" ")}`);
+    faqs.push({ q: `What is the eligibility and age limit for ${j.title}?`, a: parts.join(" ") });
+  }
+  if (isIT) {
+    const rows = j.eligibilityTable && j.eligibilityTable.rows ? j.eligibilityTable.rows.map((r) => r.join(" ")) : (j.requirements || []);
+    if (rows.length) faqs.push({ q: `What are the key requirements for the ${name}?`, a: rows.map(endDot).join(" ") });
+    faqs.push({ q: `Where is the ${name} based?`, a: `Location: ${endDot(j.location)}${j.typeLabel ? ` Job type: ${endDot(j.typeLabel)}` : ""}` });
+  }
+  if (j.howToApply && j.howToApply.length) {
+    const online = /online/i.test(j.applyMode || "") || isIT;
+    faqs.push({
+      q: online ? `How can I apply online for ${isIT ? name : j.title}?` : `How can I apply for ${j.title}?`,
+      a: j.howToApply.slice(0, 3).map(endDot).join(" ")
+    });
+  }
+  if (!isIT && j.selectionProcess && j.selectionProcess.length) {
+    faqs.push({ q: `What is the selection process for ${j.title}?`, a: j.selectionProcess.map(endDot).join(" ") });
+  }
+  if (!isIT && j.applicationFee && j.applicationFee.length) {
+    faqs.push({ q: `What is the application fee for ${j.title}?`, a: j.applicationFee.map(endDot).join(" ") });
+  }
+  return faqs;
+}
+
+function faqHtml(faqs, heading) {
+  if (!faqs.length) return "";
+  return `<section class="job-section job-faq" id="faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">${esc(heading)}</h2>
+        <div class="faq-list">
+          ${faqs.map((f, i) => `<details class="faq-item"${i === 0 ? " open" : ""}>
+            <summary>${esc(f.q)}</summary>
+            <p>${esc(f.a)}</p>
+          </details>`).join("")}
+        </div>
+      </section>`;
+}
+
+function faqLd(faqs) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } }))
+  };
+}
+
 for (const j of jobs) {
   const isIT = j.jobCategory === "IT Jobs";
   const sameCat = jobs.filter((x) => x.slug !== j.slug && x.jobCategory === j.jobCategory);
@@ -862,15 +1051,11 @@ for (const j of jobs) {
     directApply: true,
     url: BASE + "/jobs/" + j.slug + "/"
   };
-  const breadcrumbLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: BASE + "/" },
-      { "@type": "ListItem", position: 2, name: "Job Alerts", item: BASE + "/jobs/" },
-      { "@type": "ListItem", position: 3, name: j.title, item: BASE + "/jobs/" + j.slug + "/" }
-    ]
-  };
+  const jobBreadcrumbLd = breadcrumbLd([
+    { name: "Home", url: BASE + "/" },
+    { name: "Job Alerts", url: BASE + "/jobs/" },
+    { name: j.title, url: BASE + "/jobs/" + j.slug + "/" }
+  ]);
 
   const facts = [
     ["Organisation", j.company],
@@ -900,6 +1085,7 @@ for (const j of jobs) {
       "</tbody></table></div>"
     : "";
 
+  const faqs = jobFaqs(j);
   const toc = [
     ["about", "About"],
     ["vacancy", "Vacancy Details"],
@@ -909,9 +1095,10 @@ for (const j of jobs) {
     ["apply", "Fee & How to Apply"],
     ["dates", "Important Dates"],
     ["instructions", "Important Instructions"],
-    ["links", "Official Links"]
+    ["links", "Official Links"],
+    ["faq", "Quick FAQ"]
   ];
-  const has = { about: !!j.about, vacancy: !!j.vacancyTable, eligibility: !!(j.eligibilityIntro || j.eligibilityTable || j.experience || j.ageLimit), pay: !!j.payAndTenure, selection: !!j.selectionProcess, apply: !!(j.applicationFee || j.howToApply || j.documentsRequired), dates: !!j.importantDatesTable, instructions: !!j.importantInstructions, links: !!(j.officialLinks && j.officialLinks.length) };
+  const has = { about: !!j.about, vacancy: !!j.vacancyTable, eligibility: !!(j.eligibilityIntro || j.eligibilityTable || j.experience || j.ageLimit), pay: !!j.payAndTenure, selection: !!j.selectionProcess, apply: !!(j.applicationFee || j.howToApply || j.documentsRequired), dates: !!j.importantDatesTable, instructions: !!j.importantInstructions, links: !!(j.officialLinks && j.officialLinks.length), faq: faqs.length > 0 };
 
   const orgShort = j.company.replace(/\s*\(.*?\)\s*/g, " ").trim();
 
@@ -957,6 +1144,8 @@ for (const j of jobs) {
       ${jobSection("instructions", "Important Instructions", listHtml(j.importantInstructions))}
       ${jobSection("links", isIT ? "Official Application Link" : "Important Official Links", linksInner)}
 
+      ${faqHtml(faqs, isIT ? `Quick FAQ: ${j.title} at ${j.company}` : `Quick FAQ: ${j.title}`)}
+
       <div class="job-bottom-cta">
         <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">${isIT ? "Apply on Official Careers Page" : "Apply Online on the Official Portal"} &rarr;</a>
         <a class="btn btn-outline" href="../../jobs/index.html">Browse More Jobs</a>
@@ -966,7 +1155,7 @@ for (const j of jobs) {
 
     <section class="section">
       <div class="section-header">
-        <h2 class="section-title">More ${esc(j.jobCategory || "Job")} Openings</h2>
+        <h2 class="section-title">Related Jobs</h2>
         <a class="section-more" href="../../jobs/index.html">All Jobs &rarr;</a>
       </div>
       <div class="job-grid">
@@ -985,7 +1174,7 @@ for (const j of jobs) {
     ogImage: "assets/images/job-alerts.jpg",
     depth: 2,
     activeNav: "jobs",
-    jsonLd: [jobLd, breadcrumbLd],
+    jsonLd: [jobLd, jobBreadcrumbLd, ...(faqs.length ? [faqLd(faqs)] : [])],
     bodyHtml: jobBody
   }));
 }
@@ -1021,7 +1210,7 @@ const staticPages = [
     label: "About Us",
     ldType: "AboutPage",
     title: "About PulseBrief Daily — Our Mission & Editorial Standards",
-    description: "Learn about PulseBrief Daily, an independent daily digest of AI & Tech, Sports, and Entertainment news plus verified India and remote job alerts, with clear source attribution.",
+    description: "Learn about PulseBrief Daily, an independent daily digest of AI & Tech, Sports, and Entertainment news plus verified India job alerts, and the editorial standards behind our original articles.",
     h1: "About PulseBrief Daily",
     intro: "PulseBrief Daily is an independent daily news and job-alerts digest for readers in India and around the world who want the day's most important stories, quickly and with sources they can check.",
     content: (p) => `
@@ -1035,7 +1224,7 @@ const staticPages = [
         <h2>Our Editorial Standards</h2>
         <ul>
           <li><strong>Source-based reporting:</strong> every story is based on published reports from established news organisations and industry sources. We do not invent facts, quotes, or statistics.</li>
-          <li><strong>Clear attribution:</strong> each article names its primary source and links to the original report so readers can read the full coverage.</li>
+          <li><strong>Independent writing:</strong> every article is researched from reliable published reports and official announcements, then written from scratch in our own words by the PulseBrief Editorial Desk.</li>
           <li><strong>Original summaries:</strong> we write our own concise summaries and key takeaways rather than republishing full articles from other publishers.</li>
           <li><strong>Verified job listings:</strong> job alerts are checked against official company careers or applicant-tracking pages before they are listed, and closed listings are removed during updates.</li>
           <li><strong>Corrections:</strong> if you spot an error, please let us know via our <a href="${p}contact/index.html">Contact page</a> and we will review and correct it promptly.</li>
@@ -1081,8 +1270,14 @@ const staticPages = [
         <h2>Cookies and Web Beacons</h2>
         <p>Like any other website, PulseBrief Daily uses cookies. These cookies are used to store information including visitors' preferences and the pages on the website that the visitor accessed or visited. The information is used to optimize the users' experience by customizing our web page content based on visitors' browser type and/or other information.</p>
         <h2>Google AdSense and Third-Party Advertising</h2>
+        <p>PulseBrief Daily may display advertisements served by Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to our visitors based on their visits to our site and/or other sites on the internet.</p>
         <p>Google is a third-party vendor on our site. It may use cookies, including the DoubleClick DART cookie, to serve ads to our site visitors based upon their visit to our site and other sites on the internet. Visitors may choose to decline the use of DART cookies by visiting the Google ad and content network Privacy Policy at the following URL: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a>. You can also manage or opt out of personalized advertising in <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a>.</p>
         <p>Third-party ad servers or ad networks may use technologies such as cookies, JavaScript, or web beacons in their respective advertisements and links that appear on PulseBrief Daily, which are sent directly to users' browsers. They automatically receive your IP address when this occurs. These technologies are used to measure the effectiveness of their advertising campaigns and/or to personalize the advertising content that you see on websites that you visit. Note that PulseBrief Daily has no access to or control over these cookies that are used by third-party advertisers.</p>
+        <p>You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">Google Ads Settings</a> (<a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">https://www.google.com/settings/ads</a>). You can also opt out of some third-party vendors' use of cookies for personalized advertising by visiting <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info/choices</a>. If other third-party ad networks are used in future, they may also use cookies or similar technologies, and you can review their opt-out options in their own privacy policies.</p>
+        <h2>Local Storage and Embedded Videos</h2>
+        <p>We use your browser's local storage only to remember your light or dark theme preference. Some articles embed official videos from YouTube; YouTube may set cookies or collect data when a video is loaded or played, subject to Google's Privacy Policy.</p>
+        <h2>Your Privacy Rights</h2>
+        <p>Depending on where you live, you may have the right to ask what personal information we hold about you, to request a copy of it, to ask us to correct it, or to ask us to delete it (for example, your newsletter email address). To exercise any of these rights, email <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>. We will respond within a reasonable time. You can also control or delete cookies through your browser settings at any time.</p>
         <h2>Third-Party Privacy Policies</h2>
         <p>PulseBrief Daily's Privacy Policy does not apply to other advertisers or websites. Thus, we advise you to consult the respective Privacy Policies of these third-party ad servers for more detailed information. It may include their practices and instructions about how to opt out of certain options. You can choose to disable cookies through your individual browser options.</p>
         <h2>Newsletter Emails</h2>
@@ -1101,13 +1296,13 @@ const staticPages = [
     label: "Disclaimer & Disclosure",
     ldType: "WebPage",
     title: "Disclaimer & Affiliate Disclosure — PulseBrief Daily",
-    description: "Editorial, affiliate, and job alerts disclaimer for PulseBrief Daily: external job listings link to official employer portals, affiliate links may earn commissions, and news summaries link to original sources.",
+    description: "Editorial, affiliate, and job alerts disclaimer for PulseBrief Daily: external job listings link to official employer portals, affiliate links may earn commissions, and advertising disclosure.",
     h1: "Editorial, Affiliate & Job Alerts Disclaimer",
     intro: "Please read this disclaimer carefully before using PulseBrief Daily. It explains how we source news, how we list jobs, and how advertising and affiliate links may support the site.",
     content: (p) => `
         <p><em>Last updated: ${esc(site.editionDate)}</em></p>
         <h2>Editorial Disclaimer</h2>
-        <p>The information on PulseBrief Daily is provided for general information purposes only. Our articles are original summaries based on reports published by third-party news organisations and other sources, and each article links to its original source. While we aim for accuracy, we make no guarantees about the completeness, reliability, or timeliness of any information. Readers should consult the original sources for full details. PulseBrief Daily is not affiliated with the news organisations, companies, sports teams, or studios mentioned on the site.</p>
+        <p>The information on PulseBrief Daily is provided for general information purposes only. Our articles are original summaries based on reports published by third-party news organisations and other sources, then written independently in our own words. While we aim for accuracy, we make no guarantees about the completeness, reliability, or timeliness of any information. Readers should consult the original sources for full details. PulseBrief Daily is not affiliated with the news organisations, companies, sports teams, or studios mentioned on the site.</p>
         <h2>Job Alerts Disclaimer</h2>
         <p>Job alerts on PulseBrief Daily are informational listings of openings found on official employer career pages and established applicant-tracking portals. Each listing links to the employer's official application page, and applications are submitted directly to the employer or its chosen platform, not to PulseBrief Daily.</p>
         <ul>
@@ -1124,6 +1319,78 @@ const staticPages = [
         <p>Our website contains links to external websites. We have no control over the nature, content, and availability of those sites, and the inclusion of any links does not necessarily imply a recommendation or endorsement of the views expressed within them.</p>
         <h2>Contact</h2>
         <p>If you have questions about this disclaimer, or would like to report an inaccurate or closed job listing, email <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or use our <a href="${p}contact/index.html">Contact page</a>.</p>`
+  },
+  {
+    slug: "terms",
+    label: "Terms & Conditions",
+    ldType: "WebPage",
+    title: "Terms & Conditions — PulseBrief Daily",
+    description: "Terms and Conditions for using PulseBrief Daily: acceptable use, intellectual property, news and job information disclaimers, external links, advertising, and limitation of liability.",
+    h1: "Terms & Conditions",
+    intro: "These Terms & Conditions govern your use of PulseBrief Daily. By accessing or using this website, you agree to these terms.",
+    content: (p) => `
+        <p><em>Last updated: ${esc(site.editionDate)}</em></p>
+        <h2>1. About These Terms</h2>
+        <p>These Terms &amp; Conditions apply to your use of PulseBrief Daily at <a href="${BASE}/">${BASE}/</a> ("we", "us", or "our"). If you do not agree with any part of these terms, please do not use the website.</p>
+        <h2>2. Use of the Website</h2>
+        <ul>
+          <li>You may read, share, and link to our pages for personal, non-commercial use.</li>
+          <li>You agree not to use the website for any unlawful purpose, to attempt to disrupt or overload it, or to scrape or republish our content in bulk without written permission.</li>
+        </ul>
+        <h2>3. Intellectual Property</h2>
+        <p>The articles, job guides, design, and layout on PulseBrief Daily are original work owned by PulseBrief Daily unless stated otherwise. Photographs and embedded videos belong to their respective owners and are credited where they appear. Short quotations with a link back to the original page are welcome; copying full articles is not permitted.</p>
+        <h2>4. News Content</h2>
+        <p>Our news articles are written for general information. While we work to keep information accurate and current, we do not guarantee that every detail is complete or error-free, and content may be updated or corrected without notice.</p>
+        <h2>5. Job Alerts</h2>
+        <p>Job alerts are informational summaries of recruitment notifications. PulseBrief Daily is not a recruiting agency and never charges candidates any fee. Always read the official notification and apply only through the official portal of the recruiting organisation. We are not responsible for changes to vacancies, dates, eligibility, or selection made by employers.</p>
+        <h2>6. External Links and Embedded Media</h2>
+        <p>Our website links to and embeds content from third-party websites. We do not control and are not responsible for the content, availability, or privacy practices of those websites.</p>
+        <h2>7. Advertising</h2>
+        <p>PulseBrief Daily may display advertisements, including ads served by Google AdSense. The appearance of an advertisement does not mean that PulseBrief Daily endorses the advertiser or its products. How advertising cookies are used is explained in our <a href="${p}privacy-policy/index.html">Privacy Policy</a>.</p>
+        <h2>8. Limitation of Liability</h2>
+        <p>To the fullest extent permitted by law, PulseBrief Daily is not liable for any loss or damage arising from your use of, or reliance on, the information on this website.</p>
+        <h2>9. Changes to These Terms</h2>
+        <p>We may update these Terms &amp; Conditions from time to time. Changes take effect when they are posted on this page.</p>
+        <h2>10. Governing Law</h2>
+        <p>These terms are governed by the laws of India.</p>
+        <h2>Contact</h2>
+        <p>Questions about these terms can be sent to <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or through our <a href="${p}contact/index.html">Contact page</a>.</p>`
+  },
+  {
+    slug: "editorial-policy",
+    label: "Editorial & Fact-Checking Policy",
+    ldType: "WebPage",
+    title: "Editorial & Fact-Checking Policy — PulseBrief Daily",
+    description: "How the PulseBrief Editorial Desk researches, fact-checks, writes, and corrects AI & Tech, Sports and Entertainment news, and how job alerts are verified against official recruitment notifications.",
+    h1: "Editorial & Fact-Checking Policy",
+    intro: "This policy explains how PulseBrief Daily researches, checks, writes, and corrects its news stories and job alerts.",
+    content: (p) => `
+        <p><em>Last updated: ${esc(site.editionDate)}</em></p>
+        <h2>Our Mission</h2>
+        <p>PulseBrief Daily helps readers quickly understand the day's most important developments in AI and technology, sports, and entertainment, and find genuine, active job openings in India. We aim to be accurate, clear, and fair.</p>
+        <h2>Who Writes Our Stories</h2>
+        <p>Stories are prepared by the <strong>PulseBrief Editorial Desk</strong>, which is responsible for selecting, checking, and writing every article published on the site.</p>
+        <h2>Research and Sourcing</h2>
+        <ul>
+          <li>We base stories on reporting from established news organisations, official statements, company announcements, sports bodies, studios, and other primary material.</li>
+          <li>We check key facts such as names, figures, dates, scores, and results before publishing, and prefer information confirmed by more than one reliable report or by an official announcement.</li>
+          <li>We do not invent facts, quotes, statistics, or events.</li>
+        </ul>
+        <h2>Original Writing</h2>
+        <p>Every article is written from scratch in our own words. We do not copy or lightly reword other publishers' articles; we summarise, explain context, and highlight why a story matters to our readers.</p>
+        <h2>Job Alert Verification</h2>
+        <ul>
+          <li>Government, bank, railway, defence, teaching, and engineering job alerts are checked against the official recruitment notification and the recruiting organisation's official website or application portal.</li>
+          <li>Vacancy numbers, eligibility, age limits, fees, and important dates are taken from the official notification. If a detail is not stated officially, we say so rather than guessing.</li>
+          <li>Only genuine, active openings are listed, and closed openings are removed during updates.</li>
+          <li>Every job page links directly to the official notification and application portal.</li>
+        </ul>
+        <h2>Images and Videos</h2>
+        <p>We use real photographs and official videos, and we credit photographers, image libraries, and video publishers beneath the media. We do not use AI-generated images to illustrate news.</p>
+        <h2>Corrections</h2>
+        <p>If we publish an error, we correct it promptly and, where the change is significant, update the article. To report an error, email <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or use our <a href="${p}contact/index.html">Contact page</a> with the page URL and details.</p>
+        <h2>Independence and Funding</h2>
+        <p>PulseBrief Daily is free to read and may be supported by advertising, sponsorships, or affiliate links. Advertisers and sponsors do not influence which stories we cover or how we report them. See our <a href="${p}disclaimer/index.html">Disclaimer &amp; Disclosure</a>.</p>`
   }
 ];
 
@@ -1173,6 +1440,7 @@ const robotsTxt = `User-agent: *
 Allow: /
 
 Sitemap: ${BASE}/sitemap.xml
+Sitemap: ${BASE}/news-sitemap.xml
 `;
 writeOut("robots.txt", robotsTxt);
 
@@ -1214,6 +1482,49 @@ ${rssItems.map((item) => `    <item>
 </rss>
 `;
 writeOut("rss.xml", rssXml);
+
+
+// 7b. Google News sitemap: articles published in the last 48 hours
+{
+  const now = Date.now();
+  const cutoff = now - 48 * 60 * 60 * 1000;
+  let recent = articles.filter((a) => {
+    const t = new Date(a.publishedIso).getTime();
+    return !isNaN(t) && t >= cutoff && t <= now + 60 * 60 * 1000;
+  });
+  if (!recent.length) {
+    // Keep the news sitemap valid and useful even if a daily run is late.
+    recent = [...articles].sort((a, b) => new Date(b.publishedIso) - new Date(a.publishedIso)).slice(0, 10);
+  }
+  recent = recent.sort((a, b) => new Date(b.publishedIso) - new Date(a.publishedIso)).slice(0, 1000);
+  const newsXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+${recent.map((a) => `  <url>
+    <loc>${esc(`${BASE}/articles/${a.slug}/`)}</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>${esc(a.publishedIso)}</news:publication_date>
+      <news:title>${esc(a.title)}</news:title>
+    </news:news>
+  </url>`).join("\n")}
+</urlset>
+`;
+  writeOut("news-sitemap.xml", newsXml);
+}
+
+// 7c. ads.txt: only published once an AdSense client ID is configured
+{
+  const adsTxtPath = join(ROOT, "ads.txt");
+  if (ADSENSE_CLIENT) {
+    writeOut("ads.txt", `google.com, ${ADSENSE_CLIENT.replace(/^ca-/, "")}, DIRECT, f08c47fec0942fa0\n`);
+  } else if (existsSync(adsTxtPath)) {
+    unlinkSync(adsTxtPath);
+  }
+}
 
 // 9. .nojekyll so GitHub Pages serves static output directly
 writeOut(".nojekyll", "");

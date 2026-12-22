@@ -7,23 +7,32 @@
   <meta name="theme-color" content="#ffffff" />
   <meta name="color-scheme" content="light dark" />
   <title>Disclaimer &amp; Affiliate Disclosure — PulseBrief Daily</title>
-  <meta name="description" content="Editorial, affiliate, and job alerts disclaimer for PulseBrief Daily: external job listings link to official employer portals, affiliate links may earn commissions, and news summaries link to original sources." />
+  <meta name="description" content="Editorial, affiliate, and job alerts disclaimer for PulseBrief Daily: external job listings link to official employer portals, affiliate links may earn commissions, and advertising disclosure." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96.png" />
+  <link rel="apple-touch-icon" href="https://pulsebriefdaily.com/assets/images/logo.png" />
   <link rel="canonical" href="https://pulsebriefdaily.com/disclaimer/" />
   <link rel="alternate" type="application/rss+xml" title="PulseBrief Daily RSS Feed" href="https://pulsebriefdaily.com/rss.xml" />
   <meta property="og:site_name" content="PulseBrief Daily" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Disclaimer &amp; Affiliate Disclosure — PulseBrief Daily" />
-  <meta property="og:description" content="Editorial, affiliate, and job alerts disclaimer for PulseBrief Daily: external job listings link to official employer portals, affiliate links may earn commissions, and news summaries link to original sources." />
+  <meta property="og:description" content="Editorial, affiliate, and job alerts disclaimer for PulseBrief Daily: external job listings link to official employer portals, affiliate links may earn commissions, and advertising disclosure." />
   <meta property="og:url" content="https://pulsebriefdaily.com/disclaimer/" />
   <meta property="og:image" content="https://pulsebriefdaily.com/assets/images/ai-news.jpg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
+  <meta property="og:image:alt" content="Disclaimer &amp; Affiliate Disclosure — PulseBrief Daily" />
+  <meta property="og:locale" content="en_IN" />
+  
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Disclaimer &amp; Affiliate Disclosure — PulseBrief Daily" />
-  <meta name="twitter:description" content="Editorial, affiliate, and job alerts disclaimer for PulseBrief Daily: external job listings link to official employer portals, affiliate links may earn commissions, and news summaries link to original sources." />
+  <meta name="twitter:description" content="Editorial, affiliate, and job alerts disclaimer for PulseBrief Daily: external job listings link to official employer portals, affiliate links may earn commissions, and advertising disclosure." />
   <meta name="twitter:image" content="https://pulsebriefdaily.com/assets/images/ai-news.jpg" />
   
   <link rel="stylesheet" href="../assets/styles.css" />
   
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Disclaimer & Affiliate Disclosure — PulseBrief Daily","description":"Editorial, affiliate, and job alerts disclaimer for PulseBrief Daily: external job listings link to official employer portals, affiliate links may earn commissions, and news summaries link to original sources.","url":"https://pulsebriefdaily.com/disclaimer/","isPartOf":{"@type":"WebSite","name":"PulseBrief Daily","url":"https://pulsebriefdaily.com/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Disclaimer & Affiliate Disclosure — PulseBrief Daily","description":"Editorial, affiliate, and job alerts disclaimer for PulseBrief Daily: external job listings link to official employer portals, affiliate links may earn commissions, and advertising disclosure.","url":"https://pulsebriefdaily.com/disclaimer/","isPartOf":{"@type":"WebSite","name":"PulseBrief Daily","url":"https://pulsebriefdaily.com/"}}</script>
 </head>
 <body>
   
@@ -91,7 +100,7 @@
 
         <p><em>Last updated: 2026-12-22</em></p>
         <h2>Editorial Disclaimer</h2>
-        <p>The information on PulseBrief Daily is provided for general information purposes only. Our articles are original summaries based on reports published by third-party news organisations and other sources, and each article links to its original source. While we aim for accuracy, we make no guarantees about the completeness, reliability, or timeliness of any information. Readers should consult the original sources for full details. PulseBrief Daily is not affiliated with the news organisations, companies, sports teams, or studios mentioned on the site.</p>
+        <p>The information on PulseBrief Daily is provided for general information purposes only. Our articles are original summaries based on reports published by third-party news organisations and other sources, then written independently in our own words. While we aim for accuracy, we make no guarantees about the completeness, reliability, or timeliness of any information. Readers should consult the original sources for full details. PulseBrief Daily is not affiliated with the news organisations, companies, sports teams, or studios mentioned on the site.</p>
         <h2>Job Alerts Disclaimer</h2>
         <p>Job alerts on PulseBrief Daily are informational listings of openings found on official employer career pages and established applicant-tracking portals. Each listing links to the employer's official application page, and applications are submitted directly to the employer or its chosen platform, not to PulseBrief Daily.</p>
         <ul>
@@ -138,6 +147,7 @@
           <ul>
             <li><a href="../rss.xml">RSS 2.0 Feed</a></li>
             <li><a href="../sitemap.xml">XML Sitemap</a></li>
+            <li><a href="../news-sitemap.xml">Google News Sitemap</a></li>
             <li><a href="../robots.txt">Robots.txt</a></li>
           </ul>
         </div>
@@ -147,6 +157,8 @@
             <li><a href="../about/index.html">About Us</a></li>
             <li><a href="../contact/index.html">Contact</a></li>
             <li><a href="../privacy-policy/index.html">Privacy Policy</a></li>
+            <li><a href="../terms/index.html">Terms &amp; Conditions</a></li>
+            <li><a href="../editorial-policy/index.html">Editorial &amp; Fact-Checking Policy</a></li>
             <li><a href="../disclaimer/index.html">Disclaimer &amp; Disclosure</a></li>
           </ul>
         </div>
@@ -294,6 +306,10 @@
         b.addEventListener("click", function () { if (input) input.value = ""; setFilter("all"); });
       });
       if (input) input.addEventListener("input", apply);
+      try {
+        var qp = new URLSearchParams(window.location.search).get("q");
+        if (input && qp) { input.value = qp; apply(); }
+      } catch (e) {}
     }
   })();
   </script>

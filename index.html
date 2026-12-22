@@ -8,6 +8,10 @@
   <meta name="color-scheme" content="light dark" />
   <title>PulseBrief Daily — AI, Sports, Entertainment News &amp; Verified Job Alerts</title>
   <meta name="description" content="PulseBrief Daily delivers fast, SEO-optimized daily coverage of artificial intelligence, cricket and global sports, cinema and streaming, plus verified India and remote tech job alerts." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png" />
+  <link rel="apple-touch-icon" href="https://pulsebriefdaily.com/assets/images/logo.png" />
   <link rel="canonical" href="https://pulsebriefdaily.com/" />
   <link rel="alternate" type="application/rss+xml" title="PulseBrief Daily RSS Feed" href="https://pulsebriefdaily.com/rss.xml" />
   <meta property="og:site_name" content="PulseBrief Daily" />
@@ -16,6 +20,11 @@
   <meta property="og:description" content="PulseBrief Daily delivers fast, SEO-optimized daily coverage of artificial intelligence, cricket and global sports, cinema and streaming, plus verified India and remote tech job alerts." />
   <meta property="og:url" content="https://pulsebriefdaily.com/" />
   <meta property="og:image" content="https://pulsebriefdaily.com/assets/images/ai-news.jpg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
+  <meta property="og:image:alt" content="PulseBrief Daily — AI, Sports, Entertainment News &amp; Verified Job Alerts" />
+  <meta property="og:locale" content="en_IN" />
+  
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="PulseBrief Daily — AI, Sports, Entertainment News &amp; Verified Job Alerts" />
   <meta name="twitter:description" content="PulseBrief Daily delivers fast, SEO-optimized daily coverage of artificial intelligence, cricket and global sports, cinema and streaming, plus verified India and remote tech job alerts." />
@@ -23,7 +32,8 @@
   
   <link rel="stylesheet" href="assets/styles.css" />
   
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PulseBrief Daily","url":"https://pulsebriefdaily.com/","description":"PulseBrief Daily delivers fast, SEO-optimized daily coverage of artificial intelligence, cricket and global sports, cinema and streaming, plus verified India and remote tech job alerts.","inLanguage":"en-IN"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","@id":"https://pulsebriefdaily.com/#organization","name":"PulseBrief Daily","alternateName":"PulseBrief","url":"https://pulsebriefdaily.com/","logo":{"@type":"ImageObject","url":"https://pulsebriefdaily.com/assets/images/logo.png","width":512,"height":512},"description":"PulseBrief Daily delivers fast, SEO-optimized daily coverage of artificial intelligence, cricket and global sports, cinema and streaming, plus verified India and remote tech job alerts.","email":"apnastylerule@gmail.com","contactPoint":{"@type":"ContactPoint","contactType":"editorial","email":"apnastylerule@gmail.com","availableLanguage":["English","Hindi"]},"publishingPrinciples":"https://pulsebriefdaily.com/editorial-policy/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://pulsebriefdaily.com/#website","name":"PulseBrief Daily","url":"https://pulsebriefdaily.com/","description":"PulseBrief Daily delivers fast, SEO-optimized daily coverage of artificial intelligence, cricket and global sports, cinema and streaming, plus verified India and remote tech job alerts.","inLanguage":"en-IN","publisher":{"@id":"https://pulsebriefdaily.com/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://pulsebriefdaily.com/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
 </head>
 <body>
   
@@ -174,11 +184,7 @@
     <p class="filter-status" id="filter-status" aria-live="polite"></p>
   </section>
 
-  <!-- AdSense-ready slot: add adsensePublisherId in data/site.json to activate -->
-<div class="ad-slot" aria-label="Advertisement placeholder">
-  <span class="ad-slot-label">Top Leaderboard · AdSense Ready</span>
-  <span>Responsive Ad Unit Ready · Connect Google AdSense or Direct Sponsorship in <code>data/site.json</code></span>
-</div>
+  
 
   <section class="section" aria-labelledby="ai-heading" data-section="ai">
     <div class="section-header section-ai">
@@ -720,11 +726,7 @@
     </div>
   </section>
 
-  <!-- AdSense-ready slot: add adsensePublisherId in data/site.json to activate -->
-<div class="ad-slot" aria-label="Advertisement placeholder">
-  <span class="ad-slot-label">In-Feed Sponsor / AdSense Slot</span>
-  <span>Responsive Ad Unit Ready · Connect Google AdSense or Direct Sponsorship in <code>data/site.json</code></span>
-</div>
+  
 
   <section class="section" aria-labelledby="jobs-heading" data-section="jobs">
     <div class="section-header section-jobs">
@@ -1370,6 +1372,7 @@
           <ul>
             <li><a href="rss.xml">RSS 2.0 Feed</a></li>
             <li><a href="sitemap.xml">XML Sitemap</a></li>
+            <li><a href="news-sitemap.xml">Google News Sitemap</a></li>
             <li><a href="robots.txt">Robots.txt</a></li>
           </ul>
         </div>
@@ -1379,6 +1382,8 @@
             <li><a href="about/index.html">About Us</a></li>
             <li><a href="contact/index.html">Contact</a></li>
             <li><a href="privacy-policy/index.html">Privacy Policy</a></li>
+            <li><a href="terms/index.html">Terms &amp; Conditions</a></li>
+            <li><a href="editorial-policy/index.html">Editorial &amp; Fact-Checking Policy</a></li>
             <li><a href="disclaimer/index.html">Disclaimer &amp; Disclosure</a></li>
           </ul>
         </div>
@@ -1526,6 +1531,10 @@
         b.addEventListener("click", function () { if (input) input.value = ""; setFilter("all"); });
       });
       if (input) input.addEventListener("input", apply);
+      try {
+        var qp = new URLSearchParams(window.location.search).get("q");
+        if (input && qp) { input.value = qp; apply(); }
+      } catch (e) {}
     }
   })();
   </script>

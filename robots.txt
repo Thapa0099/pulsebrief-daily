@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pulsebriefdaily.com/sitemap.xml
+Sitemap: https://pulsebriefdaily.com/news-sitemap.xml

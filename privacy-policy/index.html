@@ -8,6 +8,10 @@
   <meta name="color-scheme" content="light dark" />
   <title>Privacy Policy — PulseBrief Daily</title>
   <meta name="description" content="PulseBrief Daily privacy policy: how we handle log data, cookies, Google AdSense and third-party advertising (DoubleClick DART cookie), newsletter emails, and external links." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96.png" />
+  <link rel="apple-touch-icon" href="https://pulsebriefdaily.com/assets/images/logo.png" />
   <link rel="canonical" href="https://pulsebriefdaily.com/privacy-policy/" />
   <link rel="alternate" type="application/rss+xml" title="PulseBrief Daily RSS Feed" href="https://pulsebriefdaily.com/rss.xml" />
   <meta property="og:site_name" content="PulseBrief Daily" />
@@ -16,6 +20,11 @@
   <meta property="og:description" content="PulseBrief Daily privacy policy: how we handle log data, cookies, Google AdSense and third-party advertising (DoubleClick DART cookie), newsletter emails, and external links." />
   <meta property="og:url" content="https://pulsebriefdaily.com/privacy-policy/" />
   <meta property="og:image" content="https://pulsebriefdaily.com/assets/images/ai-news.jpg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
+  <meta property="og:image:alt" content="Privacy Policy — PulseBrief Daily" />
+  <meta property="og:locale" content="en_IN" />
+  
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Privacy Policy — PulseBrief Daily" />
   <meta name="twitter:description" content="PulseBrief Daily privacy policy: how we handle log data, cookies, Google AdSense and third-party advertising (DoubleClick DART cookie), newsletter emails, and external links." />
@@ -96,8 +105,14 @@
         <h2>Cookies and Web Beacons</h2>
         <p>Like any other website, PulseBrief Daily uses cookies. These cookies are used to store information including visitors' preferences and the pages on the website that the visitor accessed or visited. The information is used to optimize the users' experience by customizing our web page content based on visitors' browser type and/or other information.</p>
         <h2>Google AdSense and Third-Party Advertising</h2>
+        <p>PulseBrief Daily may display advertisements served by Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to our visitors based on their visits to our site and/or other sites on the internet.</p>
         <p>Google is a third-party vendor on our site. It may use cookies, including the DoubleClick DART cookie, to serve ads to our site visitors based upon their visit to our site and other sites on the internet. Visitors may choose to decline the use of DART cookies by visiting the Google ad and content network Privacy Policy at the following URL: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a>. You can also manage or opt out of personalized advertising in <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a>.</p>
         <p>Third-party ad servers or ad networks may use technologies such as cookies, JavaScript, or web beacons in their respective advertisements and links that appear on PulseBrief Daily, which are sent directly to users' browsers. They automatically receive your IP address when this occurs. These technologies are used to measure the effectiveness of their advertising campaigns and/or to personalize the advertising content that you see on websites that you visit. Note that PulseBrief Daily has no access to or control over these cookies that are used by third-party advertisers.</p>
+        <p>You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">Google Ads Settings</a> (<a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">https://www.google.com/settings/ads</a>). You can also opt out of some third-party vendors' use of cookies for personalized advertising by visiting <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info/choices</a>. If other third-party ad networks are used in future, they may also use cookies or similar technologies, and you can review their opt-out options in their own privacy policies.</p>
+        <h2>Local Storage and Embedded Videos</h2>
+        <p>We use your browser's local storage only to remember your light or dark theme preference. Some articles embed official videos from YouTube; YouTube may set cookies or collect data when a video is loaded or played, subject to Google's Privacy Policy.</p>
+        <h2>Your Privacy Rights</h2>
+        <p>Depending on where you live, you may have the right to ask what personal information we hold about you, to request a copy of it, to ask us to correct it, or to ask us to delete it (for example, your newsletter email address). To exercise any of these rights, email <a href="mailto:apnastylerule@gmail.com">apnastylerule@gmail.com</a>. We will respond within a reasonable time. You can also control or delete cookies through your browser settings at any time.</p>
         <h2>Third-Party Privacy Policies</h2>
         <p>PulseBrief Daily's Privacy Policy does not apply to other advertisers or websites. Thus, we advise you to consult the respective Privacy Policies of these third-party ad servers for more detailed information. It may include their practices and instructions about how to opt out of certain options. You can choose to disable cookies through your individual browser options.</p>
         <h2>Newsletter Emails</h2>
@@ -140,6 +155,7 @@
           <ul>
             <li><a href="../rss.xml">RSS 2.0 Feed</a></li>
             <li><a href="../sitemap.xml">XML Sitemap</a></li>
+            <li><a href="../news-sitemap.xml">Google News Sitemap</a></li>
             <li><a href="../robots.txt">Robots.txt</a></li>
           </ul>
         </div>
@@ -149,6 +165,8 @@
             <li><a href="../about/index.html">About Us</a></li>
             <li><a href="../contact/index.html">Contact</a></li>
             <li><a href="../privacy-policy/index.html">Privacy Policy</a></li>
+            <li><a href="../terms/index.html">Terms &amp; Conditions</a></li>
+            <li><a href="../editorial-policy/index.html">Editorial &amp; Fact-Checking Policy</a></li>
             <li><a href="../disclaimer/index.html">Disclaimer &amp; Disclosure</a></li>
           </ul>
         </div>
@@ -296,6 +314,10 @@
         b.addEventListener("click", function () { if (input) input.value = ""; setFilter("all"); });
       });
       if (input) input.addEventListener("input", apply);
+      try {
+        var qp = new URLSearchParams(window.location.search).get("q");
+        if (input && qp) { input.value = qp; apply(); }
+      } catch (e) {}
     }
   })();
   </script>
