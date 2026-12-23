@@ -1,6 +1,6 @@
 # PulseBrief Daily
 
-Fast, SEO-optimized static news, newsletter, and verified job-alerts website covering **AI & Tech**, **Sports**, **Entertainment**, and **India & Remote Job Alerts**.
+Verified Indian government, PSU, banking, railway, and AI/IT job alerts plus daily AI & technology briefings.
 
 - **Live Site:** https://pulsebriefdaily.com/
 - **Build Engine:** Zero-dependency Node.js static generator (`scripts/build.mjs`)

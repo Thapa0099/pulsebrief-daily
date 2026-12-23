@@ -35,6 +35,8 @@ let totalJsonLdBlocks = 0;
 let truncatedNewsHeadlines = 0;
 let freeJobAlertHits = 0;
 let verifiedSourceBoxHits = 0;
+let seoOptimizedHits = 0;
+let manualAdSlotHits = 0;
 let rawYoutubeIframes = 0;
 let liteYoutubeButtons = 0;
 let externalArticleBodyLinks = 0;
@@ -68,6 +70,8 @@ for (const loc of sitemapLocs) {
   // Standing user rules
   if (/freejobalert/i.test(html)) freeJobAlertHits++;
   if (/Verified Source:/i.test(html)) verifiedSourceBoxHits++;
+  if (/SEO[- ]optimized/i.test(html)) seoOptimizedHits++;
+  if (!site.showManualAdSlots && /class="ad-slot/i.test(html)) manualAdSlotHits++;
 
   // YouTube facade check
   rawYoutubeIframes += (html.match(/<iframe[^>]+youtube/gi) || []).length;
@@ -135,6 +139,8 @@ if (newsOver48h.length > 0) errors.push(`news-sitemap.xml has ${newsOver48h.leng
 if (totalInternalIndexHtmlLinks > 0) errors.push(`Found ${totalInternalIndexHtmlLinks} internal links still pointing to index.html`);
 if (freeJobAlertHits > 0) errors.push(`Found FreeJobAlert string on ${freeJobAlertHits} pages`);
 if (verifiedSourceBoxHits > 0) errors.push(`Found removed Verified Source box on ${verifiedSourceBoxHits} pages`);
+if (seoOptimizedHits > 0) errors.push(`Found "SEO-optimized" copy on ${seoOptimizedHits} pages`);
+if (manualAdSlotHits > 0) errors.push(`Found visible manual .ad-slot placeholders on ${manualAdSlotHits} pages while showManualAdSlots is false`);
 if (rawYoutubeIframes > 0) errors.push(`Found ${rawYoutubeIframes} raw YouTube iframes (expected Lite facade)`);
 
 // 4. AFTER metrics
@@ -169,6 +175,8 @@ const summary = {
     externalArticleBodyLinks,
     freeJobAlertHits,
     verifiedSourceBoxHits,
+    seoOptimizedHits,
+    manualAdSlotHits,
   }
 };
 

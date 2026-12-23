@@ -1,7 +1,7 @@
 {
   "name": "PulseBrief Daily",
-  "tagline": "AI, Sports, Entertainment & Verified Job Alerts — Updated Daily",
-  "description": "PulseBrief Daily delivers fast, SEO-optimized daily coverage of artificial intelligence, cricket and global sports, cinema and streaming, plus verified India and remote tech job alerts.",
+  "tagline": "Verified Indian Government Jobs & AI Careers — Updated Daily",
+  "description": "PulseBrief Daily delivers verified Indian government, PSU, bank, railway, and AI/IT job alerts alongside clear daily coverage of artificial intelligence and technology.",
   "baseUrl": "https://pulsebriefdaily.com",
   "language": "en-IN",
   "timezone": "Asia/Kolkata",
@@ -12,28 +12,28 @@
   "newsletterAction": "",
   "categories": [
     {
+      "id": "jobs",
+      "label": "Govt & IT Jobs",
+      "path": "jobs/",
+      "description": "Verified Indian government job alerts across UPSC, SSC, Banking, Railways, PSU Engineering, Teaching, Police/Defence, plus AI and IT career openings with official notification links."
+    },
+    {
       "id": "ai",
       "label": "AI & Tech",
       "path": "ai/",
-      "description": "Frontier AI releases, regulation, chips, and developer tools."
+      "description": "Daily coverage of frontier AI releases, India AI adoption, tech policy, chips, developer tools, and AI career trends."
     },
     {
       "id": "sports",
       "label": "Sports",
       "path": "sports/",
-      "description": "Indian cricket, Premier League football, and major global fixtures."
+      "description": "Archived Indian cricket, football, and global sports coverage."
     },
     {
       "id": "entertainment",
       "label": "Entertainment",
       "path": "entertainment/",
-      "description": "Box office milestones, streaming premieres, and awards buzz."
-    },
-    {
-      "id": "jobs",
-      "label": "Job Alerts",
-      "path": "jobs/",
-      "description": "Verified active engineering, AI, and remote roles across India and worldwide."
+      "description": "Archived box office, streaming, and entertainment coverage."
     }
   ],
   "contactEmail": "pulsebriefdaily@gmail.com",
@@ -41,5 +41,13 @@
   "adsenseClientId": "ca-pub-2391104174189490",
   "ga4MeasurementId": "",
   "newsletterEndpoint": "https://buttondown.com/api/emails/embed-subscribe/pulsebriefdaily",
-  "newsletterProvider": ""
+  "newsletterProvider": "",
+  "showManualAdSlots": false,
+  "editor": {
+    "name": "Vicky Thapa",
+    "role": "Founder & Editor",
+    "location": "India",
+    "url": "https://pulsebriefdaily.com/about/#editor",
+    "email": "pulsebriefdaily@gmail.com"
+  }
 }

@@ -138,8 +138,10 @@ const ADSENSE_CLIENT = /^(ca-)?pub-\d{10,20}$/.test(ADSENSE_RAW)
   ? (ADSENSE_RAW.startsWith("ca-") ? ADSENSE_RAW : "ca-" + ADSENSE_RAW)
   : "";
 
+const SHOW_MANUAL_AD_SLOTS = site.showManualAdSlots === true;
+
 function renderAdSlot(placement = "infeed") {
-  if (!ADSENSE_CLIENT) return "";
+  if (!ADSENSE_CLIENT || !SHOW_MANUAL_AD_SLOTS) return "";
   return `<aside class="ad-slot ad-slot-restrained ad-${esc(placement)}" aria-label="Advertisement">
   <span class="ad-slot-label">Advertisement</span>
   <ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADSENSE_CLIENT)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
@@ -160,8 +162,8 @@ function renderNewsletter() {
     : "";
   return `<section class="newsletter-box" id="newsletter" aria-labelledby="newsletter-heading">
   <div>
-    <h2 id="newsletter-heading">Get the PulseBrief Morning Digest</h2>
-    <p>Choose your briefing track: verified Indian Govt, PSU &amp; Banking recruitment deadlines, India AI &amp; remote ML careers, or the full daily edition.</p>
+    <h2 id="newsletter-heading">Get Daily Indian Govt Job Alerts &amp; AI Career Briefs</h2>
+    <p>Delivered every day: verified Indian Govt, PSU, Bank &amp; Railway recruitment deadlines, AI &amp; tech career alerts, or all daily briefs.</p>
   </div>
   <form class="newsletter-form" ${formAttrs} novalidate>${hiddenFields}
     <div class="nl-segments" role="radiogroup" aria-label="Digest preference">
@@ -184,15 +186,16 @@ function renderNewsletter() {
 }
 
 function trendingItems(p) {
-  const sorted = [...articles].sort((a, b) => new Date(b.publishedIso) - new Date(a.publishedIso));
-  const picks = [];
-  for (const cat of ["ai", "sports", "entertainment"]) {
-    const a = sorted.find((x) => x.category === cat);
-    if (a) picks.push(a);
-  }
-  for (const a of sorted) if (picks.length < 5 && !picks.includes(a)) picks.push(a);
-  const items = picks.map((a) => `<a class="trending-item" href="/articles/${esc(a.slug)}/"><span class="trending-cat cat-${esc(a.category)}">${esc(a.categoryLabel)}</span>${esc(a.title)}${hasVideo(a) ? ` <span class="trending-video" title="Includes video">${PLAY_SVG}</span>` : ""}</a>`);
-  if (jobs[0]) items.push(`<a class="trending-item" href="/jobs/${esc(jobs[0].slug)}/"><span class="trending-cat cat-jobs">Jobs</span>${esc(jobs[0].title)} · ${esc(jobs[0].company)}</a>`);
+  const active = jobs.filter((j) => !isJobExpired(j));
+  const jobPicks = (active.length ? active : jobs).slice(0, 3);
+  const aiPicks = articles
+    .filter((a) => a.category === "ai")
+    .sort((a, b) => new Date(b.publishedIso) - new Date(a.publishedIso))
+    .slice(0, 3);
+  const items = [
+    ...jobPicks.map((j) => `<a class="trending-item" href="/jobs/${esc(j.slug)}/"><span class="trending-cat cat-jobs">Jobs</span>${esc(j.title)} · ${esc(j.company)}</a>`),
+    ...aiPicks.map((a) => `<a class="trending-item" href="/articles/${esc(a.slug)}/"><span class="trending-cat cat-${esc(a.category)}">${esc(a.categoryLabel)}</span>${esc(a.title)}${hasVideo(a) ? ` <span class="trending-video" title="Includes video">${PLAY_SVG}</span>` : ""}</a>`)
+  ];
   return items.join("\n        ");
 }
 
@@ -260,10 +263,10 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
       </a>
       <nav class="main-nav" aria-label="Primary Navigation">
         <a href="/"${activeNav === "home" ? ' class="active"' : ""}>Home</a>
+        <a href="/jobs/"${activeNav === "jobs" ? ' class="active"' : ""}>Govt &amp; IT Jobs</a>
         <a href="/ai/"${activeNav === "ai" ? ' class="active"' : ""}>AI &amp; Tech</a>
-        <a href="/sports/"${activeNav === "sports" ? ' class="active"' : ""}>Sports</a>
-        <a href="/entertainment/"${activeNav === "entertainment" ? ' class="active"' : ""}>Entertainment</a>
-        <a href="/jobs/"${activeNav === "jobs" ? ' class="active"' : ""}>Job Alerts</a>
+        <a href="/jobs/#hubs"${activeNav === "hubs" ? ' class="active"' : ""}>Guides</a>
+        <a href="/about/"${activeNav === "about" ? ' class="active"' : ""}>About</a>
         <a href="/#newsletter" class="nav-cta">Subscribe</a>
       </nav>
       <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
@@ -297,10 +300,10 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         <div>
           <h4>Sections</h4>
           <ul>
+            <li><a href="/jobs/">Govt &amp; IT Job Alerts</a></li>
             <li><a href="/ai/">AI &amp; Tech News</a></li>
-            <li><a href="/sports/">Sports &amp; Cricket</a></li>
-            <li><a href="/entertainment/">Entertainment &amp; Streaming</a></li>
-            <li><a href="/jobs/">Verified Job Alerts</a></li>
+            <li><a href="/jobs/#hubs">Recruitment Guides &amp; Hubs</a></li>
+            <li><a href="/about/#editor">Founder &amp; Editor</a></li>
           </ul>
         </div>
         <div>
@@ -325,7 +328,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 ${esc(site.name)}. Independent daily coverage of AI &amp; Tech, Sports, Entertainment, and verified career openings.</span>
+        <span>&copy; 2026 ${esc(site.name)} · Edited by <a href="/about/#editor" style="color:inherit;text-decoration:underline;">Vicky Thapa</a>. Verified Indian government &amp; AI/IT job alerts and daily AI coverage.</span>
       </div>
     </div>
   </footer>
@@ -689,16 +692,12 @@ function collectionLd({ name, description, path, items }) {
   };
 }
 
-// 1. Homepage
-const featured = articles.find((a) => a.featured) || articles[0];
-const railStories = articles.filter((a) => a.slug !== featured.slug).slice(0, 4);
-const railSlugs = new Set([featured.slug, ...railStories.map((x) => x.slug)]);
-const aiArticles = articles.filter((a) => a.category === "ai");
-const sportsArticles = articles.filter((a) => a.category === "sports");
-const entArticles = articles.filter((a) => a.category === "entertainment");
-const homeAi = aiArticles.filter((a) => !railSlugs.has(a.slug)).slice(0, 4);
-const homeSports = sportsArticles.filter((a) => !railSlugs.has(a.slug)).slice(0, 3);
-const homeEnt = entArticles.filter((a) => !railSlugs.has(a.slug)).slice(0, 3);
+// 1. Homepage (Two-Pillar: Verified Indian Govt & AI/IT Jobs Primary + AI & Tech News Secondary)
+const aiArticles = articles
+  .filter((a) => a.category === "ai")
+  .sort((a, b) => new Date(b.publishedIso) - new Date(a.publishedIso));
+const featuredAi = aiArticles.find((a) => a.featured) || aiArticles[0];
+const homeAi = aiArticles.slice(0, 6);
 const activeJobs = jobs.filter((j) => !isJobExpired(j));
 const homeJobs = [];
 const homeJobSlugs = new Set();
@@ -708,6 +707,10 @@ for (const catName of JOB_CATEGORIES) {
   for (const m of matches) {
     if (!homeJobSlugs.has(m.slug)) { homeJobs.push(m); homeJobSlugs.add(m.slug); }
   }
+}
+for (const j of activeJobs) {
+  if (homeJobs.length >= 16) break;
+  if (!homeJobSlugs.has(j.slug)) { homeJobs.push(j); homeJobSlugs.add(j.slug); }
 }
 
 const TOPIC_HUBS = [
@@ -757,81 +760,14 @@ const TOPIC_HUBS = [
     title: "AI Adoption, Policy & Impact in India",
     description: "In-depth reporting on ChatGPT adoption in India, AI regulation, personality rights, and developer tools shaping India's tech economy.",
     filterJobs: (j) => /ai|ml|machine-learning/i.test(j.slug + " " + j.title),
-    filterArticles: (a) => a.category === "ai" || /mohanlal-ai/i.test(a.slug)
+    filterArticles: (a) => a.category === "ai"
   }
 ];
 
-const homeBody = `
-<section class="hero-section">
-  <div class="container hero-grid" data-filter-block="hero">
-    <article class="hero-card" data-cat="${esc(featured.category)}" data-search="${searchText(featured.title, featured.summary, featured.categoryLabel, featured.tags || [])}">
-      <a class="hero-img-wrap" href="/articles/${esc(featured.slug)}/" tabindex="-1" aria-hidden="true">
-        ${renderPicture(featured.image, { alt: featured.imageAlt, sizes: "(max-width: 960px) 100vw, 760px", priority: true, width: 1280, height: 720 })}
-        <span class="hero-img-shade" aria-hidden="true"></span>
-        <span class="hero-img-badges">
-          <span class="pill ${pillClass(featured.category)}">Top Story · ${esc(featured.categoryLabel)}</span>
-          ${videoBadge(featured, "Watch Video")}
-        </span>
-      </a>
-      <div class="hero-body">
-        <h1 class="hero-title"><a href="/articles/${esc(featured.slug)}/">${esc(featured.title)}</a></h1>
-        <p class="hero-summary">${esc(featured.summary)}</p>
-        <div class="meta-row">
-          <span>${fmtDate(featured.date)}</span>
-          <span>&middot;</span>
-          <span>${esc(featured.readTime)}</span>
-          <a class="hero-cta" href="/articles/${esc(featured.slug)}/">${hasVideo(featured) ? "Read &amp; Watch" : "Read Story"} &rarr;</a>
-        </div>
-      </div>
-    </article>
-
-    <aside class="hero-rail" aria-label="Latest Headlines">
-      <h2 class="rail-heading">Today's Top Briefs</h2>
-      <ul class="rail-list">
-        ${railStories.map((a) => `<li class="rail-item" data-cat="${esc(a.category)}" data-search="${searchText(a.title, a.summary, a.categoryLabel, a.tags || [])}">
-          <a class="rail-thumb" href="/articles/${esc(a.slug)}/" tabindex="-1" aria-hidden="true">
-            ${renderPicture(a.image, { alt: "", sizes: "160px", width: 160, height: 90 })}
-            ${hasVideo(a) ? `<span class="rail-play">${PLAY_SVG}</span>` : ""}
-          </a>
-          <div class="rail-text">
-            <span class="pill ${pillClass(a.category)}">${esc(a.categoryLabel)}</span>
-            <h3><a href="/articles/${esc(a.slug)}/">${esc(a.title)}</a></h3>
-            <span class="rail-meta">${esc(a.readTime)}${hasVideo(a) ? " · &#9654; Video" : ""}</span>
-          </div>
-        </li>`).join("")}
-      </ul>
-    </aside>
-  </div>
-</section>
-
-<div class="container">
-  <section class="discover-bar" aria-label="Find stories">
-    <div class="discover-head">
-      <div>
-        <h2 class="discover-title">Explore Today's Edition</h2>
-        <p class="discover-sub">AI &amp; Tech · Sports · Entertainment · Active Jobs — pick a topic or search.</p>
-      </div>
-      <div class="search-box">
-        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        <label for="site-search" class="sr-only">Search stories and jobs</label>
-        <input type="search" id="site-search" placeholder="Search news, teams, movies, jobs…" autocomplete="off" />
-      </div>
-    </div>
-    <div class="filter-pills" role="group" aria-label="Filter by category">
-      <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">All</button>
-      <button type="button" class="filter-pill fp-ai" data-filter="ai" aria-pressed="false">AI &amp; Tech</button>
-      <button type="button" class="filter-pill fp-sports" data-filter="sports" aria-pressed="false">Sports</button>
-      <button type="button" class="filter-pill fp-entertainment" data-filter="entertainment" aria-pressed="false">Entertainment</button>
-      <button type="button" class="filter-pill fp-jobs" data-filter="jobs" aria-pressed="false">Jobs</button>
-    </div>
-    <p class="filter-status" id="filter-status" aria-live="polite"></p>
-  </section>
-
-  ${renderAdSlot("below-lead")}
-
-  <section class="hub-strip" aria-labelledby="hubs-heading">
+function renderHubStrip(headingId = "hubs-heading", headingText = "Recruitment Guides & Exam Hubs", sectionId = "") {
+  return `<section class="hub-strip"${sectionId ? ` id="${esc(sectionId)}"` : ""} aria-labelledby="${esc(headingId)}">
     <div class="section-header">
-      <h2 id="hubs-heading" class="section-title">Featured Recruitment &amp; AI Topic Hubs</h2>
+      <h2 id="${esc(headingId)}" class="section-title">${headingText}</h2>
       <a class="section-more" href="/jobs/">Browse All Open Roles &rarr;</a>
     </div>
     <div class="hub-grid">
@@ -841,52 +777,43 @@ const homeBody = `
         <p>${esc(h.description)}</p>
       </a>`).join("")}
     </div>
-  </section>
+  </section>`;
+}
+
+const homeBody = `
+<section class="home-pillar-hero" aria-labelledby="home-jobs-h1">
+  <div class="container">
+    <div class="home-pillar-head">
+      <div>
+        <span class="pill pill-jobs">Updated Daily · Official Notification Links</span>
+        <h1 id="home-jobs-h1">Verified Indian Government Jobs &amp; AI Career Alerts</h1>
+        <p class="home-pillar-lead">Active UPSC, SSC, Banking, Railway, PSU Engineering, Teaching, Police/Defence, and AI/IT openings checked against official recruitment portals, alongside daily AI &amp; technology coverage.</p>
+      </div>
+      <a class="btn btn-jobs" href="/jobs/">Browse All Open Roles &rarr;</a>
+    </div>
+    ${renderJobFilterBar(0, true)}
+    <div class="job-grid" data-job-grid>
+      ${homeJobs.map((j) => renderJobCard(j, 0)).join("")}
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  ${renderAdSlot("below-lead")}
 
   <section class="section" aria-labelledby="ai-heading" data-section="ai">
     <div class="section-header section-ai">
-      <h2 id="ai-heading" class="section-title">AI &amp; Technology</h2>
-      <a class="section-more" href="/ai/">All AI News &rarr;</a>
+      <h2 id="ai-heading" class="section-title">AI &amp; Technology News</h2>
+      <a class="section-more" href="/ai/">All AI &amp; Tech News &rarr;</a>
     </div>
     <div class="card-grid">
       ${homeAi.map((a) => renderArticleCard(a, 0)).join("")}
     </div>
   </section>
 
-  <section class="section" aria-labelledby="sports-heading" data-section="sports">
-    <div class="section-header section-sports">
-      <h2 id="sports-heading" class="section-title">Sports &amp; Cricket</h2>
-      <a class="section-more" href="/sports/">All Sports News &rarr;</a>
-    </div>
-    <div class="card-grid">
-      ${homeSports.map((a) => renderArticleCard(a, 0)).join("")}
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="ent-heading" data-section="entertainment">
-    <div class="section-header section-entertainment">
-      <h2 id="ent-heading" class="section-title">Entertainment &amp; Streaming</h2>
-      <a class="section-more" href="/entertainment/">All Entertainment &rarr;</a>
-    </div>
-    <div class="card-grid">
-      ${homeEnt.map((a) => renderArticleCard(a, 0)).join("")}
-    </div>
-  </section>
-
   ${renderAdSlot("in-feed")}
 
-  <section class="section" aria-labelledby="jobs-heading" data-section="jobs">
-    <div class="section-header section-jobs">
-      <h2 id="jobs-heading" class="section-title">Verified Job Alerts (Govt, Bank, Railway, Defence &amp; IT)</h2>
-      <a class="section-more" href="/jobs/">All Open Roles &rarr;</a>
-    </div>
-    ${renderJobFilterBar(0, false)}
-    <div class="job-grid" data-job-grid>
-      ${homeJobs.map((j) => renderJobCard(j, 0)).join("")}
-    </div>
-  </section>
-
-  <p class="no-results" id="no-results" hidden>No stories match your search. Try another keyword or tap <button type="button" class="linklike" data-filter="all">All</button>.</p>
+  ${renderHubStrip("home-hubs-heading", "Recruitment Guides &amp; Exam Hubs")}
 
   ${renderNewsletter()}
 </div>
@@ -902,6 +829,12 @@ const homeLd = [
     url: BASE + "/",
     logo: { "@type": "ImageObject", url: LOGO_URL, width: 512, height: 512 },
     description: site.description,
+    founder: {
+      "@type": "Person",
+      name: "Vicky Thapa",
+      url: `${BASE}/about/#editor`,
+      jobTitle: "Founder & Editor"
+    },
     email: site.contactEmail || "pulsebriefdaily@gmail.com",
     contactPoint: {
       "@type": "ContactPoint",
@@ -922,20 +855,20 @@ const homeLd = [
     publisher: { "@id": ORG_ID },
     potentialAction: {
       "@type": "SearchAction",
-      target: { "@type": "EntryPoint", urlTemplate: `${BASE}/?q={search_term_string}` },
+      target: { "@type": "EntryPoint", urlTemplate: `${BASE}/jobs/?q={search_term_string}` },
       "query-input": "required name=search_term_string"
     }
   }
 ];
 
 writeOut("index.html", renderLayout({
-  title: `${site.name} — AI, Sports, Entertainment News & Verified Job Alerts`,
+  title: `${site.name} — Verified Indian Government Jobs & AI News, Careers`,
   description: site.description,
   canonicalPath: "",
+  ogImage: featuredAi ? featuredAi.image : "assets/images/job-alerts.jpg",
   depth: 0,
   activeNav: "home",
   jsonLd: homeLd,
-  preloadHtml: preloadImageTag(featured.image, "(max-width: 960px) 100vw, 760px"),
   bodyHtml: homeBody
 }));
 
@@ -959,6 +892,7 @@ for (const cat of site.categories.filter((c) => c.id !== "jobs")) {
     ${renderNewsletter()}
   </div>`;
 
+  const isArchivedCat = cat.id === "sports" || cat.id === "entertainment";
   writeOut(`${cat.id}/index.html`, renderLayout({
     title: `${cat.label} News — Latest ${cat.label} Headlines & Updates | ${site.name}`,
     description: `${cat.description} Read the latest ${cat.label} news, explained in clear, original articles by ${site.name}.`,
@@ -966,6 +900,7 @@ for (const cat of site.categories.filter((c) => c.id !== "jobs")) {
     ogImage: list.length ? list[0].image : undefined,
     depth: 1,
     activeNav: cat.id,
+    noindex: isArchivedCat,
     jsonLd: [
       collectionLd({ name: `${cat.label} News`, description: cat.description, path: `${cat.id}/`, items: list.map((a) => ({ url: `${BASE}/articles/${a.slug}/`, name: a.title })) }),
       breadcrumbLd([{ name: "Home", url: BASE + "/" }, { name: cat.label, url: `${BASE}/${cat.id}/` }])
@@ -993,12 +928,13 @@ const jobsBody = `
   <div class="job-grid" data-job-grid>
     ${jobs.map((j) => renderJobCard(j, 1)).join("")}
   </div>
+  ${renderHubStrip("jobs-hubs-heading", "Recruitment Guides &amp; Exam Hubs", "hubs")}
   ${renderAdSlot("jobs-bottom")}
   ${renderNewsletter()}
 </div>`;
 
 writeOut("jobs/index.html", renderLayout({
-  title: `Verified Govt, Bank, Railway & IT Job Alerts (India) — ${site.name}`,
+  title: `Verified Indian Government Jobs (UPSC, SSC, Bank, Railway, PSU) & AI/IT Alerts — ${site.name}`,
   description: jobsCat.description,
   canonicalPath: "jobs/",
   ogImage: "assets/images/job-alerts.jpg",
@@ -1013,10 +949,9 @@ writeOut("jobs/index.html", renderLayout({
 
 // 4. Individual Article Pages with NewsArticle JSON-LD
 for (const a of articles) {
-  const sameCat = articles.filter((x) => x.slug !== a.slug && x.category === a.category);
-  const others = articles.filter((x) => x.slug !== a.slug && x.category !== a.category)
+  const sameCat = articles.filter((x) => x.slug !== a.slug && x.category === a.category)
     .sort((x, y) => new Date(y.publishedIso) - new Date(x.publishedIso));
-  const related = [...sameCat, ...others].slice(0, 3);
+  const related = sameCat.slice(0, 3);
   const pageUrl = `${BASE}/articles/${a.slug}/`;
   const shareText = encodeURIComponent(a.title);
   const shareUrl = encodeURIComponent(pageUrl);
@@ -1037,7 +972,7 @@ for (const a of articles) {
     thumbnailUrl: `${BASE}/${a.image}`,
     datePublished: a.publishedIso,
     dateModified: modifiedIso,
-    author: { "@type": "Organization", name: "PulseBrief Editorial Desk", url: `${BASE}/editorial-policy/` },
+    author: { "@type": "Person", name: "Vicky Thapa", url: `${BASE}/about/#editor`, jobTitle: "Founder & Editor" },
     publisher: PUBLISHER_LD,
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
     articleSection: a.categoryLabel,
@@ -1109,7 +1044,7 @@ for (const a of articles) {
       <h1>${esc(a.title)}</h1>
       <p class="article-lead">${esc(a.summary)}</p>
       <div class="meta-row article-meta">
-        <span>By <a href="/editorial-policy/" class="byline-link">PulseBrief Editorial Desk</a></span>
+        <span>By <a href="/about/#editor" class="byline-link">Vicky Thapa</a></span>
         <span>&middot;</span>
         <span>Published <time datetime="${esc(a.publishedIso)}">${fmtDate(a.publishedIso)}</time></span>
         <span>&middot;</span>
@@ -1139,6 +1074,16 @@ ${videoBlock}
         ${a.body.map((para) => `<p>${renderRichText(para)}</p>`).join("")}
       </div>
 
+      ${(() => {
+        const rawUrl = String(a.sourceUrl || "").trim();
+        if (!/^https?:\/\//i.test(rawUrl) || /freejobalert/i.test(rawUrl)) return "";
+        let label = String(a.sourceName || a.source || "").trim();
+        if (!label || /freejobalert/i.test(label)) {
+          try { label = new URL(rawUrl).hostname.replace(/^www\./, ""); } catch { label = "Original Report"; }
+        }
+        return `<p class="article-source-note">Primary reporting &amp; reference: <a href="${esc(rawUrl)}" target="_blank" rel="noopener noreferrer nofollow">${esc(label)}</a></p>`;
+      })()}
+
       ${shareRow}
 
       <div class="tag-list">
@@ -1159,6 +1104,7 @@ ${videoBlock}
     </section>` : ""}
   </div>`;
 
+  const isArchivedArt = a.category === "sports" || a.category === "entertainment";
   writeOut(`articles/${a.slug}/index.html`, renderLayout({
     title: `${a.title} — ${site.name}`,
     description: a.summary,
@@ -1168,6 +1114,7 @@ ${videoBlock}
     depth: 2,
     activeNav: a.category,
     pageType: "article",
+    noindex: isArchivedArt,
     preloadHtml: preloadImageTag(a.image, "(max-width: 960px) 100vw, 820px"),
     articleMeta: { published: a.publishedIso, modified: modifiedIso, section: a.categoryLabel },
     jsonLd: articleLdList,
@@ -1368,12 +1315,13 @@ for (const j of jobs) {
     <article class="article-shell job-detail">
       <div class="job-detail-kicker"><span class="pill pill-jobs jc-${jobCatSlug(j.jobCategory || j.category)}">${esc(j.jobCategory || j.category)}</span>${isIT && j.category !== "IT Jobs" ? ` <span class="pill pill-jobs">${esc(j.category)}</span>` : ""}</div>
       <h1>${esc(j.title)}${isIT ? " &mdash; " + esc(j.company) : ""}</h1>
-      <div class="job-meta" style="margin-bottom:18px;">
+      <div class="job-meta" style="margin-bottom:10px;">
     ${jobMetaTags(j)}
         <span class="job-tag">Updated ${esc(j.postedDate)}</span>
         ${j.verifiedLabel ? `<span class="verified-chip">${esc(j.verifiedLabel)}</span>` : ""}
         ${expired ? `<span class="job-expired-pill">Applications Closed</span>` : ""}
       </div>
+      <p class="job-verified-by">Verified by <a href="/about/#editor">Vicky Thapa</a> &middot; Official notification links checked</p>
       ${expired ? `<div class="job-expired-banner"><strong>Applications Closed:</strong> The application deadline for this notification (${esc(j.lastDate || j.lastDateIso)}) has passed. This page is preserved as a reference archive. <a href="/jobs/">Browse active openings &rarr;</a></div>` : ""}
       ${j.verificationNote ? `<div class="verification-callout">${esc(j.verificationNote)}</div>` : ""}
 
@@ -1468,25 +1416,30 @@ const staticPages = [
     slug: "about",
     label: "About Us",
     ldType: "AboutPage",
-    title: "About PulseBrief Daily — Our Mission & Editorial Standards",
-    description: "Learn about PulseBrief Daily, an independent daily digest of AI & Tech, Sports, and Entertainment news plus verified India job alerts, and the editorial standards behind our original articles.",
+    title: "About PulseBrief Daily — Founder, Mission & Editorial Standards",
+    description: "Meet Vicky Thapa, Founder & Editor of PulseBrief Daily, and learn how we verify Indian government, PSU, bank, railway, and AI/IT job alerts alongside daily AI & technology briefings.",
     h1: "About PulseBrief Daily",
-    intro: "PulseBrief Daily is an independent daily news and job-alerts digest for readers in India and around the world who want the day's most important stories, quickly and with sources they can check.",
+    intro: "PulseBrief Daily is an independent Indian publication focused on verified government and AI/IT job alerts alongside clear daily coverage of artificial intelligence and technology.",
     content: (p) => `
+        <section id="editor" class="editor-card" aria-labelledby="editor-heading">
+          <h2 id="editor-heading" class="editor-card-title">Vicky Thapa</h2>
+          <span class="editor-card-role">Founder &amp; Editor · PulseBrief Daily (India)</span>
+          <p>PulseBrief Daily is founded and edited independently by <strong>Vicky Thapa</strong> in India. Vicky oversees the site's daily publishing, checks official Indian government, PSU, banking, railway, teaching, defence, and AI/IT recruitment notifications before they are listed, and edits every AI &amp; technology briefing with primary source attribution.</p>
+          <p>For corrections, official notification updates, or editorial inquiries, contact Vicky directly at <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>.</p>
+        </section>
         <h2>What We Cover</h2>
         <ul>
-          <li><strong><a href="/ai/">AI &amp; Tech</a>:</strong> frontier model releases, AI policy and regulation, developer tools, and the technology industry.</li>
-          <li><strong><a href="/sports/">Sports</a>:</strong> Indian and international cricket, football, and major global sporting events.</li>
-          <li><strong><a href="/entertainment/">Entertainment</a>:</strong> box office results, streaming releases, music, and awards-season news.</li>
-          <li><strong><a href="/jobs/">Job Alerts</a>:</strong> active tech, AI, and engineering openings across India and remote roles worldwide, each linked to the employer's official application page.</li>
+          <li><strong><a href="/jobs/">Indian Government &amp; AI/IT Job Alerts</a> (Primary):</strong> verified UPSC, SSC, Banking, Railway, PSU Engineering, Teaching, Police/Defence, and AI/ML career openings with eligibility tables, important dates, and direct links to official recruitment notifications and application portals.</li>
+          <li><strong><a href="/ai/">AI &amp; Tech News</a> (Secondary):</strong> daily coverage of frontier AI models, India's AI ecosystem, policy updates, developer tools, and technology careers.</li>
+          <li><strong><a href="/jobs/#hubs">Recruitment Guides &amp; Exam Hubs</a>:</strong> curated sector hubs for Engineering &amp; PSU, Banking SO/Grade A, Indian Railways, University/Teaching, and India AI roles.</li>
         </ul>
+        <p><em>Archive note:</em> Earlier Sports and Entertainment articles published on PulseBrief Daily remain accessible as read-only archive pages so existing links do not break, while all new daily coverage focuses exclusively on Government Jobs and AI News &amp; Careers.</p>
         <h2>Our Editorial Standards</h2>
         <ul>
-          <li><strong>Source-based reporting:</strong> every story is based on published reports from established news organisations and industry sources. We do not invent facts, quotes, or statistics.</li>
-          <li><strong>Independent writing:</strong> every article is researched from reliable published reports and official announcements, then written from scratch in our own words by the PulseBrief Editorial Desk.</li>
-          <li><strong>Original summaries:</strong> we write our own concise summaries and key takeaways rather than republishing full articles from other publishers.</li>
-          <li><strong>Verified job listings:</strong> job alerts are checked against official company careers or applicant-tracking pages before they are listed, and closed listings are removed during updates.</li>
-          <li><strong>Corrections:</strong> if you spot an error, please let us know via our <a href="/contact/">Contact page</a> and we will review and correct it promptly.</li>
+          <li><strong>Official-source job verification:</strong> every recruitment alert is checked against the official notification PDF or employer careers portal before publication, with direct official links on every listing.</li>
+          <li><strong>Source-linked reporting:</strong> AI &amp; technology briefings are based on primary announcements and established news reports, with clickable primary reference links so readers can verify every claim.</li>
+          <li><strong>Original summaries:</strong> we write concise, reader-first summaries and key takeaways rather than copying other publishers.</li>
+          <li><strong>Fast corrections:</strong> if you spot an error or a revised recruitment deadline, email <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or use our <a href="/contact/">Contact page</a> and we will review and update the page promptly.</li>
         </ul>
         <h2>How We Are Funded</h2>
         <p>PulseBrief Daily is free to read. We may fund the site through advertising (such as Google AdSense), sponsorships, and affiliate links. Advertising and sponsorship do not influence which stories we cover or how we summarise them. See our <a href="/disclaimer/">Disclaimer &amp; Disclosure</a> for details.</p>
@@ -1622,15 +1575,15 @@ const staticPages = [
     label: "Editorial & Fact-Checking Policy",
     ldType: "WebPage",
     title: "Editorial & Fact-Checking Policy — PulseBrief Daily",
-    description: "How the PulseBrief Editorial Desk researches, fact-checks, writes, and corrects AI & Tech, Sports and Entertainment news, and how job alerts are verified against official recruitment notifications.",
+    description: "How Vicky Thapa (Founder & Editor of PulseBrief Daily) researches, verifies, writes, and corrects Indian government job alerts and AI & technology news.",
     h1: "Editorial & Fact-Checking Policy",
-    intro: "This policy explains how PulseBrief Daily researches, checks, writes, and corrects its news stories and job alerts.",
+    intro: "This policy explains how PulseBrief Daily verifies Indian government and AI/IT job notifications and researches, writes, and corrects its daily AI & technology stories.",
     content: (p) => `
         <p><em>Last updated: ${esc(site.editionDate)}</em></p>
         <h2>Our Mission</h2>
-        <p>PulseBrief Daily helps readers quickly understand the day's most important developments in AI and technology, sports, and entertainment, and find genuine, active job openings in India. We aim to be accurate, clear, and fair.</p>
-        <h2>Who Writes Our Stories</h2>
-        <p>Stories are prepared by the <strong>PulseBrief Editorial Desk</strong>, which is responsible for selecting, checking, and writing every article published on the site.</p>
+        <p>PulseBrief Daily helps readers in India find genuine, active government, PSU, banking, railway, teaching, defence, and AI/IT job openings with direct official links, and stay informed on key developments in artificial intelligence and technology.</p>
+        <h2>Ownership &amp; Editorial Accountability</h2>
+        <p>PulseBrief Daily is owned and edited by <strong><a href="/about/#editor">Vicky Thapa</a> (Founder &amp; Editor, India)</strong>, who is directly accountable for verifying recruitment links, checking facts, and issuing corrections. Reach the editor at <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>.</p>
         <h2>Research and Sourcing</h2>
         <ul>
           <li><strong>23 Dec 2026 (IST):</strong> Aligned structured-data <code>validThrough</code> timestamps with exact published closing times across BHEL (11:45 PM IST), NHPC (5:00 PM IST), RRC Eastern Railway (18:00 hrs IST), RBI Grade A (6:00 PM IST), and NLC India (5:00 PM IST).</li>
@@ -1684,9 +1637,9 @@ for (const pg of staticPages) {
 {
   const urls = [
     { loc: `${BASE}/`, lastmod: site.lastUpdated, changefreq: "daily", priority: "1.0" },
-    ...site.categories.map((c) => ({ loc: `${BASE}/${c.path}`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.9" })),
+    ...site.categories.filter((c) => c.id !== "sports" && c.id !== "entertainment").map((c) => ({ loc: `${BASE}/${c.path}`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.9" })),
     ...TOPIC_HUBS.map((h) => ({ loc: `${BASE}/hubs/${h.slug}/`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.85" })),
-    ...articles.map((a) => ({ loc: `${BASE}/articles/${a.slug}/`, lastmod: a.verifiedAt || a.publishedIso || site.editionDate, changefreq: "weekly", priority: "0.8" })),
+    ...articles.filter((a) => a.category !== "sports" && a.category !== "entertainment").map((a) => ({ loc: `${BASE}/articles/${a.slug}/`, lastmod: a.verifiedAt || a.publishedIso || site.editionDate, changefreq: "weekly", priority: "0.8" })),
     ...jobs.map((j) => ({ loc: `${BASE}/jobs/${j.slug}/`, lastmod: j.verifiedAt || j.postedDate || site.editionDate, changefreq: "daily", priority: isJobExpired(j) ? "0.4" : "0.8" })),
     ...staticPages.map((pg) => ({ loc: `${BASE}/${pg.slug}/`, lastmod: site.editionDate, changefreq: "monthly", priority: "0.4" }))
   ];
@@ -1708,6 +1661,7 @@ ${urls.map((u) => `  <url>
   const WINDOW_MS = 48 * 3600 * 1000;
   const recent = articles
     .filter((a) => {
+      if (a.category === "sports" || a.category === "entertainment") return false;
       if (!a.publishedIso) return false;
       const age = BUILD_TIME_MS - new Date(a.publishedIso).getTime();
       return age >= 0 && age <= WINDOW_MS;
