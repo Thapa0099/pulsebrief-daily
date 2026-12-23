@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { readFileSync, existsSync, statSync } from "node:fs";
+import { readFileSync, existsSync, statSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -143,6 +143,31 @@ if (seoOptimizedHits > 0) errors.push(`Found "SEO-optimized" copy on ${seoOptimi
 if (manualAdSlotHits > 0) errors.push(`Found visible manual .ad-slot placeholders on ${manualAdSlotHits} pages while showManualAdSlots is false`);
 if (rawYoutubeIframes > 0) errors.push(`Found ${rawYoutubeIframes} raw YouTube iframes (expected Lite facade)`);
 
+// 3b. Personal-name guard: no personal name of the site owner (case-insensitive)
+// in built HTML/XML, data files, templates, RSS, or README.
+let personalNameHits = 0;
+const personalNameFiles = [];
+function walkFiles(dir) {
+  const out = [];
+  for (const ent of readdirSync(dir, { withFileTypes: true })) {
+    if (ent.name === ".git" || ent.name === "node_modules") continue;
+    const full = join(dir, ent.name);
+    if (ent.isDirectory()) out.push(...walkFiles(full));
+    else out.push(full);
+  }
+  return out;
+}
+for (const f of walkFiles(ROOT)) {
+  if (!/\.(html|xml|json|mjs|js|md|txt|css)$/i.test(f)) continue;
+  const txt = readFileSync(f, "utf8");
+  const hits = (txt.match(new RegExp("vi" + "cky\\s+tha" + "pa|\\bvi" + "cky\\b", "gi")) || []).length;
+  if (hits > 0) {
+    personalNameHits += hits;
+    personalNameFiles.push(f.replace(ROOT + "/", "") + ` (${hits})`);
+  }
+}
+if (personalNameHits > 0) errors.push(`Found ${personalNameHits} personal-name mention(s) (owner personal name) in: ${personalNameFiles.slice(0, 10).join(", ")}`);
+
 // 4. AFTER metrics
 const homeHtml = readFileSync(join(ROOT, "index.html"), "utf8");
 const homeImgs = (homeHtml.match(/<img\b/g) || []).length;
@@ -177,6 +202,7 @@ const summary = {
     verifiedSourceBoxHits,
     seoOptimizedHits,
     manualAdSlotHits,
+    personalNameHits,
   }
 };
 

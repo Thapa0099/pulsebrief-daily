@@ -364,7 +364,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 ${esc(site.name)} · Edited by <a href="/about/#editor" style="color:inherit;text-decoration:underline;">Vicky Thapa</a>. Verified Indian government &amp; AI/IT job alerts and daily AI coverage.</span>
+        <span>&copy; 2026 ${esc(site.name)} · Edited by <a href="/about/#editor" style="color:inherit;text-decoration:underline;">PulseBrief Daily Editorial Desk</a>. Verified Indian government &amp; AI/IT job alerts and daily AI coverage.</span>
       </div>
     </div>
   </footer>
@@ -866,12 +866,6 @@ const homeLd = [
     url: BASE + "/",
     logo: { "@type": "ImageObject", url: LOGO_URL, width: 512, height: 512 },
     description: site.description,
-    founder: {
-      "@type": "Person",
-      name: "Vicky Thapa",
-      url: `${BASE}/about/#editor`,
-      jobTitle: "Founder & Editor"
-    },
     email: site.contactEmail || "pulsebriefdaily@gmail.com",
     contactPoint: {
       "@type": "ContactPoint",
@@ -1011,7 +1005,7 @@ for (const a of articles) {
     thumbnailUrl: `${BASE}/${a.image}`,
     datePublished: a.publishedIso,
     dateModified: modifiedIso,
-    author: { "@type": "Person", name: "Vicky Thapa", url: `${BASE}/about/#editor`, jobTitle: "Founder & Editor" },
+    author: { "@type": "Organization", name: "PulseBrief Daily Editorial Desk", url: `${BASE}/about/#editor` },
     publisher: PUBLISHER_LD,
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
     articleSection: a.categoryLabel,
@@ -1083,7 +1077,7 @@ for (const a of articles) {
       <h1>${esc(a.title)}</h1>
       <p class="article-lead">${esc(a.summary)}</p>
       <div class="meta-row article-meta">
-        <span>By <a href="/about/#editor" class="byline-link">Vicky Thapa</a></span>
+        <span>By <a href="/about/#editor" class="byline-link">PulseBrief Daily Editorial Desk</a></span>
         <span>&middot;</span>
         <span>Published <time datetime="${esc(a.publishedIso)}">${fmtDate(a.publishedIso)}</time></span>
         <span>&middot;</span>
@@ -1360,7 +1354,7 @@ for (const j of jobs) {
         ${j.verifiedLabel ? `<span class="verified-chip">${esc(j.verifiedLabel)}</span>` : ""}
         ${expired ? `<span class="job-expired-pill">Applications Closed</span>` : ""}
       </div>
-      <p class="job-verified-by">Verified by <a href="/about/#editor">Vicky Thapa</a> &middot; Official notification links checked</p>
+      <p class="job-verified-by">Verified by <a href="/about/#editor">PulseBrief Daily</a> &middot; Official notification links checked</p>
       ${expired ? `<div class="job-expired-banner"><strong>Applications Closed:</strong> The application deadline for this notification (${esc(j.lastDate || j.lastDateIso)}) has passed. This page is preserved as a reference archive. <a href="/jobs/">Browse active openings &rarr;</a></div>` : ""}
       ${j.verificationNote ? `<div class="verification-callout">${esc(j.verificationNote)}</div>` : ""}
 
@@ -1457,15 +1451,15 @@ const staticPages = [
     label: "About Us",
     ldType: "AboutPage",
     title: "About PulseBrief Daily — Founder, Mission & Editorial Standards",
-    description: "Meet Vicky Thapa, Founder & Editor of PulseBrief Daily, and learn how we verify Indian government, PSU, bank, railway, and AI/IT job alerts alongside daily AI & technology briefings.",
+    description: "About the founder of PulseBrief Daily, an independent tech founder in India, and learn how we verify Indian government, PSU, bank, railway, and AI/IT job alerts alongside daily AI & technology briefings.",
     h1: "About PulseBrief Daily",
     intro: "PulseBrief Daily is an independent Indian publication focused on verified government and AI/IT job alerts alongside clear daily coverage of artificial intelligence and technology.",
     content: (p) => `
         <section id="editor" class="editor-card" aria-labelledby="editor-heading">
-          <h2 id="editor-heading" class="editor-card-title">Vicky Thapa</h2>
-          <span class="editor-card-role">Founder &amp; Editor · PulseBrief Daily (India)</span>
-          <p>PulseBrief Daily is founded and edited independently by <strong>Vicky Thapa</strong> in India. Vicky oversees the site's daily publishing, checks official Indian government, PSU, banking, railway, teaching, defence, and AI/IT recruitment notifications before they are listed, and edits every AI &amp; technology briefing with primary source attribution.</p>
-          <p>For corrections, official notification updates, or editorial inquiries, contact Vicky directly at <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>.</p>
+          <h2 id="editor-heading" class="editor-card-title">About the Founder</h2>
+          <span class="editor-card-role">Independent Tech Founder · India</span>
+          <p>PulseBrief Daily is founded and run independently by a tech guy in India who wants to help people achieve their goals and land verified government and tech jobs. Every official Indian government, PSU, banking, railway, teaching, defence, and AI/IT recruitment notification is checked before it is listed, and every AI &amp; technology briefing is published clearly with primary source attribution.</p>
+          <p>For corrections, official notification updates, or editorial inquiries, reach out at <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>.</p>
         </section>
         <h2>What We Cover</h2>
         <ul>
@@ -1615,7 +1609,7 @@ const staticPages = [
     label: "Editorial & Fact-Checking Policy",
     ldType: "WebPage",
     title: "Editorial & Fact-Checking Policy — PulseBrief Daily",
-    description: "How Vicky Thapa (Founder & Editor of PulseBrief Daily) researches, verifies, writes, and corrects Indian government job alerts and AI & technology news.",
+    description: "How the PulseBrief Daily Editorial Desk researches, verifies, writes, and corrects Indian government job alerts and AI & technology news.",
     h1: "Editorial & Fact-Checking Policy",
     intro: "This policy explains how PulseBrief Daily verifies Indian government and AI/IT job notifications and researches, writes, and corrects its daily AI & technology stories.",
     content: (p) => `
@@ -1623,7 +1617,7 @@ const staticPages = [
         <h2>Our Mission</h2>
         <p>PulseBrief Daily helps readers in India find genuine, active government, PSU, banking, railway, teaching, defence, and AI/IT job openings with direct official links, and stay informed on key developments in artificial intelligence and technology.</p>
         <h2>Ownership &amp; Editorial Accountability</h2>
-        <p>PulseBrief Daily is owned and edited by <strong><a href="/about/#editor">Vicky Thapa</a> (Founder &amp; Editor, India)</strong>, who is directly accountable for verifying recruitment links, checking facts, and issuing corrections. Reach the editor at <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>.</p>
+        <p>PulseBrief Daily is independently owned and edited by <strong><a href="/about/#editor">its founder, a tech guy in India</a></strong> who wants to help people achieve their goals and land jobs, and is directly accountable for verifying recruitment links, checking facts, and issuing corrections. Reach the editor at <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>.</p>
         <h2>Research and Sourcing</h2>
         <ul>
           <li><strong>23 Dec 2026 (IST):</strong> Aligned structured-data <code>validThrough</code> timestamps with exact published closing times across BHEL (11:45 PM IST), NHPC (5:00 PM IST), RRC Eastern Railway (18:00 hrs IST), RBI Grade A (6:00 PM IST), and NLC India (5:00 PM IST).</li>
