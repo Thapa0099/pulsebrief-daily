@@ -540,7 +540,9 @@
     <h2 id="newsletter-heading">Get the PulseBrief Morning Digest</h2>
     <p>Choose your briefing track: verified Indian Govt, PSU &amp; Banking recruitment deadlines, India AI &amp; remote ML careers, or the full daily edition.</p>
   </div>
-  <form class="newsletter-form" data-nl-form data-nl-endpoint="" novalidate>
+  <form class="newsletter-form" action="https://buttondown.com/api/emails/embed-subscribe/pulsebriefdaily" method="post" target="_blank" data-nl-form data-nl-endpoint="https://buttondown.com/api/emails/embed-subscribe/pulsebriefdaily" novalidate>
+    <input type="hidden" name="embed" value="1" />
+    <input type="hidden" name="tag" value="all" data-nl-tag />
     <div class="nl-segments" role="radiogroup" aria-label="Digest preference">
       <label class="nl-seg-label"><input type="radio" name="segment" value="all" checked /> All Daily Briefs</label>
       <label class="nl-seg-label"><input type="radio" name="segment" value="jobs" /> Govt &amp; Banking Jobs</label>
@@ -768,26 +770,41 @@
 
     document.querySelectorAll("[data-nl-form]").forEach(function (form) {
       form.addEventListener("submit", function (e) {
-        e.preventDefault();
         var status = form.querySelector("#nl-status");
         var emailEl = form.querySelector('input[name="email"]');
         var consentEl = form.querySelector('input[name="consent"]');
         var segEl = form.querySelector('input[name="segment"]:checked');
         var email = emailEl ? emailEl.value.trim() : "";
         var seg = segEl ? segEl.value : "all";
-        if (!email || !/^[^s@]+@[^s@]+.[^s@]+$/.test(email)) {
+        var nativePost = !!(form.getAttribute("action") && (form.getAttribute("method") || "").toLowerCase() === "post");
+        if (!nativePost) e.preventDefault();
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          e.preventDefault();
           if (status) status.textContent = "Please enter a valid email address.";
+          if (emailEl) emailEl.focus();
           return;
         }
         if (consentEl && !consentEl.checked) {
+          e.preventDefault();
           if (status) status.textContent = "Please confirm email consent before subscribing.";
+          consentEl.focus();
           return;
         }
         var endpoint = form.getAttribute("data-nl-endpoint") || "";
+        var tagEl = form.querySelector("[data-nl-tag]");
+        if (tagEl) tagEl.value = seg;
         if (!endpoint) {
+          e.preventDefault();
           if (status) status.innerHTML = 'Email delivery is currently being activated. Follow updates via our <a href="/rss.xml">RSS Feed</a> in the meantime.';
           return;
         }
+        if (nativePost) {
+          // Native form POST (e.g. Buttondown embed) opens in a new tab; no fetch, so no CORS issues.
+          if (status) status.textContent = "Submitting… Please confirm your subscription from the confirmation tab or your inbox.";
+          try { window.pbTrack("newsletter_signup", { segment: seg }); } catch (err) {}
+          return;
+        }
+        e.preventDefault();
         if (status) status.textContent = "Subscribing...";
         fetch(endpoint, {
           method: "POST",
