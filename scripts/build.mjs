@@ -243,20 +243,6 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
 </head>
 <body${pageType === "article" ? ' class="is-article"' : ""}>
   ${pageType === "article" ? '<div class="read-progress" aria-hidden="true"><span id="read-progress-bar"></span></div>' : ""}
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <div>
-        <span class="topbar-badge">Daily Edition</span>
-        <span>Updated ${esc(site.lastUpdatedLabel)}</span>
-      </div>
-      <div class="topbar-links">
-        <a href="/rss.xml">RSS Feed</a>
-        <a href="/sitemap.xml">Sitemap</a>
-        <a href="/#newsletter">Newsletter</a>
-      </div>
-    </div>
-  </div>
-
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="brand">
@@ -331,7 +317,6 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 ${esc(site.name)}. Independent daily coverage of AI &amp; Tech, Sports, Entertainment, and verified career openings.</span>
-        <span>Edition: ${esc(site.editionDate)} · Asia/Kolkata (IST)</span>
       </div>
     </div>
   </footer>
