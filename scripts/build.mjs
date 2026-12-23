@@ -433,19 +433,33 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
       var q = bar.querySelector(".job-search-input");
       var st = bar.querySelector(".job-filter-status");
       var cur = "all";
+      var homeLimit = parseInt(grid.getAttribute("data-home-limit") || "0", 10);
+      var expanded = false;
+      var moreBtn = section.querySelector("[data-show-all-jobs]");
       function run() {
         var text = q ? q.value.trim().toLowerCase() : "";
         var terms = text ? text.split(/\\s+/) : [];
+        var useLimit = homeLimit > 0 && cur === "all" && !text && !expanded;
         var n = 0;
+        var shown = 0;
         cards.forEach(function (c) {
           var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
           var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
           var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
-          var show = okC && okQ;
+          var match = okC && okQ;
+          if (match) n++;
+          var show = match && (!useLimit || shown < homeLimit);
+          if (show) shown++;
           c.classList.toggle("job-hide", !show);
-          if (show) n++;
         });
+        if (moreBtn) {
+          var wrap = moreBtn.parentElement;
+          if (wrap) wrap.style.display = (useLimit && n > homeLimit) ? "" : "none";
+        }
         if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
+      }
+      if (moreBtn) {
+        moreBtn.addEventListener("click", function () { expanded = true; run(); });
       }
       pillsJ.forEach(function (b) {
         b.addEventListener("click", function () {
@@ -737,15 +751,18 @@ const homeAi = aiArticles.slice(0, 6);
 const activeJobs = jobs.filter((j) => !isJobExpired(j));
 const homeJobs = [];
 const homeJobSlugs = new Set();
-for (const catName of JOB_CATEGORIES) {
+const catBuckets = JOB_CATEGORIES.map((catName) => {
   const slug = jobCatSlug(catName);
-  const matches = activeJobs.filter((j) => jobCatSlug(j.jobCategory || j.category || "IT Jobs") === slug).slice(0, 2);
-  for (const m of matches) {
-    if (!homeJobSlugs.has(m.slug)) { homeJobs.push(m); homeJobSlugs.add(m.slug); }
+  return activeJobs.filter((j) => jobCatSlug(j.jobCategory || j.category || "IT Jobs") === slug);
+});
+const maxBucket = Math.max(0, ...catBuckets.map((b) => b.length));
+for (let i = 0; i < maxBucket; i++) {
+  for (const bucket of catBuckets) {
+    const m = bucket[i];
+    if (m && !homeJobSlugs.has(m.slug)) { homeJobs.push(m); homeJobSlugs.add(m.slug); }
   }
 }
 for (const j of activeJobs) {
-  if (homeJobs.length >= 16) break;
   if (!homeJobSlugs.has(j.slug)) { homeJobs.push(j); homeJobSlugs.add(j.slug); }
 }
 
@@ -829,9 +846,10 @@ const homeBody = `
     </div>
     ${renderChannelBar("home")}
     ${renderJobFilterBar(0, true)}
-    <div class="job-grid" data-job-grid>
-      ${homeJobs.map((j) => renderJobCard(j, 0)).join("")}
+    <div class="job-grid" data-job-grid data-home-limit="24">
+      ${homeJobs.map((j, idx) => renderJobCard(j, 0).replace('<article class="job-card"', idx >= 24 ? '<article class="job-card job-hide"' : '<article class="job-card"')).join("")}
     </div>
+    ${homeJobs.length > 24 ? '<div class="home-jobs-more" style="text-align:center;margin-top:1.25rem;"><button type="button" class="btn btn-outline" data-show-all-jobs>Show all active jobs</button></div>' : ""}
   </div>
 </section>
 

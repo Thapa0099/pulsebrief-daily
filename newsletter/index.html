@@ -232,19 +232,33 @@
       var q = bar.querySelector(".job-search-input");
       var st = bar.querySelector(".job-filter-status");
       var cur = "all";
+      var homeLimit = parseInt(grid.getAttribute("data-home-limit") || "0", 10);
+      var expanded = false;
+      var moreBtn = section.querySelector("[data-show-all-jobs]");
       function run() {
         var text = q ? q.value.trim().toLowerCase() : "";
         var terms = text ? text.split(/\s+/) : [];
+        var useLimit = homeLimit > 0 && cur === "all" && !text && !expanded;
         var n = 0;
+        var shown = 0;
         cards.forEach(function (c) {
           var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
           var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
           var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
-          var show = okC && okQ;
+          var match = okC && okQ;
+          if (match) n++;
+          var show = match && (!useLimit || shown < homeLimit);
+          if (show) shown++;
           c.classList.toggle("job-hide", !show);
-          if (show) n++;
         });
+        if (moreBtn) {
+          var wrap = moreBtn.parentElement;
+          if (wrap) wrap.style.display = (useLimit && n > homeLimit) ? "" : "none";
+        }
         if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
+      }
+      if (moreBtn) {
+        moreBtn.addEventListener("click", function () { expanded = true; run(); });
       }
       pillsJ.forEach(function (b) {
         b.addEventListener("click", function () {

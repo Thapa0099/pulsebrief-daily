@@ -224,25 +224,25 @@
     <a class="btn btn-jobs" href="https://www.rrcnr.org/" target="_blank" rel="noopener noreferrer" data-track="official_application_click" data-track-label="northern-railway-sports-quota-2026">Apply on Official Site &rarr;</a>
     <a class="btn btn-outline" href="/jobs/northern-railway-sports-quota-2026/">Job Details</a>
   </div>
-</article><article class="job-card" data-cat="jobs" data-jobcat="State Govt Jobs" data-search="pspcl clerk recruitment 2026 (cra 319/2026) - 450 posts punjab state power corporation limited (pspcl) punjab, india state govt jobs state govt jobs bachelor&#39;s degree plus a 120-hour computer course (or doeacc &#39;o&#39; level equivalent), and punjabi up to matric standard">
+</article><article class="job-card" data-cat="jobs" data-jobcat="Railway Jobs" data-search="rrc southern railway alp, technician and more recruitment 2026-27 - 438 posts rrc southern railway all india railway jobs railway jobs 12th, graduate, diploma, iti">
   <div class="job-top">
     <div>
-      <span class="pill pill-jobs jc-state-govt-jobs">State Govt Jobs</span>
+      <span class="pill pill-jobs jc-railway-jobs">Railway Jobs</span>
       
-      <h3 class="job-title" style="margin-top:8px;"><a href="/jobs/pspcl-clerk-recruitment-2026/">PSPCL Clerk Recruitment 2026 (CRA 319/2026) - 450 Posts</a></h3>
-      <div class="job-company">Punjab State Power Corporation Limited (PSPCL)</div>
+      <h3 class="job-title" style="margin-top:8px;"><a href="/jobs/rrc-southern-railway-alp-technician-and-more-2026-27/">RRC Southern Railway ALP, Technician and More Recruitment 2026-27 - 438 Posts</a></h3>
+      <div class="job-company">RRC Southern Railway</div>
     </div>
   </div>
   <div class="job-meta">
-    <span class="job-tag">Punjab, India</span>
-    <span class="job-tag job-tag-vac">450 vacancies</span>
-    <span class="job-tag job-tag-date">Last date: 18 January 2027 (fee deposit by 23 January 2027)</span>
-    <span class="job-tag">State PSU · Group C</span>
+    <span class="job-tag">All India</span>
+    <span class="job-tag job-tag-vac">438 vacancies</span>
+    <span class="job-tag job-tag-date">Last date: 22 January 2027</span>
+    <span class="job-tag">Indian Railways · Official Notification</span>
   </div>
-  <p class="job-summary">Punjab State Power Corporation Limited (PSPCL) has issued CRA 319/2026 for direct recruitment of 450 Clerks. Online registration opens on 29 December 2026 and closes on 18 January 2027, with fee deposit allowed until 23 January 2027. Selection is through a computer-based test in two parts, including a mandatory qualifying Punjabi language test.</p>
+  <p class="job-summary">Google News The Railway Recruitment Cell (RRC), Southern Railway, Chennai, has released the GDCE Recruitment 2026 notification for 438 vacancies across various posts, including Assistant Loco Pilot, Technician, Junior Engineer, Station Master, Goods Train Manager, Clerk, Nursing Superintendent and other positions. The online application p</p>
   <div class="job-actions">
-    <a class="btn btn-jobs" href="https://www.pspcl.in/Recruitment" target="_blank" rel="noopener noreferrer" data-track="official_application_click" data-track-label="pspcl-clerk-recruitment-2026">Apply on Official Site &rarr;</a>
-    <a class="btn btn-outline" href="/jobs/pspcl-clerk-recruitment-2026/">Job Details</a>
+    <a class="btn btn-jobs" href="https://rrcmas.in/" target="_blank" rel="noopener noreferrer" data-track="official_application_click" data-track-label="rrc-southern-railway-alp-technician-and-more-2026-27">Apply on Official Site &rarr;</a>
+    <a class="btn btn-outline" href="/jobs/rrc-southern-railway-alp-technician-and-more-2026-27/">Job Details</a>
   </div>
 </article>
       </div>
@@ -360,19 +360,33 @@
       var q = bar.querySelector(".job-search-input");
       var st = bar.querySelector(".job-filter-status");
       var cur = "all";
+      var homeLimit = parseInt(grid.getAttribute("data-home-limit") || "0", 10);
+      var expanded = false;
+      var moreBtn = section.querySelector("[data-show-all-jobs]");
       function run() {
         var text = q ? q.value.trim().toLowerCase() : "";
         var terms = text ? text.split(/\s+/) : [];
+        var useLimit = homeLimit > 0 && cur === "all" && !text && !expanded;
         var n = 0;
+        var shown = 0;
         cards.forEach(function (c) {
           var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
           var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
           var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
-          var show = okC && okQ;
+          var match = okC && okQ;
+          if (match) n++;
+          var show = match && (!useLimit || shown < homeLimit);
+          if (show) shown++;
           c.classList.toggle("job-hide", !show);
-          if (show) n++;
         });
+        if (moreBtn) {
+          var wrap = moreBtn.parentElement;
+          if (wrap) wrap.style.display = (useLimit && n > homeLimit) ? "" : "none";
+        }
         if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
+      }
+      if (moreBtn) {
+        moreBtn.addEventListener("click", function () { expanded = true; run(); });
       }
       pillsJ.forEach(function (b) {
         b.addEventListener("click", function () {
