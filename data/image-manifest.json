@@ -62,6 +62,27 @@
       }
     ]
   },
+  "assets/images/ahaan-panday-first-look-beparwah-sharvari-march-26-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/ahaan-panday-first-look-beparwah-sharvari-march-26-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/ahaan-panday-first-look-beparwah-sharvari-march-26-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/ahaan-panday-first-look-beparwah-sharvari-march-26-2027-1200w.webp"
+      }
+    ]
+  },
   "assets/images/ai-giants-shape-us-rules-ahead-of-new-congress.jpg": {
     "width": 1280,
     "height": 720,
@@ -143,6 +164,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/anthropic-claude-5-6-release-and-self-improving-ai-timeline-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/ar-rahman-harrison-mixer-michael-jackson-moonwalk-soundtrack.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/ar-rahman-harrison-mixer-michael-jackson-moonwalk-soundtrack-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/ar-rahman-harrison-mixer-michael-jackson-moonwalk-soundtrack-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/ar-rahman-harrison-mixer-michael-jackson-moonwalk-soundtrack-1200w.webp"
       }
     ]
   },
@@ -440,6 +482,27 @@
       }
     ]
   },
+  "assets/images/fc-goa-beat-mohun-bagan-2-1-isl-fatorda.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/fc-goa-beat-mohun-bagan-2-1-isl-fatorda-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/fc-goa-beat-mohun-bagan-2-1-isl-fatorda-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/fc-goa-beat-mohun-bagan-2-1-isl-fatorda-1200w.webp"
+      }
+    ]
+  },
   "assets/images/frankie-valli-four-seasons-singer-dies-aged-92.jpg": {
     "width": 1280,
     "height": 720,
@@ -524,6 +587,27 @@
       }
     ]
   },
+  "assets/images/grammarly-superhuman-settles-expert-review-ai-lawsuit-authors.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/grammarly-superhuman-settles-expert-review-ai-lawsuit-authors-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/grammarly-superhuman-settles-expert-review-ai-lawsuit-authors-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/grammarly-superhuman-settles-expert-review-ai-lawsuit-authors-1200w.webp"
+      }
+    ]
+  },
   "assets/images/hcltech-amd-ai-factory-hub-chennai-enterprise-ai.jpg": {
     "width": 1280,
     "height": 720,
@@ -566,6 +650,27 @@
       }
     ]
   },
+  "assets/images/icc-odi-rankings-gill-top-kohli-second-rohit-fourth.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/icc-odi-rankings-gill-top-kohli-second-rohit-fourth-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/icc-odi-rankings-gill-top-kohli-second-rohit-fourth-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/icc-odi-rankings-gill-top-kohli-second-rohit-fourth-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-astrology-apps-overtake-dating-apps-downloads-ai-boost.jpg": {
     "width": 1280,
     "height": 720,
@@ -584,6 +689,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/india-astrology-apps-overtake-dating-apps-downloads-ai-boost-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-beat-sri-lanka-five-wickets-first-t20i-rajkot-axar-patel.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-beat-sri-lanka-five-wickets-first-t20i-rajkot-axar-patel-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-beat-sri-lanka-five-wickets-first-t20i-rajkot-axar-patel-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-beat-sri-lanka-five-wickets-first-t20i-rajkot-axar-patel-1200w.webp"
       }
     ]
   },
@@ -671,6 +797,27 @@
       }
     ]
   },
+  "assets/images/indian-cinema-2026-domestic-box-office-13406-crore-dhurandhar-2-ramayana.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/indian-cinema-2026-domestic-box-office-13406-crore-dhurandhar-2-ramayana-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/indian-cinema-2026-domestic-box-office-13406-crore-dhurandhar-2-ramayana-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/indian-cinema-2026-domestic-box-office-13406-crore-dhurandhar-2-ramayana-1200w.webp"
+      }
+    ]
+  },
   "assets/images/ipswich-town-sack-gary-oneil-after-brighton-defeat.jpg": {
     "width": 1280,
     "height": 720,
@@ -752,6 +899,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/job-alerts-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/jumanji-open-world-cbfc-ua-16-certificate-india-december-31.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/jumanji-open-world-cbfc-ua-16-certificate-india-december-31-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/jumanji-open-world-cbfc-ua-16-certificate-india-december-31-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/jumanji-open-world-cbfc-ua-16-certificate-india-december-31-1200w.webp"
       }
     ]
   },
@@ -1175,6 +1343,27 @@
       }
     ]
   },
+  "assets/images/nvidia-invests-at-least-70-billion-2026-ai-companies.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/nvidia-invests-at-least-70-billion-2026-ai-companies-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/nvidia-invests-at-least-70-billion-2026-ai-companies-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/nvidia-invests-at-least-70-billion-2026-ai-companies-1200w.webp"
+      }
+    ]
+  },
   "assets/images/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise.jpg": {
     "width": 1280,
     "height": 720,
@@ -1193,6 +1382,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/openai-claims-proof-beal-conjecture-million-dollar-math-problem.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/openai-claims-proof-beal-conjecture-million-dollar-math-problem-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/openai-claims-proof-beal-conjecture-million-dollar-math-problem-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/openai-claims-proof-beal-conjecture-million-dollar-math-problem-1200w.webp"
       }
     ]
   },
@@ -1322,6 +1532,27 @@
       }
     ]
   },
+  "assets/images/sarvam-ai-fy26-operating-revenue-45-crore-net-loss-366-crore.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/sarvam-ai-fy26-operating-revenue-45-crore-net-loss-366-crore-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/sarvam-ai-fy26-operating-revenue-45-crore-net-loss-366-crore-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/sarvam-ai-fy26-operating-revenue-45-crore-net-loss-366-crore-1200w.webp"
+      }
+    ]
+  },
   "assets/images/shah-rukh-khan-king-advance-booking-39-crore-christmas.jpg": {
     "width": 1280,
     "height": 720,
@@ -1340,6 +1571,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/shah-rukh-khan-king-advance-booking-39-crore-christmas-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/shreyas-iyer-named-india-odi-captain-zimbabwe-series-squad.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/shreyas-iyer-named-india-odi-captain-zimbabwe-series-squad-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/shreyas-iyer-named-india-odi-captain-zimbabwe-series-squad-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/shreyas-iyer-named-india-odi-captain-zimbabwe-series-squad-1200w.webp"
       }
     ]
   },

@@ -1,5 +1,480 @@
 [
   {
+    "slug": "shreyas-iyer-named-india-odi-captain-zimbabwe-series-squad",
+    "title": "Shreyas Iyer Named India ODI Captain for Zimbabwe Series, With Ishan Kishan as Vice-Captain",
+    "category": "sports",
+    "categoryLabel": "Sports",
+    "summary": "The BCCI has named Shreyas Iyer captain and Ishan Kishan vice-captain of India's 15-member squad for the three-match ODI series against Zimbabwe in January 2027, with Rohit Sharma and Virat Kohli included and several Test regulars rested.",
+    "keyTakeaways": [
+      "Shreyas Iyer will lead India in the three-match ODI series against Zimbabwe, with Ishan Kishan named vice-captain.",
+      "Rohit Sharma, Virat Kohli, Ruturaj Gaikwad, Tilak Varma and Axar Patel are in the 15-member squad, while Shubman Gill, KL Rahul, Jasprit Bumrah, Ravindra Jadeja and Washington Sundar have been rested.",
+      "The series runs from January 3 to January 9, 2027, in Kolkata, Hyderabad and Mumbai; Kuldeep Yadav and Mohammed Siraj will be replaced by Harsh Dubey and Anshul Kamboj for the third ODI."
+    ],
+    "body": [
+      "Shreyas Iyer has been appointed captain of India for the three-match ODI series against Zimbabwe, with wicketkeeper-batter Ishan Kishan named vice-captain, the BCCI announced on Wednesday, December 23. The 15-member squad was finalised by the Men's Selection Committee after an online meeting.",
+      "Regular ODI captain Shubman Gill is among the players rested for the Zimbabwe assignment, giving Iyer another chance to lead the side in the 50-over format. The decision comes after a change in the leadership group before the previous ODI series against Sri Lanka, when Iyer lost the vice-captaincy and KL Rahul returned to the role. Iyer was part of that squad but did not play a match, as the team management preferred Kishan in the middle order.",
+      "The squad keeps India's senior batting core intact. Rohit Sharma and Virat Kohli are included, Ruturaj Gaikwad retains his place, and Tilak Varma and Axar Patel have been recalled. Kumar Kushagra is the second wicketkeeping option behind Kishan, Naman Dhir and Nitish Kumar Reddy add batting and all-round depth, and the bowling group features Prasidh Krishna, Arshdeep Singh, Mohammed Siraj, Gurnoor Brar and Kuldeep Yadav.",
+      "The squad for Zimbabwe is: Shreyas Iyer (captain), Ishan Kishan (vice-captain and wicketkeeper), Virat Kohli, Rohit Sharma, Ruturaj Gaikwad, Tilak Varma, Kumar Kushagra (wicketkeeper), Axar Patel, Naman Dhir, Nitish Kumar Reddy, Prasidh Krishna, Arshdeep Singh, Mohammed Siraj, Gurnoor Brar and Kuldeep Yadav.",
+      "There will be changes for the final match. Harsh Dubey and Anshul Kamboj will replace Kuldeep Yadav and Mohammed Siraj for the third ODI, as the two senior bowlers join India's preparations for the Border-Gavaskar Trophy against Australia at the BCCI Centre of Excellence in Bengaluru. Gill, KL Rahul, Washington Sundar, Ravindra Jadeja and Jasprit Bumrah have also been rested from the Zimbabwe series as they prepare for the Test commitments.",
+      "The series, sponsored by Muthoot FinCorp, begins at Eden Gardens in Kolkata on January 3, 2027. The second ODI is in Hyderabad on January 6, and the series ends at Wankhede Stadium in Mumbai on January 9. It is Zimbabwe's first bilateral tour of India since 2002, and the visitors will be led by Sikandar Raza.",
+      "For Iyer, the series is a chance to re-establish himself as a leader in ODIs while several Test regulars are away. Kishan, who has been in strong batting form over the past year, now takes on the deputy's role alongside his wicketkeeping duties."
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:20:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/shreyas-iyer-named-india-odi-captain-zimbabwe-series-squad.jpg",
+    "imageAlt": "Indian cricket team players in blue ODI kits walking on the field during a match",
+    "imageCredit": "Photo: vijay chennupati · CC BY 2.0, via Wikimedia Commons",
+    "tags": [
+      "Shreyas Iyer",
+      "Team India",
+      "Zimbabwe",
+      "ODI",
+      "BCCI",
+      "Ishan Kishan"
+    ],
+    "featured": true,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "sourceName": "BCCI / ET Now",
+    "sourceUrl": "https://www.etnownews.com/sports/ind-vs-zim-odi-series-2027-shreyas-iyer-is-india-captain-against-zimbabwe-ishan-kishan-vice-captain-check-full-squad-article-156714585"
+  },
+  {
+    "slug": "openai-claims-proof-beal-conjecture-million-dollar-math-problem",
+    "title": "OpenAI Claims a Proof of the Beal Conjecture, the $1 Million Generalisation of Fermat's Last Theorem",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "OpenAI says an internal AI model has produced a proof of the Beal conjecture, a number-theory problem with a $1 million prize that has stood open for more than 30 years, though mathematicians say the result still needs to be digested.",
+    "keyTakeaways": [
+      "OpenAI says it has a proof of the Beal conjecture, which asks whether whole-number solutions of x^i + y^j = z^k with exponents above 2 must share a common factor.",
+      "The proof runs to about 40 pages, far shorter than Andrew Wiles's 129-page proof of Fermat's Last Theorem, and comes with supplementary Lean code.",
+      "MIT mathematician Bjorn Poonen says that even with a Lean certificate 'the job is only half done' until the proof is turned into something mathematicians can fully read and understand."
+    ],
+    "body": [
+      "OpenAI says it has solved the Beal conjecture, a notoriously hard problem in number theory that has carried a million-dollar reward for decades. Scientific American reported on December 23 that the company, fresh from AI claims on several of the Clay Mathematics Institute's Millennium Prize Problems, turned to another million-dollar challenge and produced a proof of a question that had resisted mathematicians for more than 30 years.",
+      "The conjecture is named after Andrew Beal, the billionaire banker who put up the prize money to draw attention to the problem. It concerns the equation x^i + y^j = z^k, where the exponents i, j and k are whole numbers greater than 2. Beal suggested that any solution in positive whole numbers must have x, y and z sharing a common prime factor, whatever the exponents happen to be.",
+      "The problem is best understood through its famous relative. Fermat's Last Theorem, which says there are no whole-number solutions when all three exponents are equal and greater than 2, waited about three and a half centuries before Andrew Wiles proved it in the mid-1990s. The Beal conjecture extends that idea to cases where the exponents differ, and while mathematicians settled many special cases over the years, the full general statement stayed out of reach.",
+      "According to Scientific American, OpenAI's proof runs to roughly 40 pages, compared with the 129 pages of Wiles's proof, although that count leaves out a large volume of supplementary code written in Lean, the proof-checking language used to formally verify mathematical arguments. The paper says the AI developed new methods to crack the problem and produced a new proof of Fermat's Last Theorem along the way. The report also notes that Anthropic had formally coded and verified a proof of Fermat's Last Theorem in Lean in September, a sign that machine-checked mathematics was becoming practical.",
+      "Not everyone thinks the problem matters beyond its difficulty. \"The Beal conjecture doesn't matter in the slightest for other implications,\" said Henry Cohn, a mathematician at the Massachusetts Institute of Technology, who described it instead as a benchmark of progress for mathematicians and now, apparently, for AI. His MIT colleague Bjorn Poonen, who has worked on special cases of the conjecture, pointed to the value of the struggle itself, saying the problem \"has inspired researchers to continue developing ideas that have led to greater human understanding of mathematics, which is the true goal.\"",
+      "Verification is the next hurdle. Even a machine-checked certificate does not settle the matter on its own, Poonen said: \"Even with a Lean certificate, the job is only half done.\" In his view, the result will not be finished until OpenAI or other researchers digest the argument into a readable form that explains the mathematics underneath. Earlier this month, independent researchers reported reproducing parts of the computational checks in OpenAI's paper, but the broader mathematical community is still working through the full proof.",
+      "For India's large community of mathematics students, researchers and AI engineers, the claim adds to a fast-growing list of cases where frontier models are being tested against open problems, and where formal verification tools such as Lean are becoming part of the conversation about what counts as a proof."
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:22:00+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/openai-claims-proof-beal-conjecture-million-dollar-math-problem.jpg",
+    "imageAlt": "Handwritten mathematical equations and integral formulas glowing on a dark screen",
+    "imageCredit": "Photo: Wallpoper · Public domain, via Wikimedia Commons",
+    "tags": [
+      "OpenAI",
+      "Beal Conjecture",
+      "Mathematics",
+      "AI Research",
+      "Fermat's Last Theorem"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "sourceName": "Scientific American",
+    "sourceUrl": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/"
+  },
+  {
+    "slug": "nvidia-invests-at-least-70-billion-2026-ai-companies",
+    "title": "Nvidia Invests at Least $70 Billion in 2026 as AI Firms Lean on the Chipmaker for Funding",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Nvidia has invested at least $70 billion across 148 funding rounds in 2026, according to CNBC, deepening AI companies' reliance on the chipmaker even as analysts warn it may become choosier in 2027.",
+    "keyTakeaways": [
+      "Nvidia invested at least $70 billion in 2026 and took part in 148 funding rounds, up from 97 in 2025, according to Dealroom data cited by CNBC.",
+      "Its equity purchases reached $58.1 billion in the nine months to October 25, compared with just under $5 billion in the same period a year earlier.",
+      "S&P Global Ratings cut Nvidia's long-term credit rating by one notch to AA- from AA, and analysts expect the company to be choosier with investments in 2027."
+    ],
+    "body": [
+      "Nvidia has invested at least $70 billion in 2026, mostly in companies tied to the artificial intelligence boom, according to a CNBC analysis published on December 23. The spending has made the chipmaker not only the supplier of the processors the industry runs on, but also one of its biggest sources of capital, earning it the nickname the \"central bank of AI.\"",
+      "The scale of the shift shows up in Nvidia's own filings. In the first nine months of its 2027 financial year, which began in late January, the company made $58 billion in purchases of equity securities, according to a filing from December 9. The comparable figure a year earlier was just under $5 billion. Dealroom counted Nvidia in 148 funding rounds during 2026, up from 97 in 2025.",
+      "The biggest cheques went to frontier AI labs. Nvidia invested in OpenAI's $122 billion round in March and backed Anthropic's $30 billion Series G in February. Anthropic disclosed on November 20 that Nvidia had also bought $10 billion of its shares, and Nvidia took part in xAI's $20 billion Series E in January. In October, Nvidia said it planned to invest $3 billion in Meta's equity offering.",
+      "Cloud providers that rent out AI computing, often called neoclouds, also received funding. Nvidia bought $2 billion of CoreWeave stock in a deal that closed on January 23, put $2 billion into Nebius in March, and received roughly $1.5 billion in preferred shares and convertible notes from Nscale. It also backed suppliers of data-center hardware, saying in March that it would invest $2 billion each in Lumentum and Coherent, which make lasers used in digital infrastructure, and $2 billion in networking company Marvell.",
+      "\"Most of Nvidia's investments return to the company as orders, which is the main reason it does it,\" said Nick Patience, AI lead at The Futurum Group. He said money flowing into a frontier lab, a neocloud or an infrastructure financier tends to come back as purchases of Nvidia systems, and keeps those companies on Nvidia's hardware and software even as custom chips from cloud giants and AMD become credible alternatives.",
+      "Analysts see reasons for a slower pace next year. AI financing came under pressure in the second half of 2026 as investors questioned whether huge infrastructure spending could be sustained amid supply-chain challenges and rising interest rates. On Tuesday, S&P Global Ratings lowered Nvidia's long-term credit rating by one notch to AA- from AA, saying it could cut further if the company adopted a more aggressive financial policy, including material shareholder returns or credit support for partners or customers. Patrick Wellington of Rothschild & Co said on December 11 that the peak era of Nvidia-fuelled private-market sponsorship may already have ended.",
+      "Patience expects Nvidia to keep backing early-stage startups, which cost it little and tell it a lot, and to be choosier in 2027 by pushing asset managers and private credit firms to put up more of the money. \"It can't walk away, however, because a good number of its customers need that support to pay for the chips,\" he said. Nvidia declined to comment to CNBC. The company also remains under scrutiny from US federal and state authorities over export compliance and disclosures.",
+      "The trend matters for India, where data-center operators and AI startups are raising large sums to build computing capacity, because the flow of chipmaker-backed capital shapes how quickly and cheaply GPUs reach new markets."
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:24:00+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/nvidia-invests-at-least-70-billion-2026-ai-companies.jpg",
+    "imageAlt": "The entrance to Nvidia headquarters with the company logo on a sign in front of the building",
+    "imageCredit": "Photo: Coolcaesar · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "Nvidia",
+      "AI Investment",
+      "AI Infrastructure",
+      "Semiconductors",
+      "Jensen Huang"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "sourceName": "CNBC",
+    "sourceUrl": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+  },
+  {
+    "slug": "grammarly-superhuman-settles-expert-review-ai-lawsuit-authors",
+    "title": "Grammarly Owner Superhuman Settles Authors' Lawsuit Over AI 'Expert Review' for Up to $3.5 Million",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Superhuman, the parent company of Grammarly, has agreed to pay $3 million to $3.5 million to settle a class action alleging its AI 'Expert Review' feature used the names of writers and experts without permission, and to adopt consent rules for any similar future feature.",
+    "keyTakeaways": [
+      "Superhuman will pay between $3 million and $3.5 million to settle the class action filed by journalist Julia Angwin over Grammarly's Expert Review feature.",
+      "The plaintiffs' lawyer said the settlement is more than 4.5 times the revenue Superhuman earned from Expert Review before it was disabled in March.",
+      "For at least three years, any similar feature that presents named experts must get their consent, agree compensation in advance and explain how their names will be used."
+    ],
+    "body": [
+      "Superhuman, the company that owns Grammarly, has agreed to pay between $3 million and $3.5 million to settle a lawsuit brought by authors over an AI writing feature that attached real experts' names to machine-generated advice. The Verge reported the settlement late on December 22 US time, which was early on December 23 in India.",
+      "The feature, called Expert Review, offered users feedback presented as coming from named writers, editors and specialists. Journalist Julia Angwin filed a class-action lawsuit earlier this year, alleging that Superhuman violated the privacy and publicity rights of the experts who appeared in the feature, including Verge staff members, and broke likeness-protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge's reporting.",
+      "Superhuman chief executive Shishir Mehrotra acknowledged the settlement in a statement to The Verge. \"We've agreed to settle the case, and we're grateful to the experts who raised concerns about Expert Review,\" he said, adding that the feature had been taken down last March, before the lawsuit was filed, so the company could rethink its approach and give experts meaningful control over whether and how they are represented. He said that if a similar feature is introduced in future, experts can opt in and compensation will be agreed in advance, and that an advisory panel of experts will help guide how they are involved in future products.",
+      "Peter Romer-Friedman, a lawyer for Angwin and the other plaintiffs, wrote on LinkedIn that the settlement amount is more than 4.5 times the revenue Superhuman earned from Expert Review while it was available. Mehrotra had earlier described Expert Review on the Decoder podcast as a \"bad feature\" that \"had very little usage.\"",
+      "The settlement also commits Superhuman to new policies. According to Romer-Friedman, for at least three years, if Superhuman reinstates Expert Review or offers a commercial feature that presents individuals by name as experts, editors or authors linked to editing, writing, suggestions or feedback, it must obtain their consent or refrain from using their names, compensate them an agreed amount and disclose how their names will be used.",
+      "The agreement adds two more obligations. If an expert or author tells Superhuman that someone else is presenting their name, image, likeness or voice without consent on any Superhuman platform, the company will review the notice within 45 days and take timely and appropriate action if there is a violation, which may include removing or disabling the content. Superhuman will also set up the advisory panel of experts to give feedback on how experts and their work are incorporated into its products.",
+      "The case is part of a wider debate over consent and compensation when AI products borrow the identities of real people, an issue that has also surfaced in India as courts and celebrities weigh personality rights in the age of generative AI."
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:26:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/grammarly-superhuman-settles-expert-review-ai-lawsuit-authors.jpg",
+    "imageAlt": "People working together on a laptop and taking notes during a writing workshop",
+    "imageCredit": "Photo: DERDAKI ILIAS · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "Grammarly",
+      "Superhuman",
+      "AI Lawsuit",
+      "Authors",
+      "Julia Angwin"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "sourceName": "The Verge",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+  },
+  {
+    "slug": "sarvam-ai-fy26-operating-revenue-45-crore-net-loss-366-crore",
+    "title": "Sarvam AI Reports ₹45 Crore Operating Revenue in FY26 as Compute Spending Pushes Net Loss to ₹366 Crore",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Indian sovereign AI startup Sarvam reported ₹45 crore in operating revenue in FY26, its first full year of service income, while heavy spending on GPUs and infrastructure widened its net loss to ₹366 crore, regulatory filings show.",
+    "keyTakeaways": [
+      "Sarvam posted ₹45 crore in operating revenue in FY26, its first full year of earning revenue from services.",
+      "Total income was ₹169 crore, including a ₹104 crore IndiaAI Mission grant for model development, while GPU and infrastructure costs reached ₹340 crore.",
+      "The net loss of ₹366 crore was nearly three times the previous year's figure, even as the Bengaluru startup raised $300 million at a $1.5 billion valuation."
+    ],
+    "body": [
+      "Sarvam, the Bengaluru-based startup chosen to build India's sovereign foundation models, reported operating revenue of ₹45 crore in fiscal year 2026, its first full year of earning revenue from services. Heavy investment in computing infrastructure, however, pushed its net loss to ₹366 crore, nearly three times the previous year's figure, according to regulatory filings with the Registrar of Companies reported by The Economic Times on December 23.",
+      "The filings show total income of ₹169 crore for the year, which included a ₹104 crore grant from the IndiaAI Mission for model development. On the cost side, GPU and infrastructure spending reached ₹340 crore, and employee expenses nearly doubled. The gap between early commercial income and the cost of training and running large models explains much of the widened loss.",
+      "Sarvam was founded in 2023 by Pratyush Kumar and Vivek Raghavan. It was the first startup selected under the IndiaAI Mission to build a sovereign foundation model for India, and it unveiled the Sarvam-30B and Sarvam-105B models at the India AI Impact Summit in February 2026. The company has released several of its models as open-weight systems.",
+      "The startup has also attracted large private investment. It raised $300 million at a $1.5 billion valuation, and IT services major HCLTech took a stake earlier this year. Those funds are being used to build out models and compute infrastructure, including plans for larger models.",
+      "The numbers underline a central challenge for India's home-grown AI developers: building competitive models requires expensive computing capacity long before enterprise and government customers generate revenue at scale. Government support through subsidised GPU access and grants has helped offset part of that cost, but the FY26 accounts show how much of the spending still falls on the company itself.",
+      "For investors and policymakers watching India's AI push, Sarvam's first full year of service revenue offers an early measure of commercial traction, while the loss shows the scale of investment still needed to compete with global model makers."
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:28:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/sarvam-ai-fy26-operating-revenue-45-crore-net-loss-366-crore.jpg",
+    "imageAlt": "Sarvam AI co-founder Vivek Raghavan speaking at a podium beside a slide on sovereign AI",
+    "imageCredit": "Photo: Gautam Kumar Maurya · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "Sarvam AI",
+      "IndiaAI Mission",
+      "Sovereign AI",
+      "Indian Startups",
+      "AI Funding"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "sourceName": "The Economic Times",
+    "sourceUrl": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-sarvam-reports-operating-revenue-of-rs-45-crore-in-fy26-but-infrastructure-investments-widen-losses/articleshow/136975190.cms"
+  },
+  {
+    "slug": "icc-odi-rankings-gill-top-kohli-second-rohit-fourth",
+    "title": "ICC ODI Rankings: Shubman Gill Stays No. 1, Virat Kohli Closes Gap and Rohit Sharma Climbs to Fourth",
+    "category": "sports",
+    "categoryLabel": "Sports",
+    "summary": "Shubman Gill held on to the top spot among ODI batters in the latest ICC rankings, Virat Kohli narrowed the gap in second place and Rohit Sharma rose two places to fourth after India's ODI series against Sri Lanka.",
+    "keyTakeaways": [
+      "Shubman Gill remains No. 1 in the ICC ODI batting rankings after his unbeaten 172 in the series finale against Sri Lanka.",
+      "Virat Kohli is second and Rohit Sharma climbed two places to fourth, giving India three batters in the top four.",
+      "Jasprit Bumrah jumped 19 places to 24th among ODI bowlers, and Kamindu Mendis rose 20 spots to 36th among T20I batters after scoring 58 in Rajkot."
+    ],
+    "body": [
+      "India captain Shubman Gill has kept his place at the top of the ICC ODI batting rankings, while Virat Kohli reduced the gap to the leader and Rohit Sharma moved up two places to fourth, according to the latest rankings released after India's one-day series against Sri Lanka.",
+      "Gill strengthened his hold on the top spot with an unbeaten 172 in the final ODI of the series. The update leaves India with three batters in the top four: Gill first, Kohli second and Rohit fourth. Kohli scored his second century of the series in the final ODI, but a failure in Bengaluru, along with Gill's fifty and big hundred in the second and third ODIs, kept him from taking over at the top.",
+      "Rohit's rise was driven by a measured 116 followed by a blistering 179 off 122 balls in Bengaluru. Although he made only 25 in the final ODI, he finished as Player of the Series and the leading run-getter, with 320 runs in three innings at an average of 106.66 and a strike rate of 130.08.",
+      "There were gains for India's senior bowlers too. Jasprit Bumrah climbed 19 places to 24th in the ODI bowling rankings after taking five wickets in three matches at an average of 29.80, including 2/63 in the final ODI. Ravindra Jadeja rose 11 places to 42nd, having taken two wickets with best figures of 1/30 in the last match.",
+      "Sri Lanka had reason to be pleased with Dunith Wellalage, who moved up five spots to 15th among ODI all-rounders. He took two wickets in three matches, but his standout effort was a fighting 94 in the second ODI in Bengaluru while chasing 398. Nepal captain Sandeep Lamichhane also broke into the top 20 of the ODI bowling rankings for the first time, reaching 18th after his side finished atop the table in the ICC Men's Cricket World Cup Qualifier Play-off.",
+      "The T20I rankings also changed after the first match of the three-game series between India and Sri Lanka in Rajkot. Kamindu Mendis made the biggest jump among T20I batters, rising 20 spots to 36th after his 58. India's teenage opener Vaibhav Sooryavanshi climbed six places to 41st, while Axar Patel moved up three rungs to ninth and Varun Chakravarthy rose 18 places to joint 17th among T20I bowlers."
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:30:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/icc-odi-rankings-gill-top-kohli-second-rohit-fourth.jpg",
+    "imageAlt": "Shubman Gill speaking at a press conference wearing an India cap",
+    "imageCredit": "Photo: CRICKETNEXT · CC BY 3.0, via Wikimedia Commons",
+    "tags": [
+      "ICC Rankings",
+      "Shubman Gill",
+      "Virat Kohli",
+      "Rohit Sharma",
+      "ODI Cricket"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "sourceName": "ANI / The Tribune",
+    "sourceUrl": "https://www.tribuneindia.com/news/sports/icc-odi-rankings-gill-maintains-top-spot-while-kohli-lessens-the-gap-rohit-rises-to-4th/"
+  },
+  {
+    "slug": "india-beat-sri-lanka-five-wickets-first-t20i-rajkot-axar-patel",
+    "title": "Axar Patel's Career-Best 4/26 and Abhishek Sharma's 48 Power India Past Sri Lanka in First T20I in Rajkot",
+    "category": "sports",
+    "categoryLabel": "Sports",
+    "summary": "India beat Sri Lanka by five wickets in the first T20I in Rajkot, chasing 169 in 16.3 overs after Axar Patel took career-best figures of 4/26 and Abhishek Sharma smashed 48 off 19 balls.",
+    "keyTakeaways": [
+      "India chased down Sri Lanka's 168/8 in 16.3 overs to win by five wickets and lead the three-match T20I series 1-0.",
+      "Axar Patel recorded career-best T20I figures of 4/26, including two wickets in the second over.",
+      "Abhishek Sharma hit 48 off 19 balls, including four sixes and two fours in one over from Maheesh Theekshana, while 15-year-old Vaibhav Sooryavanshi made 23 on debut on home soil."
+    ],
+    "body": [
+      "India opened their three-match T20I series against Sri Lanka with a five-wicket win at the Niranjan Shah Stadium in Rajkot on Tuesday, December 22. Axar Patel's career-best figures of 4/26 restricted Sri Lanka to 168/8, and India chased the target in 16.3 overs, with 21 balls to spare, to take a 1-0 lead.",
+      "India captain Shreyas Iyer won the toss and chose to bowl. Axar struck twice in the second over, removing Pathum Nissanka for 1 and Kusal Mendis for a two-ball duck, to leave Sri Lanka at 9/2. India could have done more damage early, as Ishan Kishan dropped a chance and Arshdeep Singh missed another opportunity in the field.",
+      "Sri Lanka recovered through Kamindu Mendis and Lahiru Udara, who added 85 for the third wicket. Kamindu reached his fifty off 24 balls, his fastest in T20Is, and finished with 58 off 26, while Udara made 45 off 34. The stand ended when Naman Dhir dismissed Kamindu soon after being hit for a six.",
+      "From there, Sri Lanka lost momentum. The visitors scored only 69 runs and lost five wickets in the last 10 overs after reaching 99/3 at the halfway stage. Janith Liyanage made 27 off 17 and Tharindu Rathnayake finished unbeaten on 15 off 11. India's spinners took 6/74 in 11 overs, while the pace bowlers conceded 91 runs in nine overs.",
+      "In reply, Abhishek Sharma and Vaibhav Sooryavanshi put on 57 for the first wicket. Abhishek attacked Maheesh Theekshana in the second over, hitting four sixes and two fours, and finished with 48 off 19 balls. Sooryavanshi, 15, made 23 off 9 on his first international appearance on home soil; at 15 years and 270 days, he became the youngest cricketer to play a men's international match in India. India were 96/1 at the end of the powerplay.",
+      "Sri Lanka fought back by taking three wickets for three runs across the eighth, ninth and tenth overs, but India needed only 73 more by then. Ishan Kishan made 41, Tilak Varma and Naman Dhir added 28 to steady the innings, and Dhir finished the chase unbeaten on 28.",
+      "The win extended India's streak against Sri Lanka in T20Is to seven matches in a row. India have now beaten Sri Lanka 25 times in 35 T20Is, the most wins by any team against a single opponent in the format. The series moves to Cuttack for the second T20I on December 24."
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:32:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/india-beat-sri-lanka-five-wickets-first-t20i-rajkot-axar-patel.jpg",
+    "imageAlt": "A cricket match in progress under floodlights in a packed stadium",
+    "imageCredit": "Photo: Javs1233 · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "India vs Sri Lanka",
+      "T20I",
+      "Axar Patel",
+      "Abhishek Sharma",
+      "Vaibhav Sooryavanshi",
+      "Rajkot"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "sourceName": "Associated Press / Gulf Today",
+    "sourceUrl": "https://www.gulftoday.ae/sport/2026/12/23/axar-and-abhishek-power-india-to-five-wicket-win-over-sri-lanka"
+  },
+  {
+    "slug": "fc-goa-beat-mohun-bagan-2-1-isl-fatorda",
+    "title": "FC Goa Beat Mohun Bagan Super Giant 2-1 at Fatorda as Subhasish Bose Sees Red Late On",
+    "category": "sports",
+    "categoryLabel": "Sports",
+    "summary": "FC Goa beat Mohun Bagan Super Giant 2-1 in the Indian Super League at Fatorda Stadium, with first-half goals from Chiki and Muhammed Nemil setting up the win before Mohun Bagan captain Subhasish Bose was sent off in the 90th minute.",
+    "keyTakeaways": [
+      "FC Goa beat Mohun Bagan Super Giant 2-1 in the MG Indian Super League at Fatorda Stadium in Margao.",
+      "Chiki and Muhammed Nemil scored in the first half, and Dejan Dražić pulled one back for Mohun Bagan after the break.",
+      "Mohun Bagan captain Subhasish Bose was sent off in the 90th minute; Goa moved to 18 points, while second-placed Mohun Bagan stayed on 20."
+    ],
+    "body": [
+      "FC Goa beat Mohun Bagan Super Giant 2-1 in the MG Indian Super League at Fatorda Stadium in Margao, closing out their 2026 campaign with a statement win over one of the league's leading sides.",
+      "Goa took control in the first half through goals from Chiki and Muhammed Nemil, putting the Gaurs 2-0 up before the interval. Mohun Bagan responded after the break when Dejan Dražić pulled a goal back, setting up a tense second half.",
+      "The Mariners pushed hard for an equaliser, but Goa defended resolutely. A crucial goal-line clearance by Mehtab Singh helped the hosts protect their lead as Mohun Bagan searched for a way back into the match.",
+      "The contest turned further against the visitors late on when Mohun Bagan captain Subhasish Bose was sent off in the 90th minute, ending any realistic hope of a late comeback.",
+      "The result lifted FC Goa to 18 points. Second-placed Mohun Bagan remained on 20 points despite the defeat. The Indian Super League's official highlights package described the win as the Gaurs ending 2026 \"with a bang.\""
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:34:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/fc-goa-beat-mohun-bagan-2-1-isl-fatorda.jpg",
+    "imageAlt": "FC Goa player celebrating with a corner flag in the Indian Super League highlights graphic showing a 2-1 win over Mohun Bagan",
+    "imageCredit": "Still: MG Indian Super League / YouTube",
+    "tags": [
+      "FC Goa",
+      "Mohun Bagan",
+      "Indian Super League",
+      "ISL",
+      "Indian Football"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "videoUrl": "https://www.youtube.com/embed/ax1ZZGeByLI",
+    "videoTitle": "HIGHLIGHTS | Gaurs End 2026 With a BANG! | FCG vs MBSG | MG ISL 2026-27",
+    "sourceName": "myKhel / MG Indian Super League",
+    "sourceUrl": "https://www.mykhel.com/news/sports-bulletin-dec-23-india-beat-sri-lanka-by-five-wickets-vaibhav-makes-history-fc-goa-stun-bagan-462821.html"
+  },
+  {
+    "slug": "indian-cinema-2026-domestic-box-office-13406-crore-dhurandhar-2-ramayana",
+    "title": "Indian Films Gross ₹13,406 Crore in India in 2026, With Dhurandhar 2 and Ramayana the Only ₹1,000-Crore Domestic Hits",
+    "category": "entertainment",
+    "categoryLabel": "Entertainment",
+    "summary": "Indian films earned ₹13,406.64 crore in domestic gross collections in 2026 up to December 21, led by Dhurandhar 2: The Revenge and Ramayana, the only two Indian films to cross ₹1,000 crore in India net collections this year.",
+    "keyTakeaways": [
+      "1,338 Indian films collected ₹13,406.64 crore gross in India and ₹17,134.80 crore worldwide in 2026, according to Sacnilk data up to December 21.",
+      "Dhurandhar 2: The Revenge led with ₹1,149.30 crore net in India, followed by Ramayana with ₹1,100.32 crore; together with Jailer 2 they contributed about ₹3,245 crore gross, nearly 24 per cent of Indian films' domestic gross.",
+      "Hindi films led language-wise with ₹5,741.84 crore net, ahead of Telugu (₹2,304.99 crore), Tamil (₹1,983.96 crore) and Malayalam (₹951.27 crore)."
+    ],
+    "body": [
+      "Indian cinema has posted a huge year at the box office, with 1,338 Indian films earning a combined ₹13,406.64 crore in domestic gross collections in 2026, according to data from industry tracker Sacnilk updated to December 21. Their worldwide earnings reached ₹17,134.80 crore, including ₹3,728.16 crore from overseas markets.",
+      "Another 145 foreign films were released in India during the year, taking the total number of releases to 1,483. Counting those films, the overall India gross collection stood at ₹15,486.18 crore.",
+      "Aditya Dhar's Dhurandhar 2: The Revenge, starring Ranveer Singh, topped the list of Indian films by India net collections. It earned ₹1,149.30 crore net and ₹1,375.39 crore gross in India, and ₹1,813.39 crore worldwide, including ₹438 crore from overseas.",
+      "Nitesh Tiwari's Ramayana, featuring Ranbir Kapoor, Sai Pallavi and Yash, followed closely with ₹1,100.32 crore net and ₹1,313.56 crore gross in India. Its worldwide earnings were higher than Dhurandhar 2's, at ₹1,954.31 crore, including ₹640.75 crore from overseas markets. The two films were the only Indian releases to cross ₹1,000 crore in domestic net collections this year.",
+      "Rajinikanth's Jailer 2, directed by Nelson Dilipkumar, was third among Indian films, with ₹475.83 crore net and ₹556.42 crore gross in India and ₹836.42 crore worldwide, including ₹280 crore from overseas. Hollywood's Spider-Man: Brand New Day ranked third in Sacnilk's overall India net list with ₹501.03 crore, which placed Jailer 2 fourth among all films released in India but third among Indian productions.",
+      "Together, Dhurandhar 2, Ramayana and Jailer 2 contributed around ₹3,245 crore in domestic gross collections, nearly 24 per cent of the total India gross earnings of Indian films in 2026. That concentration shows how heavily the year's business depended on a handful of blockbusters.",
+      "By language, Hindi films led with India net collections of ₹5,741.84 crore, followed by Telugu films with ₹2,304.99 crore and Tamil films with ₹1,983.96 crore. Malayalam cinema also had a notable year, with ₹951.27 crore net in India. With the holiday releases of Shah Rukh Khan's King and Avengers: Doomsday still running, the final tally for 2026 could climb further before the year ends."
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:36:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/indian-cinema-2026-domestic-box-office-13406-crore-dhurandhar-2-ramayana.jpg",
+    "imageAlt": "Official trailer artwork for Dhurandhar The Revenge featuring Ranveer Singh",
+    "imageCredit": "Still: JioStudios / YouTube",
+    "tags": [
+      "Box Office",
+      "Dhurandhar 2",
+      "Ramayana",
+      "Jailer 2",
+      "Indian Cinema",
+      "Bollywood"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "videoUrl": "https://www.youtube.com/embed/NHk7scrb_9I",
+    "videoTitle": "Dhurandhar The Revenge Official Hindi Trailer | Ranveer S | Aditya D | Roaring In Cinemas Now",
+    "sourceName": "India Today",
+    "sourceUrl": "https://www.indiatoday.in/movies/bollywood/story/indian-box-office-2026-dhurandhar-2-ramayana-jailer-2-record-rs-13402-crore-3066764-2026-12-23"
+  },
+  {
+    "slug": "ahaan-panday-first-look-beparwah-sharvari-march-26-2027",
+    "title": "Yash Raj Films Unveils Ahaan Panday's Intense First Look in Sharvari-Starrer 'Beparwah', Releasing March 26, 2027",
+    "category": "entertainment",
+    "categoryLabel": "Entertainment",
+    "summary": "Yash Raj Films revealed Ahaan Panday's first look from Beparwah on his birthday, showing him with blood trickling down his forehead, and confirmed that the Ali Abbas Zafar film co-starring Sharvari will release on March 26, 2027.",
+    "keyTakeaways": [
+      "YRF shared Ahaan Panday's first look from Beparwah on December 23, his birthday, captioned 'Fearless In Love'.",
+      "The poster shows Ahaan with a brooding expression and blood trickling down his forehead, a darker turn from his romantic debut in Saiyaara.",
+      "Beparwah, directed by Ali Abbas Zafar and co-starring Sharvari, is set to release in cinemas on March 26, 2027."
+    ],
+    "body": [
+      "Yash Raj Films has unveiled Ahaan Panday's first look from Beparwah, revealing a darker and more intense avatar for the actor who broke through with the romance Saiyaara. The studio released the poster on December 23, which is also Ahaan's birthday.",
+      "In the image, Ahaan wears a stoic, brooding expression as blood trickles down his forehead. YRF captioned the post \"Fearless In Love,\" hinting that the romance takes a bloody turn. The look marks a clear departure from the gentle romantic image associated with his debut.",
+      "The studio also confirmed that Beparwah will arrive in cinemas on March 26, 2027. The film is written and directed by Ali Abbas Zafar and produced by Aditya Chopra. It pairs Ahaan with Sharvari, marking the first time the two actors appear together on screen.",
+      "The project continues a long partnership between Zafar and Chopra. They have previously worked together on Mere Brother Ki Dulhan (2011), Gunday (2014), Sultan (2016) and Tiger Zinda Hai (2017), making Beparwah their fifth collaboration.",
+      "Beparwah is not Ahaan's only upcoming film with YRF. He is also set to reunite with director Mohit Suri and Saiyaara co-star Aneet Padda. Sharvari, meanwhile, appeared in several projects in 2026, most recently Yeh Prem Mol Liya.",
+      "The March 26 release falls around the Good Friday long weekend, giving the film an extended holiday window. With its mix of romance and grit, Beparwah is being positioned as a chance for Ahaan to show a wider range beyond the romantic roles that made him popular."
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:38:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/ahaan-panday-first-look-beparwah-sharvari-march-26-2027.jpg",
+    "imageAlt": "Beparwah poster showing Ahaan Panday and Sharvari standing back to back holding a gun and a guitar",
+    "imageCredit": "Still: YRF - Topic / YouTube",
+    "tags": [
+      "Ahaan Panday",
+      "Beparwah",
+      "Sharvari",
+      "Yash Raj Films",
+      "Ali Abbas Zafar",
+      "Bollywood"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "videoUrl": "https://www.youtube.com/embed/1Iy_FbL9J8U",
+    "videoTitle": "Beparwah Introduction",
+    "sourceName": "iDiva / Yash Raj Films",
+    "sourceUrl": "https://www.idiva.com/entertainment/bollywood/yash-raj-films-unveils-first-look-of-ahaan-panday-in-sharvari-starrer-beparwah-on-his-birthday/18099362"
+  },
+  {
+    "slug": "ar-rahman-harrison-mixer-michael-jackson-moonwalk-soundtrack",
+    "title": "A.R. Rahman Brings In Michael Jackson Engineer's Harrison Mixer for Prabhudeva's 'Moonwalk' Soundtrack",
+    "category": "entertainment",
+    "categoryLabel": "Entertainment",
+    "summary": "A.R. Rahman says he brought in the Harrison mixing console used by Michael Jackson's sound engineer Bruce Swedien to shape the sound of Prabhudeva's upcoming film Moonwalk, which releases in theatres on December 24.",
+    "keyTakeaways": [
+      "A.R. Rahman revealed he specially brought in the Harrison mixer used by Michael Jackson's sound engineer Bruce Swedien for the soundtrack of Moonwalk.",
+      "Rahman said the idea came to him when director Manoj NS described the film as being about dance, music and celebration.",
+      "Moonwalk, starring Prabhudeva and featuring Yogi Babu in multiple roles, is produced by Behindwoods Productions and releases on December 24."
+    ],
+    "body": [
+      "Oscar-winning composer A.R. Rahman has revealed that he brought in a piece of music history for Prabhudeva's upcoming film Moonwalk: the Harrison mixing console used by Bruce Swedien, the sound engineer behind many of Michael Jackson's records. Rahman said the console was brought in specially to give the film's soundtrack a distinctive sonic character.",
+      "Explaining the decision, Rahman recalled his first conversation with director Manoj NS. \"When Director Manoj NS came to me and said he wanted to make a film with Prabhudeva and me, I was very happy. He told me the film is about dance, music, and celebration. The very first thought that came to my mind was: What if we bring in the Harrison mixer that Bruce Swedien used for Michael Jackson?\" he said.",
+      "Rahman said the choice was driven by his wish to achieve a particular sound for the film's music, and that the team came close to the feel he wanted on some tracks. \"I believe we came quite close to capturing that feel on certain tracks. We specially brought in this Harrison mixer for the Moonwalk soundtrack and songs. I thoroughly enjoyed being a part of this film, and I hope audiences enjoy it just as much,\" he added.",
+      "Moonwalk reunites Rahman and Prabhudeva, who have collaborated on several popular soundtracks, including Kadhalan, Love Birds, Mr Romeo and Minsara Kanavu. The new film is built around dance, music and celebration, making the Jackson connection a natural fit.",
+      "Directed by Manoj NS, the film also features Yogi Babu in multiple avatars, alongside Aju Varghese, Arjun Ashokan, Redin Kingsley, Mottai Rajendran and Deepa Shankar. It is produced by Behindwoods Productions and is scheduled to release in theatres on December 24 in Tamil, Telugu and Hindi."
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:40:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/ar-rahman-harrison-mixer-michael-jackson-moonwalk-soundtrack.jpg",
+    "imageAlt": "Moonwalk Tamil trailer artwork featuring Prabhudeva and the cast, with music by A.R. Rahman",
+    "imageCredit": "Still: Behindwoods TV / YouTube",
+    "tags": [
+      "A.R. Rahman",
+      "Prabhudeva",
+      "Moonwalk",
+      "Michael Jackson",
+      "Tamil Cinema",
+      "Music"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "videoUrl": "https://www.youtube.com/embed/c1YVm3jHwGI",
+    "videoTitle": "Moonwalk Tamil Trailer | AR Rahman | Prabhudeva | Yogi Babu | Aju Varghese | Arjun Ashokan |Manoj NS",
+    "sourceName": "Mathrubhumi",
+    "sourceUrl": "https://english.mathrubhumi.com/movies-music/news/ar-rahman-buys-michael-jacksons-mixer-for-prabhudevas-moonwalk-soundtrack-fj5tcb5v"
+  },
+  {
+    "slug": "jumanji-open-world-cbfc-ua-16-certificate-india-december-31",
+    "title": "'Jumanji: Open World' Cleared by CBFC With U/A 16+ Certificate After Mutes at Six Places, Ahead of December 31 India Release",
+    "category": "entertainment",
+    "categoryLabel": "Entertainment",
+    "summary": "The CBFC has passed Jumanji: Open World with a U/A 16+ certificate after asking the makers to mute or remove 'obscene' words at six places and add anti-liquor warnings, ahead of the Dwayne Johnson film's India release on December 31.",
+    "keyTakeaways": [
+      "The CBFC passed Jumanji: Open World with a U/A 16+ certificate, and the certificate was handed to the makers on December 17.",
+      "The makers were asked to mute or remove 'obscene' words at six places and insert a static anti-liquor warning at two points in the film.",
+      "The certified runtime is 120 minutes and 51 seconds, and the film will release in India on December 31 after moving away from its earlier Christmas date."
+    ],
+    "body": [
+      "Jumanji: Open World, the latest instalment in the adventure franchise starring Dwayne Johnson, has been cleared for release in India with a U/A 16+ certificate, though the Central Board of Film Certification asked the makers to make a few changes before granting it.",
+      "According to Bollywood Hungama, the CBFC asked for 'obscene' words to be muted or removed from the audio and subtitles at six places. Three of those instances are in the pre-interval portion and three come after the interval. The board also asked for a static anti-liquor warning to be inserted at the bottom-right corner of the screen at two points, once in the first half and once at the beginning of the second half.",
+      "After the changes were made, the censor certificate was handed over to the makers on December 17. The certificate lists the film's length as 120 minutes and 51 seconds. For comparison, Jumanji: Welcome to the Jungle (2017) ran for 119 minutes, while Jumanji: The Next Level (2019) remains the longest of the three at 122 minutes.",
+      "The film releases in most international markets on December 25. In India, it was initially scheduled for Christmas but was pushed to December 31 a few weeks ago, possibly to avoid a direct clash with Shah Rukh Khan's King and to secure more screens.",
+      "Like the earlier films, Jumanji: Open World features Dwayne Johnson, Jack Black, Kevin Hart, Karen Gillan and Nick Jonas. Both predecessors did well in India, with Jumanji: Welcome to the Jungle collecting ₹51.90 crore and Jumanji: The Next Level earning ₹63.04 crore. The new film will try to become the franchise's biggest earner in India while competing with King and Avengers: Doomsday for screens."
+    ],
+    "date": "2026-12-23",
+    "publishedIso": "2026-12-23T18:42:00+05:30",
+    "readTime": "2 min read",
+    "image": "assets/images/jumanji-open-world-cbfc-ua-16-certificate-india-december-31.jpg",
+    "imageAlt": "Jumanji Open World final Hindi trailer artwork featuring Dwayne Johnson, Jack Black, Kevin Hart and Karen Gillan",
+    "imageCredit": "Still: Sony Pictures India / YouTube",
+    "tags": [
+      "Jumanji Open World",
+      "Dwayne Johnson",
+      "CBFC",
+      "Hollywood",
+      "Box Office"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-23T18:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "videoUrl": "https://www.youtube.com/embed/EZvdTcak4ts",
+    "videoTitle": "Jumanji: Open World - Final Hindi Trailer | Exclusively In Cinemas December 31",
+    "sourceName": "Bollywood Hungama",
+    "sourceUrl": "https://www.bollywoodhungama.com/news/bollywood/breaking-cbfc-asks-makers-of-jumanji-open-world-to-mute-obscene-words-at-six-places-passes-dwayne-johnson-starrer-with-u-a-16-certificate/"
+  },
+  {
     "slug": "india-chatgpt-largest-market-openai-1-2-billion-weekly-users",
     "title": "India Becomes ChatGPT's Largest Market as OpenAI Tops 1.2 Billion Weekly Users",
     "category": "ai",
@@ -32,7 +507,7 @@
       "AI Adoption",
       "Sam Altman"
     ],
-    "featured": true,
+    "featured": false,
     "verifiedAt": "2026-12-23T10:45:00+05:30",
     "verifiedLabel": "Verified on 23 Dec 2026 (IST)"
   },
