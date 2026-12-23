@@ -1140,3 +1140,85 @@ body { transition: background-color 0.2s ease, color 0.2s ease; }
   font-size: 0.98rem;
   line-height: 1.55;
 }
+
+/* Official Telegram & WhatsApp Channel alerts */
+.channel-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+.channel-cta-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.channel-cta-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.18);
+}
+.channel-cta-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.channel-cta-home,
+.channel-cta-jobs {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.channel-cta-jobs { margin: 18px 0 14px; }
+.channel-cta-newsletter { margin: -18px 0 30px; padding: 0 4px; }
+.channel-cta-newsletter .channel-cta-label { color: var(--ink-muted); }
+.channel-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  color: #ffffff;
+  border: 1.5px solid transparent;
+  transition: background 0.15s, box-shadow 0.15s;
+}
+.channel-btn:hover { color: #ffffff; text-decoration: none; box-shadow: 0 2px 8px rgba(16, 20, 28, 0.18); }
+.channel-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.channel-btn svg { flex: 0 0 auto; }
+.channel-btn-telegram { background: #0b6398; border-color: #0b6398; }
+.channel-btn-telegram:hover { background: #084e78; border-color: #084e78; }
+.channel-btn-whatsapp { background: #0f6e3c; border-color: #0f6e3c; }
+.channel-btn-whatsapp:hover { background: #0b5730; border-color: #0b5730; }
+.channel-cta-detail {
+  justify-content: space-between;
+  margin: 22px 0 6px;
+  padding: 16px 18px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-left: 4px solid #0f6e3c;
+  border-radius: 12px;
+}
+.channel-cta-text { flex: 1 1 280px; }
+.channel-cta-title { margin: 0 0 4px; font-size: 1.02rem; line-height: 1.3; color: var(--ink); font-family: inherit; }
+.channel-cta-text p { margin: 0; font-size: 0.88rem; color: var(--ink-muted); line-height: 1.5; }
+.channel-link-list { padding-left: 20px; }
+.channel-link-list li { margin: 4px 0; }
+.channel-link-list a { font-weight: 700; }
+[data-theme="dark"] .channel-cta-dot { background: #4ade80; box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.2); }
+[data-theme="dark"] .channel-btn-telegram { background: #0e6fa8; border-color: #3aa8e0; }
+[data-theme="dark"] .channel-btn-telegram:hover { background: #0b5c8c; }
+[data-theme="dark"] .channel-btn-whatsapp { background: #127a43; border-color: #34c56f; }
+[data-theme="dark"] .channel-btn-whatsapp:hover { background: #0e6537; }
+[data-theme="dark"] .channel-cta-detail { border-left-color: #34c56f; }
+@media (max-width: 640px) {
+  .channel-cta-home, .channel-cta-jobs, .channel-cta-detail { padding: 12px; }
+  .channel-cta-actions { width: 100%; }
+  .channel-btn { flex: 1 1 140px; justify-content: center; }
+}

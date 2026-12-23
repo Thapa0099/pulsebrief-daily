@@ -149,6 +149,39 @@ function renderAdSlot(placement = "infeed") {
 </aside>`;
 }
 
+const CHANNELS = {
+  telegram: String((site.channels && site.channels.telegram) || "").trim(),
+  whatsapp: String((site.channels && site.channels.whatsapp) || "").trim()
+};
+const CHANNEL_URLS = [CHANNELS.telegram, CHANNELS.whatsapp].filter(Boolean);
+const TG_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.7 3.3 2.9 10.6c-1.1.4-1.1 1.1-.2 1.4l4.8 1.5 1.9 5.7c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.2-.5-1.8-1.4-1.4zm-3 3.4-8.8 7.9-.3 3.6-1.4-4.4 10.5-7.1z"/></svg>';
+const WA_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>';
+
+function channelButtons() {
+  const out = [];
+  if (CHANNELS.telegram) out.push('<a class="channel-btn channel-btn-telegram" href="' + esc(CHANNELS.telegram) + '" target="_blank" rel="noopener" data-track="telegram_channel_click">' + TG_ICON + '<span>Join Telegram</span><span class="sr-only"> Channel (opens in a new tab)</span></a>');
+  if (CHANNELS.whatsapp) out.push('<a class="channel-btn channel-btn-whatsapp" href="' + esc(CHANNELS.whatsapp) + '" target="_blank" rel="noopener" data-track="whatsapp_channel_click">' + WA_ICON + '<span>Join WhatsApp</span><span class="sr-only"> Channel (opens in a new tab)</span></a>');
+  return out.join('\n    ');
+}
+
+function renderChannelBar(variant = 'bar') {
+  if (!CHANNEL_URLS.length) return '';
+  if (variant === 'detail') {
+    return '<aside class="channel-cta channel-cta-detail" aria-labelledby="job-channel-cta-heading">' +
+      '<div class="channel-cta-text">' +
+      '<h2 id="job-channel-cta-heading" class="channel-cta-title">Get instant verified Govt &amp; AI job alerts</h2>' +
+      '<p>Follow the official PulseBrief Daily channels for new verified openings as they are published.</p>' +
+      '</div>' +
+      '<div class="channel-cta-actions">' + channelButtons() + '</div>' +
+      '</aside>';
+  }
+  const label = variant === 'newsletter' ? 'Prefer instant alerts?' : 'Instant alerts on Telegram &amp; WhatsApp';
+  return '<div class="channel-cta channel-cta-' + variant + '" role="group" aria-label="Join official PulseBrief Daily alert channels">' +
+    '<span class="channel-cta-label"><span class="channel-cta-dot" aria-hidden="true"></span>' + label + '</span>' +
+    '<div class="channel-cta-actions">' + channelButtons() + '</div>' +
+    '</div>';
+}
+
 function renderNewsletter() {
   const endpoint = String(site.newsletterEndpoint || site.newsletterAction || "").trim();
   const isButtondown = /^https:\/\/buttondown\.com\/api\/emails\/embed-subscribe\//.test(endpoint);
@@ -180,9 +213,9 @@ function renderNewsletter() {
       <input type="checkbox" name="consent" required />
       <span>I agree to receive PulseBrief Daily email digests and accept the <a href="/privacy-policy/">Privacy Policy</a>. Double opt-in confirmation &amp; one-click unsubscribe included.</span>
     </label>
-    <div id="nl-status" class="newsletter-note" role="status" aria-live="polite">Free daily brief · Zero spam · Also available via <a href="/rss.xml">RSS Feed</a>.</div>
+    <div class="newsletter-note" data-nl-status role="status" aria-live="polite">Free daily brief · Zero spam · Also available via <a href="/rss.xml">RSS Feed</a>.</div>
   </form>
-</section>`;
+</section>` + (CHANNEL_URLS.length ? '\n' + renderChannelBar('newsletter') : '');
 }
 
 function trendingItems(p) {
@@ -310,6 +343,9 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
           <h4>Feeds &amp; Indexing</h4>
           <ul>
             <li><a href="/rss.xml">RSS 2.0 Feed</a></li>
+            ${CHANNELS.telegram ? `<li><a href="${esc(CHANNELS.telegram)}" target="_blank" rel="noopener" data-track="telegram_channel_click">Telegram Channel</a></li>` : ""}
+            ${CHANNELS.whatsapp ? `<li><a href="${esc(CHANNELS.whatsapp)}" target="_blank" rel="noopener" data-track="whatsapp_channel_click">WhatsApp Channel</a></li>` : ""}
+            <li><a href="/newsletter/">Newsletter &amp; Alerts</a></li>
             <li><a href="/sitemap.xml">XML Sitemap</a></li>
             <li><a href="/news-sitemap.xml">Google News Sitemap</a></li>
             <li><a href="${p}robots.txt">Robots.txt</a></li>
@@ -497,7 +533,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
 
     document.querySelectorAll("[data-nl-form]").forEach(function (form) {
       form.addEventListener("submit", function (e) {
-        var status = form.querySelector("#nl-status");
+        var status = form.querySelector("[data-nl-status]");
         var emailEl = form.querySelector('input[name="email"]');
         var consentEl = form.querySelector('input[name="consent"]');
         var segEl = form.querySelector('input[name="segment"]:checked');
@@ -791,6 +827,7 @@ const homeBody = `
       </div>
       <a class="btn btn-jobs" href="/jobs/">Browse All Open Roles &rarr;</a>
     </div>
+    ${renderChannelBar("home")}
     ${renderJobFilterBar(0, true)}
     <div class="job-grid" data-job-grid>
       ${homeJobs.map((j) => renderJobCard(j, 0)).join("")}
@@ -842,7 +879,8 @@ const homeLd = [
       email: site.contactEmail || "pulsebriefdaily@gmail.com",
       availableLanguage: ["English", "Hindi"]
     },
-    publishingPrinciples: `${BASE}/editorial-policy/`
+    publishingPrinciples: `${BASE}/editorial-policy/`,
+    ...(CHANNEL_URLS.length ? { sameAs: CHANNEL_URLS } : {})
   },
   {
     "@context": "https://schema.org",
@@ -924,6 +962,7 @@ const jobsBody = `
     <img src="../assets/images/job-alerts.jpg" alt="North Block of the Central Secretariat, seat of the Government of India, New Delhi" width="1280" height="720" fetchpriority="high" decoding="async" />
     <p class="img-credit-line">Photo: BhuyanBhaskar · CC BY-SA 4.0, via Wikimedia Commons</p>
   </div>
+  ${renderChannelBar("jobs")}
   ${renderJobFilterBar(1, true)}
   <div class="job-grid" data-job-grid>
     ${jobs.map((j) => renderJobCard(j, 1)).join("")}
@@ -1350,6 +1389,7 @@ for (const j of jobs) {
       ${jobSection("dates", "Important Dates", jobTable(j.importantDatesTable))}
       ${jobSection("instructions", "Important Instructions", listHtml(j.importantInstructions))}
       ${jobSection("links", isIT ? "Official Application Link" : "Important Official Links", linksInner)}
+      ${renderChannelBar("detail")}
 
       ${faqHtml(faqs, isIT ? `Quick FAQ: ${j.title} at ${j.company}` : `Quick FAQ: ${j.title}`)}
 
@@ -1632,6 +1672,39 @@ for (const pg of staticPages) {
   }));
 }
 
+// 5c. Newsletter & instant alerts page
+{
+  const nlTitle = 'Newsletter & Instant Job Alerts — PulseBrief Daily';
+  const nlDesc = 'Subscribe to the free PulseBrief Daily email newsletter or join the official Telegram and WhatsApp Channels for verified Indian government and AI/IT job alerts, updated every day.';
+  const nlBody = legalShell('../', 'Newsletter', 'Newsletter & Instant Job Alerts',
+    'Get verified Indian government, PSU, bank, railway, and AI/IT job alerts by email, or follow our official Telegram and WhatsApp Channels for instant updates.',
+    '<h2>Instant alerts on Telegram &amp; WhatsApp</h2>' +
+    '<p>Join the official PulseBrief Daily channels to receive new verified job alerts as they are published. Joining is free, and you can leave a channel at any time.</p>' +
+    (CHANNEL_URLS.length ? '<ul class="channel-link-list">' +
+      (CHANNELS.telegram ? '<li><a href="' + esc(CHANNELS.telegram) + '" target="_blank" rel="noopener" data-track="telegram_channel_click">PulseBrief Daily on Telegram &rarr;</a></li>' : '') +
+      (CHANNELS.whatsapp ? '<li><a href="' + esc(CHANNELS.whatsapp) + '" target="_blank" rel="noopener" data-track="whatsapp_channel_click">PulseBrief Daily on WhatsApp &rarr;</a></li>' : '') +
+      '</ul>' : '') +
+    '<h2>Free email newsletter</h2>' +
+    '<p>Prefer email? Subscribe below and choose all daily briefs, Govt &amp; Banking Jobs, or AI &amp; Tech Careers. Every subscription uses double opt-in confirmation, and you can unsubscribe in one click.</p>') +
+    '\n<div class="container">' + renderNewsletter() + '</div>';
+  writeOut('newsletter/index.html', renderLayout({
+    title: nlTitle,
+    description: nlDesc,
+    canonicalPath: 'newsletter/',
+    depth: 1,
+    activeNav: 'newsletter',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: nlTitle,
+      description: nlDesc,
+      url: BASE + '/newsletter/',
+      isPartOf: { '@type': 'WebSite', name: site.name, url: BASE + '/' }
+    },
+    bodyHtml: nlBody
+  }));
+}
+
 
 // 7a. sitemap.xml (with Topic Hubs & accurate per-URL lastmod)
 {
@@ -1641,7 +1714,8 @@ for (const pg of staticPages) {
     ...TOPIC_HUBS.map((h) => ({ loc: `${BASE}/hubs/${h.slug}/`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.85" })),
     ...articles.filter((a) => a.category !== "sports" && a.category !== "entertainment").map((a) => ({ loc: `${BASE}/articles/${a.slug}/`, lastmod: a.verifiedAt || a.publishedIso || site.editionDate, changefreq: "weekly", priority: "0.8" })),
     ...jobs.map((j) => ({ loc: `${BASE}/jobs/${j.slug}/`, lastmod: j.verifiedAt || j.postedDate || site.editionDate, changefreq: "daily", priority: isJobExpired(j) ? "0.4" : "0.8" })),
-    ...staticPages.map((pg) => ({ loc: `${BASE}/${pg.slug}/`, lastmod: site.editionDate, changefreq: "monthly", priority: "0.4" }))
+    ...staticPages.map((pg) => ({ loc: `${BASE}/${pg.slug}/`, lastmod: site.editionDate, changefreq: "monthly", priority: "0.4" })),
+    { loc: `${BASE}/newsletter/`, lastmod: site.editionDate, changefreq: "weekly", priority: "0.5" }
   ];
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
