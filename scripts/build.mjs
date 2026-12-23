@@ -902,11 +902,11 @@ const homeLd = [
     url: BASE + "/",
     logo: { "@type": "ImageObject", url: LOGO_URL, width: 512, height: 512 },
     description: site.description,
-    email: site.contactEmail || "apnastylerule@gmail.com",
+    email: site.contactEmail || "pulsebriefdaily@gmail.com",
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "editorial",
-      email: site.contactEmail || "apnastylerule@gmail.com",
+      email: site.contactEmail || "pulsebriefdaily@gmail.com",
       availableLanguage: ["English", "Hindi"]
     },
     publishingPrinciples: `${BASE}/editorial-policy/`
@@ -1439,7 +1439,7 @@ for (const j of jobs) {
 }
 
 // 5b. Trust & legal pages (About, Contact, Privacy Policy, Disclaimer)
-const CONTACT = site.contactEmail || "apnastylerule@gmail.com";
+const CONTACT = site.contactEmail || "pulsebriefdaily@gmail.com";
 const mailto = (subject) => "mailto:" + CONTACT + "?subject=" + encodeURIComponent(subject);
 
 function legalShell(p, label, h1, intro, contentHtml) {
@@ -1498,7 +1498,7 @@ const staticPages = [
     label: "Contact",
     ldType: "ContactPage",
     title: "Contact PulseBrief Daily — News Tips, Corrections & Partnerships",
-    description: "Contact PulseBrief Daily for news tips, corrections, job-listing submissions, and sponsorship or business inquiries at apnastylerule@gmail.com.",
+    description: "Contact PulseBrief Daily for news tips, corrections, job-listing submissions, and sponsorship or business inquiries at pulsebriefdaily@gmail.com.",
     h1: "Contact Us",
     intro: "We'd love to hear from you. Whether you have a news tip, found a mistake, want a job opening listed, or are interested in advertising or sponsorship, reach our team by email.",
     content: () => `
