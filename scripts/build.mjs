@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { existsSync, unlinkSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { createHash } from "node:crypto";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
@@ -11,6 +12,78 @@ const articles = JSON.parse(readFileSync(join(ROOT, "data/articles.json"), "utf8
 const jobs = JSON.parse(readFileSync(join(ROOT, "data/jobs.json"), "utf8"));
 
 const BASE = site.baseUrl.replace(/\/+$/, "");
+const BUILD_TIME_MS = new Date(site.lastUpdated || Date.now()).getTime();
+const IMAGE_MANIFEST = existsSync(join(ROOT, "data/image-manifest.json"))
+  ? JSON.parse(readFileSync(join(ROOT, "data/image-manifest.json"), "utf8"))
+  : {};
+
+const RAW_CSS = readFileSync(join(ROOT, "assets/styles.css"), "utf8");
+const MIN_CSS = RAW_CSS
+  .replace(/\/\*[\s\S]*?\*\//g, "")
+  .replace(/\s+/g, " ")
+  .replace(/\s*([{}:;,>~+])\s*/g, "$1")
+  .replace(/;}/g, "}")
+  .trim();
+writeFileSync(join(ROOT, "assets/styles.min.css"), MIN_CSS + "\n", "utf8");
+const CSS_VER = createHash("sha256").update(MIN_CSS).digest("hex").slice(0, 8);
+
+function renderRichText(str = "") {
+  const escaped = esc(str);
+  return escaped.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, label, url) =>
+    `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`
+  );
+}
+
+function renderPicture(imgPath, { alt = "", sizes = "(max-width: 640px) 100vw, 480px", priority = false, width = 1280, height = 720, className = "" } = {}) {
+  const norm = String(imgPath || "").replace(/^\/+/, "");
+  const entry = IMAGE_MANIFEST[norm];
+  const w = entry ? entry.width : width;
+  const h = entry ? entry.height : height;
+  const cls = className ? ` class="${esc(className)}"` : "";
+  const loadingAttr = priority ? ` fetchpriority="high" loading="eager" decoding="async"` : ` loading="lazy" decoding="async"`;
+  if (entry && entry.variants && entry.variants.length) {
+    const srcset = entry.variants.map((v) => `/${v.path} ${v.w}w`).join(", ");
+    return `<picture><source type="image/webp" srcset="${esc(srcset)}" sizes="${esc(sizes)}" /><img${cls} src="/${esc(norm)}" alt="${esc(alt)}" width="${w}" height="${h}"${loadingAttr} /></picture>`;
+  }
+  return `<img${cls} src="/${esc(norm)}" alt="${esc(alt)}" width="${w}" height="${h}"${loadingAttr} />`;
+}
+
+function preloadImageTag(imgPath, sizes = "(max-width: 960px) 100vw, 800px") {
+  const norm = String(imgPath || "").replace(/^\/+/, "");
+  const entry = IMAGE_MANIFEST[norm];
+  if (entry && entry.variants && entry.variants.length) {
+    const srcset = entry.variants.map((v) => `/${v.path} ${v.w}w`).join(", ");
+    return `<link rel="preload" as="image" type="image/webp" imagesrcset="${esc(srcset)}" imagesizes="${esc(sizes)}" fetchpriority="high" />`;
+  }
+  return `<link rel="preload" as="image" href="/${esc(norm)}" fetchpriority="high" />`;
+}
+
+function computeValidThrough(j) {
+  if (j.validThroughIso) return j.validThroughIso;
+  if (!j.lastDateIso) return null;
+  const ld = String(j.lastDate || "");
+  const m12 = ld.match(/(\d{1,2}):(\d{2})\s*(AM|PM)/i);
+  if (m12) {
+    let hh = parseInt(m12[1], 10);
+    const mm = m12[2];
+    const ap = m12[3].toUpperCase();
+    if (ap === "PM" && hh < 12) hh += 12;
+    if (ap === "AM" && hh === 12) hh = 0;
+    return `${j.lastDateIso}T${String(hh).padStart(2, "0")}:${mm}:00+05:30`;
+  }
+  const m24 = ld.match(/(\d{1,2}):(\d{2})\s*hrs/i);
+  if (m24) {
+    return `${j.lastDateIso}T${m24[1].padStart(2, "0")}:${m24[2]}:00+05:30`;
+  }
+  return `${j.lastDateIso}T23:59:00+05:30`;
+}
+
+function isJobExpired(j) {
+  const vt = computeValidThrough(j);
+  if (!vt) return false;
+  const ms = new Date(vt).getTime();
+  return !Number.isNaN(ms) && ms < BUILD_TIME_MS;
+}
 
 function esc(str = "") {
   return String(str)
@@ -67,7 +140,7 @@ const ADSENSE_CLIENT = /^(ca-)?pub-\d{10,20}$/.test(ADSENSE_RAW)
 
 function renderAdSlot(placement = "infeed") {
   if (!ADSENSE_CLIENT) return "";
-  return `<aside class="ad-slot ad-${esc(placement)}" aria-label="Advertisement">
+  return `<aside class="ad-slot ad-slot-restrained ad-${esc(placement)}" aria-label="Advertisement">
   <span class="ad-slot-label">Advertisement</span>
   <ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADSENSE_CLIENT)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});<\/script>
@@ -75,17 +148,28 @@ function renderAdSlot(placement = "infeed") {
 }
 
 function renderNewsletter() {
-  const actionAttr = site.newsletterAction ? ` action="${esc(site.newsletterAction)}" method="POST"` : ` onsubmit="event.preventDefault(); document.getElementById('nl-status').textContent='Thanks! Newsletter signup form is live — connect Formspree or Buttondown in data/site.json to collect subscribers.';"`;
+  const endpoint = String(site.newsletterEndpoint || site.newsletterAction || "").trim();
   return `<section class="newsletter-box" id="newsletter" aria-labelledby="newsletter-heading">
   <div>
     <h2 id="newsletter-heading">Get the PulseBrief Morning Digest</h2>
-    <p>One crisp daily email with top AI breakthroughs, sports highlights, entertainment picks, and verified India &amp; remote job alerts.</p>
+    <p>Choose your briefing track: verified Indian Govt, PSU &amp; Banking recruitment deadlines, India AI &amp; remote ML careers, or the full daily edition.</p>
   </div>
-  <form class="newsletter-form"${actionAttr}>
-    <label for="nl-email" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;">Email address</label>
-    <input id="nl-email" type="email" name="email" placeholder="you@example.com" required autocomplete="email" />
-    <button type="submit">Subscribe Free</button>
-    <div id="nl-status" class="newsletter-note">Free daily brief · Zero spam · Unsubscribe anytime.</div>
+  <form class="newsletter-form" data-nl-form data-nl-endpoint="${esc(endpoint)}" novalidate>
+    <div class="nl-segments" role="radiogroup" aria-label="Digest preference">
+      <label class="nl-seg-label"><input type="radio" name="segment" value="all" checked /> All Daily Briefs</label>
+      <label class="nl-seg-label"><input type="radio" name="segment" value="jobs" /> Govt &amp; Banking Jobs</label>
+      <label class="nl-seg-label"><input type="radio" name="segment" value="ai" /> AI &amp; Tech Careers</label>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;width:100%;">
+      <label for="nl-email" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;">Email address</label>
+      <input id="nl-email" name="email" type="email" required placeholder="you@example.com" autocomplete="email" style="flex:1 1 220px;" />
+      <button type="submit">Subscribe Free</button>
+    </div>
+    <label class="nl-consent">
+      <input type="checkbox" name="consent" required />
+      <span>I agree to receive PulseBrief Daily email digests and accept the <a href="/privacy-policy/">Privacy Policy</a>. Double opt-in confirmation &amp; one-click unsubscribe included.</span>
+    </label>
+    <div id="nl-status" class="newsletter-note" role="status" aria-live="polite">Free daily brief · Zero spam · Also available via <a href="/rss.xml">RSS Feed</a>.</div>
   </form>
 </section>`;
 }
@@ -98,12 +182,12 @@ function trendingItems(p) {
     if (a) picks.push(a);
   }
   for (const a of sorted) if (picks.length < 5 && !picks.includes(a)) picks.push(a);
-  const items = picks.map((a) => `<a class="trending-item" href="${p}articles/${esc(a.slug)}/index.html"><span class="trending-cat cat-${esc(a.category)}">${esc(a.categoryLabel)}</span>${esc(a.title)}${hasVideo(a) ? ` <span class="trending-video" title="Includes video">${PLAY_SVG}</span>` : ""}</a>`);
-  if (jobs[0]) items.push(`<a class="trending-item" href="${p}jobs/${esc(jobs[0].slug)}/index.html"><span class="trending-cat cat-jobs">Jobs</span>${esc(jobs[0].title)} · ${esc(jobs[0].company)}</a>`);
+  const items = picks.map((a) => `<a class="trending-item" href="/articles/${esc(a.slug)}/"><span class="trending-cat cat-${esc(a.category)}">${esc(a.categoryLabel)}</span>${esc(a.title)}${hasVideo(a) ? ` <span class="trending-video" title="Includes video">${PLAY_SVG}</span>` : ""}</a>`);
+  if (jobs[0]) items.push(`<a class="trending-item" href="/jobs/${esc(jobs[0].slug)}/"><span class="trending-cat cat-jobs">Jobs</span>${esc(jobs[0].title)} · ${esc(jobs[0].company)}</a>`);
   return items.join("\n        ");
 }
 
-function renderLayout({ title, description, canonicalPath, ogType = "website", ogImage, depth = 0, activeNav = "", jsonLd = null, bodyHtml, pageType = "", articleMeta = null, noindex = false }) {
+function renderLayout({ title, description, canonicalPath, ogType = "website", ogImage, depth = 0, activeNav = "", jsonLd = null, bodyHtml, pageType = "", articleMeta = null, noindex = false, preloadHtml = "" }) {
   const p = relPrefix(depth);
   const canonicalUrl = canonicalPath ? `${BASE}/${canonicalPath.replace(/^\/+/, "")}` : `${BASE}/`;
   const imageUrl = ogImage ? `${BASE}/${ogImage.replace(/^\/+/, "")}` : `${BASE}/assets/images/ai-news.jpg`;
@@ -131,7 +215,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
   <meta name="description" content="${esc(description)}" />
   <meta name="robots" content="${noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}" />
   <meta name="googlebot" content="${noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}" />
-  <link rel="icon" type="image/png" sizes="96x96" href="${p}favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
   <link rel="apple-touch-icon" href="${BASE}/assets/images/logo.png" />
   <link rel="canonical" href="${esc(canonicalUrl)}" />
   <link rel="alternate" type="application/rss+xml" title="${esc(site.name)} RSS Feed" href="${BASE}/rss.xml" />
@@ -151,7 +235,9 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
   <meta name="twitter:description" content="${esc(description)}" />
   <meta name="twitter:image" content="${esc(imageUrl)}" />
   ${site.googleSiteVerification ? '<meta name="google-site-verification" content="' + esc(site.googleSiteVerification) + '" />' : ""}
-  <link rel="stylesheet" href="${p}assets/styles.css" />
+  ${preloadHtml}
+  <link rel="stylesheet" href="/assets/styles.min.css?v=${CSS_VER}" />
+  ${/^G-[A-Z0-9]+$/i.test(String(site.ga4MeasurementId || "").trim()) ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(site.ga4MeasurementId.trim())}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${esc(site.ga4MeasurementId.trim())}',{anonymize_ip:true});</script>` : ""}
   ${adsenseHead}
   ${ldScript}
 </head>
@@ -164,26 +250,26 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         <span>Updated ${esc(site.lastUpdatedLabel)}</span>
       </div>
       <div class="topbar-links">
-        <a href="${p}rss.xml">RSS Feed</a>
-        <a href="${p}sitemap.xml">Sitemap</a>
-        <a href="${p}index.html#newsletter">Newsletter</a>
+        <a href="/rss.xml">RSS Feed</a>
+        <a href="/sitemap.xml">Sitemap</a>
+        <a href="/#newsletter">Newsletter</a>
       </div>
     </div>
   </div>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="${p}index.html" class="brand">
+      <a href="/" class="brand">
         <span class="brand-name">PulseBrief<span>Daily</span></span>
         <span class="brand-tagline">${esc(site.tagline)}</span>
       </a>
       <nav class="main-nav" aria-label="Primary Navigation">
-        <a href="${p}index.html"${activeNav === "home" ? ' class="active"' : ""}>Home</a>
-        <a href="${p}ai/index.html"${activeNav === "ai" ? ' class="active"' : ""}>AI &amp; Tech</a>
-        <a href="${p}sports/index.html"${activeNav === "sports" ? ' class="active"' : ""}>Sports</a>
-        <a href="${p}entertainment/index.html"${activeNav === "entertainment" ? ' class="active"' : ""}>Entertainment</a>
-        <a href="${p}jobs/index.html"${activeNav === "jobs" ? ' class="active"' : ""}>Job Alerts</a>
-        <a href="${p}index.html#newsletter" class="nav-cta">Subscribe</a>
+        <a href="/"${activeNav === "home" ? ' class="active"' : ""}>Home</a>
+        <a href="/ai/"${activeNav === "ai" ? ' class="active"' : ""}>AI &amp; Tech</a>
+        <a href="/sports/"${activeNav === "sports" ? ' class="active"' : ""}>Sports</a>
+        <a href="/entertainment/"${activeNav === "entertainment" ? ' class="active"' : ""}>Entertainment</a>
+        <a href="/jobs/"${activeNav === "jobs" ? ' class="active"' : ""}>Job Alerts</a>
+        <a href="/#newsletter" class="nav-cta">Subscribe</a>
       </nav>
       <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
         <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5z"/></svg>
@@ -216,30 +302,30 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         <div>
           <h4>Sections</h4>
           <ul>
-            <li><a href="${p}ai/index.html">AI &amp; Tech News</a></li>
-            <li><a href="${p}sports/index.html">Sports &amp; Cricket</a></li>
-            <li><a href="${p}entertainment/index.html">Entertainment &amp; Streaming</a></li>
-            <li><a href="${p}jobs/index.html">Verified Job Alerts</a></li>
+            <li><a href="/ai/">AI &amp; Tech News</a></li>
+            <li><a href="/sports/">Sports &amp; Cricket</a></li>
+            <li><a href="/entertainment/">Entertainment &amp; Streaming</a></li>
+            <li><a href="/jobs/">Verified Job Alerts</a></li>
           </ul>
         </div>
         <div>
           <h4>Feeds &amp; Indexing</h4>
           <ul>
-            <li><a href="${p}rss.xml">RSS 2.0 Feed</a></li>
-            <li><a href="${p}sitemap.xml">XML Sitemap</a></li>
-            <li><a href="${p}news-sitemap.xml">Google News Sitemap</a></li>
+            <li><a href="/rss.xml">RSS 2.0 Feed</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+            <li><a href="/news-sitemap.xml">Google News Sitemap</a></li>
             <li><a href="${p}robots.txt">Robots.txt</a></li>
           </ul>
         </div>
         <div>
           <h4>Company &amp; Legal</h4>
           <ul>
-            <li><a href="${p}about/index.html">About Us</a></li>
-            <li><a href="${p}contact/index.html">Contact</a></li>
-            <li><a href="${p}privacy-policy/index.html">Privacy Policy</a></li>
-            <li><a href="${p}terms/index.html">Terms &amp; Conditions</a></li>
-            <li><a href="${p}editorial-policy/index.html">Editorial &amp; Fact-Checking Policy</a></li>
-            <li><a href="${p}disclaimer/index.html">Disclaimer &amp; Disclosure</a></li>
+            <li><a href="/about/">About Us</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms &amp; Conditions</a></li>
+            <li><a href="/editorial-policy/">Editorial &amp; Fact-Checking Policy</a></li>
+            <li><a href="/disclaimer/">Disclaimer &amp; Disclosure</a></li>
           </ul>
         </div>
       </div>
@@ -249,7 +335,11 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
       </div>
     </div>
   </footer>
-  <script>(function () {
+  <script>
+  window.pbTrack = function (name, params) {
+    try { if (typeof window.gtag === "function") window.gtag("event", name, params || {}); } catch (e) {}
+  };
+  (function () {
     var root = document.documentElement;
     var btn = document.getElementById("theme-toggle");
     function sync() {
@@ -391,6 +481,71 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         if (input && qp) { input.value = qp; apply(); }
       } catch (e) {}
     }
+    document.querySelectorAll(".yt-lite").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var url = btn.getAttribute("data-yt-url");
+        var ttl = btn.getAttribute("data-yt-title") || "Video";
+        if (!url) return;
+        var sep = url.indexOf("?") === -1 ? "?" : "&";
+        var iframe = document.createElement("iframe");
+        iframe.src = url + sep + "autoplay=1&rel=0";
+        iframe.title = ttl;
+        iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        iframe.allowFullscreen = true;
+        var wrap = btn.parentElement;
+        if (wrap) { wrap.innerHTML = ""; wrap.appendChild(iframe); }
+      });
+    });
+
+    document.querySelectorAll("[data-nl-form]").forEach(function (form) {
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var status = form.querySelector("#nl-status");
+        var emailEl = form.querySelector('input[name="email"]');
+        var consentEl = form.querySelector('input[name="consent"]');
+        var segEl = form.querySelector('input[name="segment"]:checked');
+        var email = emailEl ? emailEl.value.trim() : "";
+        var seg = segEl ? segEl.value : "all";
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          if (status) status.textContent = "Please enter a valid email address.";
+          return;
+        }
+        if (consentEl && !consentEl.checked) {
+          if (status) status.textContent = "Please confirm email consent before subscribing.";
+          return;
+        }
+        var endpoint = form.getAttribute("data-nl-endpoint") || "";
+        if (!endpoint) {
+          if (status) status.innerHTML = 'Email delivery is currently being activated. Follow updates via our <a href="/rss.xml">RSS Feed</a> in the meantime.';
+          return;
+        }
+        if (status) status.textContent = "Subscribing...";
+        fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ email: email, segment: seg, source: location.pathname })
+        }).then(function (r) {
+          if (r.ok) {
+            if (status) status.textContent = "Confirmed! Check your inbox to complete subscription (" + seg + " digest).";
+            form.reset();
+            window.pbTrack("newsletter_signup", { segment: seg });
+          } else {
+            if (status) status.textContent = "Could not complete signup right now (HTTP " + r.status + "). Please try again later.";
+          }
+        }).catch(function () {
+          if (status) status.textContent = "Network error while subscribing. Please try again shortly.";
+        });
+      });
+    });
+
+    document.querySelectorAll("[data-track]").forEach(function (el) {
+      el.addEventListener("click", function () {
+        var ev = el.getAttribute("data-track");
+        var lbl = el.getAttribute("data-track-label") || el.textContent.trim().slice(0, 80);
+        if (ev) window.pbTrack(ev, { label: lbl, page_path: location.pathname });
+      });
+    });
   })();
   </script>
 </body>
@@ -399,15 +554,14 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
 }
 
 function renderArticleCard(a, depth = 0) {
-  const p = relPrefix(depth);
-  return `<article class="card" data-cat="${esc(a.category)}" data-search="${searchText(a.title, a.summary, a.categoryLabel, a.tags || [], a.sourceName)}">
-  <a class="card-img" href="${p}articles/${esc(a.slug)}/index.html" tabindex="-1" aria-hidden="true">
-    <img src="${p}${esc(a.image)}" alt="${esc(a.imageAlt)}" loading="lazy" decoding="async" width="640" height="360" />
+  return `<article class="card" data-cat="${esc(a.category)}" data-search="${searchText(a.title, a.categoryLabel, (a.tags || []).slice(0, 4))}">
+  <a class="card-img" href="/articles/${esc(a.slug)}/" tabindex="-1" aria-hidden="true">
+    ${renderPicture(a.image, { alt: a.imageAlt, sizes: "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px", width: 640, height: 360 })}
     ${videoBadge(a)}
   </a>
   <div class="card-body">
     <div class="card-kicker"><span class="pill ${pillClass(a.category)}">${esc(a.categoryLabel)}</span>${hasVideo(a) ? '<span class="watch-chip">&#9654; Watch</span>' : ""}</div>
-    <h3 class="card-title"><a href="${p}articles/${esc(a.slug)}/index.html">${esc(a.title)}</a></h3>
+    <h3 class="card-title"><a href="/articles/${esc(a.slug)}/">${esc(a.title)}</a></h3>
     <p class="card-summary">${esc(a.summary)}</p>
     <div class="meta-row">
       <span>${fmtDate(a.date)}</span>
@@ -465,12 +619,13 @@ function jobMetaTags(j) {
 }
 
 function renderJobCard(j, depth = 0) {
-  const p = relPrefix(depth);
-  return `<article class="job-card" data-cat="jobs" data-jobcat="${esc(j.jobCategory || j.category)}" data-search="${searchText(j.title, j.company, j.location, j.summary, j.category, j.jobCategory, j.qualification, "jobs job")}">
+  const expired = isJobExpired(j);
+  return `<article class="job-card" data-cat="jobs" data-jobcat="${esc(j.jobCategory || j.category)}" data-search="${searchText(j.title, j.company, j.location, j.category, j.jobCategory, j.qualification)}">
   <div class="job-top">
     <div>
       <span class="pill pill-jobs jc-${jobCatSlug(j.jobCategory || j.category)}">${esc(j.jobCategory || j.category)}</span>
-      <h3 class="job-title" style="margin-top:8px;"><a href="${p}jobs/${esc(j.slug)}/index.html">${esc(j.title)}</a></h3>
+      ${expired ? ` <span class="job-expired-pill">Closed</span>` : ""}
+      <h3 class="job-title" style="margin-top:8px;"><a href="/jobs/${esc(j.slug)}/">${esc(j.title)}</a></h3>
       <div class="job-company">${esc(j.company)}</div>
     </div>
   </div>
@@ -479,8 +634,8 @@ function renderJobCard(j, depth = 0) {
   </div>
   <p class="job-summary">${esc(j.summary)}</p>
   <div class="job-actions">
-    <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">Apply on Official Site &rarr;</a>
-    <a class="btn btn-outline" href="${p}jobs/${esc(j.slug)}/index.html">Job Details</a>
+    ${expired ? "" : `<a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer" data-track="official_application_click" data-track-label="${esc(j.slug)}">Apply on Official Site &rarr;</a>`}
+    <a class="btn btn-outline" href="/jobs/${esc(j.slug)}/">${expired ? "View Archived Notice" : "Job Details"}</a>
   </div>
 </article>`;
 }
@@ -528,16 +683,81 @@ function collectionLd({ name, description, path, items }) {
 // 1. Homepage
 const featured = articles.find((a) => a.featured) || articles[0];
 const railStories = articles.filter((a) => a.slug !== featured.slug).slice(0, 4);
+const railSlugs = new Set([featured.slug, ...railStories.map((x) => x.slug)]);
 const aiArticles = articles.filter((a) => a.category === "ai");
 const sportsArticles = articles.filter((a) => a.category === "sports");
 const entArticles = articles.filter((a) => a.category === "entertainment");
+const homeAi = aiArticles.filter((a) => !railSlugs.has(a.slug)).slice(0, 4);
+const homeSports = sportsArticles.filter((a) => !railSlugs.has(a.slug)).slice(0, 3);
+const homeEnt = entArticles.filter((a) => !railSlugs.has(a.slug)).slice(0, 3);
+const activeJobs = jobs.filter((j) => !isJobExpired(j));
+const homeJobs = [];
+const homeJobSlugs = new Set();
+for (const catName of JOB_CATEGORIES) {
+  const slug = jobCatSlug(catName);
+  const matches = activeJobs.filter((j) => jobCatSlug(j.jobCategory || j.category || "IT Jobs") === slug).slice(0, 2);
+  for (const m of matches) {
+    if (!homeJobSlugs.has(m.slug)) { homeJobs.push(m); homeJobSlugs.add(m.slug); }
+  }
+}
+
+const TOPIC_HUBS = [
+  {
+    slug: "indian-engineering-recruitment",
+    kicker: "Recruitment Hub",
+    title: "Indian Engineering & PSU Recruitment 2026–27",
+    description: "Verified BHEL, NHPC, BEL, BARC, NLC, and PSU trainee & engineering notifications with official links and eligibility tables.",
+    filterJobs: (j) => jobCatSlug(j.jobCategory || j.category) === "engineering-jobs" || /bhel|nhpc|bel|barc|nlc|mazagon/i.test(j.slug),
+    filterArticles: () => false
+  },
+  {
+    slug: "banking-specialist-officer-jobs",
+    kicker: "Banking Hub",
+    title: "Banking & Specialist Officer (SO / Grade A) Jobs",
+    description: "Active SBI SCO, RBI Grade A, NABARD Grade A, Bank of Baroda SO, and PSU bank officer notifications with official portals.",
+    filterJobs: (j) => jobCatSlug(j.jobCategory || j.category) === "bank-jobs",
+    filterArticles: () => false
+  },
+  {
+    slug: "railway-recruitment",
+    kicker: "Railways Hub",
+    title: "Indian Railways (RRC / RRB) Recruitment",
+    description: "Verified Eastern Railway, Northern Railway, and SECR sports quota and apprentice recruitment notices with official links.",
+    filterJobs: (j) => jobCatSlug(j.jobCategory || j.category) === "railway-jobs",
+    filterArticles: () => false
+  },
+  {
+    slug: "university-teaching-recruitment",
+    kicker: "Faculty & Teaching Hub",
+    title: "University, Medical & Teaching Recruitment",
+    description: "Verified GNDU, AIIMS Patna, NIT Jalandhar, KEA lecturer, and state education recruitment alerts across India.",
+    filterJobs: (j) => jobCatSlug(j.jobCategory || j.category) === "teaching-jobs" || /gndu|aiims|nit-jalandhar|kea|bpsc/i.test(j.slug),
+    filterArticles: () => false
+  },
+  {
+    slug: "ai-jobs-india",
+    kicker: "AI Careers Hub",
+    title: "AI & Remote Machine Learning Jobs in India",
+    description: "Curated remote ML, LLM platform, and Staff AI engineering openings hiring in India with direct employer career board links.",
+    filterJobs: (j) => /ai|ml|machine-learning/i.test(j.slug + " " + j.title + " " + (j.category || "")),
+    filterArticles: (a) => a.category === "ai" && /india|chatgpt|agent|developer/i.test(a.slug + " " + a.title)
+  },
+  {
+    slug: "ai-adoption-india",
+    kicker: "India AI Briefings",
+    title: "AI Adoption, Policy & Impact in India",
+    description: "In-depth reporting on ChatGPT adoption in India, AI regulation, personality rights, and developer tools shaping India's tech economy.",
+    filterJobs: (j) => /ai|ml|machine-learning/i.test(j.slug + " " + j.title),
+    filterArticles: (a) => a.category === "ai" || /mohanlal-ai/i.test(a.slug)
+  }
+];
 
 const homeBody = `
 <section class="hero-section">
   <div class="container hero-grid" data-filter-block="hero">
     <article class="hero-card" data-cat="${esc(featured.category)}" data-search="${searchText(featured.title, featured.summary, featured.categoryLabel, featured.tags || [])}">
-      <a class="hero-img-wrap" href="articles/${esc(featured.slug)}/index.html" tabindex="-1" aria-hidden="true">
-        <img src="${esc(featured.image)}" alt="${esc(featured.imageAlt)}" width="1280" height="720" fetchpriority="high" decoding="async" />
+      <a class="hero-img-wrap" href="/articles/${esc(featured.slug)}/" tabindex="-1" aria-hidden="true">
+        ${renderPicture(featured.image, { alt: featured.imageAlt, sizes: "(max-width: 960px) 100vw, 760px", priority: true, width: 1280, height: 720 })}
         <span class="hero-img-shade" aria-hidden="true"></span>
         <span class="hero-img-badges">
           <span class="pill ${pillClass(featured.category)}">Top Story · ${esc(featured.categoryLabel)}</span>
@@ -545,13 +765,13 @@ const homeBody = `
         </span>
       </a>
       <div class="hero-body">
-        <h1 class="hero-title"><a href="articles/${esc(featured.slug)}/index.html">${esc(featured.title)}</a></h1>
+        <h1 class="hero-title"><a href="/articles/${esc(featured.slug)}/">${esc(featured.title)}</a></h1>
         <p class="hero-summary">${esc(featured.summary)}</p>
         <div class="meta-row">
           <span>${fmtDate(featured.date)}</span>
           <span>&middot;</span>
           <span>${esc(featured.readTime)}</span>
-          <a class="hero-cta" href="articles/${esc(featured.slug)}/index.html">${hasVideo(featured) ? "Read &amp; Watch" : "Read Story"} &rarr;</a>
+          <a class="hero-cta" href="/articles/${esc(featured.slug)}/">${hasVideo(featured) ? "Read &amp; Watch" : "Read Story"} &rarr;</a>
         </div>
       </div>
     </article>
@@ -560,13 +780,13 @@ const homeBody = `
       <h2 class="rail-heading">Today's Top Briefs</h2>
       <ul class="rail-list">
         ${railStories.map((a) => `<li class="rail-item" data-cat="${esc(a.category)}" data-search="${searchText(a.title, a.summary, a.categoryLabel, a.tags || [])}">
-          <a class="rail-thumb" href="articles/${esc(a.slug)}/index.html" tabindex="-1" aria-hidden="true">
-            <img src="${esc(a.image)}" alt="" loading="lazy" decoding="async" width="160" height="90" />
+          <a class="rail-thumb" href="/articles/${esc(a.slug)}/" tabindex="-1" aria-hidden="true">
+            ${renderPicture(a.image, { alt: "", sizes: "160px", width: 160, height: 90 })}
             ${hasVideo(a) ? `<span class="rail-play">${PLAY_SVG}</span>` : ""}
           </a>
           <div class="rail-text">
             <span class="pill ${pillClass(a.category)}">${esc(a.categoryLabel)}</span>
-            <h3><a href="articles/${esc(a.slug)}/index.html">${esc(a.title)}</a></h3>
+            <h3><a href="/articles/${esc(a.slug)}/">${esc(a.title)}</a></h3>
             <span class="rail-meta">${esc(a.readTime)}${hasVideo(a) ? " · &#9654; Video" : ""}</span>
           </div>
         </li>`).join("")}
@@ -600,33 +820,47 @@ const homeBody = `
 
   ${renderAdSlot("below-lead")}
 
+  <section class="hub-strip" aria-labelledby="hubs-heading">
+    <div class="section-header">
+      <h2 id="hubs-heading" class="section-title">Featured Recruitment &amp; AI Topic Hubs</h2>
+      <a class="section-more" href="/jobs/">Browse All Open Roles &rarr;</a>
+    </div>
+    <div class="hub-grid">
+      ${TOPIC_HUBS.map((h) => `<a class="hub-card" href="/hubs/${esc(h.slug)}/" data-track="category_view" data-track-label="${esc(h.slug)}">
+        <span class="hub-card-kicker">${esc(h.kicker)}</span>
+        <h3>${esc(h.title)}</h3>
+        <p>${esc(h.description)}</p>
+      </a>`).join("")}
+    </div>
+  </section>
+
   <section class="section" aria-labelledby="ai-heading" data-section="ai">
     <div class="section-header section-ai">
       <h2 id="ai-heading" class="section-title">AI &amp; Technology</h2>
-      <a class="section-more" href="ai/index.html">All AI News &rarr;</a>
+      <a class="section-more" href="/ai/">All AI News &rarr;</a>
     </div>
     <div class="card-grid">
-      ${aiArticles.map((a) => renderArticleCard(a, 0)).join("")}
+      ${homeAi.map((a) => renderArticleCard(a, 0)).join("")}
     </div>
   </section>
 
   <section class="section" aria-labelledby="sports-heading" data-section="sports">
     <div class="section-header section-sports">
       <h2 id="sports-heading" class="section-title">Sports &amp; Cricket</h2>
-      <a class="section-more" href="sports/index.html">All Sports News &rarr;</a>
+      <a class="section-more" href="/sports/">All Sports News &rarr;</a>
     </div>
     <div class="card-grid">
-      ${sportsArticles.map((a) => renderArticleCard(a, 0)).join("")}
+      ${homeSports.map((a) => renderArticleCard(a, 0)).join("")}
     </div>
   </section>
 
   <section class="section" aria-labelledby="ent-heading" data-section="entertainment">
     <div class="section-header section-entertainment">
       <h2 id="ent-heading" class="section-title">Entertainment &amp; Streaming</h2>
-      <a class="section-more" href="entertainment/index.html">All Entertainment &rarr;</a>
+      <a class="section-more" href="/entertainment/">All Entertainment &rarr;</a>
     </div>
     <div class="card-grid">
-      ${entArticles.map((a) => renderArticleCard(a, 0)).join("")}
+      ${homeEnt.map((a) => renderArticleCard(a, 0)).join("")}
     </div>
   </section>
 
@@ -635,11 +869,11 @@ const homeBody = `
   <section class="section" aria-labelledby="jobs-heading" data-section="jobs">
     <div class="section-header section-jobs">
       <h2 id="jobs-heading" class="section-title">Verified Job Alerts (Govt, Bank, Railway, Defence &amp; IT)</h2>
-      <a class="section-more" href="jobs/index.html">All Open Roles &rarr;</a>
+      <a class="section-more" href="/jobs/">All Open Roles &rarr;</a>
     </div>
     ${renderJobFilterBar(0, false)}
     <div class="job-grid" data-job-grid>
-      ${jobs.map((j) => renderJobCard(j, 0)).join("")}
+      ${homeJobs.map((j) => renderJobCard(j, 0)).join("")}
     </div>
   </section>
 
@@ -692,6 +926,7 @@ writeOut("index.html", renderLayout({
   depth: 0,
   activeNav: "home",
   jsonLd: homeLd,
+  preloadHtml: preloadImageTag(featured.image, "(max-width: 960px) 100vw, 760px"),
   bodyHtml: homeBody
 }));
 
@@ -707,7 +942,7 @@ for (const cat of site.categories.filter((c) => c.id !== "jobs")) {
     </div>
   </section>
   <div class="container">
-    ${list.length ? `<a class="cat-hero-img" href="../articles/${esc(list[0].slug)}/index.html" aria-label="${esc(list[0].title)}"><img src="../${esc(list[0].image)}" alt="${esc(list[0].imageAlt)}" width="1280" height="720" fetchpriority="high" decoding="async" /></a>` : ""}
+    ${list.length ? `<a class="cat-hero-img" href="/articles/${esc(list[0].slug)}/" aria-label="${esc(list[0].title)}"><img src="../${esc(list[0].image)}" alt="${esc(list[0].imageAlt)}" width="1280" height="720" fetchpriority="high" decoding="async" /></a>` : ""}
     <div class="card-grid">
       ${list.map((a) => renderArticleCard(a, 1)).join("")}
     </div>
@@ -781,7 +1016,7 @@ for (const a of articles) {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
     "@id": `${pageUrl}#article`,
-    headline: a.title.slice(0, 110),
+    headline: a.title,
     description: a.summary,
     image: [{
       "@type": "ImageObject",
@@ -836,20 +1071,27 @@ for (const a of articles) {
         </a>
       </div>`;
 
-  const videoBlock = hasVideo(a) ? `
+  const videoBlock = hasVideo(a) ? (() => {
+    const vid = a.videoUrl.split("/embed/")[1].split(/[?&]/)[0];
+    return `
       <section class="video-block" aria-labelledby="watch-heading">
         <h2 id="watch-heading" class="video-heading"><span class="video-heading-icon">${PLAY_SVG}</span>Watch: ${esc(a.videoTitle || a.title)}</h2>
         <div class="video-frame">
-          <iframe src="${esc(a.videoUrl)}" title="${esc(a.videoTitle || a.title)}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <button type="button" class="yt-lite" data-yt-url="${esc(a.videoUrl)}" data-yt-title="${esc(a.videoTitle || a.title)}" aria-label="Play video: ${esc(a.videoTitle || a.title)}">
+            <img src="https://i.ytimg.com/vi/${esc(vid)}/hqdefault.jpg" alt="${esc(a.videoTitle || a.title)}" loading="lazy" decoding="async" width="480" height="360" />
+            <span class="yt-lite-play" aria-hidden="true">${PLAY_SVG}</span>
+            <span class="yt-lite-caption">Click to load YouTube video</span>
+          </button>
         </div>
         <p class="video-note">Official video via YouTube. <a href="${esc(a.videoUrl.replace("/embed/", "/watch?v="))}" target="_blank" rel="noopener noreferrer">Open on YouTube &rarr;</a></p>
-      </section>` : "";
+      </section>`;
+  })() : "";
 
   const articleBody = `
   <div class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="../../index.html">Home</a> <span>/</span>
-      <a href="../../${esc(a.category)}/index.html">${esc(a.categoryLabel)}</a> <span>/</span>
+      <a href="/">Home</a> <span>/</span>
+      <a href="/${esc(a.category)}/">${esc(a.categoryLabel)}</a> <span>/</span>
       <span>${esc(a.title)}</span>
     </nav>
 
@@ -858,17 +1100,18 @@ for (const a of articles) {
       <h1>${esc(a.title)}</h1>
       <p class="article-lead">${esc(a.summary)}</p>
       <div class="meta-row article-meta">
-        <span>By <a href="../../editorial-policy/index.html" class="byline-link">PulseBrief Editorial Desk</a></span>
+        <span>By <a href="/editorial-policy/" class="byline-link">PulseBrief Editorial Desk</a></span>
         <span>&middot;</span>
         <span>Published <time datetime="${esc(a.publishedIso)}">${fmtDate(a.publishedIso)}</time></span>
         <span>&middot;</span>
         <span>${esc(a.readTime)}</span>
+        ${a.verifiedLabel ? `<span>&middot;</span><span class="verified-chip">${esc(a.verifiedLabel)}</span>` : ""}
       </div>
 
       ${shareRow}
 
       <figure class="article-hero-img">
-        <img src="../../${esc(a.image)}" alt="${esc(a.imageAlt)}" width="1280" height="720" fetchpriority="high" decoding="async" />
+        ${renderPicture(a.image, { alt: a.imageAlt, sizes: "(max-width: 960px) 100vw, 820px", priority: true, width: 1280, height: 720 })}
         <figcaption>
           <span class="caption-text">${esc(a.imageAlt)}</span>
           ${a.imageCredit ? `<span class="caption-credit">${esc(a.imageCredit)}</span>` : ""}
@@ -884,7 +1127,7 @@ for (const a of articles) {
 ${videoBlock}
       ${renderAdSlot("article-mid")}
       <div class="article-body">
-        ${a.body.map((para) => `<p>${esc(para)}</p>`).join("")}
+        ${a.body.map((para) => `<p>${renderRichText(para)}</p>`).join("")}
       </div>
 
       ${shareRow}
@@ -899,7 +1142,7 @@ ${videoBlock}
     ${related.length ? `<section class="section keep-reading">
       <div class="section-header">
         <h2 class="section-title">Keep Reading · More Stories</h2>
-        <a class="section-more" href="../../${esc(a.category)}/index.html">More in ${esc(a.categoryLabel)} &rarr;</a>
+        <a class="section-more" href="/${esc(a.category)}/">More in ${esc(a.categoryLabel)} &rarr;</a>
       </div>
       <div class="card-grid">
         ${related.map((r) => renderArticleCard(r, 2)).join("")}
@@ -916,6 +1159,7 @@ ${videoBlock}
     depth: 2,
     activeNav: a.category,
     pageType: "article",
+    preloadHtml: preloadImageTag(a.image, "(max-width: 960px) 100vw, 820px"),
     articleMeta: { published: a.publishedIso, modified: modifiedIso, section: a.categoryLabel },
     jsonLd: articleLdList,
     bodyHtml: articleBody
@@ -1030,13 +1274,15 @@ for (const j of jobs) {
   const rest = jobs.filter((x) => x.slug !== j.slug && x.jobCategory !== j.jobCategory);
   const otherJobs = sameCat.concat(rest).slice(0, 4);
   const officialSite = j.orgSite || (j.officialLinks && j.officialLinks.length ? j.officialLinks[j.officialLinks.length - 1].url : j.applyUrl);
-  const jobLd = {
+  const validThrough = computeValidThrough(j);
+  const expired = isJobExpired(j);
+  const jobLd = expired ? null : {
     "@context": "https://schema.org",
     "@type": "JobPosting",
     title: j.title,
     description: jobLdDescription(j),
     datePosted: j.postedDate,
-    ...(j.lastDateIso ? { validThrough: j.lastDateIso + "T23:59:00+05:30" } : {}),
+    ...(validThrough ? { validThrough } : {}),
     employmentType: j.type,
     hiringOrganization: {
       "@type": "Organization",
@@ -1081,7 +1327,7 @@ for (const j of jobs) {
 
   const linksInner = j.officialLinks && j.officialLinks.length
     ? '<div class="job-table-wrap"><table class="job-table job-links-table"><thead><tr><th scope="col">Link</th><th scope="col">Details</th></tr></thead><tbody>' +
-      j.officialLinks.map((l) => '<tr><th scope="row"><a href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">' + esc(l.label) + ' &rarr;</a></th><td>' + esc(l.detail || "") + "</td></tr>").join("") +
+      j.officialLinks.map((l) => '<tr><th scope="row"><a href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer" data-track="notification_pdf_click" data-track-label="' + esc(j.slug) + '">' + esc(l.label) + ' &rarr;</a></th><td>' + esc(l.detail || "") + "</td></tr>").join("") +
       "</tbody></table></div>"
     : "";
 
@@ -1105,8 +1351,8 @@ for (const j of jobs) {
   const jobBody = `
   <div class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="../../index.html">Home</a> <span>/</span>
-      <a href="../../jobs/index.html">Job Alerts</a> <span>/</span>
+      <a href="/">Home</a> <span>/</span>
+      <a href="/jobs/">Job Alerts</a> <span>/</span>
       <span>${esc(j.title)}</span>
     </nav>
 
@@ -1116,14 +1362,18 @@ for (const j of jobs) {
       <div class="job-meta" style="margin-bottom:18px;">
     ${jobMetaTags(j)}
         <span class="job-tag">Updated ${esc(j.postedDate)}</span>
+        ${j.verifiedLabel ? `<span class="verified-chip">${esc(j.verifiedLabel)}</span>` : ""}
+        ${expired ? `<span class="job-expired-pill">Applications Closed</span>` : ""}
       </div>
+      ${expired ? `<div class="job-expired-banner"><strong>Applications Closed:</strong> The application deadline for this notification (${esc(j.lastDate || j.lastDateIso)}) has passed. This page is preserved as a reference archive. <a href="/jobs/">Browse active openings &rarr;</a></div>` : ""}
+      ${j.verificationNote ? `<div class="verification-callout">${esc(j.verificationNote)}</div>` : ""}
 
       <div class="job-hero-card">
         <dl class="job-facts">
           ${facts.map(([k, v]) => "<div><dt>" + esc(k) + "</dt><dd>" + esc(v) + "</dd></div>").join("")}
         </dl>
         <div class="job-hero-cta">
-          <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">${isIT ? "Apply on Official Careers Page" : "Apply Online (Official)"} &rarr;</a>
+          <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer" data-track="official_application_click" data-track-label="${esc(j.slug)}">${isIT ? "Apply on Official Careers Page" : "Apply Online (Official)"} &rarr;</a>
           ${(() => { const pdf = (j.officialLinks || []).find((l) => /pdf/i.test(l.label)); return pdf ? `<a class="btn btn-outline" href="${esc(pdf.url)}" target="_blank" rel="noopener noreferrer">Official Notification PDF</a>` : ""; })()}
         </div>
       </div>
@@ -1147,8 +1397,8 @@ for (const j of jobs) {
       ${faqHtml(faqs, isIT ? `Quick FAQ: ${j.title} at ${j.company}` : `Quick FAQ: ${j.title}`)}
 
       <div class="job-bottom-cta">
-        <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer">${isIT ? "Apply on Official Careers Page" : "Apply Online on the Official Portal"} &rarr;</a>
-        <a class="btn btn-outline" href="../../jobs/index.html">Browse More Jobs</a>
+        <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer" data-track="official_application_click" data-track-label="${esc(j.slug)}">${isIT ? "Apply on Official Careers Page" : "Apply Online on the Official Portal"} &rarr;</a>
+        <a class="btn btn-outline" href="/jobs/">Browse More Jobs</a>
       </div>
       ${isIT ? "" : '<p class="job-disclaimer-note">Details above are compiled from the official recruitment notification. Candidates should read the official notification carefully before applying, as dates and vacancies may be revised by the recruiting organisation.</p>'}
     </article>
@@ -1156,7 +1406,7 @@ for (const j of jobs) {
     <section class="section">
       <div class="section-header">
         <h2 class="section-title">Related Jobs</h2>
-        <a class="section-more" href="../../jobs/index.html">All Jobs &rarr;</a>
+        <a class="section-more" href="/jobs/">All Jobs &rarr;</a>
       </div>
       <div class="job-grid">
         ${otherJobs.map((o) => renderJobCard(o, 2)).join("")}
@@ -1174,7 +1424,7 @@ for (const j of jobs) {
     ogImage: "assets/images/job-alerts.jpg",
     depth: 2,
     activeNav: "jobs",
-    jsonLd: [jobLd, jobBreadcrumbLd, ...(faqs.length ? [faqLd(faqs)] : [])],
+    jsonLd: [...(jobLd ? [jobLd] : []), jobBreadcrumbLd, ...(faqs.length ? [faqLd(faqs)] : [])],
     bodyHtml: jobBody
   }));
 }
@@ -1187,7 +1437,7 @@ function legalShell(p, label, h1, intro, contentHtml) {
   return `
   <div class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="${p}index.html">Home</a> <span>/</span> <span>${esc(label)}</span>
+      <a href="/">Home</a> <span>/</span> <span>${esc(label)}</span>
     </nav>
     <article class="article-shell legal-page">
       <span class="pill pill-ai">${esc(label)}</span>
@@ -1198,7 +1448,7 @@ ${contentHtml}
       </div>
       <div class="source-box">
         <span><strong>Questions?</strong> Email <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a></span>
-        <a href="${p}contact/index.html">Contact page &rarr;</a>
+        <a href="/contact/">Contact page &rarr;</a>
       </div>
     </article>
   </div>`;
@@ -1216,10 +1466,10 @@ const staticPages = [
     content: (p) => `
         <h2>What We Cover</h2>
         <ul>
-          <li><strong><a href="${p}ai/index.html">AI &amp; Tech</a>:</strong> frontier model releases, AI policy and regulation, developer tools, and the technology industry.</li>
-          <li><strong><a href="${p}sports/index.html">Sports</a>:</strong> Indian and international cricket, football, and major global sporting events.</li>
-          <li><strong><a href="${p}entertainment/index.html">Entertainment</a>:</strong> box office results, streaming releases, music, and awards-season news.</li>
-          <li><strong><a href="${p}jobs/index.html">Job Alerts</a>:</strong> active tech, AI, and engineering openings across India and remote roles worldwide, each linked to the employer's official application page.</li>
+          <li><strong><a href="/ai/">AI &amp; Tech</a>:</strong> frontier model releases, AI policy and regulation, developer tools, and the technology industry.</li>
+          <li><strong><a href="/sports/">Sports</a>:</strong> Indian and international cricket, football, and major global sporting events.</li>
+          <li><strong><a href="/entertainment/">Entertainment</a>:</strong> box office results, streaming releases, music, and awards-season news.</li>
+          <li><strong><a href="/jobs/">Job Alerts</a>:</strong> active tech, AI, and engineering openings across India and remote roles worldwide, each linked to the employer's official application page.</li>
         </ul>
         <h2>Our Editorial Standards</h2>
         <ul>
@@ -1227,10 +1477,10 @@ const staticPages = [
           <li><strong>Independent writing:</strong> every article is researched from reliable published reports and official announcements, then written from scratch in our own words by the PulseBrief Editorial Desk.</li>
           <li><strong>Original summaries:</strong> we write our own concise summaries and key takeaways rather than republishing full articles from other publishers.</li>
           <li><strong>Verified job listings:</strong> job alerts are checked against official company careers or applicant-tracking pages before they are listed, and closed listings are removed during updates.</li>
-          <li><strong>Corrections:</strong> if you spot an error, please let us know via our <a href="${p}contact/index.html">Contact page</a> and we will review and correct it promptly.</li>
+          <li><strong>Corrections:</strong> if you spot an error, please let us know via our <a href="/contact/">Contact page</a> and we will review and correct it promptly.</li>
         </ul>
         <h2>How We Are Funded</h2>
-        <p>PulseBrief Daily is free to read. We may fund the site through advertising (such as Google AdSense), sponsorships, and affiliate links. Advertising and sponsorship do not influence which stories we cover or how we summarise them. See our <a href="${p}disclaimer/index.html">Disclaimer &amp; Disclosure</a> for details.</p>
+        <p>PulseBrief Daily is free to read. We may fund the site through advertising (such as Google AdSense), sponsorships, and affiliate links. Advertising and sponsorship do not influence which stories we cover or how we summarise them. See our <a href="/disclaimer/">Disclaimer &amp; Disclosure</a> for details.</p>
         <h2>Contact</h2>
         <p>For news tips, corrections, job-listing submissions, or business inquiries, email <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>.</p>`
   },
@@ -1286,10 +1536,12 @@ const staticPages = [
         <p>Our articles and job alerts link to third-party websites, including original news sources and employer career portals. Once you leave our site, the privacy practices of those websites apply, and we are not responsible for their content or privacy practices.</p>
         <h2>Children's Information</h2>
         <p>Another part of our priority is adding protection for children while using the internet. We encourage parents and guardians to observe, participate in, and/or monitor and guide their online activity. PulseBrief Daily does not knowingly collect any Personal Identifiable Information from children.</p>
+        <h2>Funding, Advertising &amp; Consent Management (EEA, UK &amp; Switzerland)</h2>
+        <p>PulseBrief Daily is funded through display advertising (Google AdSense, publisher ID <code>ca-pub-2391104174189490</code>, verified via <a href="/ads.txt">/ads.txt</a>). Advertising never influences which job notifications we verify or how we cover technology and news. For visitors in the European Economic Area (EEA), the United Kingdom, and Switzerland, personalized advertising requires user consent collected through a Google-certified Consent Management Platform (CMP) compliant with IAB TCF v2.2; non-personalized ads or restricted data processing apply where consent is not granted.</p>
         <h2>Consent</h2>
-        <p>By using our website, you hereby consent to our Privacy Policy and agree to its terms and conditions.</p>
+        <p>By using our website, you consent to this Privacy Policy and may manage cookie preferences through your browser settings or applicable regional consent controls.</p>
         <h2>Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or visit our <a href="${p}contact/index.html">Contact page</a>.</p>`
+        <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or visit our <a href="/contact/">Contact page</a>.</p>`
   },
   {
     slug: "disclaimer",
@@ -1318,7 +1570,7 @@ const staticPages = [
         <h2>External Links</h2>
         <p>Our website contains links to external websites. We have no control over the nature, content, and availability of those sites, and the inclusion of any links does not necessarily imply a recommendation or endorsement of the views expressed within them.</p>
         <h2>Contact</h2>
-        <p>If you have questions about this disclaimer, or would like to report an inaccurate or closed job listing, email <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or use our <a href="${p}contact/index.html">Contact page</a>.</p>`
+        <p>If you have questions about this disclaimer, or would like to report an inaccurate or closed job listing, email <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or use our <a href="/contact/">Contact page</a>.</p>`
   },
   {
     slug: "terms",
@@ -1346,7 +1598,7 @@ const staticPages = [
         <h2>6. External Links and Embedded Media</h2>
         <p>Our website links to and embeds content from third-party websites. We do not control and are not responsible for the content, availability, or privacy practices of those websites.</p>
         <h2>7. Advertising</h2>
-        <p>PulseBrief Daily may display advertisements, including ads served by Google AdSense. The appearance of an advertisement does not mean that PulseBrief Daily endorses the advertiser or its products. How advertising cookies are used is explained in our <a href="${p}privacy-policy/index.html">Privacy Policy</a>.</p>
+        <p>PulseBrief Daily may display advertisements, including ads served by Google AdSense. The appearance of an advertisement does not mean that PulseBrief Daily endorses the advertiser or its products. How advertising cookies are used is explained in our <a href="/privacy-policy/">Privacy Policy</a>.</p>
         <h2>8. Limitation of Liability</h2>
         <p>To the fullest extent permitted by law, PulseBrief Daily is not liable for any loss or damage arising from your use of, or reliance on, the information on this website.</p>
         <h2>9. Changes to These Terms</h2>
@@ -1354,7 +1606,7 @@ const staticPages = [
         <h2>10. Governing Law</h2>
         <p>These terms are governed by the laws of India.</p>
         <h2>Contact</h2>
-        <p>Questions about these terms can be sent to <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or through our <a href="${p}contact/index.html">Contact page</a>.</p>`
+        <p>Questions about these terms can be sent to <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or through our <a href="/contact/">Contact page</a>.</p>`
   },
   {
     slug: "editorial-policy",
@@ -1372,6 +1624,10 @@ const staticPages = [
         <p>Stories are prepared by the <strong>PulseBrief Editorial Desk</strong>, which is responsible for selecting, checking, and writing every article published on the site.</p>
         <h2>Research and Sourcing</h2>
         <ul>
+          <li><strong>23 Dec 2026 (IST):</strong> Aligned structured-data <code>validThrough</code> timestamps with exact published closing times across BHEL (11:45 PM IST), NHPC (5:00 PM IST), RRC Eastern Railway (18:00 hrs IST), RBI Grade A (6:00 PM IST), and NLC India (5:00 PM IST).</li>
+          <li><strong>23 Dec 2026 (IST):</strong> Added an explicit verification callout and eligibility summary to the NABARD Grade A 2026 listing reminding candidates to confirm the live PDF notice directly on <code>nabard.org</code> before fee payment.</li>
+        </ul>
+        <ul>
           <li>We base stories on reporting from established news organisations, official statements, company announcements, sports bodies, studios, and other primary material.</li>
           <li>We check key facts such as names, figures, dates, scores, and results before publishing, and prefer information confirmed by more than one reliable report or by an official announcement.</li>
           <li>We do not invent facts, quotes, statistics, or events.</li>
@@ -1388,9 +1644,9 @@ const staticPages = [
         <h2>Images and Videos</h2>
         <p>We use real photographs and official videos, and we credit photographers, image libraries, and video publishers beneath the media. We do not use AI-generated images to illustrate news.</p>
         <h2>Corrections</h2>
-        <p>If we publish an error, we correct it promptly and, where the change is significant, update the article. To report an error, email <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or use our <a href="${p}contact/index.html">Contact page</a> with the page URL and details.</p>
+        <p>If we publish an error, we correct it promptly and, where the change is significant, update the article. To report an error, email <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a> or use our <a href="/contact/">Contact page</a> with the page URL and details.</p>
         <h2>Independence and Funding</h2>
-        <p>PulseBrief Daily is free to read and may be supported by advertising, sponsorships, or affiliate links. Advertisers and sponsors do not influence which stories we cover or how we report them. See our <a href="${p}disclaimer/index.html">Disclaimer &amp; Disclosure</a>.</p>`
+        <p>PulseBrief Daily is free to read and may be supported by advertising, sponsorships, or affiliate links. Advertisers and sponsors do not influence which stories we cover or how we report them. See our <a href="/disclaimer/">Disclaimer &amp; Disclosure</a>.</p>`
   }
 ];
 
@@ -1415,88 +1671,40 @@ for (const pg of staticPages) {
 }
 
 
-// 6. sitemap.xml
-const urls = [
-  { loc: `${BASE}/`, lastmod: site.editionDate, priority: "1.0" },
-  ...site.categories.map((c) => ({ loc: `${BASE}/${c.id}/`, lastmod: site.editionDate, priority: "0.8" })),
-  ...staticPages.map((pg) => ({ loc: `${BASE}/${pg.slug}/`, lastmod: site.editionDate, priority: "0.5" })),
-  ...articles.map((a) => ({ loc: `${BASE}/articles/${a.slug}/`, lastmod: a.date, priority: "0.9" })),
-  ...jobs.map((j) => ({ loc: `${BASE}/jobs/${j.slug}/`, lastmod: j.postedDate, priority: "0.9" }))
-];
-
-const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+// 7a. sitemap.xml (with Topic Hubs & accurate per-URL lastmod)
+{
+  const urls = [
+    { loc: `${BASE}/`, lastmod: site.lastUpdated, changefreq: "daily", priority: "1.0" },
+    ...site.categories.map((c) => ({ loc: `${BASE}/${c.path}`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.9" })),
+    ...TOPIC_HUBS.map((h) => ({ loc: `${BASE}/hubs/${h.slug}/`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.85" })),
+    ...articles.map((a) => ({ loc: `${BASE}/articles/${a.slug}/`, lastmod: a.verifiedAt || a.publishedIso || site.editionDate, changefreq: "weekly", priority: "0.8" })),
+    ...jobs.map((j) => ({ loc: `${BASE}/jobs/${j.slug}/`, lastmod: j.verifiedAt || j.postedDate || site.editionDate, changefreq: "daily", priority: isJobExpired(j) ? "0.4" : "0.8" })),
+    ...staticPages.map((pg) => ({ loc: `${BASE}/${pg.slug}/`, lastmod: site.editionDate, changefreq: "monthly", priority: "0.4" }))
+  ];
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url>
     <loc>${esc(u.loc)}</loc>
     <lastmod>${esc(u.lastmod)}</lastmod>
+    <changefreq>${u.changefreq}</changefreq>
     <priority>${u.priority}</priority>
   </url>`).join("\n")}
 </urlset>
 `;
-writeOut("sitemap.xml", sitemapXml);
+  writeOut("sitemap.xml", xml);
+}
 
-// 7. robots.txt
-const robotsTxt = `User-agent: *
-Allow: /
-
-Sitemap: ${BASE}/sitemap.xml
-Sitemap: ${BASE}/news-sitemap.xml
-`;
-writeOut("robots.txt", robotsTxt);
-
-// 8. rss.xml
-const rssItems = [
-  ...articles.map((a) => ({
-    title: `[${a.categoryLabel}] ${a.title}`,
-    link: `${BASE}/articles/${a.slug}/`,
-    description: a.summary,
-    pubDate: new Date(a.publishedIso).toUTCString(),
-    guid: `${BASE}/articles/${a.slug}/`
-  })),
-  ...jobs.map((j) => ({
-    title: `[Job Alert] ${j.title} — ${j.company} (${j.location})`,
-    link: `${BASE}/jobs/${j.slug}/`,
-    description: j.summary,
-    pubDate: new Date(`${j.postedDate}T09:00:00+05:30`).toUTCString(),
-    guid: `${BASE}/jobs/${j.slug}/`
-  }))
-];
-
-const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>${esc(site.name)}</title>
-    <link>${BASE}/</link>
-    <description>${esc(site.description)}</description>
-    <language>${esc(site.language)}</language>
-    <lastBuildDate>${new Date(site.lastUpdated).toUTCString()}</lastBuildDate>
-    <atom:link href="${BASE}/rss.xml" rel="self" type="application/rss+xml" />
-${rssItems.map((item) => `    <item>
-      <title>${esc(item.title)}</title>
-      <link>${esc(item.link)}</link>
-      <guid isPermaLink="true">${esc(item.guid)}</guid>
-      <pubDate>${esc(item.pubDate)}</pubDate>
-      <description>${esc(item.description)}</description>
-    </item>`).join("\n")}
-  </channel>
-</rss>
-`;
-writeOut("rss.xml", rssXml);
-
-
-// 7b. Google News sitemap: articles published in the last 48 hours
+// 7b. news-sitemap.xml (strictly enforced Google News 48-hour window — zero stale entries)
 {
-  const now = Date.now();
-  const cutoff = now - 48 * 60 * 60 * 1000;
-  let recent = articles.filter((a) => {
-    const t = new Date(a.publishedIso).getTime();
-    return !isNaN(t) && t >= cutoff && t <= now + 60 * 60 * 1000;
-  });
-  if (!recent.length) {
-    // Keep the news sitemap valid and useful even if a daily run is late.
-    recent = [...articles].sort((a, b) => new Date(b.publishedIso) - new Date(a.publishedIso)).slice(0, 10);
-  }
-  recent = recent.sort((a, b) => new Date(b.publishedIso) - new Date(a.publishedIso)).slice(0, 1000);
+  const WINDOW_MS = 48 * 3600 * 1000;
+  const recent = articles
+    .filter((a) => {
+      if (!a.publishedIso) return false;
+      const age = BUILD_TIME_MS - new Date(a.publishedIso).getTime();
+      return age >= 0 && age <= WINDOW_MS;
+    })
+    .sort((a, b) => new Date(b.publishedIso) - new Date(a.publishedIso))
+    .slice(0, 1000);
   const newsXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
@@ -1538,3 +1746,70 @@ writeOut(".nojekyll", "");
 }
 
 console.log(`Built PulseBrief Daily: ${articles.length} articles, ${jobs.length} job alerts, 4 category pages, sitemap.xml, robots.txt, rss.xml.`);
+// 5b. Topic Hub pages (/hubs/<slug>/index.html)
+for (const hub of TOPIC_HUBS) {
+  const hubJobs = jobs.filter(hub.filterJobs);
+  const hubArticles = articles.filter(hub.filterArticles);
+  const hubUrl = `${BASE}/hubs/${hub.slug}/`;
+  const hubItems = [
+    ...hubJobs.map((j) => ({ url: `${BASE}/jobs/${j.slug}/`, name: j.title })),
+    ...hubArticles.map((a) => ({ url: `${BASE}/articles/${a.slug}/`, name: a.title }))
+  ];
+  const hubBody = `
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>/</span>
+      <a href="/jobs/">Topic Hubs</a> <span>/</span>
+      <span>${esc(hub.title)}</span>
+    </nav>
+    <header class="cat-header">
+      <span class="pill pill-jobs">${esc(hub.kicker)}</span>
+      <h1>${esc(hub.title)}</h1>
+      <p>${esc(hub.description)}</p>
+    </header>
+    ${hubJobs.length ? `<section class="section" aria-labelledby="hub-jobs-heading">
+      <div class="section-header section-jobs">
+        <h2 id="hub-jobs-heading" class="section-title">Verified Openings in This Hub</h2>
+        <a class="section-more" href="/jobs/">All Job Alerts &rarr;</a>
+      </div>
+      <div class="job-grid">${hubJobs.map((j) => renderJobCard(j, 2)).join("")}</div>
+    </section>` : ""}
+    ${hubArticles.length ? `<section class="section" aria-labelledby="hub-articles-heading">
+      <div class="section-header section-ai">
+        <h2 id="hub-articles-heading" class="section-title">Related Coverage &amp; Analysis</h2>
+        <a class="section-more" href="/ai/">All AI &amp; Tech &rarr;</a>
+      </div>
+      <div class="card-grid">${hubArticles.slice(0, 9).map((a) => renderArticleCard(a, 2)).join("")}</div>
+    </section>` : ""}
+    <section class="section" aria-labelledby="other-hubs-heading">
+      <div class="section-header">
+        <h2 id="other-hubs-heading" class="section-title">Explore Other Topic Hubs</h2>
+      </div>
+      <div class="hub-grid">
+        ${TOPIC_HUBS.filter((x) => x.slug !== hub.slug).map((h) => `<a class="hub-card" href="/hubs/${esc(h.slug)}/" data-track="related_article_click" data-track-label="${esc(h.slug)}">
+          <span class="hub-card-kicker">${esc(h.kicker)}</span>
+          <h3>${esc(h.title)}</h3>
+          <p>${esc(h.description)}</p>
+        </a>`).join("")}
+      </div>
+    </section>
+    ${renderNewsletter()}
+  </div>`;
+
+  writeOut(`hubs/${hub.slug}/index.html`, renderLayout({
+    title: `${hub.title} — ${site.name}`,
+    description: hub.description,
+    canonicalPath: `hubs/${hub.slug}/`,
+    depth: 2,
+    activeNav: hub.slug === "ai-adoption-india" ? "ai" : "jobs",
+    jsonLd: [
+      collectionLd({ name: hub.title, description: hub.description, path: `hubs/${hub.slug}/`, items: hubItems }),
+      breadcrumbLd([
+        { name: "Home", url: BASE + "/" },
+        { name: hub.title, url: hubUrl }
+      ])
+    ],
+    bodyHtml: hubBody
+  }));
+}
+

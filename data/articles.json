@@ -16,7 +16,8 @@
       "The climb has been steep. India had more than 100 million weekly active users in February 2026, when it sat second globally behind the US. Over the nine months before September, Asia-Pacific contributed the largest number of new weekly users, while Latin America posted the fastest growth rate. The report also points to heavy everyday use beyond work and study: more than 300 million people ask ChatGPT health-related questions each week, and more than 200 million seek finance-related help each month.",
       "OpenAI tied the momentum to its local push. It launched 'OpenAI for India' this year, announced in February at the India AI Impact Summit in New Delhi, to work with local partners on access, AI capabilities and workforce skills, and its partnership with the Tata Group includes plans for local AI infrastructure to support secure access to its most advanced models. The company also cited education partnerships with institutions including IIM Ahmedabad, AIIMS New Delhi and Manipal Academy of Higher Education, covering more than 1 lakh ChatGPT Edu licences, and said it plans to expand its OpenAI Certifications programme to India, with TCS becoming the first participating organisation outside the US.",
       "The report's other headline was about restraint. OpenAI said it paused frontier model training twice this year, held back the release of GPT-6.1 Astra, and raised the safety and alignment standards its most capable models must meet during training and before internal use and public release. It said the Hugging Face incident, along with frontier models whose cybersecurity capabilities reached the 'Critical' threshold under its Preparedness Framework, showed why safety, security and alignment risks need to be tackled much earlier in training.",
-      "Chief executive Sam Altman framed the approach as a question of control. \"As we look ahead to superintelligence, we must make deliberate choices about the kind of world we want to build,\" he said, adding that the company must preserve individual agency, freedom and humanity's control over its own future. He said OpenAI paused work and held back releases this year when it needed more time for safety and security."
+      "Chief executive Sam Altman framed the approach as a question of control. \"As we look ahead to superintelligence, we must make deliberate choices about the kind of world we want to build,\" he said, adding that the company must preserve individual agency, freedom and humanity's control over its own future. He said OpenAI paused work and held back releases this year when it needed more time for safety and security.",
+      "For India's technology workforce and students, the scale highlighted in OpenAI's Public Benefit Impact Report — also covered by [Business Standard](https://www.business-standard.com/technology/artificial-intelligence/india-chatgpt-s-largest-market-by-weekly-active-users-openai-report-126122200004_1.html) and [ThePrint](https://theprint.in/tech/chatgpt-has-1-2-billion-users-worldwide-largest-number-of-weekly-users-in-india-reveals-openai/3132818/) — reinforces why domestic AI engineering, evaluation, and enterprise deployment roles are accelerating alongside global remote hiring."
     ],
     "date": "2026-12-23",
     "publishedIso": "2026-12-23T08:02:00+05:30",
@@ -31,7 +32,9 @@
       "AI Adoption",
       "Sam Altman"
     ],
-    "featured": true
+    "featured": true,
+    "verifiedAt": "2026-12-23T10:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)"
   },
   {
     "slug": "mohanlal-ai-misuse-personality-voice-court-protection",
@@ -51,7 +54,8 @@
       "'There are many things, like my name and voice, that I have built over my 50-year film career. A lot of hard work has gone into achieving this,' Mohanlal said. 'I don't want to call it hardship, but rather professional hazards. Then, suddenly, one day, someone starts using your name and voice for things we know nothing about. Some people use our names to promote advertisements or products without any concern.'",
       "He drew a distinction between harmless content and more damaging misuse. 'Some things that are fun or humorous are fine, but there are also many issues that have a significant social impact,' he said, adding that he felt it was the right time to act. He noted that several actors from South India and other parts of the country had taken a similar path, and said, 'Fortunately, things worked out completely in my favour.'",
       "Mohanlal had approached the Delhi High Court earlier this year, and the court granted him interim personality-rights protection in April 2026. In recent months, Kamal Haasan, Amitabh Bachchan and Naga Chaitanya have also sought court protection against the misuse of their personality rights, reflecting a growing trend of Indian film stars turning to the courts as AI-generated imitations spread online.",
-      "Mohanlal is next awaiting the release of 'Athimanoharam', director Tharun Moorthy's second film with him after the 2025 hit 'Thudarum'. In it, he plays sub-inspector TS Lovelajan, and the film releases on December 24."
+      "Mohanlal is next awaiting the release of 'Athimanoharam', director Tharun Moorthy's second film with him after the 2025 hit 'Thudarum'. In it, he plays sub-inspector TS Lovelajan, and the film releases on December 24.",
+      "Legal observers note that Mohanlal's Delhi High Court action — reported by [India Today](https://www.indiatoday.in/movies/regional-cinema/story/mohanlal-personality-rights-delhi-high-court-ai-misuse-athimanoharam-3066422-2026-12-22) and [The Times of India](https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/someone-starts-using-your-name-and-voice-mohanlal-explains-why-he-moved-delhi-high-court-over-personality-rights/articleshow/136950544.cms) — builds on a growing series of Indian judicial orders curbing unauthorized generative AI voice cloning and deepfake endorsements without explicit consent."
     ],
     "publishedIso": "2026-12-23T08:46:00+05:30",
     "readTime": "3 min read",
@@ -67,7 +71,9 @@
       "Athimanoharam"
     ],
     "videoUrl": "https://www.youtube.com/embed/OE0tIlx6smE",
-    "videoTitle": "Athimanoharam - Official Trailer | Mohanlal | Tharun Moorthy | Ashiq Usman | Jakes Bejoy"
+    "videoTitle": "Athimanoharam - Official Trailer | Mohanlal | Tharun Moorthy | Ashiq Usman | Jakes Bejoy",
+    "verifiedAt": "2026-12-23T10:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)"
   },
   {
     "slug": "aakasamlo-oka-tara-netflix-streaming-december-25-dulquer-salmaan",

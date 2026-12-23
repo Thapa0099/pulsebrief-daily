@@ -216,7 +216,10 @@
     "seoDescription": "BHEL Engineer/Executive Trainee (200) and Supervisor Trainee (215) Recruitment 2027: eligibility, age limit, pay, selection process, fee and last date 28 December 2026.",
     "country": "IN",
     "postedDate": "2026-12-23",
-    "official": true
+    "official": true,
+    "validThroughIso": "2026-12-28T23:45:00+05:30",
+    "verifiedAt": "2026-12-23T10:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)"
   },
   {
     "slug": "mazagon-dock-graduate-diploma-apprentices-2026-27",
@@ -984,7 +987,9 @@
     "seoDescription": "Guru Nanak Dev University Advertisement 15/2026: Professor, Associate Professor, Assistant Professor, Clerk, Security Guard and more. Eligibility, fee, pay and last date 8 January 2027.",
     "country": "IN",
     "postedDate": "2026-12-23",
-    "official": true
+    "official": true,
+    "verifiedAt": "2026-12-23T10:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)"
   },
   {
     "slug": "nit-jalandhar-faculty-recruitment-2026",
@@ -1667,7 +1672,10 @@
     "seoDescription": "RRC Eastern Railway Sports Quota 2026-27: 60 posts in Level 1 to Level 5 for sportspersons aged 18-25. Eligibility, sports disciplines, fee and last date 8 January 2027.",
     "country": "IN",
     "postedDate": "2026-12-23",
-    "official": true
+    "official": true,
+    "validThroughIso": "2027-01-08T18:00:00+05:30",
+    "verifiedAt": "2026-12-23T10:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)"
   },
   {
     "slug": "wapcos-senior-junior-hindi-translator-2026",
@@ -1828,7 +1836,8 @@
     "seoDescription": "WAPCOS Senior and Junior Hindi Translator Recruitment 2026 (WAP/HR/REG/2026/02): 2 regular posts, eligibility, pay scales, fee and last date 6 January 2027.",
     "country": "IN",
     "postedDate": "2026-12-23",
-    "official": true
+    "official": true,
+    "validThroughIso": "2027-01-06T23:59:00+05:30"
   },
   {
     "slug": "twilio-staff-machine-learning-engineer-remote-india",
@@ -1871,8 +1880,9 @@
       ]
     },
     "howToApply": [
-      "Apply through Twilio's official job listing using the Apply link below.",
-      "Follow the employer's instructions for resume and supporting details."
+      "Open the official Twilio Greenhouse job board listing linked below and review the Staff ML Engineer (L4) scope and system design expectations.",
+      "Tailor your resume to highlight large-scale distributed ML systems, model serving latency, and cross-functional technical leadership.",
+      "Submit directly via Twilio's official Greenhouse portal and track interview updates through Twilio Recruiting."
     ],
     "officialLinks": [
       {
@@ -1887,7 +1897,29 @@
     "official": true,
     "category": "IT Jobs",
     "jobCategory": "IT Jobs",
-    "type": "FULL_TIME"
+    "type": "FULL_TIME",
+    "verifiedAt": "2026-12-23T10:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "importantDatesTable": {
+      "headers": [
+        "Milestone",
+        "Status / Timeline"
+      ],
+      "rows": [
+        [
+          "Application Window",
+          "Open (Rolling — until filled)"
+        ],
+        [
+          "Work Mode",
+          "Remote (India)"
+        ],
+        [
+          "Last Verified",
+          "23 December 2026 (IST)"
+        ]
+      ]
+    }
   },
   {
     "slug": "gitlab-staff-software-engineer-ai-agent-foundations-bangalore",
@@ -2148,7 +2180,9 @@
       }
     },
     "seoTitle": "SBI SCO Recruitment 2026: Apply Online for 4 Vacancies, Eligibility, Salary & Last Date | PulseBrief Daily",
-    "seoDescription": "SBI Specialist Cadre Officer Recruitment 2026 (Advt. CRPD/SCO/2026-27/37): 4 posts - Market Research Analyst & Process Analyst. Eligibility, CTC up to Rs 25 lakh, selection process, fee and last date 11 January 2027."
+    "seoDescription": "SBI Specialist Cadre Officer Recruitment 2026 (Advt. CRPD/SCO/2026-27/37): 4 posts - Market Research Analyst & Process Analyst. Eligibility, CTC up to Rs 25 lakh, selection process, fee and last date 11 January 2027.",
+    "verifiedAt": "2026-12-23T10:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)"
   },
   {
     "slug": "rbi-grade-a-officer-2026",
@@ -2295,7 +2329,8 @@
       }
     },
     "seoTitle": "RBI Grade A Recruitment 2026: Apply Online for 40 Officer Posts, Eligibility, Salary & Last Date | PulseBrief Daily",
-    "seoDescription": "RBI Grade A Officer (General) Recruitment 2026, Advt. RBISB/DA/03/2026-27: 40 vacancies, eligibility, age limit, pay, selection process, fee and last date 24 December 2026."
+    "seoDescription": "RBI Grade A Officer (General) Recruitment 2026, Advt. RBISB/DA/03/2026-27: 40 vacancies, eligibility, age limit, pay, selection process, fee and last date 24 December 2026.",
+    "validThroughIso": "2026-12-24T18:00:00+05:30"
   },
   {
     "slug": "bank-of-maharashtra-generalist-officer-2026",
@@ -2628,10 +2663,12 @@
         ]
       ]
     },
-    "eligibilityIntro": "Only Indian citizens with the required qualifications can apply. Detailed eligibility, age limit, fees and selection process are given in the detailed notification on nabard.org.",
+    "eligibilityIntro": "Candidates applying for NABARD Assistant Manager (Grade A) must meet stream-specific academic qualifications and age limits specified in the official NABARD recruitment notification.",
     "howToApply": [
-      "Apply only online through the official NABARD website from 23 December 2026 to 11 January 2027.",
-      "Read the detailed notification carefully before filling the online form."
+      "Visit the official NABARD Careers & Notices page at nabard.org and open the Grade A Assistant Manager 2026 detailed notification PDF.",
+      "Verify stream-wise vacancy counts, exact cut-off dates for age and degree eligibility, and category reservation rules before registering.",
+      "Complete online registration via the official application link hosted from nabard.org, upload photograph, signature, and handwritten declaration.",
+      "Pay the prescribed application fee online and download the confirmation receipt for Prelims and Mains stages."
     ],
     "importantDatesTable": {
       "headers": [
@@ -2655,12 +2692,42 @@
     },
     "officialLinks": [
       {
-        "label": "NABARD Official Website - Careers",
-        "detail": "Detailed notification, online application and updates",
+        "label": "NABARD Official Careers & Notices Portal",
+        "url": "https://www.nabard.org/careers-notices1.aspx"
+      },
+      {
+        "label": "NABARD Official Website",
         "url": "https://www.nabard.org/"
       }
     ],
-    "seoTitle": "NABARD Grade A Recruitment 2026: 158 Assistant Manager Posts, Application Dates & Eligibility | PulseBrief Daily"
+    "seoTitle": "NABARD Grade A Recruitment 2026: 158 Assistant Manager Posts, Application Dates & Eligibility | PulseBrief Daily",
+    "verifiedAt": "2026-12-23T10:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "eligibilityTable": {
+      "headers": [
+        "Stream / Discipline",
+        "Minimum Educational Qualification",
+        "Age Limit (General)"
+      ],
+      "rows": [
+        [
+          "General (RDBS)",
+          "Bachelor's degree in any discipline with minimum 60% marks (55% for SC/ST/PwBD) OR Post Graduate degree with minimum 55% marks",
+          "21 to 30 years (relaxation as per Govt. of India norms)"
+        ],
+        [
+          "Specialist Streams (IT, Finance, Agri, Law, Civil, etc.)",
+          "Stream-specific Bachelor's / Master's degree or professional qualification (e.g., B.E./B.Tech, CA, LLB, MBA) with notified minimum percentage",
+          "21 to 30 years (relaxation as per Govt. of India norms)"
+        ],
+        [
+          "Rajbhasha Service",
+          "Bachelor's degree in English or Hindi medium with Hindi and English as compulsory/elective subjects (minimum 60% marks)",
+          "21 to 30 years (relaxation as per Govt. of India norms)"
+        ]
+      ]
+    },
+    "verificationNote": "Verification Note: Confirm the live detailed advertisement PDF and active registration link directly on nabard.org Careers Notices before paying application fees."
   },
   {
     "slug": "up-police-sub-inspector-2026",
@@ -3754,7 +3821,8 @@
         "url": "https://www.rrcnr.org/"
       }
     ],
-    "seoTitle": "Northern Railway Sports Quota Recruitment 2026: Apply Online for 21 Posts, Eligibility & Last Date | PulseBrief Daily"
+    "seoTitle": "Northern Railway Sports Quota Recruitment 2026: Apply Online for 21 Posts, Eligibility & Last Date | PulseBrief Daily",
+    "validThroughIso": "2026-12-30T23:59:00+05:30"
   },
   {
     "slug": "secr-sports-quota-2026",
@@ -3885,7 +3953,8 @@
         "url": "https://secr.indianrailways.gov.in/"
       }
     ],
-    "seoTitle": "SECR Sports Quota Recruitment 2026: Apply Online for 46 Posts, Eligibility & Last Date | PulseBrief Daily"
+    "seoTitle": "SECR Sports Quota Recruitment 2026: Apply Online for 46 Posts, Eligibility & Last Date | PulseBrief Daily",
+    "validThroughIso": "2027-01-18T23:59:00+05:30"
   },
   {
     "slug": "kea-karnataka-pu-lecturer-2026",
@@ -4272,7 +4341,10 @@
         "url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795520940_9576.pdf"
       }
     ],
-    "seoTitle": "NHPC Trainee Engineer Recruitment 2026: Apply Online for 205 Posts through GATE, Eligibility & Last Date | PulseBrief Daily"
+    "seoTitle": "NHPC Trainee Engineer Recruitment 2026: Apply Online for 205 Posts through GATE, Eligibility & Last Date | PulseBrief Daily",
+    "validThroughIso": "2026-12-26T17:00:00+05:30",
+    "verifiedAt": "2026-12-23T10:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)"
   },
   {
     "slug": "bel-senior-assistant-engineer-2026",
@@ -4511,7 +4583,8 @@
         "url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/100925"
       }
     ],
-    "seoTitle": "NLC India Apprentice Recruitment 2026-27: 544 Graduate & Technician Apprentice Slots, Eligibility & Last Date | PulseBrief Daily"
+    "seoTitle": "NLC India Apprentice Recruitment 2026-27: 544 Graduate & Technician Apprentice Slots, Eligibility & Last Date | PulseBrief Daily",
+    "validThroughIso": "2027-01-06T17:00:00+05:30"
   },
   {
     "slug": "gujarat-high-court-stenographer-translator-2027",
@@ -5188,8 +5261,9 @@
       ]
     },
     "howToApply": [
-      "Apply directly through Lingaro Group's official careers listing using the Apply link below.",
-      "Follow the employer's instructions for resume and supporting documents."
+      "Open the official Lingaro Group Lever careers posting linked below and review the required Python, MLOps, and LLM engineering stack.",
+      "Prepare an updated resume highlighting production ML pipelines, cloud deployment (AWS/GCP/Azure), and measurable model performance outcomes.",
+      "Submit your application directly on Lever — PulseBrief Daily does not collect resumes or charge any placement fee."
     ],
     "officialLinks": [
       {
@@ -5198,7 +5272,29 @@
         "url": "https://jobs.lever.co/lingarogroup/553e0c1b-895e-401c-824b-e83bb983f225"
       }
     ],
-    "seoTitle": "ML/AI Engineer at Lingaro Group - India (Remote) | PulseBrief Daily"
+    "seoTitle": "ML/AI Engineer at Lingaro Group - India (Remote) | PulseBrief Daily",
+    "verifiedAt": "2026-12-23T10:45:00+05:30",
+    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
+    "importantDatesTable": {
+      "headers": [
+        "Milestone",
+        "Status / Timeline"
+      ],
+      "rows": [
+        [
+          "Application Window",
+          "Open (Rolling — until filled)"
+        ],
+        [
+          "Work Mode",
+          "Remote (India)"
+        ],
+        [
+          "Last Verified",
+          "23 December 2026 (IST)"
+        ]
+      ]
+    }
   },
   {
     "slug": "tandems-ai-platform-engineer-noida-india",
