@@ -145,6 +145,78 @@ if (rawYoutubeIframes > 0) errors.push(`Found ${rawYoutubeIframes} raw YouTube i
 
 // 3b. Personal-name guard: no personal name of the site owner (case-insensitive)
 // in built HTML/XML, data files, templates, RSS, or README.
+// 3a. Job category landing pages, 4-level job breadcrumbs, JobPosting completeness, IndexNow key
+const jobCatSlugs = ["all-india-govt-jobs", "state-govt-jobs", "bank-jobs", "teaching-jobs", "engineering-jobs", "railway-jobs", "police-defence-jobs", "it-jobs"];
+const jobCatNames = ["All India Govt Jobs", "State Govt Jobs", "Bank Jobs", "Teaching Jobs", "Engineering Jobs", "Railway Jobs", "Police/Defence Jobs", "IT Jobs"];
+const catSlugOf = (c = "") => String(c).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+let jobCategoryPagesOk = 0;
+let jobCategoryCardsTotal = 0;
+for (let i = 0; i < jobCatSlugs.length; i++) {
+  const cs = jobCatSlugs[i];
+  const loc = `${BASE}/jobs/${cs}/`;
+  const fp = join(ROOT, "jobs", cs, "index.html");
+  if (!existsSync(fp)) { errors.push(`Missing job category landing page: ${loc}`); continue; }
+  if (!sitemapLocs.includes(loc)) errors.push(`Job category page missing from sitemap.xml: ${loc}`);
+  const html = readFileSync(fp, "utf8");
+  const lds = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => { try { return JSON.parse(m[1]); } catch { return null; } });
+  const coll = lds.find((x) => x && x["@type"] === "CollectionPage");
+  const bc = lds.find((x) => x && x["@type"] === "BreadcrumbList");
+  const cards = (html.match(/class="job-card"/g) || []).length;
+  jobCategoryCardsTotal += cards;
+  let ok = true;
+  if (!coll || !coll.mainEntity || coll.mainEntity["@type"] !== "ItemList") { errors.push(`Missing CollectionPage/ItemList JSON-LD on ${loc}`); ok = false; }
+  else if (coll.mainEntity.numberOfItems !== cards) { errors.push(`ItemList count ${coll.mainEntity.numberOfItems} != ${cards} job cards on ${loc}`); ok = false; }
+  if (!bc || bc.itemListElement.length !== 3 || bc.itemListElement[1].item !== `${BASE}/jobs/` || bc.itemListElement[2].name !== jobCatNames[i]) { errors.push(`BreadcrumbList invalid on ${loc}`); ok = false; }
+  if (cards < 20) { errors.push(`Only ${cards} job cards on ${loc} (expected 20-30 active listings)`); ok = false; }
+  for (const other of jobCatSlugs) if (!html.includes(`href="/jobs/${other}/"`)) { errors.push(`Category page ${loc} does not link to /jobs/${other}/`); ok = false; }
+  if (!/t\.me\/pulsebriefdaily/.test(html) || !/whatsapp\.com\/channel/.test(html)) { errors.push(`Channel alert links missing on ${loc}`); ok = false; }
+  if (!/buttondown/.test(html)) { errors.push(`Newsletter box missing on ${loc}`); ok = false; }
+  if (ok) jobCategoryPagesOk++;
+}
+let jobBreadcrumb4Ok = 0;
+let jobPostingPages = 0;
+let jobPostingMissingValidThrough = 0;
+const jobPostingFieldIssues = [];
+for (const j of jobs) {
+  const fp = join(ROOT, "jobs", j.slug, "index.html");
+  if (!existsSync(fp)) continue;
+  const html = readFileSync(fp, "utf8");
+  const cs = catSlugOf(j.jobCategory || j.category);
+  const lds = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => { try { return JSON.parse(m[1]); } catch { return null; } });
+  const bc = lds.find((x) => x && x["@type"] === "BreadcrumbList");
+  const nav = (html.match(/<nav class="breadcrumbs"[\s\S]*?<\/nav>/) || [""])[0];
+  if (bc && bc.itemListElement.length === 4 && bc.itemListElement[2].item === `${BASE}/jobs/${cs}/` && nav.includes(`href="/jobs/${cs}/"`)) jobBreadcrumb4Ok++;
+  else errors.push(`Job page /jobs/${j.slug}/ lacks 4-level breadcrumb to /jobs/${cs}/`);
+  const jp = lds.find((x) => x && x["@type"] === "JobPosting");
+  if (!jp) continue;
+  jobPostingPages++;
+  const req = ["@context", "@type", "title", "description", "datePosted", "employmentType", "hiringOrganization"];
+  for (const k of req) {
+    const val = jp[k];
+    if (val === undefined || val === null || val === "" || (k === "hiringOrganization" && !val.name)) jobPostingFieldIssues.push(`${j.slug}:${k}`);
+  }
+  if (!(jp.jobLocation && jp.jobLocation.address) && !(jp.jobLocationType && jp.applicantLocationRequirements)) jobPostingFieldIssues.push(`${j.slug}:jobLocation`);
+  if (jp.datePosted && Number.isNaN(new Date(jp.datePosted).getTime())) jobPostingFieldIssues.push(`${j.slug}:datePosted-invalid`);
+  if (jp.validThrough === undefined || jp.validThrough === "") {
+    jobPostingMissingValidThrough++;
+    if (j.validThroughIso || j.lastDateIso) jobPostingFieldIssues.push(`${j.slug}:validThrough`);
+  } else if (Number.isNaN(new Date(jp.validThrough).getTime())) jobPostingFieldIssues.push(`${j.slug}:validThrough-invalid`);
+}
+if (jobPostingFieldIssues.length) errors.push(`JobPosting field issues: ${jobPostingFieldIssues.slice(0, 10).join(", ")}`);
+let indexNowKeyOk = false;
+{
+  const k = String(site.indexNowKey || "").trim();
+  const kf = join(ROOT, k + ".txt");
+  indexNowKeyOk = /^[a-f0-9]{8,128}$/i.test(k) && existsSync(kf) && readFileSync(kf, "utf8").trim() === k;
+  if (!indexNowKeyOk) errors.push("IndexNow key file missing or does not contain exactly the key from data/site.json");
+}
+const jobsIndexHtml = readFileSync(join(ROOT, "jobs/index.html"), "utf8");
+const homeFooterHtml = readFileSync(join(ROOT, "index.html"), "utf8");
+for (const cs of jobCatSlugs) {
+  if (!jobsIndexHtml.includes(`href="/jobs/${cs}/"`)) errors.push(`/jobs/ does not link to /jobs/${cs}/`);
+  if (!homeFooterHtml.includes(`href="/jobs/${cs}/"`)) errors.push(`Homepage footer does not link to /jobs/${cs}/`);
+}
+
 let personalNameHits = 0;
 const personalNameFiles = [];
 function walkFiles(dir) {
@@ -203,6 +275,12 @@ const summary = {
     seoOptimizedHits,
     manualAdSlotHits,
     personalNameHits,
+    jobCategoryPagesOk,
+    jobCategoryCardsTotal,
+    jobBreadcrumb4Ok,
+    jobPostingPages,
+    jobPostingMissingValidThrough,
+    indexNowKeyOk,
   }
 };
 

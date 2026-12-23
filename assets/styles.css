@@ -1222,3 +1222,15 @@ body { transition: background-color 0.2s ease, color 0.2s ease; }
   .channel-cta-actions { width: 100%; }
   .channel-btn { flex: 1 1 140px; justify-content: center; }
 }
+
+/* Job category directory (crawlable /jobs/<category>/ landing pages) */
+.job-cat-directory { margin: 28px 0 8px; padding: 18px; border: 1px solid var(--border, #e2e8f0); border-radius: 14px; background: var(--surface, #fff); }
+.job-cat-directory-title { font-size: 1.1rem; margin: 0 0 12px; }
+.job-cat-directory-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.job-cat-dir-link { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--border, #e2e8f0); border-radius: 999px; font-weight: 600; font-size: 0.9rem; color: var(--ink); text-decoration: none; background: var(--surface-alt, #f8fafc); }
+.job-cat-dir-link:hover { border-color: #4338ca; color: #4338ca; }
+.job-cat-dir-link.current { background: #4338ca; border-color: #4338ca; color: #fff; }
+.job-cat-banner .breadcrumbs { padding: 0 0 10px; }
+.job-cat-guide-link { margin: 20px 0 0; color: var(--ink-muted); }
+.footer-cat-directory { margin-top: 24px; padding-top: 18px; border-top: 1px solid rgba(148, 163, 184, 0.25); }
+.footer-cat-directory ul { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }

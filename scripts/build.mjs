@@ -363,6 +363,12 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
           </ul>
         </div>
       </div>
+      <nav class="footer-cat-directory" aria-labelledby="footer-cat-heading">
+        <h4 id="footer-cat-heading">Browse by Category</h4>
+        <ul>
+          ${JOB_CATEGORY_PAGES.map((c) => `<li><a href="/jobs/${esc(c.slug)}/">${esc(c.name)}</a></li>`).join("\n          ")}
+        </ul>
+      </nav>
       <div class="footer-bottom">
         <span>&copy; 2026 ${esc(site.name)} · Edited by <a href="/about/#editor" style="color:inherit;text-decoration:underline;">PulseBrief Daily Editorial Desk</a>. Verified Indian government &amp; AI/IT job alerts and daily AI coverage.</span>
       </div>
@@ -654,6 +660,95 @@ const JOB_CATEGORIES = ["All India Govt Jobs", "State Govt Jobs", "Bank Jobs", "
 
 function jobCatSlug(c = "") {
   return String(c).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+
+// Dedicated crawlable landing pages for each job category (/jobs/<cat-slug>/).
+const JOB_CATEGORY_PAGES = [
+  {
+    name: "All India Govt Jobs",
+    title: "Latest All India Govt Jobs 2026–2027 — Verified UPSC, SSC & Central Vacancies",
+    h1: "Latest All India Government Jobs",
+    description: "Current central government job openings from UPSC, SSC, SEBI and other All India recruiting bodies, each checked against the official notification with eligibility, dates and apply links.",
+    intro: "This page brings together active All India recruitment notices issued by central government bodies such as the Union Public Service Commission (UPSC), the Staff Selection Commission (SSC), regulators like SEBI, and other national-level organisations. Every listing links to the official notification or application portal, and we note eligibility, vacancies and the last date to apply so you can decide quickly whether a post suits you."
+  },
+  {
+    name: "State Govt Jobs",
+    title: "Latest State Govt Jobs 2026–2027 — Verified State PSC & Department Vacancies",
+    h1: "Latest State Government Jobs",
+    description: "Active state government vacancies from State Public Service Commissions, state departments, boards and corporations across India, with official links, eligibility and application deadlines.",
+    intro: "Here you will find current recruitment notices from State Public Service Commissions, state government departments, subordinate service boards, electricity boards and state corporations across India. Each opening is checked against the official state recruitment portal, and the listing shows the qualification required, the number of posts where announced, and the closing date for applications."
+  },
+  {
+    name: "Bank Jobs",
+    title: "Latest Bank Jobs 2026–2027 — Verified SBI, IBPS & RBI Vacancies",
+    h1: "Latest Bank Jobs",
+    description: "Verified bank recruitment for SBI, IBPS, RBI, NABARD and other public sector banks, including PO, clerk and specialist officer posts, with official portals, eligibility and last dates.",
+    intro: "This page tracks active bank recruitment from the State Bank of India (SBI), the Institute of Banking Personnel Selection (IBPS), the Reserve Bank of India (RBI), NABARD and other public sector and regional rural banks. It covers probationary officer, clerk, specialist officer and Grade A/B posts, and every listing points to the bank's or IBPS's official application portal with eligibility and important dates."
+  },
+  {
+    name: "Teaching Jobs",
+    title: "Latest Teaching Jobs 2026–2027 — Verified Faculty, Lecturer & Professor Vacancies",
+    h1: "Latest Teaching & Faculty Jobs",
+    description: "Current teaching and faculty openings at universities, AIIMS and medical institutes, NITs, colleges and state education departments, with official notifications, eligibility and deadlines.",
+    intro: "Find active teaching and faculty recruitment from central and state universities, AIIMS and other medical institutes, NITs, colleges, and state education departments. Listings include professor, associate professor, assistant professor, lecturer, senior resident and school-level posts, each linked to the institution's official recruitment notice with qualification and experience requirements."
+  },
+  {
+    name: "Engineering Jobs",
+    title: "Latest Engineering Jobs 2026–2027 — Verified PSU & Govt Engineering Vacancies",
+    h1: "Latest Government & PSU Engineering Jobs",
+    description: "Verified engineering recruitment from PSUs such as BHEL, NHPC, BEL and BARC, plus government engineering departments, covering trainee, executive and apprentice posts with official links.",
+    intro: "This page lists current engineering openings with public sector undertakings and government engineering organisations, including BHEL, NHPC, BEL, BARC, NLC and shipbuilding and power companies. It covers engineer trainee, executive trainee, supervisor and apprentice posts for diploma and degree holders, and each entry links to the official PSU careers page or notification."
+  },
+  {
+    name: "Railway Jobs",
+    title: "Latest Railway Jobs 2026–2027 — Verified RRB, RRC & Railway Apprentice Vacancies",
+    h1: "Latest Railway Jobs",
+    description: "Active Indian Railways recruitment from Railway Recruitment Boards (RRB) and zonal Railway Recruitment Cells (RRC), including apprentice and sports quota notices, with official links and dates.",
+    intro: "Here we collect active Indian Railways recruitment notices from the Railway Recruitment Boards (RRB) and the zonal Railway Recruitment Cells (RRC), including apprentice, technician, sports quota and departmental openings. Every listing links to the official railway recruitment portal and summarises eligibility, vacancies, fees and the last date to apply."
+  },
+  {
+    name: "Police/Defence Jobs",
+    title: "Latest Police & Defence Jobs 2026–2027 — Verified Police, Army, Navy & Paramilitary Vacancies",
+    h1: "Latest Police & Defence Jobs",
+    description: "Verified police and defence recruitment including UPSC NDA, Indian Army, Navy, Air Force, CAPF, state police and paramilitary openings, with official notifications, eligibility and closing dates.",
+    intro: "This page covers active police and defence recruitment, including UPSC NDA and CDS entries, Indian Army, Navy and Air Force openings, Central Armed Police Forces, state police constable and sub-inspector posts, and defence civilian and apprentice vacancies. Each notice is checked against the official recruitment website, with age limits, physical and educational eligibility and application deadlines shown where published."
+  },
+  {
+    name: "IT Jobs",
+    title: "Latest IT & AI Jobs in India 2026–2027 — Verified Software, ML & Tech Openings",
+    h1: "Latest IT & AI Jobs in India",
+    description: "Current software engineering, AI, machine learning and technology roles hiring in India or remotely, sourced directly from official employer career boards with role details and apply links.",
+    intro: "Find current IT and AI career openings hiring in India or remotely, including software engineering, machine learning, AI platform, data and technical services roles at technology companies. Unlike government notifications, most of these roles are hired on a rolling basis, so each listing links straight to the employer's official careers page where you can check whether the role is still open."
+  }
+].map((c) => ({ ...c, slug: jobCatSlug(c.name) }));
+const JOB_CATEGORY_HUBS = {
+  "bank-jobs": "banking-specialist-officer-jobs",
+  "teaching-jobs": "university-teaching-recruitment",
+  "engineering-jobs": "indian-engineering-recruitment",
+  "railway-jobs": "railway-recruitment",
+  "it-jobs": "ai-jobs-india"
+};
+function jobCategoryPageFor(j) {
+  const slug = jobCatSlug(j.jobCategory || j.category);
+  return JOB_CATEGORY_PAGES.find((c) => c.slug === slug) || null;
+}
+function renderJobCategoryDirectory(currentSlug = "", headingId = "job-cat-directory-heading") {
+  return `<nav class="job-cat-directory" aria-labelledby="${headingId}">
+    <h2 id="${headingId}" class="job-cat-directory-title">Browse Jobs by Category</h2>
+    <ul class="job-cat-directory-list">
+      ${JOB_CATEGORY_PAGES.map((c) => `<li><a class="job-cat-dir-link${c.slug === currentSlug ? " current" : ""}" href="/jobs/${esc(c.slug)}/"${c.slug === currentSlug ? ' aria-current="page"' : ""}>${jobCatIcon(c.slug)}<span>${esc(c.name)}</span></a></li>`).join("\n      ")}
+      <li><a class="job-cat-dir-link job-cat-dir-all" href="/jobs/">${jobCatIcon("all")}<span>All Job Alerts</span></a></li>
+    </ul>
+  </nav>`;
+}
+function renderJobCategorySearch(catName) {
+  return `<div class="job-filter job-filter-search-only" data-job-filter>
+    <div class="job-filter-head">
+      <span class="job-filter-label"><span class="job-filter-label-icon" aria-hidden="true">&#128188;</span> Search ${esc(catName)}</span>
+      <label class="job-search"><span class="sr-only">Search ${esc(catName)}</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" class="job-search-input" placeholder="Search jobs, boards, posts…" autocomplete="off" /></label>
+    </div>
+    <p class="job-filter-status" aria-live="polite"></p>
+  </div>`;
 }
 
 function renderJobFilterBar(depth = 0, withSearch = true) {
@@ -979,6 +1074,7 @@ const jobsBody = `
   <div class="job-grid" data-job-grid>
     ${jobs.map((j) => renderJobCard(j, 1)).join("")}
   </div>
+  ${renderJobCategoryDirectory("", "jobs-cat-directory-heading")}
   ${renderHubStrip("jobs-hubs-heading", "Recruitment Guides &amp; Exam Hubs", "hubs")}
   ${renderAdSlot("jobs-bottom")}
   ${renderNewsletter()}
@@ -1304,9 +1400,11 @@ for (const j of jobs) {
     directApply: true,
     url: BASE + "/jobs/" + j.slug + "/"
   };
+  const jobCatPage = jobCategoryPageFor(j);
   const jobBreadcrumbLd = breadcrumbLd([
     { name: "Home", url: BASE + "/" },
-    { name: "Job Alerts", url: BASE + "/jobs/" },
+    { name: "Govt & IT Jobs", url: BASE + "/jobs/" },
+    ...(jobCatPage ? [{ name: jobCatPage.name, url: BASE + "/jobs/" + jobCatPage.slug + "/" }] : []),
     { name: j.title, url: BASE + "/jobs/" + j.slug + "/" }
   ]);
 
@@ -1359,7 +1457,8 @@ for (const j of jobs) {
   <div class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="/">Home</a> <span>/</span>
-      <a href="/jobs/">Job Alerts</a> <span>/</span>
+      <a href="/jobs/">Govt &amp; IT Jobs</a> <span>/</span>
+      ${jobCatPage ? `<a href="/jobs/${esc(jobCatPage.slug)}/">${esc(jobCatPage.name)}</a> <span>/</span>` : ""}
       <span>${esc(j.title)}</span>
     </nav>
 
@@ -1408,6 +1507,7 @@ for (const j of jobs) {
       <div class="job-bottom-cta">
         <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer" data-track="official_application_click" data-track-label="${esc(j.slug)}">${isIT ? "Apply on Official Careers Page" : "Apply Online on the Official Portal"} &rarr;</a>
         <a class="btn btn-outline" href="/jobs/">Browse More Jobs</a>
+        ${jobCatPage ? `<a class="btn btn-outline" href="/jobs/${esc(jobCatPage.slug)}/">More ${esc(jobCatPage.name)}</a>` : ""}
       </div>
       ${isIT ? "" : '<p class="job-disclaimer-note">Details above are compiled from the official recruitment notification. Candidates should read the official notification carefully before applying, as dates and vacancies may be revised by the recruiting organisation.</p>'}
     </article>
@@ -1723,6 +1823,7 @@ for (const pg of staticPages) {
   const urls = [
     { loc: `${BASE}/`, lastmod: site.lastUpdated, changefreq: "daily", priority: "1.0" },
     ...site.categories.filter((c) => c.id !== "sports" && c.id !== "entertainment").map((c) => ({ loc: `${BASE}/${c.path}`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.9" })),
+    ...JOB_CATEGORY_PAGES.map((c) => ({ loc: `${BASE}/jobs/${c.slug}/`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.85" })),
     ...TOPIC_HUBS.map((h) => ({ loc: `${BASE}/hubs/${h.slug}/`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.85" })),
     ...articles.filter((a) => a.category !== "sports" && a.category !== "entertainment").map((a) => ({ loc: `${BASE}/articles/${a.slug}/`, lastmod: a.verifiedAt || a.publishedIso || site.editionDate, changefreq: "weekly", priority: "0.8" })),
     ...jobs.map((j) => ({ loc: `${BASE}/jobs/${j.slug}/`, lastmod: j.verifiedAt || j.postedDate || site.editionDate, changefreq: "daily", priority: isJobExpired(j) ? "0.4" : "0.8" })),
@@ -1781,6 +1882,12 @@ ${recent.map((a) => `  <url>
   } else if (existsSync(adsTxtPath)) {
     unlinkSync(adsTxtPath);
   }
+}
+
+// 8b. IndexNow key file: https://pulsebriefdaily.com/<key>.txt must contain only the key.
+{
+  const indexNowKey = String(site.indexNowKey || "").trim();
+  if (/^[a-f0-9]{8,128}$/i.test(indexNowKey)) writeOut(indexNowKey + ".txt", indexNowKey);
 }
 
 // 9. .nojekyll so GitHub Pages serves static output directly
@@ -1862,3 +1969,71 @@ for (const hub of TOPIC_HUBS) {
   }));
 }
 
+
+// 11. Dedicated job category landing pages (/jobs/<cat-slug>/)
+for (const cat of JOB_CATEGORY_PAGES) {
+  const catJobs = jobs.filter((j) => jobCatSlug(j.jobCategory || j.category) === cat.slug);
+  const activeCatJobs = catJobs.filter((j) => !isJobExpired(j));
+  const listedJobs = activeCatJobs.length ? activeCatJobs : catJobs;
+  const catUrl = `${BASE}/jobs/${cat.slug}/`;
+  const hubSlug = JOB_CATEGORY_HUBS[cat.slug];
+  const hub = hubSlug ? TOPIC_HUBS.find((h) => h.slug === hubSlug) : null;
+  const body = `
+<section class="cat-banner job-cat-banner">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>/</span>
+      <a href="/jobs/">Govt &amp; IT Jobs</a> <span>/</span>
+      <span>${esc(cat.name)}</span>
+    </nav>
+    <span class="pill pill-jobs">${esc(cat.name)} &middot; Updated Daily</span>
+    <h1>${esc(cat.h1)}</h1>
+    <p>${esc(cat.intro)}</p>
+  </div>
+</section>
+<div class="container">
+  ${renderChannelBar("jobs")}
+  <section class="section job-cat-listing" aria-labelledby="job-cat-list-heading">
+    <div class="section-header section-jobs">
+      <h2 id="job-cat-list-heading" class="section-title">Active ${esc(cat.name)}</h2>
+      <a class="section-more" href="/jobs/">All Job Alerts &rarr;</a>
+    </div>
+    ${renderJobCategorySearch(cat.name)}
+    <div class="job-grid" data-job-grid>
+      ${listedJobs.map((j) => renderJobCard(j, 2)).join("")}
+    </div>
+  </section>
+  ${hub ? `<section class="section" aria-labelledby="job-cat-hub-heading">
+    <div class="section-header">
+      <h2 id="job-cat-hub-heading" class="section-title">Related Recruitment Guide</h2>
+    </div>
+    <div class="hub-grid">
+      <a class="hub-card" href="/hubs/${esc(hub.slug)}/" data-track="category_view" data-track-label="${esc(hub.slug)}">
+        <span class="hub-card-kicker">${esc(hub.kicker)}</span>
+        <h3>${esc(hub.title)}</h3>
+        <p>${esc(hub.description)}</p>
+      </a>
+    </div>
+  </section>` : `<p class="job-cat-guide-link">Preparing for exams? See our <a href="/jobs/#hubs">Recruitment Guides &amp; Exam Hubs</a>.</p>`}
+  ${renderJobCategoryDirectory(cat.slug, "job-cat-" + cat.slug + "-directory-heading")}
+  ${renderNewsletter()}
+</div>`;
+
+  writeOut(`jobs/${cat.slug}/index.html`, renderLayout({
+    title: `${cat.title} | ${site.name}`,
+    description: cat.description,
+    canonicalPath: `jobs/${cat.slug}/`,
+    ogImage: "assets/images/job-alerts.jpg",
+    depth: 2,
+    activeNav: "jobs",
+    jsonLd: [
+      collectionLd({ name: cat.h1, description: cat.description, path: `jobs/${cat.slug}/`, items: listedJobs.map((j) => ({ url: `${BASE}/jobs/${j.slug}/`, name: j.title })) }),
+      breadcrumbLd([
+        { name: "Home", url: BASE + "/" },
+        { name: "Govt & IT Jobs", url: BASE + "/jobs/" },
+        { name: cat.name, url: catUrl }
+      ])
+    ],
+    bodyHtml: body
+  }));
+}
