@@ -1,5 +1,197 @@
 [
   {
+    "slug": "india-sovereign-ai-cdac-3300-gpu-cluster-delay-chip-shortage",
+    "title": "India's Sovereign AI GPU Cluster Faces 12–18 Month Delay as Global Chip Supply Tightens",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "C-DAC's tender to procure 3,300 GPUs for its Pune sovereign AI cluster could face a 12 to 18 month delay as global demand strains high-performance chip supplies and vendors weigh sourcing and pricing risks.",
+    "keyTakeaways": [
+      "C-DAC floated a tender on 28 November 2026 for its Pune facility to procure 3,300 GPUs intended to power sovereign AI applications for public utilities.",
+      "An internal assessment by C-DAC leadership points to a potential 12 to 18 month delay as global GPU supply remains tight and vendors reassess sourcing and pricing risks.",
+      "Separately, C-DAC pushed the bid deadline for its IndiaAI GPU empanelment tender (C-DAC/GPU/01/2026) five times, reaching 22 December 2026, as cloud providers flagged the absence of minimum utilisation guarantees."
+    ],
+    "body": [
+      "India's push to build domestic compute infrastructure for sovereign artificial intelligence has run into a hard physical constraint: a global shortage of high-performance graphics processing units. According to a report by Mint on 24 December 2026, an internal assessment by leadership at the Centre for Development of Advanced Computing (C-DAC) indicates that the government-funded institution's plan to assemble a 3,300-GPU cluster at its Pune facility could face a delay of 12 to 18 months.",
+      "C-DAC floated the Pune GPU procurement tender on 28 November 2026 to acquire more than 3,000 high-performance accelerators earmarked for sovereign AI models and public-utility workloads. While the tender process remains formally underway, global hyperscaler demand for frontier training and inference chips has left hardware vendors juggling long lead times, allocation bottlenecks, and currency and pricing exposure.",
+      "The supply crunch is not isolated to a single tender. Earlier in December, C-DAC extended the bid submission deadline for its broader IndiaAI GPU empanelment tender (C-DAC/GPU/01/2026) for a fifth time, pushing the close to 22 December 2026 — 54 calendar days past the original 29 October deadline. Industry analyses noted that commercial GPU cloud providers were cautious about committing to the Request for Empanelment because it required at least 512 AI compute units in a single Indian data centre or a ₹10 crore deployment guarantee without offering minimum workload or revenue commitments in return.",
+      "At the same time, pricing on the existing IndiaAI Compute Portal has been sharply discounted to keep domestic researchers and startups competitive. Single-GPU on-demand rates on the portal have been listed at ₹153 per hour for NVIDIA H100 SXM, ₹140 per hour for H200 SXM, and ₹290.70 per hour for B200 SXM — roughly 60% to 72% below commercial Indian list prices even before government subsidies of up to 40%. That aggressive pricing helps startups and academic labs, but it also narrows margins for infrastructure bidders when global hardware costs remain elevated.",
+      "For India's sovereign AI programmes — including indigenous language-model initiatives such as BharatGen and private deep-tech teams backed under the IndiaAI Mission — a 12 to 18 month slip in dedicated public compute capacity carries real operational consequences. Training and fine-tuning large Indian-language and domain-specific models for healthcare, agriculture, and governance requires sustained, predictable clusters of interconnected GPUs rather than sporadic spot capacity.",
+      "The bottleneck also highlights a wider structural tension in India's AI buildout. While the government recently told Parliament that installed data centre capacity across the country has climbed nearly five-fold since 2020 to about 1,800 MW, physical buildings and power connections are only half the equation. Securing timely allocations of frontier AI silicon from a handful of global suppliers remains a critical vulnerability.",
+      "What happens next will test how India balances public procurement rules with global semiconductor market realities. Analysts watching the IndiaAI Mission say faster procurement may require flexible multi-vendor hardware frameworks, clearer utilisation assurances for domestic cloud operators, and deeper long-term partnerships with both established GPU makers and emerging accelerator suppliers so sovereign AI timelines do not fall behind global model cycles."
+    ],
+    "date": "2026-12-26",
+    "publishedIso": "2026-12-26T00:15:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/india-sovereign-ai-cdac-3300-gpu-cluster-delay-chip-shortage.jpg",
+    "imageAlt": "High-performance supercomputer server racks in a compute facility",
+    "imageCredit": "Photo: Argonne National Laboratory · CC BY-SA 2.0, via Wikimedia Commons",
+    "tags": [
+      "IndiaAI",
+      "C-DAC",
+      "GPUs",
+      "Sovereign AI",
+      "Semiconductors"
+    ],
+    "featured": true,
+    "verifiedAt": "2026-12-26T00:15:00+05:30",
+    "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
+    "sourceName": "Mint",
+    "sourceUrl": "https://www.livemint.com/ai/india-ai-mission-c-dac-gpu-shortage-gpu-procurement-sovereign-ai-artificial-intelligence-bharatgen-sarvam-meity-11798008871069.html"
+  },
+  {
+    "slug": "india-semicon-2-design-pillar-ten-indigenous-chips-edge-ai",
+    "title": "India Launches Semicon 2.0 Design Pillar and Unveils Ten Indigenous Chips From Edge AI to Radar",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "MeitY has launched the Design Pillar of Semicon 2.0 targeting 40% of the global chip design workforce by 2032, alongside the unveiling of ten Indian-designed chips spanning 12 nm edge AI processors, radar, and EV battery monitors.",
+    "keyTakeaways": [
+      "Union IT Minister Ashwini Vaishnaw launched the Design Pillar of Semicon 2.0 and its application portal, targeting a 40% share of the global chip design workforce by 2032.",
+      "The programme introduces a co-investment funding model aimed at building domestic ownership of semiconductor intellectual property and placing at least one Indian company among the world's top five chip design firms by 2037.",
+      "Ten Indian companies backed under the Design Linked Incentive (DLI) Scheme unveiled locally designed chips ranging from Netrasemi's 12 nm edge AI video-analytics processor to radar beamformers and automotive sensors."
+    ],
+    "body": [
+      "India has formally moved into the next stage of its national semiconductor roadmap, launching the Design Pillar of Semicon 2.0 alongside the unveiling of ten indigenous chips designed by Indian companies under the first phase of the programme. Union Minister for Electronics and Information Technology Ashwini Vaishnaw launched the initiative and its application portal, framing the shift as a move from learning foundational execution to building globally competitive semiconductor intellectual property.",
+      "According to statements from the Ministry of Electronics and Information Technology (MeitY) reported by BW Disrupt and Dataquest, Semicon 2.0 sets two headline long-term benchmarks for India's chip-design ecosystem: expanding India's share of the global semiconductor chip design workforce to 40% by 2032, and developing at least one domestic firm among the world's top five chip design companies by 2037.",
+      "To get there, the new Design Pillar introduces a co-investment funding model and widens eligibility so more Indian fabless startups and product companies can access capital for tape-outs, EDA tooling, and IP creation. Historically, India has housed massive engineering centres for multinational semiconductor giants, yet the resulting patents and product revenues remained overseas. Semicon 2.0 is explicitly structured to shift the centre of gravity toward Indian-owned chip products.",
+      "The policy launch was paired with tangible silicon proof points from Semicon 1.0's Design Linked Incentive (DLI) Scheme. Ten DLI-backed Indian firms, along with two additional deep-tech companies, showcased chips designed in India covering edge artificial intelligence, radar systems, electric-vehicle battery management, motor drivers, and health-monitoring wearables.",
+      "Among the standout edge-AI designs unveiled was a 12 nm processor built by Netrasemi designed to run video analytics — including facial recognition and driver monitoring — directly on the device without relying on cloud servers. Dataquest reported that a Japanese automotive supplier is already building a driver-monitoring system around Netrasemi's chip, with commercial production targeted by the end of 2027.",
+      "For Indian engineering students and VLSI professionals, the twin announcements signal sustained domestic demand for RTL design, verification, physical design, embedded firmware, and edge-AI systems engineers. While India's commercial fabrication plants and OSAT packaging units continue scaling up, chip design remains the fastest-moving pillar where Indian teams can capture high-margin global markets without waiting years for leading-edge local foundries.",
+      "Still, moving from working silicon prototypes to high-volume commercial orders is where many fabless startups stumble. Analysts point out that the success of Semicon 2.0 will depend on whether domestic defence, telecom, automotive, and industrial electronics buyers adopt Indian-designed chips at scale, giving DLI-backed startups the recurring volume needed to fund next-generation tape-outs."
+    ],
+    "date": "2026-12-26",
+    "publishedIso": "2026-12-26T00:15:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/india-semicon-2-design-pillar-ten-indigenous-chips-edge-ai.jpg",
+    "imageAlt": "Macro view of a semiconductor microchip die showing integrated circuit pathways",
+    "imageCredit": "Photo: Zephyris · CC BY-SA 3.0, via Wikimedia Commons",
+    "tags": [
+      "Semicon 2.0",
+      "MeitY",
+      "Edge AI",
+      "Semiconductors",
+      "India Tech"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-26T00:15:00+05:30",
+    "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
+    "sourceName": "BW Disrupt / Dataquest",
+    "sourceUrl": "https://www.bwdisrupt.com/article/vaishnaw-unveils-rs-1-27-lakh-cr-semicon-2-0-design-pillar-to-scale-india-s-chip-industry-639121"
+  },
+  {
+    "slug": "skyroot-aerospace-400-crore-xpanse-rocket-campus-tirupati",
+    "title": "Skyroot Aerospace Breaks Ground on ₹400 Crore, 294-Acre 'Xpanse' Rocket Campus in Tirupati",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "India's private space-tech unicorn Skyroot Aerospace has broken ground on its ₹400 crore Xpanse Campus in Tirupati, aiming to scale Vikram rocket production to 40 launch vehicles a year and advance reusable launch tech.",
+    "keyTakeaways": [
+      "Andhra Pradesh Chief Minister N Chandrababu Naidu laid the foundation stone for Skyroot Aerospace's 294.67-acre Xpanse Campus at Space City in Tirupati on 25 December 2026.",
+      "The ₹400 crore, 2-million-square-foot integrated campus will house rocket manufacturing, assembly, testing, and storage, and is expected to create 300 specialised jobs.",
+      "Positioned close to ISRO's Satish Dhawan Space Centre at Sriharikota, the facility is designed to scale Vikram-series production to 40 rockets a year across Skyroot's campuses and support reusable launch vehicles."
+    ],
+    "body": [
+      "Hyderabad-based Skyroot Aerospace has broken ground on its largest infrastructure expansion to date, beginning construction on a ₹400 crore integrated rocket manufacturing campus at Space City in Tirupati, Andhra Pradesh. Andhra Pradesh Chief Minister N Chandrababu Naidu laid the foundation stone for the 294.67-acre facility, named the Skyroot Xpanse Campus, on 25 December 2026.",
+      "Reported by Business Standard and The Hindu BusinessLine, the upcoming 2-million-square-foot complex is designed to consolidate rocket manufacturing, stage assembly, propulsion testing, and vehicle storage under one integrated footprint. Skyroot said the campus will augment its existing facilities and help scale production of its Vikram series of orbital launch vehicles to 40 rockets per year across its campuses.",
+      "Geography is central to the project's economics. Tirupati sits near the Satish Dhawan Space Centre (SDSC-SHAR) at Sriharikota, the primary orbital launchpad operated by the Indian Space Research Organisation (ISRO). Building and testing launch stages close to the launch site cuts overland transport time, reduces logistical risk for sensitive aerospace hardware, and allows faster turnaround between integration and launch campaigns.",
+      "Beyond higher cadence for expendable small-satellite rockets, Skyroot said the Xpanse Campus will support its reusable launch vehicle programme — a critical technological step as global commercial launch providers compete aggressively on cost per kilogram to low-Earth orbit. The new Tirupati facility is also expected to generate around 300 skilled engineering, manufacturing, and operations jobs in the region.",
+      "For India's broader deep-tech and hardware ecosystem, Skyroot's groundbreaking illustrates how private aerospace companies are transitioning from prototype demonstrations to industrial-scale manufacturing. Following the opening of India's space sector to private participation, startups have increasingly paired indigenous propulsion and avionics engineering with automated manufacturing, digital-twin simulation, and AI-assisted telemetry and quality inspection.",
+      "Andhra Pradesh's pitch to anchor a dedicated Space City in Tirupati also underscores growing state-level competition to attract capital-intensive deep-tech manufacturing, complementing Tamil Nadu's aerospace corridor and Telangana's established defence and space cluster around Hyderabad. If Skyroot hits its multi-campus target of 40 rockets annually, India's private space sector will have a commercial launch cadence capable of serving both domestic earth-observation constellations and international small-satellite operators."
+    ],
+    "date": "2026-12-26",
+    "publishedIso": "2026-12-26T00:15:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/skyroot-aerospace-400-crore-xpanse-rocket-campus-tirupati.jpg",
+    "imageAlt": "Skyroot Aerospace headquarters building in India",
+    "imageCredit": "Photo: Anmollshrma · CC0, via Wikimedia Commons",
+    "tags": [
+      "SpaceTech",
+      "Skyroot Aerospace",
+      "Deep Tech",
+      "Andhra Pradesh",
+      "India Tech"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-26T00:15:00+05:30",
+    "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
+    "sourceName": "Business Standard",
+    "sourceUrl": "https://www.business-standard.com/companies/news/skyroot-to-build-400-crore-tirupati-campus-to-scale-up-rocket-production-126122500560_1.html"
+  },
+  {
+    "slug": "wise-music-group-sues-suno-anthropic-1-billion-copyright",
+    "title": "Wise Music Group Sues Suno and Anthropic for Up to $1.04 Billion Over Alleged Song Copyright Infringement",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Independent music publisher Wise Music Group has filed two federal lawsuits in California seeking up to $1.04 billion in combined statutory damages from AI music startup Suno and AI lab Anthropic over thousands of copyrighted songs.",
+    "keyTakeaways": [
+      "Wise Music Group filed two separate complaints on 18 December 2026 in the US District Court for the Northern District of California against Suno (over 3,071 compositions) and Anthropic (over lyrics of 2,764 works).",
+      "Seeking up to $150,000 per work for willful infringement plus $27,500 under the DMCA, the complaints put maximum statutory damages at $547.6 million from Suno and $492.2 million from Anthropic — nearly $1.04 billion combined.",
+      "Wise alleges that in October 2025, Suno routed 5% of eligible user lyric requests to Anthropic's Claude Haiku via Amazon Bedrock; none of the allegations have yet been tested in court."
+    ],
+    "body": [
+      "Generative AI's copyright battles have widened to target how specialised consumer AI apps chain third-party foundation models under the hood. Wise Music Group — the independent music publisher whose catalogue includes classics such as 'Tainted Love' and 'The Twist' — has filed two federal copyright lawsuits against AI music generator Suno and frontier AI developer Anthropic, seeking up to $1.04 billion in combined statutory damages.",
+      "Filed on 18 December 2026 in the US District Court for the Northern District of California and detailed by AI Musicpreneur and Digital Music News, the two complaints separate the alleged audio and lyric infringement across the two companies. The suit against Suno covers 3,071 musical compositions and seeks up to $547,632,500 in maximum statutory damages, while the parallel complaint against Anthropic covers the lyrics of 2,764 works and seeks up to $492,177,500.",
+      "Those ceiling figures reflect US copyright law's maximum statutory penalties of $150,000 per work for alleged willful infringement alongside up to $27,500 per work under Digital Millennium Copyright Act (DMCA) claims. Both lawsuits are directed solely at the two companies, not at end users of Suno's platform, and none of the factual or legal allegations have been tested in court.",
+      "What makes the filings notable for the wider AI industry is how they link an application-layer startup to a foundation-model provider. According to the complaints, Wise alleges that in October 2025, Suno routed 5% of eligible user lyric-generation requests to Anthropic's Claude Haiku model through Amazon Bedrock, including prompt instructions referencing major artists such as the Beatles for pop songwriting.",
+      "For AI developers and enterprise software teams — including India's rapidly growing cohort of generative-AI startups building consumer audio, media, and marketing tools on top of third-party LLM APIs — the dispute highlights a growing compliance risk. Even when a startup does not train its own text model, prompt pipelines, fine-tuning datasets, and third-party model outputs can expose both the application builder and the upstream model vendor to parallel intellectual-property litigation.",
+      "Music publishers have been among the most aggressive rights-holders in testing the boundaries of fair use in AI training and inference, arguing that commercial music-generation platforms directly substitute for licensed songwriting and mechanical royalties. As courts in the United States, Europe, and India weigh new AI governance and copyright frameworks, the Wise Music cases will be closely watched for how liability is apportioned across multi-model AI pipelines."
+    ],
+    "date": "2026-12-26",
+    "publishedIso": "2026-12-26T00:15:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/wise-music-group-sues-suno-anthropic-1-billion-copyright.jpg",
+    "imageAlt": "Recording studio mixing console representing music publishing and audio production",
+    "imageCredit": "Photo: Rebecca Wilson · CC BY 2.0, via Wikimedia Commons",
+    "tags": [
+      "AI Copyright",
+      "Anthropic",
+      "Suno",
+      "AI Policy",
+      "Music AI"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-26T00:15:00+05:30",
+    "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
+    "sourceName": "AI Musicpreneur",
+    "sourceUrl": "https://www.aimusicpreneur.com/ai-music-news/wise-music-suno-anthropic-copyright-lawsuits-december-2026/"
+  },
+  {
+    "slug": "india-ai-hiring-2026-bengaluru-42-percent-agentic-ai-gccs",
+    "title": "AI Roles Reach 6.2% of India Tech Openings as Bengaluru Takes 42% of On-Site Jobs and GCCs Pivot to Agentic AI",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "An analysis of 871 live AI jobs across 236 companies shows AI now accounts for 1 in 16 Indian tech openings, with 95% on-site or hybrid, Bengaluru holding 42%, and GCC job ads naming agentic AI more often than plain machine learning.",
+    "keyTakeaways": [
+      "HireHire's December 2026 analysis of 14,159 live Indian tech jobs found 871 AI, ML, and data-science openings (6.2%) across 236 companies, led by Data Engineer (394) and AI Engineer (167) roles.",
+      "Bengaluru accounts for 42% of on-site AI jobs, while Bengaluru, Hyderabad, and Pune together represent about 72%; only 5% of live AI roles in India are fully remote.",
+      "A separate Analytics India Magazine review of 1.54 lakh GCC job ads found 7.1% asked for agentic AI or AI-agent experience, overtaking generative AI (6.1%), LLMs (5.7%), and plain machine learning (5.3%)."
+    ],
+    "body": [
+      "India's artificial intelligence job market is maturing rapidly from experimental proof-of-concept hiring into production engineering — and it is overwhelmingly concentrated in a handful of metro hubs. According to HireHire's December 2026 'State of AI Hiring in India' report, which analysed 14,159 live tech and IT roles pulled directly from company career pages, 871 openings (6.2%, or roughly 1 in 16 tech jobs) across 236 employers are dedicated AI, machine learning, or data-science positions.",
+      "The role breakdown points squarely to deployment and data-pipeline demand rather than pure research. Data Engineer leads live AI-adjacent demand with 394 openings, followed by AI Engineer (167), Data Scientist (122), AI Automation (95), Machine Learning Engineer (76), and dedicated Generative AI or LLM roles (52–53, representing roughly 6% of AI hiring and the fastest-emerging category).",
+      "Geographically, India's AI talent market remains tightly clustered. Bengaluru alone accounts for 42% of on-site AI roles, and the top three cities — Bengaluru, Hyderabad, and Pune — capture roughly 72% of all live openings. Contrary to popular assumptions that AI engineering is largely remote-friendly, the data shows just 5% of live AI roles in India are fully remote, with 95% requiring on-site or hybrid attendance.",
+      "Employer competition is also intensifying across tiers. While traditional IT services firms still lead overall hiring volume — Infosys topped the live count with 62 open AI roles — global product platforms such as Amazon, TCS, and Capgemini, along with frontier AI labs including OpenAI, Anthropic, Cohere, and Scale AI, all have active openings targeting Indian candidates.",
+      "That shift in employer mix mirrors a parallel change inside India's Global Capability Centres (GCCs). An Analytics India Magazine analysis of 1.54 lakh GCC job advertisements across 2026 found that agentic AI has become the single most-named AI skill, appearing in 7.1% of GCC job ads — ahead of generative AI (6.1%), large language models (5.7%), and traditional machine learning (5.3%). Data engineering ads inside GCCs jumped 33% over the year, while AI and ML roles grew 16%.",
+      "For Indian software engineers, fresh graduates, and mid-career IT professionals planning their 2027 career moves, the takeaway is clear: generic resume buzzwords are losing ground to production skills. Employers are paying a premium for engineers who can build reliable data pipelines, evaluate and orchestrate multi-step AI agents, implement retrieval-augmented generation (RAG) systems, and ship observable AI services inside regulated enterprise environments."
+    ],
+    "date": "2026-12-26",
+    "publishedIso": "2026-12-26T00:15:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/india-ai-hiring-2026-bengaluru-42-percent-agentic-ai-gccs.jpg",
+    "imageAlt": "Electronic City Phase 1 technology hub in Bengaluru, Karnataka, India",
+    "imageCredit": "Photo: Christian Lederer · CC BY 3.0, via Wikimedia Commons",
+    "tags": [
+      "AI Careers",
+      "India Hiring",
+      "Bengaluru",
+      "GCCs",
+      "Agentic AI"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-26T00:15:00+05:30",
+    "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
+    "sourceName": "HireHire / Analytics India Magazine",
+    "sourceUrl": "https://hirehire.in/state-of-ai-hiring-india-2026.html"
+  },
+  {
     "slug": "india-data-centre-capacity-1800-mw-power-demand-26-gw-2032",
     "title": "India's Data Centre Capacity Reaches About 1,800 MW, Nearly Five Times Its 2020 Level, as Power Demand Is Seen Hitting 26.3 GW by 2031-32",
     "category": "ai",
@@ -35,7 +227,7 @@
       "Power Demand",
       "Central Electricity Authority"
     ],
-    "featured": true,
+    "featured": false,
     "verifiedAt": "2026-12-25T18:35:00+05:30",
     "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
     "sourceName": "Analytics India Magazine",
