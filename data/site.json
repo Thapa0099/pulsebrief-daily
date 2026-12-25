@@ -54,5 +54,63 @@
     "telegram": "https://t.me/pulsebriefdaily",
     "whatsapp": "https://whatsapp.com/channel/0029Vb9eTu1LdQedsR3Xeh3r"
   },
-  "indexNowKey": "59d9a45d39664dfd0009bf226a930264"
+  "indexNowKey": "59d9a45d39664dfd0009bf226a930264",
+  "jobOgImages": {
+    "all-india-govt-jobs": {
+      "image": "assets/images/og-jobs-all-india-govt.jpg",
+      "alt": "North Block of the Central Secretariat, seat of the Government of India, New Delhi",
+      "credit": "Photo: BhuyanBhaskar · CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+    },
+    "railway-jobs": {
+      "image": "assets/images/og-jobs-railway.jpg",
+      "alt": "Vande Bharat Express of Indian Railways at Anand Vihar Terminal",
+      "credit": "Photo: Ravi Dwivedi · CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Vande_Bharat_Express_at_Anand_Vihar_Terminal.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "bank-jobs": {
+      "image": "assets/images/og-jobs-bank.jpg",
+      "alt": "Reserve Bank of India headquarters, Mumbai",
+      "credit": "Photo: DesiBoy101 · CC BY 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
+      "license": "CC BY 4.0"
+    },
+    "police-defence-jobs": {
+      "image": "assets/images/og-jobs-police-defence.jpg",
+      "alt": "Indian Navy aircraft carriers INS Vikramaditya and INS Vikrant at sea",
+      "credit": "Photo: Sarvajanik Puralekh · CC BY-SA 2.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:INS_Vikramaditya_(in_Left)_and_INS_Vikrant_(in_Right).jpg",
+      "license": "CC BY-SA 2.0"
+    },
+    "engineering-jobs": {
+      "image": "assets/images/og-jobs-engineering.jpg",
+      "alt": "Tehri Dam, a major hydroelectric engineering project in Uttarakhand, India",
+      "credit": "Photo: Dr Vikramjit Kakati · CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Tehri_Dam_India.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "teaching-jobs": {
+      "image": "assets/images/og-jobs-teaching.jpg",
+      "alt": "Main building of the Indian Institute of Science, Bengaluru",
+      "credit": "Photo: Ramrishna Sarkar · CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:IISc_Bangalore.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "state-govt-jobs": {
+      "image": "assets/images/og-jobs-state-govt.jpg",
+      "alt": "Vidhana Soudha, seat of the Karnataka state legislature, Bengaluru",
+      "credit": "Photo: Harvinder Chandigarh · CC BY 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Legislative_House_(_Vidhana_Soudha)_building_of_Karnataka._01.jpg",
+      "license": "CC BY 4.0"
+    },
+    "it-jobs": {
+      "image": "assets/images/og-jobs-it.jpg",
+      "alt": "Cyber Towers, the landmark IT park building in HITEC City, Hyderabad",
+      "credit": "Photo: Malyadri · CC BY-SA 3.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:CyberTowers.JPG",
+      "license": "CC BY-SA 3.0"
+    }
+  }
 }

@@ -662,6 +662,17 @@ function jobCatSlug(c = "") {
   return String(c).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 
+// Category-specific social preview images for job pages (og:image / twitter:image).
+// Keyed by job category page slug; credits are recorded in data/site.json -> jobOgImages.
+const JOB_OG_IMAGES = site.jobOgImages || {};
+function jobOgImageForCategorySlug(categorySlug) {
+  const entry = JOB_OG_IMAGES[categorySlug];
+  return entry && entry.image ? entry.image : "assets/images/job-alerts.jpg";
+}
+function jobOgImageForJob(j) {
+  return jobOgImageForCategorySlug(jobCatSlug((j && (j.jobCategory || j.category)) || ""));
+}
+
 // Dedicated crawlable landing pages for each job category (/jobs/<cat-slug>/).
 const JOB_CATEGORY_PAGES = [
   {
@@ -1530,7 +1541,7 @@ for (const j of jobs) {
     title: seoTitle,
     description: seoDesc,
     canonicalPath: "jobs/" + j.slug + "/",
-    ogImage: "assets/images/job-alerts.jpg",
+    ogImage: jobOgImageForJob(j),
     depth: 2,
     activeNav: "jobs",
     jsonLd: [...(jobLd ? [jobLd] : []), jobBreadcrumbLd, ...(faqs.length ? [faqLd(faqs)] : [])],
@@ -2023,7 +2034,7 @@ for (const cat of JOB_CATEGORY_PAGES) {
     title: `${cat.title} | ${site.name}`,
     description: cat.description,
     canonicalPath: `jobs/${cat.slug}/`,
-    ogImage: "assets/images/job-alerts.jpg",
+    ogImage: jobOgImageForCategorySlug(cat.slug),
     depth: 2,
     activeNav: "jobs",
     jsonLd: [
