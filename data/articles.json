@@ -1,5 +1,215 @@
 [
   {
+    "slug": "india-data-centre-capacity-1800-mw-power-demand-26-gw-2032",
+    "title": "India's Data Centre Capacity Reaches About 1,800 MW, Nearly Five Times Its 2020 Level, as Power Demand Is Seen Hitting 26.3 GW by 2031-32",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "The government told Parliament that India's installed data centre capacity has grown nearly five-fold since 2020 to around 1,800 MW, while the Central Electricity Authority estimates data centre power demand could reach about 26.3 GW by 2031-32.",
+    "keyTakeaways": [
+      "MeitY told Parliament on 23 December 2026 that installed data centre capacity has risen from 375 MW in 2020 to around 1,800 MW.",
+      "The Central Electricity Authority estimates data centres' power demand at about 26.3 GW by 2031-32, nearly double an earlier projection of 13.56 GW.",
+      "The government said current data centre capacity is less than 1% of India's installed power capacity and that demand is being met without shortages."
+    ],
+    "body": [
+      "India's installed data centre capacity has grown nearly five-fold over the last six years, reaching around 1,800 MW from 375 MW in 2020, the government told Parliament on 23 December 2026. The figures, given in a written reply, put a number on the physical infrastructure behind the country's expanding digital and artificial intelligence workloads.",
+      "Minister of State for Electronics and Information Technology Jitin Prasada said data centres are a key part of India's digital infrastructure, and that artificial intelligence is further driving demand for such facilities. The reply was reported by Analytics India Magazine on 24 December 2026.",
+      "The growth in capacity is expected to translate into a much larger draw on the power system. According to the Central Electricity Authority, power demand from data centres is estimated to reach about 26.3 GW by 2031-32. That is nearly double the government's earlier projection of 13.56 GW, a revision that reflects how quickly expectations for computing demand have changed.",
+      "Even so, the government said current data centre capacity accounts for less than 1% of India's installed power capacity. \"As the data centres are spread across various geographies of the country, the power demand is met without any shortages,\" Prasada said in the response.",
+      "On the energy mix, the government said data centres currently use a combination of fossil fuels, hydroelectricity and solar power. It did not give a percentage split among those sources in the reported reply.",
+      "Cooling is becoming a separate engineering question as AI servers run hotter than conventional enterprise hardware. The government said data centre cooling systems are adopting advanced technologies such as direct-to-chip liquid cooling, adiabatic cooling, immersion cooling and closed-loop liquid cooling systems.",
+      "The gap between today's roughly 1,800 MW of installed capacity and a projected 26.3 GW of power demand by 2031-32 shows the scale of build-out that planners expect over the next several years. Capacity and power demand are not the same measure, but the comparison indicates that electricity supply, siting and cooling will be central to how quickly AI infrastructure can expand. The distinction between installed capacity and power demand matters for readers of these figures. Installed data centre capacity, measured here in megawatts, describes the IT load that facilities are built to support. The Central Electricity Authority's estimate of about 26.3 GW by 2031-32 describes the electricity demand expected from the sector, which includes cooling and other supporting systems as well as computing equipment. The government did not publish a year-by-year path between the current level and that projection in the reported reply.",
+      "For operators and state governments competing for data centre investment, the parliamentary reply is a signal that power availability is being tracked at the national level. The government did not announce new incentives in the reply, but it linked the sector's growth directly to AI demand. Liquid cooling is one response to that growth. Direct-to-chip and immersion systems move heat away from processors more efficiently than air cooling alone, which is increasingly relevant as AI accelerators draw more power per rack. The reply lists these technologies as being adopted, without saying what share of Indian facilities already use them.",
+      "The numbers also frame a policy trade-off. A larger data centre base supports cloud services, digital public infrastructure and AI training and inference, while also adding a concentrated load that utilities must plan for. With demand projected to rise sharply by 2031-32, the choice of power sources and cooling technology will shape both costs and the environmental footprint of India's AI build-out. For now, the government's position is that the sector's present footprint is small relative to national installed power capacity and that geographic spread has helped avoid shortages. Whether that remains true as demand moves toward the 2031-32 estimate will depend on new generation, transmission and the efficiency of the facilities themselves."
+    ],
+    "date": "2026-12-25",
+    "publishedIso": "2026-12-25T18:35:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/india-data-centre-capacity-1800-mw-power-demand-26-gw-2032.jpg",
+    "imageAlt": "Rows of server racks lining an aisle inside the CERN Computer Centre data centre",
+    "imageCredit": "Photo: SimonWaldherr · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "Data Centres",
+      "AI Infrastructure",
+      "India",
+      "MeitY",
+      "Power Demand",
+      "Central Electricity Authority"
+    ],
+    "featured": true,
+    "verifiedAt": "2026-12-25T18:35:00+05:30",
+    "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/indias-data-centre-capacity-rises-nearly-five-fold-since-2020-to-1800-mw"
+  },
+  {
+    "slug": "gift-city-gcc-workforce-fivefold-gujarat-gcc-policy-2",
+    "title": "GIFT City's Leading GCCs Grow Their Workforce More Than Fivefold to About 12,000 as Gujarat Rolls Out GCC Policy 2.0",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "GIFT City says its 10 largest global capability centres now employ about 12,000 professionals, up more than five times from around 2,300, as Gujarat's new GCC Policy 2.0 targets 250 new GCC units and over 50,000 jobs by 2031.",
+    "keyTakeaways": [
+      "The 10 largest GCCs in GIFT City employ approximately 12,000 professionals, more than five times an initial base of around 2,300.",
+      "Gujarat approved its Global Capability Centre Policy 2.0 (2026–31) on 17 December 2026, targeting at least 250 new GCC units, ₹20,000 crore in investment and more than 50,000 jobs.",
+      "Eligible GCCs can use a plug-and-play model with rental assistance of 50% for the first two years, capped at ₹6,000 per seat per month."
+    ],
+    "body": [
+      "GIFT City has around 14 global capability centres, and its 10 largest collectively employ approximately 12,000 professionals, according to the city administration. Their combined workforce has grown more than fivefold from an initial base of around 2,300, as Gujarat looks to use a new state policy to attract more global operations.",
+      "The centres include Bank of America, Accenture, Tata Consultancy Services, IBM, Bank of Baroda, Capgemini, Tech Mahindra, TELUS Digital, Befree and Technip Energies. Their work spans financial services, technology, engineering, digital transformation and specialised business services.",
+      "\"The more than fivefold expansion in employment across our leading GCCs reflects the growing confidence of global enterprises in GIFT City's business ecosystem,\" said Sanjay Kaul, Group CEO and Managing Director of GIFT City, in a statement reported by Analytics India Magazine on 24 December 2026.",
+      "Gujarat approved its Global Capability Centre Policy 2.0 (2026–31) on 17 December 2026. The policy targets at least 250 new GCC units, ₹20,000 crore in investment and more than 50,000 jobs across the state. It also aims to support the skilling and upskilling of 50,000 people.",
+      "One provision aimed at GIFT City is a plug-and-play model, under which eligible GCCs can operate from ready-to-use facilities instead of building their own infrastructure. The state will provide rental assistance of 50% for the first two years, capped at ₹6,000 per seat per month, falling to 25%, capped at ₹3,000 per seat per month, for the next three years. The model also covers eligible plug-and-play facilities elsewhere in Gujarat.",
+      "The policy introduces two other incentive structures. An asset-light model provides operating expenditure support for centres that want to set up or expand with limited upfront investment. A combined capital and operating expenditure model offers capital support of up to 25% of eligible investment, capped at ₹400 crore, along with recurring operational assistance. Companies must choose one of the three models for the relevant incentive period.",
+      "The revised framework also recognises GCCs set up through third-party service providers, alongside those established directly by parent companies. It allows structures such as build-operate-transfer arrangements, joint ventures and hybrid models, which could widen the pool of companies able to open eligible centres without managing the entire operation themselves. The headcount figure covers the 10 largest centres, not every GCC in the city. The administration said GIFT City has around 14 GCCs, so the employment total across all centres could be higher, but the reported comparison is specifically between the leading centres' current workforce of about 12,000 and an initial base of around 2,300.",
+      "GIFT City's pitch also rests on its financial services ecosystem. It houses India's International Financial Services Centre, regulated by the International Financial Services Centres Authority. Kaul said the city wants more sophisticated work alongside new centres: \"Our endeavour is to attract not merely a larger number of GCCs, but increasingly sophisticated, innovation-led, and high-value global mandates.\" The incentive design is aimed at lowering the cost of starting operations. Rental support that is higher in the first two years and lower in the following three years is meant to help centres through setup, while the asset-light and combined models give companies a choice between operating support and capital support. Because a company must pick one model, the policy is structured as alternatives rather than stacked benefits.",
+      "Gujarat remains an emerging GCC destination. UnearthIQ's GCC Radar Annual Edition 2026 counted 385 new GCC setups and expansions of existing centres across India during the year, and five emerging policy states, including Gujarat, collectively accounted for five of those additions and expansions. The employment growth inside GIFT City is therefore a local concentration story, not yet evidence that Gujarat matches the largest GCC hubs. Recognition of third-party, build-operate-transfer, joint-venture and hybrid structures matters for firms that want a GCC presence without owning the full operating setup. Combined with ready-to-use facilities, that could make GIFT City easier to enter for companies testing a smaller initial team."
+    ],
+    "date": "2026-12-25",
+    "publishedIso": "2026-12-25T18:36:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/gift-city-gcc-workforce-fivefold-gujarat-gcc-policy-2.jpg",
+    "imageAlt": "Aerial view of high-rise towers in GIFT City, Gandhinagar, Gujarat, seen from an aircraft window",
+    "imageCredit": "Photo: Brihaspati · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "GIFT City",
+      "GCC",
+      "Gujarat",
+      "Tech Jobs",
+      "Global Capability Centres",
+      "India"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-25T18:36:00+05:30",
+    "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/gift-city-gccs-see-fivefold-workforce-growth-as-gujarat-courts-more-centres"
+  },
+  {
+    "slug": "coforge-lexicon-ai-knowledge-layer-banking-financial-services",
+    "title": "Coforge Launches Lexicon, a Knowledge Layer Meant to Give Banking AI Systems Business Context and Audit Trails",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Coforge has introduced Lexicon, an enterprise knowledge layer for banking that combines industry standards, regulations and institution-specific knowledge, built on a knowledge graph using BIAN and FIBO.",
+    "keyTakeaways": [
+      "Lexicon combines industry standards, regulatory requirements and institution-specific business knowledge to provide context for AI applications in banking.",
+      "The platform uses a knowledge graph built on the Banking Industry Architecture Network and the Financial Industry Business Ontology.",
+      "Only 18% of banks said they were fully confident in their AI controls, according to Grant Thornton's 2026 AI Impact Survey cited in the release."
+    ],
+    "body": [
+      "Coforge has launched Lexicon, an enterprise knowledge layer for banking and financial services that combines industry standards, regulatory requirements and institution-specific business knowledge to provide context for AI applications.",
+      "The platform uses a knowledge graph built on the Banking Industry Architecture Network and the Financial Industry Business Ontology. It also incorporates applicable regulations and each institution's own business knowledge, so that AI systems can be grounded in the rules and processes of the bank using them.",
+      "The launch is pitched against a confidence gap. Only 18% of banks said they were fully confident in their AI controls, according to Grant Thornton's 2026 AI Impact Survey cited in the release.",
+      "Coforge said Lexicon uses a deterministic approach to connect industry standards, regulations and institutional information. It also incorporates data lineage and access controls to support explainability, auditability and regulatory reviews under the Federal Reserve's SR 11-7 supervisory guidance on model risk management and the European Union's Digital Operational Resilience Act.",
+      "Governance is also a theme in India. The Reserve Bank of India's FREE-AI framework addresses governance, accountability and oversight in financial institutions' use of AI. Lexicon's emphasis on lineage and access controls is aimed at the same problem: showing why an AI system produced an answer and who was allowed to see the underlying data.",
+      "Coforge said grounding AI responses in financial domain knowledge and institutional context could reduce hallucinations and improve consistency. A reusable knowledge foundation could also reduce the need to recreate domain knowledge for individual applications, which the company said could accelerate development.",
+      "\"The future of banking belongs to institutions that can trust their AI. Coforge Lexicon gives AI the business context it needs to earn that trust,\" said Bharat Kumta, Senior Vice President and Global Head of Banking and Financial Services at Coforge, in a statement. Knowledge graphs are being used here as a control layer rather than as a replacement for the underlying AI model. By linking standards from BIAN and FIBO with regulations and a bank's own business knowledge, Lexicon is designed so that an AI application can retrieve defined concepts and rules instead of relying only on patterns learned during training.",
+      "Lexicon will serve as the context layer for banking and financial services implementations of Coforge Nuuron, the company's enterprise AI enablement suite. Coforge said the combination would help banks deploy AI agents within institutional rules and regulatory requirements, with decisions recorded and humans retaining final authority. The references to SR 11-7 and DORA indicate the audience: banks that must explain model behaviour and operational resilience to supervisors. Data lineage helps show where information came from, and access controls limit which systems or users can use it. Those features are relevant when an AI output may later be reviewed by risk, audit or compliance teams.",
+      "In December, Coforge introduced a seven-stage Agent Development Lifecycle platform under Nuuron, incorporating testing and governance checkpoints into AI agent development and deployment. Banks are also exploring AI orchestration models that keep human oversight in place as agents move into business-critical operations. Lexicon is the knowledge piece of that stack: less a new model than a controlled map of banking concepts, rules and internal knowledge that models and agents can consult. Coforge has not published customer names or performance results for Lexicon in the reported announcement. The claims about fewer hallucinations, more consistent answers and faster development are the company's own description of the product's purpose."
+    ],
+    "date": "2026-12-25",
+    "publishedIso": "2026-12-25T18:37:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/coforge-lexicon-ai-knowledge-layer-banking-financial-services.jpg",
+    "imageAlt": "The Reserve Bank of India building in Bhubaneswar, Odisha, seen behind palm trees",
+    "imageCredit": "Photo: Subhrasingh · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "Coforge",
+      "Banking AI",
+      "Knowledge Graph",
+      "AI Governance",
+      "Nuuron",
+      "RBI FREE-AI"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-25T18:37:00+05:30",
+    "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking"
+  },
+  {
+    "slug": "bqp-mou-amaravati-quantum-computing-centre-andhra-quantum-mission",
+    "title": "IBM Ventures-Backed BQP Signs MoU With Amaravati Quantum Computing Centre to Build an R&D Hub in Andhra Pradesh",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Quantum startup BQP has signed an MoU with the Andhra Pradesh government's Amaravati Quantum Computing Centre to develop quantum algorithms and industrial applications, with a proposed R&D centre, a Centre of Excellence and training programmes.",
+    "keyTakeaways": [
+      "BQP, previously BosonQ Psi, signed an MoU with the Amaravati Quantum Computing Centre at Amaravati Quantum Valley's Quantum Leap Day on 21 December 2026.",
+      "The partnership proposes an R&D centre, a Centre of Excellence around BQP's BQPhy platform, and training and internships, with work expected to begin in 2027.",
+      "BQP will initially focus on aerospace before expanding into aviation, defence, energy and advanced manufacturing."
+    ],
+    "body": [
+      "Quantum startup BQP, previously known as BosonQ Psi, has signed a memorandum of understanding with the Andhra Pradesh government's Amaravati Quantum Computing Centre to develop quantum algorithms and industrial applications in Amaravati.",
+      "The agreement was signed at Amaravati Quantum Valley's Quantum Leap Day on 21 December 2026. The partnership will establish a proposed research and development centre, a Centre of Excellence and training programmes. Work is expected to begin in 2027.",
+      "Aditya Singh, Founding Member and VP of Business and Partnerships at BQP, said the company aims to develop quantum algorithms, train local talent and bring international partners into the initiative. BQP also wants applications developed in Amaravati to serve industries globally.",
+      "Under the agreement, BQP plans to establish an R&D centre at Amaravati Quantum Valley. The centre will focus on quantum-inspired and hybrid algorithms and applications, an approach that uses quantum methods alongside classical computing rather than waiting for fully fault-tolerant quantum machines. The company described the planned centre as focused on those quantum-inspired and hybrid approaches, which can be applied to simulation and design problems in engineering industries.",
+      "BQP will initially focus on aerospace before expanding into aviation, defence, energy and advanced manufacturing. The company will also offer training and internships to develop local talent.",
+      "BQP will work with the Amaravati Quantum Computing Centre to develop the facility into an AQV-BQP National R&D Hub. It will also anchor a Centre of Excellence around its BQPhy platform. The company will lead the technical roadmap and delivery while bringing in international partners. BQP said this approach draws on its experience leading the New York State quantum hub.",
+      "The Andhra Pradesh government and the Amaravati Quantum Computing Centre will facilitate the initiative. The centre will receive staff in phases as the project develops. Quantum-inspired and hybrid algorithms are methods that can run on classical computers while borrowing techniques developed for quantum computing, or that split a problem between classical and quantum processors. That focus lets an applications company work on industrial use cases even while quantum hardware is still maturing.",
+      "The partnership comes as India expands efforts to build domestic quantum computing capabilities. The same day also saw Andhra Pradesh unveil an indigenously designed 10-qubit processor. The proposed hub structure separates roles. BQP would lead the technical roadmap and delivery and bring in international partners, while the state government and AQCC would facilitate the initiative and add staff in phases. Training and internships are part of the plan, which ties the centre to local talent development as well as research.",
+      "BQP plans to develop industrial applications that build on progress in quantum hardware. The company recently secured a strategic investment from IBM Ventures, taking its total funding to $8 million. For Andhra Pradesh, the MoU adds a software and applications partner to a quantum valley effort that is also showcasing hardware. No investment amount for the Amaravati centre was stated in the report. The $8 million figure refers to BQP's total funding after its strategic investment from IBM Ventures, not to the cost of the proposed R&D hub. The start of work in 2027 will show how quickly the proposed R&D centre, Centre of Excellence and training programmes move from the agreement to an operating facility."
+    ],
+    "date": "2026-12-25",
+    "publishedIso": "2026-12-25T18:38:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/bqp-mou-amaravati-quantum-computing-centre-andhra-quantum-mission.jpg",
+    "imageAlt": "Display model of IBM's 133-qubit Heron quantum processor shown at a quantum computing demo in Delhi",
+    "imageCredit": "Photo: Dev Jadiya · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "Quantum Computing",
+      "BQP",
+      "Amaravati",
+      "Andhra Pradesh",
+      "IBM Ventures",
+      "Deep Tech"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-25T18:38:00+05:30",
+    "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/ibm-ventures-backed-bqp-to-join-ap-quantum-mission-in-amaravati"
+  },
+  {
+    "slug": "sk-hynix-10-billion-ai-semiconductor-fund-2027",
+    "title": "SK Hynix to Commit $10 Billion to an AI and Semiconductor Fund in 2027 After Record Quarterly Profit",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "SK Hynix will commit $10 billion, or 13.4 trillion won, to an external AI and semiconductor fund in 2027, investing indirectly across AI, chips and related industries without changing its capital spending or shareholder-return plans.",
+    "keyTakeaways": [
+      "SK Hynix disclosed in a regulatory filing on 24 December 2026 that it will commit $10 billion (13.4 trillion won) to an AI and semiconductor fund in 2027.",
+      "The company will invest indirectly through an external fund, with quarterly payments after the fund is established, rather than buying stakes directly.",
+      "In its third-quarter 2026 results, SK Hynix reported revenue of 104.6 trillion won ($78.4 billion) and operating profit of 83.3 trillion won ($62.4 billion)."
+    ],
+    "body": [
+      "South Korean chipmaker SK Hynix will commit $10 billion, or 13.4 trillion won, to an AI and semiconductor fund in 2027. The company disclosed the plan in a regulatory filing on 24 December 2026, after its board approved the investment the day before.",
+      "The commitment is meant to give the company exposure to long-term AI opportunities. SK Hynix will contribute cash through an external fund, with quarterly payments after the fund is established.",
+      "The company said the investment aims to \"participate in the long-term growth of the AI industry and improve investment returns.\" The amount and period may change depending on investment progress and business conditions. SK Hynix will invest indirectly through the fund, rather than buying stakes itself.",
+      "The company plans to spread investments across promising businesses in AI, semiconductors and related industries. It also said the new commitment will not disrupt existing capital expenditure or shareholder-return plans.",
+      "The move comes as SK Hynix benefits from rising demand for memory used in AI infrastructure. In its third-quarter 2026 results, the company reported revenue of 104.6 trillion won ($78.4 billion). Operating profit reached 83.3 trillion won ($62.4 billion), while sales of HBM4 and high-value server products expanded.",
+      "SK Hynix has also secured long-term agreements covering more than half of its 2027 and 2028 production capacity. That visibility matters because high-bandwidth memory is a bottleneck for AI accelerators, and long-term contracts lock in volumes before capacity is built.",
+      "Demand forecasts point to further growth. Micron said this month that it expects the high-bandwidth memory market to triple year-on-year in 2027 and to approach $200 billion. Micron also said its HBM output for calendar 2027 is sold out, and that it has already finalised pricing and volumes with customers. Investing through an external fund, rather than buying stakes directly, means SK Hynix is committing capital to a vehicle that will make the investments. The company said payments would be made quarterly after the fund is established, and that the amount and period could change with investment progress and business conditions.",
+      "Micron separately announced a $25 billion investment in a new advanced-packaging site in New York. The project will support HBM production from 2031. A leased cleanroom will enable packaging work from 2028, and the facility will become Micron's first US advanced-packaging site for HBM products. The filing also draws a line between this commitment and the company's operating plans. SK Hynix said the fund would not disrupt existing capital expenditure or shareholder-return plans, so the $10 billion is presented as an additional investment allocation rather than a redirection of factory spending.",
+      "Unlike SK Hynix's fund commitment, much of the industry's capital is going into production capacity. Samsung Electronics is targeting HBM leadership in 2027 and plans to scale production of its seventh-generation HBM4E chips as memory supply remains tight. SK Hynix's fund is a financial bet on the wider AI and chip ecosystem, alongside its own manufacturing business. High-bandwidth memory sits next to AI processors and is used to feed them data quickly. Strong HBM and server-memory sales help explain the quarterly profit, and long-term agreements covering more than half of 2027 and 2028 production give the company contracted demand while it decides how to deploy financial investments across the AI supply chain."
+    ],
+    "date": "2026-12-25",
+    "publishedIso": "2026-12-25T18:39:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/sk-hynix-10-billion-ai-semiconductor-fund-2027.jpg",
+    "imageAlt": "Front and back of SK hynix DDR5 memory modules showing memory chips",
+    "imageCredit": "Photo: ITEagle Europe - Sebastiaan Broekhoven · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "SK Hynix",
+      "AI Chips",
+      "HBM",
+      "Semiconductors",
+      "Memory",
+      "AI Investment"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-25T18:39:00+05:30",
+    "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/sk-hynix-to-route-10-bn-into-ai-semiconductor-investments"
+  },
+  {
     "slug": "meity-ai-regulation-consultation-paper-accountability-across-lifecycle",
     "title": "MeitY Opens Consultation on AI Rules, Seeking Accountability Across the Model Lifecycle Without Blanket Liability",
     "category": "ai",
@@ -34,7 +244,7 @@
       "Agentic AI",
       "Synthetic Content"
     ],
-    "featured": true,
+    "featured": false,
     "verifiedAt": "2026-12-25T12:35:00+05:30",
     "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
     "sourceName": "The Hindu",
