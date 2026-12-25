@@ -31,7 +31,7 @@
   <meta name="twitter:image" content="https://pulsebriefdaily.com/assets/images/og-jobs-it.jpg" />
   
   
-  <link rel="stylesheet" href="/assets/styles.min.css?v=ea77e53b" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=29798410" />
   
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2391104174189490" crossorigin="anonymous"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"JobPosting","title":"Stripe — Data Insights Specialist (Bengaluru)","description":"<p>Stripe is hiring a Data Insights Specialist in Bengaluru (listing refreshed 23 December 2026) to build analytical models, executive metrics, and data-driven product insights supporting global payments infrastructure.\u003cp><h2>About Stripe\u003ch2><p>Stripe builds programmable financial infrastructure for millions of businesses worldwide and operates a growing product and analytics hub in Bengaluru.\u003cp><p>The Data Insights Specialist partners with product, risk, and operations teams to surface actionable metrics across Stripe&#39;s global platform.\u003cp><h2>Eligibility\u003ch2><p>Data analysts and analytics engineers with strong SQL, Python, and experimentation skills can apply directly through Stripe&#39;s careers portal.\u003cp><h2>Experience\u003ch2><ul><li>Prior experience in data analytics, business intelligence, or quantitative insights in fintech/SaaS environments.\u003cli>\u003cul><h2>Selection Process\u003ch2><ol><li>Application review, technical SQL/analytics assessment, and cross-functional stakeholder interviews.\u003cli>\u003col><h2>How to Apply\u003ch2><ol><li>Visit Stripe&#39;s official job listing (GH-8352145) using the direct apply link.\u003cli><li>Submit your resume and portfolio directly on stripe.com/jobs.\u003cli>\u003col>","datePosted":"2026-12-25","validThrough":"2027-01-31T23:59:00+05:30","employmentType":"FULL_TIME","hiringOrganization":{"@type":"Organization","name":"Stripe","sameAs":"https://stripe.com/jobs"},"jobLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Bengaluru, Karnataka, India","addressCountry":"IN"}},"identifier":{"@type":"PropertyValue","name":"Stripe","value":"GH-8352145"},"directApply":true,"url":"https://pulsebriefdaily.com/jobs/stripe-data-insights-specialist-bengaluru/"}</script>
@@ -365,6 +365,18 @@
       var q = bar.querySelector(".job-search-input");
       var st = bar.querySelector(".job-filter-status");
       var cur = "all";
+      var lov = section.querySelector("[data-state-lov]") || bar.querySelector("[data-state-lov]");
+      var stateSel = lov ? lov.querySelector("[data-state-select]") : null;
+      var stateEmpty = lov ? lov.querySelector("[data-state-empty]") : null;
+      var lovAlways = !!(lov && lov.hasAttribute("data-state-lov-always"));
+      var curState = "all";
+      function stateActive() { return !!lov && (lovAlways || cur === "State Govt Jobs"); }
+      function syncLov() {
+        if (!lov) return;
+        var on = stateActive();
+        lov.hidden = !on;
+        if (!on && curState !== "all") { curState = "all"; if (stateSel) stateSel.value = "all"; }
+      }
       var homeLimit = parseInt(grid.getAttribute("data-home-limit") || "0", 10);
       var expanded = false;
       var moreBtn = section.querySelector("[data-show-all-jobs]");
@@ -376,6 +388,8 @@
         var shown = 0;
         cards.forEach(function (c) {
           var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
+          var okS = !(stateActive() && curState !== "all") || c.getAttribute("data-state") === curState;
+          okC = okC && okS;
           var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
           var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
           var match = okC && okQ;
@@ -388,6 +402,11 @@
           var wrap = moreBtn.parentElement;
           if (wrap) wrap.style.display = (useLimit && n > homeLimit) ? "" : "none";
         }
+        if (stateEmpty) {
+          var none = stateActive() && curState !== "all" && n === 0 && !text;
+          stateEmpty.hidden = !none;
+          stateEmpty.textContent = none ? "No active verified State Govt openings listed for " + curState + " right now. Check All States or All India Govt Jobs, updated every day." : "";
+        }
         if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
       }
       if (moreBtn) {
@@ -396,11 +415,15 @@
       pillsJ.forEach(function (b) {
         b.addEventListener("click", function () {
           cur = b.getAttribute("data-job-filter-value");
+          syncLov();
           pillsJ.forEach(function (x) { var on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
           run();
         });
       });
       if (q) q.addEventListener("input", run);
+      if (stateSel) stateSel.addEventListener("change", function () { curState = stateSel.value || "all"; run(); });
+      syncLov();
+      run();
     });
 
     // Homepage category filter + instant search

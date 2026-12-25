@@ -31,7 +31,7 @@
   <meta name="twitter:image" content="https://pulsebriefdaily.com/assets/images/og-jobs-all-india-govt.jpg" />
   
   
-  <link rel="stylesheet" href="/assets/styles.min.css?v=ea77e53b" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=29798410" />
   
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2391104174189490" crossorigin="anonymous"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"JobPosting","title":"Scientific Officer (OCES & DGFS 2027)","description":"<p>BARC has announced the OCES 2027 and DGFS 2027 programmes for recruitment as Scientific Officer, with screening across 8 engineering and 4 science disciplines. Online applications close on 12 January 2027.\u003cp><h2>About Bhabha Atomic Research Centre (BARC), DAE\u003ch2><p>The BARC Training Schools of the Department of Atomic Energy invite applications from engineering graduates and science postgraduates for the Orientation Course for Engineering Graduates and Science Postgraduates (OCES) starting August 2027 and the DAE Graduate Fellowship Scheme (DGFS) for joining M.Tech in July 2027.\u003cp><p>On successful completion, OCES Trainee Scientific Officers are appointed as Scientific Officers in DAE units or AERB.\u003cp><h2>Vacancy Details\u003ch2><div class=\"job-table-wrap\"><table class=\"job-table\"><thead><tr><th scope=\"col\">Programme\u003cth><th scope=\"col\">Disciplines\u003cth>\u003ctr>\u003cthead><tbody><tr><th scope=\"row\">OCES-2027\u003cth><td>8 engineering and 4 science disciplines\u003ctd>\u003ctr><tr><th scope=\"row\">DGFS-2027\u003cth><td>Engineering disciplines listed in the advertisement\u003ctd>\u003ctr>\u003ctbody>\u003ctable>\u003cdiv><h2>Eligibility\u003ch2><p>Candidates need B.E./B.Tech or M.Sc in a prescribed discipline with at least 60% marks.\u003cp><div class=\"job-table-wrap\"><table class=\"job-table\"><thead><tr><th scope=\"col\">Criterion\u003cth><th scope=\"col\">Details\u003cth>\u003ctr>\u003cthead><tbody><tr><th scope=\"row\">Educational qualification\u003cth><td>B.E./B.Tech/B.Sc (Engineering), integrated M.Tech or M.Sc in a prescribed discipline with minimum 60% marks.\u003ctd>\u003ctr>\u003ctbody>\u003ctable>\u003cdiv><h2>Age Limit and Relaxation\u003ch2><ul><li>18 to 26 years for General category, with relaxation for reserved categories.\u003cli>\u003cul><h2>Pay Scale / Salary &amp; Tenure\u003ch2><ul><li>Training stipend Rs. 74,000 per month; appointment as Scientific Officer with starting basic pay Rs. 56,100 (Pay Level 10).\u003cli>\u003cul><h2>Selection Process\u003ch2><ol><li>Screening through online CBT or GATE score.\u003cli><li>Selection interview.\u003cli><li>Medical fitness.\u003cli>\u003col><h2>How to Apply\u003ch2><ol><li>Apply online through the BARC OCES/DGFS application portal.\u003cli>\u003col><h2>Important Dates\u003ch2><div class=\"job-table-wrap\"><table class=\"job-table\"><thead><tr><th scope=\"col\">Event\u003cth><th scope=\"col\">Date\u003cth>\u003ctr>\u003cthead><tbody><tr><th scope=\"row\">Last date for online application\u003cth><td>12 January 2027\u003ctd>\u003ctr><tr><th scope=\"row\">Screening exam (CBT)\u003cth><td>13 and 14 March 2027\u003ctd>\u003ctr>\u003ctbody>\u003ctable>\u003cdiv>","datePosted":"2026-12-22","validThrough":"2027-01-12T23:59:00+05:30","employmentType":"FULL_TIME","hiringOrganization":{"@type":"Organization","name":"Bhabha Atomic Research Centre (BARC), DAE","sameAs":"https://www.barc.gov.in"},"jobLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"DAE units and AERB across India","addressCountry":"IN"}},"identifier":{"@type":"PropertyValue","name":"Bhabha Atomic Research Centre (BARC), DAE","value":"OCES-2027 / DGFS-2027"},"directApply":true,"url":"https://pulsebriefdaily.com/jobs/barc-oces-dgfs-scientific-officer-2027/"}</script>
@@ -372,6 +372,18 @@
       var q = bar.querySelector(".job-search-input");
       var st = bar.querySelector(".job-filter-status");
       var cur = "all";
+      var lov = section.querySelector("[data-state-lov]") || bar.querySelector("[data-state-lov]");
+      var stateSel = lov ? lov.querySelector("[data-state-select]") : null;
+      var stateEmpty = lov ? lov.querySelector("[data-state-empty]") : null;
+      var lovAlways = !!(lov && lov.hasAttribute("data-state-lov-always"));
+      var curState = "all";
+      function stateActive() { return !!lov && (lovAlways || cur === "State Govt Jobs"); }
+      function syncLov() {
+        if (!lov) return;
+        var on = stateActive();
+        lov.hidden = !on;
+        if (!on && curState !== "all") { curState = "all"; if (stateSel) stateSel.value = "all"; }
+      }
       var homeLimit = parseInt(grid.getAttribute("data-home-limit") || "0", 10);
       var expanded = false;
       var moreBtn = section.querySelector("[data-show-all-jobs]");
@@ -383,6 +395,8 @@
         var shown = 0;
         cards.forEach(function (c) {
           var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
+          var okS = !(stateActive() && curState !== "all") || c.getAttribute("data-state") === curState;
+          okC = okC && okS;
           var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
           var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
           var match = okC && okQ;
@@ -395,6 +409,11 @@
           var wrap = moreBtn.parentElement;
           if (wrap) wrap.style.display = (useLimit && n > homeLimit) ? "" : "none";
         }
+        if (stateEmpty) {
+          var none = stateActive() && curState !== "all" && n === 0 && !text;
+          stateEmpty.hidden = !none;
+          stateEmpty.textContent = none ? "No active verified State Govt openings listed for " + curState + " right now. Check All States or All India Govt Jobs, updated every day." : "";
+        }
         if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
       }
       if (moreBtn) {
@@ -403,11 +422,15 @@
       pillsJ.forEach(function (b) {
         b.addEventListener("click", function () {
           cur = b.getAttribute("data-job-filter-value");
+          syncLov();
           pillsJ.forEach(function (x) { var on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
           run();
         });
       });
       if (q) q.addEventListener("input", run);
+      if (stateSel) stateSel.addEventListener("change", function () { curState = stateSel.value || "all"; run(); });
+      syncLov();
+      run();
     });
 
     // Homepage category filter + instant search

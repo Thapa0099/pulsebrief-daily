@@ -1233,4 +1233,29 @@ body { transition: background-color 0.2s ease, color 0.2s ease; }
 .job-cat-banner .breadcrumbs { padding: 0 0 10px; }
 .job-cat-guide-link { margin: 20px 0 0; color: var(--ink-muted); }
 .footer-cat-directory { margin-top: 24px; padding-top: 18px; border-top: 1px solid rgba(148, 163, 184, 0.25); }
-.footer-cat-directory ul { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+/* Compact single-row (wrapping) pill bar; overrides .site-footer ul { flex-direction: column } */
+.site-footer .footer-cat-directory { margin-top: 18px; padding-top: 14px; }
+.site-footer .footer-cat-directory h4 { margin: 0 0 8px; font-size: 0.76rem; color: #c3ccd8; }
+.site-footer .footer-cat-directory ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.site-footer .footer-cat-directory li { margin: 0; }
+.site-footer .footer-cat-directory a { display: inline-flex; align-items: center; padding: 4px 11px; border: 1px solid #33405a; border-radius: 999px; background: rgba(148, 163, 184, 0.08); color: #e2e8f0; font-size: 0.8rem; font-weight: 600; line-height: 1.4; text-decoration: none; transition: background 0.15s, border-color 0.15s, color 0.15s; }
+.site-footer .footer-cat-directory a:hover, .site-footer .footer-cat-directory a:focus-visible { background: rgba(129, 140, 248, 0.18); border-color: #818cf8; color: #ffffff; text-decoration: none; }
+.site-footer .footer-cat-directory a:focus-visible { outline: 2px solid #a5b4fc; outline-offset: 2px; }
+[data-theme="dark"] .site-footer .footer-cat-directory a { border-color: #2c3850; background: rgba(148, 163, 184, 0.06); }
+@media (max-width: 640px) { .site-footer .footer-cat-directory a { padding: 5px 10px; font-size: 0.78rem; } }
+
+/* State selector (LOV) for State Govt Jobs */
+.job-state-lov { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 12px 0 0; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface-alt, #f3f1ec); }
+.job-state-lov[hidden] { display: none !important; }
+.job-cat-listing .job-state-lov { margin: 0 0 16px; }
+.job-state-lov-label { font-weight: 700; font-size: 0.9rem; color: var(--ink); }
+.job-state-select { flex: 1 1 220px; max-width: 360px; min-height: 42px; padding: 8px 36px 8px 12px; border: 1px solid var(--border); border-radius: 10px; background-color: var(--surface); color: var(--ink); font: inherit; font-size: 0.92rem; font-weight: 600; cursor: pointer; color-scheme: light; }
+.job-state-select:focus-visible { outline: 3px solid var(--jobs, #4f46e5); outline-offset: 2px; border-color: var(--jobs, #4f46e5); }
+.job-state-select option { background-color: var(--surface); color: var(--ink); }
+.job-state-empty { flex-basis: 100%; margin: 2px 0 0; padding: 10px 12px; border-radius: 10px; background: rgba(79, 70, 229, 0.08); color: var(--ink); font-size: 0.9rem; }
+.job-state-empty[hidden] { display: none !important; }
+[data-theme="dark"] .job-state-lov { background: rgba(99, 102, 241, 0.08); border-color: var(--border); }
+[data-theme="dark"] .job-state-select { background-color: #0f141c; color: #f1f4f8; border-color: #3a465c; color-scheme: dark; }
+[data-theme="dark"] .job-state-select option { background-color: #0f141c; color: #f1f4f8; }
+[data-theme="dark"] .job-state-empty { background: rgba(99, 102, 241, 0.16); color: #f1f4f8; }
+@media (max-width: 640px) { .job-state-lov { flex-direction: column; align-items: stretch; } .job-state-select { flex-basis: auto; max-width: none; width: 100%; min-height: 44px; } }

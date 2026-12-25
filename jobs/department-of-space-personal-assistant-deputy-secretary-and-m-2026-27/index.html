@@ -31,7 +31,7 @@
   <meta name="twitter:image" content="https://pulsebriefdaily.com/assets/images/og-jobs-all-india-govt.jpg" />
   
   
-  <link rel="stylesheet" href="/assets/styles.min.css?v=ea77e53b" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=29798410" />
   
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2391104174189490" crossorigin="anonymous"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"JobPosting","title":"Department of Space Personal Assistant, Deputy Secretary and More Recruitment 2026-27 - 60 Posts","description":"<p>Google News Department of Space has published the Recruitment 2026 notification for 60 vacancies across various posts. Offline applications will be accepted till 31 January 2027.\u003cp><h2>About Department of Space\u003ch2><p>Department of Space has released an official recruitment notification for Personal Assistant, Deputy Secretary and More under the All India Govt Jobs category.\u003cp><p>Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 31 January 2027.\u003cp><h2>Vacancy Details\u003ch2><div class=\"job-table-wrap\"><table class=\"job-table\"><thead><tr><th scope=\"col\">Post Name\u003cth><th scope=\"col\">Vacancies\u003cth><th scope=\"col\">Qualification\u003cth>\u003ctr>\u003cthead><tbody><tr><th scope=\"row\">Personal Assistant, Deputy Secretary and More\u003cth><td>60\u003ctd><td>Other\u003ctd>\u003ctr>\u003ctbody>\u003ctable>\u003cdiv><h2>Eligibility\u003ch2><p>Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official Department of Space notification.\u003cp><div class=\"job-table-wrap\"><table class=\"job-table\"><thead><tr><th scope=\"col\">Post\u003cth><th scope=\"col\">Required Qualification\u003cth><th scope=\"col\">Age Limit\u003cth>\u003ctr>\u003cthead><tbody><tr><th scope=\"row\">Personal Assistant, Deputy Secretary and More\u003cth><td>Other\u003ctd><td>of 56 years as on closing date of receipt of\u003ctd>\u003ctr>\u003ctbody>\u003ctable>\u003cdiv><ul><li>Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.\u003cli><li>Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF.\u003cli>\u003cul><h2>Experience\u003ch2><ul><li>Check the official notification for post-specific experience requirements, if applicable.\u003cli>\u003cul><h2>Age Limit and Relaxation\u003ch2><ul><li>of 56 years as on closing date of receipt of\u003cli>\u003cul><h2>Pay Scale / Salary &amp; Tenure\u003ch2><ul><li>As per applicable government / organisation pay matrix and allowances in the official notification.\u003cli>\u003cul><h2>Selection Process\u003ch2><ol><li>selection process consists of evaluation of service record followed by review of past performance by Selection Committee.\u003cli>\u003col><h2>Application Fee\u003ch2><ul><li>Refer to the official notification for category-wise application fee and exemptions.\u003cli>\u003cul><h2>How to Apply\u003ch2><ol><li>Visit the official Department of Space website (https://www.isro.gov.in) and open the Careers / Recruitment section.\u003cli><li>Download and read the official notification for Personal Assistant, Deputy Secretary and More carefully.\u003cli><li>Complete registration and fill out the offline application form with accurate personal and academic details.\u003cli><li>Upload required scanned documents, pay the applicable fee (if any), and submit before 31 January 2027.\u003cli>\u003col><h2>Important Dates\u003ch2><div class=\"job-table-wrap\"><table class=\"job-table\"><thead><tr><th scope=\"col\">Event\u003cth><th scope=\"col\">Date\u003cth>\u003ctr>\u003cthead><tbody><tr><th scope=\"row\">Application Start / Notification Date\u003cth><td>18/12/2026\u003ctd>\u003ctr><tr><th scope=\"row\">Last Date to Apply\u003cth><td>31 January 2027\u003ctd>\u003ctr>\u003ctbody>\u003ctable>\u003cdiv>","datePosted":"2026-12-23","validThrough":"2027-01-31T23:59:00+05:30","employmentType":"FULL_TIME","hiringOrganization":{"@type":"Organization","name":"Department of Space","sameAs":"https://www.isro.gov.in"},"jobLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"All India","addressCountry":"IN"}},"identifier":{"@type":"PropertyValue","name":"Department of Space","value":"A.26011/1/2025-I (Vol.II)"},"directApply":true,"url":"https://pulsebriefdaily.com/jobs/department-of-space-personal-assistant-deputy-secretary-and-m-2026-27/"}</script>
@@ -378,6 +378,18 @@
       var q = bar.querySelector(".job-search-input");
       var st = bar.querySelector(".job-filter-status");
       var cur = "all";
+      var lov = section.querySelector("[data-state-lov]") || bar.querySelector("[data-state-lov]");
+      var stateSel = lov ? lov.querySelector("[data-state-select]") : null;
+      var stateEmpty = lov ? lov.querySelector("[data-state-empty]") : null;
+      var lovAlways = !!(lov && lov.hasAttribute("data-state-lov-always"));
+      var curState = "all";
+      function stateActive() { return !!lov && (lovAlways || cur === "State Govt Jobs"); }
+      function syncLov() {
+        if (!lov) return;
+        var on = stateActive();
+        lov.hidden = !on;
+        if (!on && curState !== "all") { curState = "all"; if (stateSel) stateSel.value = "all"; }
+      }
       var homeLimit = parseInt(grid.getAttribute("data-home-limit") || "0", 10);
       var expanded = false;
       var moreBtn = section.querySelector("[data-show-all-jobs]");
@@ -389,6 +401,8 @@
         var shown = 0;
         cards.forEach(function (c) {
           var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
+          var okS = !(stateActive() && curState !== "all") || c.getAttribute("data-state") === curState;
+          okC = okC && okS;
           var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
           var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
           var match = okC && okQ;
@@ -401,6 +415,11 @@
           var wrap = moreBtn.parentElement;
           if (wrap) wrap.style.display = (useLimit && n > homeLimit) ? "" : "none";
         }
+        if (stateEmpty) {
+          var none = stateActive() && curState !== "all" && n === 0 && !text;
+          stateEmpty.hidden = !none;
+          stateEmpty.textContent = none ? "No active verified State Govt openings listed for " + curState + " right now. Check All States or All India Govt Jobs, updated every day." : "";
+        }
         if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
       }
       if (moreBtn) {
@@ -409,11 +428,15 @@
       pillsJ.forEach(function (b) {
         b.addEventListener("click", function () {
           cur = b.getAttribute("data-job-filter-value");
+          syncLov();
           pillsJ.forEach(function (x) { var on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
           run();
         });
       });
       if (q) q.addEventListener("input", run);
+      if (stateSel) stateSel.addEventListener("change", function () { curState = stateSel.value || "all"; run(); });
+      syncLov();
+      run();
     });
 
     // Homepage category filter + instant search

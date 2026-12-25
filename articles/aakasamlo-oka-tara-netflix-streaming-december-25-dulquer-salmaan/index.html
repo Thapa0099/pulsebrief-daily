@@ -33,7 +33,7 @@
   <meta name="twitter:image" content="https://pulsebriefdaily.com/assets/images/aakasamlo-oka-tara-netflix-streaming-december-25-dulquer-salmaan.jpg" />
   
   <link rel="preload" as="image" type="image/webp" imagesrcset="/assets/images/opt/aakasamlo-oka-tara-netflix-streaming-december-25-dulquer-salmaan-480w.webp 480w, /assets/images/opt/aakasamlo-oka-tara-netflix-streaming-december-25-dulquer-salmaan-800w.webp 800w, /assets/images/opt/aakasamlo-oka-tara-netflix-streaming-december-25-dulquer-salmaan-1200w.webp 1200w" imagesizes="(max-width: 960px) 100vw, 820px" fetchpriority="high" />
-  <link rel="stylesheet" href="/assets/styles.min.css?v=ea77e53b" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=29798410" />
   
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2391104174189490" crossorigin="anonymous"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","@id":"https://pulsebriefdaily.com/articles/aakasamlo-oka-tara-netflix-streaming-december-25-dulquer-salmaan/#article","headline":"Dulquer Salmaan's Telugu Sci-Fi Drama 'Aakasamlo Oka Tara' to Stream on Netflix from December 25","description":"Netflix India will premiere Pavan Sadineni's 'Aakasamlo Oka Tara', starring Dulquer Salmaan and debutant Satvika Veeravalli, on Christmas Day in five languages after the film's ₹82 crore worldwide theatrical run.","image":[{"@type":"ImageObject","url":"https://pulsebriefdaily.com/assets/images/aakasamlo-oka-tara-netflix-streaming-december-25-dulquer-salmaan.jpg","width":1280,"height":720,"caption":"Satvika Veeravalli and Dulquer Salmaan sitting together in a field in the official trailer artwork for Netflix's 'Aakasamlo Oka Tara'"}],"thumbnailUrl":"https://pulsebriefdaily.com/assets/images/aakasamlo-oka-tara-netflix-streaming-december-25-dulquer-salmaan.jpg","datePublished":"2026-12-23T08:42:00+05:30","dateModified":"2026-12-23T08:42:00+05:30","author":{"@type":"Organization","name":"PulseBrief Daily Editorial Desk","url":"https://pulsebriefdaily.com/about/#editor"},"publisher":{"@type":"NewsMediaOrganization","@id":"https://pulsebriefdaily.com/#organization","name":"PulseBrief Daily","url":"https://pulsebriefdaily.com/","logo":{"@type":"ImageObject","url":"https://pulsebriefdaily.com/assets/images/logo.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://pulsebriefdaily.com/articles/aakasamlo-oka-tara-netflix-streaming-december-25-dulquer-salmaan/"},"articleSection":"Entertainment","keywords":"Aakasamlo Oka Tara, Dulquer Salmaan, Netflix India, Telugu Cinema, OTT, Satvika Veeravalli","inLanguage":"en-IN","isAccessibleForFree":true,"video":{"@type":"VideoObject","name":"Aakasamlo Oka Tara | Official Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India","description":"Netflix India will premiere Pavan Sadineni's 'Aakasamlo Oka Tara', starring Dulquer Salmaan and debutant Satvika Veeravalli, on Christmas Day in five languages after the film's ₹82 crore worldwide theatrical run.","thumbnailUrl":["https://i.ytimg.com/vi/Htpi1NTywPQ/hqdefault.jpg","https://pulsebriefdaily.com/assets/images/aakasamlo-oka-tara-netflix-streaming-december-25-dulquer-salmaan.jpg"],"uploadDate":"2026-12-23T08:42:00+05:30","embedUrl":"https://www.youtube.com/embed/Htpi1NTywPQ"}}</script>
@@ -352,6 +352,18 @@
       var q = bar.querySelector(".job-search-input");
       var st = bar.querySelector(".job-filter-status");
       var cur = "all";
+      var lov = section.querySelector("[data-state-lov]") || bar.querySelector("[data-state-lov]");
+      var stateSel = lov ? lov.querySelector("[data-state-select]") : null;
+      var stateEmpty = lov ? lov.querySelector("[data-state-empty]") : null;
+      var lovAlways = !!(lov && lov.hasAttribute("data-state-lov-always"));
+      var curState = "all";
+      function stateActive() { return !!lov && (lovAlways || cur === "State Govt Jobs"); }
+      function syncLov() {
+        if (!lov) return;
+        var on = stateActive();
+        lov.hidden = !on;
+        if (!on && curState !== "all") { curState = "all"; if (stateSel) stateSel.value = "all"; }
+      }
       var homeLimit = parseInt(grid.getAttribute("data-home-limit") || "0", 10);
       var expanded = false;
       var moreBtn = section.querySelector("[data-show-all-jobs]");
@@ -363,6 +375,8 @@
         var shown = 0;
         cards.forEach(function (c) {
           var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
+          var okS = !(stateActive() && curState !== "all") || c.getAttribute("data-state") === curState;
+          okC = okC && okS;
           var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
           var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
           var match = okC && okQ;
@@ -375,6 +389,11 @@
           var wrap = moreBtn.parentElement;
           if (wrap) wrap.style.display = (useLimit && n > homeLimit) ? "" : "none";
         }
+        if (stateEmpty) {
+          var none = stateActive() && curState !== "all" && n === 0 && !text;
+          stateEmpty.hidden = !none;
+          stateEmpty.textContent = none ? "No active verified State Govt openings listed for " + curState + " right now. Check All States or All India Govt Jobs, updated every day." : "";
+        }
         if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
       }
       if (moreBtn) {
@@ -383,11 +402,15 @@
       pillsJ.forEach(function (b) {
         b.addEventListener("click", function () {
           cur = b.getAttribute("data-job-filter-value");
+          syncLov();
           pillsJ.forEach(function (x) { var on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
           run();
         });
       });
       if (q) q.addEventListener("input", run);
+      if (stateSel) stateSel.addEventListener("change", function () { curState = stateSel.value || "all"; run(); });
+      syncLov();
+      run();
     });
 
     // Homepage category filter + instant search

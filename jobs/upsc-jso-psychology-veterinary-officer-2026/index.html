@@ -31,7 +31,7 @@
   <meta name="twitter:image" content="https://pulsebriefdaily.com/assets/images/og-jobs-all-india-govt.jpg" />
   
   
-  <link rel="stylesheet" href="/assets/styles.min.css?v=ea77e53b" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=29798410" />
   
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2391104174189490" crossorigin="anonymous"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"JobPosting","title":"UPSC Junior Scientific Officer (Psychology) & Veterinary Officer Recruitment 2026 (Advt 16/2026) - 17 Posts","description":"<p>UPSC has issued Advertisement No. 16/2026 inviting online applications for 17 posts of Junior Scientific Officer (Psychology) in the Ministry of Railways (Pay Level 8) and Veterinary Officer in the Development Department, Government of NCT of Delhi (Pay Level 10 plus NPA). Online applications open on 14 January 2027 and close on 3 February 2027 at 6:00 PM.\u003cp><h2>About Union Public Service Commission (UPSC)\u003ch2><p>The Union Public Service Commission conducts direct recruitment by selection for specialist Group A and Group B gazetted positions across central ministries and UT administrations.\u003cp><p>Advt 16/2026 covers 17 specialist vacancies carrying 7th CPC Pay Level 8 and Pay Level 10 (plus Non-Practising Allowance for Veterinary Officers).\u003cp><h2>Eligibility\u003ch2><p>Postgraduates in Psychology (with 2 years&#39; experience) and registered Veterinary graduates can apply online via UPSC ORA.\u003cp><h2>Experience\u003ch2><ul><li>Two years of practical experience required for Junior Scientific Officer (Psychology).\u003cli>\u003cul><h2>Age Limit and Relaxation\u003ch2><ul><li>Post-wise upper age limits and central government category relaxations apply as per Advt 16/2026.\u003cli>\u003cul><h2>Pay Scale / Salary &amp; Tenure\u003ch2><ul><li>7th CPC Pay Level 8 for Junior Scientific Officer (Psychology); Pay Level 10 plus NPA for Veterinary Officer.\u003cli>\u003cul><h2>Selection Process\u003ch2><ol><li>Shortlisting on the basis of online application information (or Recruitment Test where required), followed by UPSC Interview.\u003cli>\u003col><h2>Application Fee\u003ch2><ul><li>Rs 25 for General/OBC/EWS male candidates; Nil for Female, SC, ST, and PwBD candidates.\u003cli>\u003cul><h2>How to Apply\u003ch2><ol><li>Visit upsconline.nic.in and open Online Recruitment Application (ORA) from 14 January 2027.\u003cli><li>Fill personal, educational, and experience particulars, pay Rs 25 fee (if applicable), and submit before 18:00 hrs on 3 February 2027.\u003cli>\u003col><h2>Important Dates\u003ch2><div class=\"job-table-wrap\"><table class=\"job-table\"><thead><tr><th scope=\"col\">Event\u003cth><th scope=\"col\">Date\u003cth>\u003ctr>\u003cthead><tbody><tr><th scope=\"row\">Notification published\u003cth><td>24 December 2026\u003ctd>\u003ctr><tr><th scope=\"row\">Online application starts\u003cth><td>14 January 2027\u003ctd>\u003ctr><tr><th scope=\"row\">Last date to apply online\u003cth><td>3 February 2027 (18:00 hrs)\u003ctd>\u003ctr>\u003ctbody>\u003ctable>\u003cdiv>","datePosted":"2026-12-25","validThrough":"2027-02-03T23:59:00+05:30","employmentType":"FULL_TIME","hiringOrganization":{"@type":"Organization","name":"Union Public Service Commission (UPSC)","sameAs":"https://www.upsc.gov.in/"},"jobLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"New Delhi / Ministry of Railways & GNCTD, India","addressCountry":"IN"}},"identifier":{"@type":"PropertyValue","name":"Union Public Service Commission (UPSC)","value":"16/2026"},"directApply":true,"url":"https://pulsebriefdaily.com/jobs/upsc-jso-psychology-veterinary-officer-2026/"}</script>
@@ -378,6 +378,18 @@
       var q = bar.querySelector(".job-search-input");
       var st = bar.querySelector(".job-filter-status");
       var cur = "all";
+      var lov = section.querySelector("[data-state-lov]") || bar.querySelector("[data-state-lov]");
+      var stateSel = lov ? lov.querySelector("[data-state-select]") : null;
+      var stateEmpty = lov ? lov.querySelector("[data-state-empty]") : null;
+      var lovAlways = !!(lov && lov.hasAttribute("data-state-lov-always"));
+      var curState = "all";
+      function stateActive() { return !!lov && (lovAlways || cur === "State Govt Jobs"); }
+      function syncLov() {
+        if (!lov) return;
+        var on = stateActive();
+        lov.hidden = !on;
+        if (!on && curState !== "all") { curState = "all"; if (stateSel) stateSel.value = "all"; }
+      }
       var homeLimit = parseInt(grid.getAttribute("data-home-limit") || "0", 10);
       var expanded = false;
       var moreBtn = section.querySelector("[data-show-all-jobs]");
@@ -389,6 +401,8 @@
         var shown = 0;
         cards.forEach(function (c) {
           var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
+          var okS = !(stateActive() && curState !== "all") || c.getAttribute("data-state") === curState;
+          okC = okC && okS;
           var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
           var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
           var match = okC && okQ;
@@ -401,6 +415,11 @@
           var wrap = moreBtn.parentElement;
           if (wrap) wrap.style.display = (useLimit && n > homeLimit) ? "" : "none";
         }
+        if (stateEmpty) {
+          var none = stateActive() && curState !== "all" && n === 0 && !text;
+          stateEmpty.hidden = !none;
+          stateEmpty.textContent = none ? "No active verified State Govt openings listed for " + curState + " right now. Check All States or All India Govt Jobs, updated every day." : "";
+        }
         if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
       }
       if (moreBtn) {
@@ -409,11 +428,15 @@
       pillsJ.forEach(function (b) {
         b.addEventListener("click", function () {
           cur = b.getAttribute("data-job-filter-value");
+          syncLov();
           pillsJ.forEach(function (x) { var on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
           run();
         });
       });
       if (q) q.addEventListener("input", run);
+      if (stateSel) stateSel.addEventListener("change", function () { curState = stateSel.value || "all"; run(); });
+      syncLov();
+      run();
     });
 
     // Homepage category filter + instant search

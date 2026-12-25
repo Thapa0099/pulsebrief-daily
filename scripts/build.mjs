@@ -439,6 +439,18 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
       var q = bar.querySelector(".job-search-input");
       var st = bar.querySelector(".job-filter-status");
       var cur = "all";
+      var lov = section.querySelector("[data-state-lov]") || bar.querySelector("[data-state-lov]");
+      var stateSel = lov ? lov.querySelector("[data-state-select]") : null;
+      var stateEmpty = lov ? lov.querySelector("[data-state-empty]") : null;
+      var lovAlways = !!(lov && lov.hasAttribute("data-state-lov-always"));
+      var curState = "all";
+      function stateActive() { return !!lov && (lovAlways || cur === "State Govt Jobs"); }
+      function syncLov() {
+        if (!lov) return;
+        var on = stateActive();
+        lov.hidden = !on;
+        if (!on && curState !== "all") { curState = "all"; if (stateSel) stateSel.value = "all"; }
+      }
       var homeLimit = parseInt(grid.getAttribute("data-home-limit") || "0", 10);
       var expanded = false;
       var moreBtn = section.querySelector("[data-show-all-jobs]");
@@ -450,6 +462,8 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         var shown = 0;
         cards.forEach(function (c) {
           var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
+          var okS = !(stateActive() && curState !== "all") || c.getAttribute("data-state") === curState;
+          okC = okC && okS;
           var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
           var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
           var match = okC && okQ;
@@ -462,6 +476,11 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
           var wrap = moreBtn.parentElement;
           if (wrap) wrap.style.display = (useLimit && n > homeLimit) ? "" : "none";
         }
+        if (stateEmpty) {
+          var none = stateActive() && curState !== "all" && n === 0 && !text;
+          stateEmpty.hidden = !none;
+          stateEmpty.textContent = none ? "No active verified State Govt openings listed for " + curState + " right now. Check All States or All India Govt Jobs, updated every day." : "";
+        }
         if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
       }
       if (moreBtn) {
@@ -470,11 +489,15 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
       pillsJ.forEach(function (b) {
         b.addEventListener("click", function () {
           cur = b.getAttribute("data-job-filter-value");
+          syncLov();
           pillsJ.forEach(function (x) { var on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
           run();
         });
       });
       if (q) q.addEventListener("input", run);
+      if (stateSel) stateSel.addEventListener("change", function () { curState = stateSel.value || "all"; run(); });
+      syncLov();
+      run();
     });
 
     // Homepage category filter + instant search
@@ -774,6 +797,7 @@ function renderJobFilterBar(depth = 0, withSearch = true) {
       <button type="button" class="job-cat-pill active" data-job-filter-value="all" data-jc="all" aria-pressed="true">${jobCatIcon("all")}<span>All Jobs</span></button>
       ${JOB_CATEGORIES.map((c) => `<button type="button" class="job-cat-pill" data-job-filter-value="${esc(c)}" data-jc="${jobCatSlug(c)}" aria-pressed="false">${jobCatIcon(jobCatSlug(c))}<span>${esc(c)}</span></button>`).join("\n      ")}
     </div>
+    ${renderStateLov("job-state-select-" + depth)}
     <p class="job-filter-status" aria-live="polite"></p>
   </div>`;
 }
@@ -786,9 +810,81 @@ function jobMetaTags(j) {
   return tags.join("\n    ");
 }
 
+// Indian States & Union Territories for the State Govt Jobs "Select State" dropdown (LOV).
+const INDIA_STATES_UTS = [
+  "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh", "Goa", "Gujarat", "Haryana",
+  "Himachal Pradesh", "Jharkhand", "Karnataka", "Kerala", "Madhya Pradesh", "Maharashtra", "Manipur",
+  "Meghalaya", "Mizoram", "Nagaland", "Odisha", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu", "Telangana",
+  "Tripura", "Uttar Pradesh", "Uttarakhand", "West Bengal",
+  "Andaman and Nicobar Islands", "Chandigarh", "Dadra and Nagar Haveli and Daman and Diu", "Delhi",
+  "Jammu and Kashmir", "Ladakh", "Lakshadweep", "Puducherry"
+].sort((a, b) => a.localeCompare(b, "en"));
+
+// Aliases / well-known places used to infer a state when a State Govt job has no explicit "state".
+const STATE_ALIASES = [
+  ["Andaman and Nicobar Islands", /\b(andaman|nicobar|port blair)\b/i],
+  ["Dadra and Nagar Haveli and Daman and Diu", /\b(dadra|nagar haveli|daman|diu|silvassa)\b/i],
+  ["Jammu and Kashmir", /\b(jammu|kashmir|srinagar)\b/i],
+  ["Delhi", /\bdelhi\b/i],
+  ["Puducherry", /\b(puducherry|pondicherry)\b/i],
+  ["Odisha", /\b(odisha|orissa|bhubaneswar)\b/i],
+  ["Uttarakhand", /\b(uttarakhand|uttaranchal|dehradun)\b/i],
+  ["Chhattisgarh", /\b(chhattisgarh|chattisgarh|raipur)\b/i],
+  ["Telangana", /\b(telangana|hyderabad)\b/i],
+  ["Karnataka", /\b(karnataka|bengaluru|bangalore)\b/i],
+  ["Tamil Nadu", /\b(tamil nadu|tamilnadu|chennai)\b/i],
+  ["Kerala", /\b(kerala|thiruvananthapuram|kochi)\b/i],
+  ["West Bengal", /\b(west bengal|kolkata)\b/i],
+  ["Maharashtra", /\b(maharashtra|mumbai|pune|nagpur)\b/i],
+  ["Gujarat", /\b(gujarat|gandhinagar|ahmedabad)\b/i],
+  ["Rajasthan", /\b(rajasthan|jaipur)\b/i],
+  ["Punjab", /\b(punjab|amritsar|ludhiana|mohali)\b/i],
+  ["Haryana", /\b(haryana|panchkula)\b/i],
+  ["Himachal Pradesh", /\b(himachal|shimla)\b/i],
+  ["Uttar Pradesh", /\b(uttar pradesh|lucknow|prayagraj)\b/i],
+  ["Madhya Pradesh", /\b(madhya pradesh|bhopal|indore)\b/i],
+  ["Bihar", /\b(bihar|patna)\b/i],
+  ["Jharkhand", /\b(jharkhand|ranchi)\b/i],
+  ["Assam", /\b(assam|guwahati|dispur)\b/i],
+  ["Andhra Pradesh", /\b(andhra pradesh|amaravati|vijayawada|visakhapatnam)\b/i]
+];
+
+function normalizeStateName(v) {
+  if (!v) return "";
+  const t = String(v).trim().toLowerCase().replace(/&/g, "and").replace(/\s+/g, " ");
+  return INDIA_STATES_UTS.find((x) => x.toLowerCase() === t) || "";
+}
+
+// Normalized Indian state/UT for a State Govt job: explicit "state" first, then a smart fallback parser.
+function jobStateOf(j) {
+  if (!j || (j.jobCategory || j.category) !== "State Govt Jobs") return "";
+  const explicit = normalizeStateName(j.state);
+  if (explicit) return explicit;
+  const fields = [j.location, j.company, j.title].map((x) => String(x || ""));
+  for (const f of fields) {
+    for (const st of INDIA_STATES_UTS) {
+      const re = new RegExp("\\b" + st.replace(/ /g, "\\s+") + "\\b", "i");
+      if (re.test(f)) return st;
+    }
+    for (const [st, re] of STATE_ALIASES) if (re.test(f)) return st;
+  }
+  return "";
+}
+
+function renderStateLov(id, alwaysVisible = false) {
+  return `<div class="job-state-lov" data-state-lov${alwaysVisible ? " data-state-lov-always" : " hidden"}>
+      <label class="job-state-lov-label" for="${id}">Select State</label>
+      <select class="job-state-select" id="${id}" data-state-select>
+        <option value="all" selected>All States</option>
+        ${INDIA_STATES_UTS.map((st) => `<option value="${esc(st)}">${esc(st)}</option>`).join("\n        ")}
+      </select>
+      <p class="job-state-empty" data-state-empty role="status" aria-live="polite" hidden></p>
+    </div>`;
+}
+
 function renderJobCard(j, depth = 0) {
   const expired = isJobExpired(j);
-  return `<article class="job-card" data-cat="jobs" data-jobcat="${esc(j.jobCategory || j.category)}" data-search="${searchText(j.title, j.company, j.location, j.category, j.jobCategory, j.qualification)}">
+  return `<article class="job-card" data-cat="jobs" data-jobcat="${esc(j.jobCategory || j.category)}"${jobStateOf(j) ? ` data-state="${esc(jobStateOf(j))}"` : ""} data-search="${searchText(j.title, j.company, j.location, j.category, j.jobCategory, j.qualification)}">
   <div class="job-top">
     <div>
       <span class="pill pill-jobs jc-${jobCatSlug(j.jobCategory || j.category)}">${esc(j.jobCategory || j.category)}</span>
@@ -2010,6 +2106,7 @@ for (const cat of JOB_CATEGORY_PAGES) {
       <a class="section-more" href="/jobs/">All Job Alerts &rarr;</a>
     </div>
     ${renderJobCategorySearch(cat.name)}
+    ${cat.slug === "state-govt-jobs" ? renderStateLov("job-state-select-cat", true) : ""}
     <div class="job-grid" data-job-grid>
       ${listedJobs.map((j) => renderJobCard(j, 2)).join("")}
     </div>

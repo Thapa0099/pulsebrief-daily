@@ -31,7 +31,7 @@
   <meta name="twitter:image" content="https://pulsebriefdaily.com/assets/images/og-jobs-all-india-govt.jpg" />
   
   
-  <link rel="stylesheet" href="/assets/styles.min.css?v=ea77e53b" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=29798410" />
   
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2391104174189490" crossorigin="anonymous"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"JobPosting","title":"RCF Officer (Finance) E1 Grade Recruitment 2026 (Advt. No. 10112026) - 10 Posts","description":"<p>Rashtriya Chemicals and Fertilizers Limited has invited online applications under Advertisement No. 10112026 for 10 posts of Officer (Finance) E1 Grade. Online registration opened on 24 December 2026 and closes on 9 January 2027. Selection includes an online test and personal interview.\u003cp><h2>About Rashtriya Chemicals and Fertilizers Limited (RCF)\u003ch2><p>Rashtriya Chemicals and Fertilizers Limited is a Navratna Government of India undertaking manufacturing fertilisers and industrial chemicals.\u003cp><p>Advertisement No. 10112026 is for 10 posts of Officer (Finance) E1 Grade, with reservation of 6 UR, 1 SC, 2 OBC (NCL) and 1 EWS.\u003cp><h2>Eligibility\u003ch2><p>Finance graduates and CA/CMA candidates with the prescribed post-qualification executive experience can apply online.\u003cp><h2>Experience\u003ch2><ul><li>Minimum 2 years of post-qualification experience in an executive cadre dealing with accounting and financial matters, including auditing, budgeting or taxation, as on 1 February 2025.\u003cli>\u003cul><h2>Age Limit and Relaxation\u003ch2><ul><li>Upper age limit as on 1 February 2025 is 34 years for UR/EWS. The advertisement provides relaxation for SC, OBC (NCL) and PwBD candidates.\u003cli>\u003cul><h2>Pay Scale / Salary &amp; Tenure\u003ch2><ul><li>E1 grade pay scale of Rs 40,000–1,40,000. The advertisement states that minimum total monthly gross salary works out to approximately Rs 83,880, including basic pay, VDA, perks and HRA for class A cities.\u003cli>\u003cul><h2>Selection Process\u003ch2><ol><li>Online objective test of 90 minutes covering discipline-related and aptitude sections, followed by personal interview.\u003cli><li>Merit is based on online test (80%) and personal interview, as specified in the advertisement, followed by document verification and medical fitness.\u003cli>\u003col><h2>Application Fee\u003ch2><ul><li>Non-refundable application fee of Rs 1,000 plus bank charges and applicable GST for candidates who are required to pay.\u003cli><li>SC, ST, PwBD, ex-servicemen and female candidates are exempted from the application fee.\u003cli>\u003cul><h2>How to Apply\u003ch2><ol><li>Open the official online registration link for RCF Officer (Finance) E1 Grade.\u003cli><li>Register, fill qualification and experience details, upload photograph, signature and documents, and pay the fee if applicable.\u003cli><li>Submit the online application on or before 9 January 2027.\u003cli>\u003col><h2>Important Dates\u003ch2><div class=\"job-table-wrap\"><table class=\"job-table\"><thead><tr><th scope=\"col\">Event\u003cth><th scope=\"col\">Date\u003cth>\u003ctr>\u003cthead><tbody><tr><th scope=\"row\">Commencement of online registration\u003cth><td>24 December 2026\u003ctd>\u003ctr><tr><th scope=\"row\">Last date for online registration\u003cth><td>9 January 2027\u003ctd>\u003ctr>\u003ctbody>\u003ctable>\u003cdiv>","datePosted":"2026-12-25","validThrough":"2027-01-09T23:59:00+05:30","employmentType":"FULL_TIME","hiringOrganization":{"@type":"Organization","name":"Rashtriya Chemicals and Fertilizers Limited (RCF)","sameAs":"https://www.rcfltd.com/"},"jobLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Mumbai and Thal, Maharashtra, India","addressCountry":"IN"}},"identifier":{"@type":"PropertyValue","name":"Rashtriya Chemicals and Fertilizers Limited (RCF)","value":"10112026"},"directApply":true,"url":"https://pulsebriefdaily.com/jobs/rcfl-officer-finance-e1-grade-2026/"}</script>
@@ -378,6 +378,18 @@
       var q = bar.querySelector(".job-search-input");
       var st = bar.querySelector(".job-filter-status");
       var cur = "all";
+      var lov = section.querySelector("[data-state-lov]") || bar.querySelector("[data-state-lov]");
+      var stateSel = lov ? lov.querySelector("[data-state-select]") : null;
+      var stateEmpty = lov ? lov.querySelector("[data-state-empty]") : null;
+      var lovAlways = !!(lov && lov.hasAttribute("data-state-lov-always"));
+      var curState = "all";
+      function stateActive() { return !!lov && (lovAlways || cur === "State Govt Jobs"); }
+      function syncLov() {
+        if (!lov) return;
+        var on = stateActive();
+        lov.hidden = !on;
+        if (!on && curState !== "all") { curState = "all"; if (stateSel) stateSel.value = "all"; }
+      }
       var homeLimit = parseInt(grid.getAttribute("data-home-limit") || "0", 10);
       var expanded = false;
       var moreBtn = section.querySelector("[data-show-all-jobs]");
@@ -389,6 +401,8 @@
         var shown = 0;
         cards.forEach(function (c) {
           var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
+          var okS = !(stateActive() && curState !== "all") || c.getAttribute("data-state") === curState;
+          okC = okC && okS;
           var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
           var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
           var match = okC && okQ;
@@ -401,6 +415,11 @@
           var wrap = moreBtn.parentElement;
           if (wrap) wrap.style.display = (useLimit && n > homeLimit) ? "" : "none";
         }
+        if (stateEmpty) {
+          var none = stateActive() && curState !== "all" && n === 0 && !text;
+          stateEmpty.hidden = !none;
+          stateEmpty.textContent = none ? "No active verified State Govt openings listed for " + curState + " right now. Check All States or All India Govt Jobs, updated every day." : "";
+        }
         if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
       }
       if (moreBtn) {
@@ -409,11 +428,15 @@
       pillsJ.forEach(function (b) {
         b.addEventListener("click", function () {
           cur = b.getAttribute("data-job-filter-value");
+          syncLov();
           pillsJ.forEach(function (x) { var on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
           run();
         });
       });
       if (q) q.addEventListener("input", run);
+      if (stateSel) stateSel.addEventListener("change", function () { curState = stateSel.value || "all"; run(); });
+      syncLov();
+      run();
     });
 
     // Homepage category filter + instant search

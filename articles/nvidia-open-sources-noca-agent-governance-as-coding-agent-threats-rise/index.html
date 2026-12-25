@@ -33,7 +33,7 @@
   <meta name="twitter:image" content="https://pulsebriefdaily.com/assets/images/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise.jpg" />
   
   <link rel="preload" as="image" type="image/webp" imagesrcset="/assets/images/opt/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise-480w.webp 480w, /assets/images/opt/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise-800w.webp 800w, /assets/images/opt/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise-1200w.webp 1200w" imagesizes="(max-width: 960px) 100vw, 820px" fetchpriority="high" />
-  <link rel="stylesheet" href="/assets/styles.min.css?v=ea77e53b" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=29798410" />
   
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2391104174189490" crossorigin="anonymous"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","@id":"https://pulsebriefdaily.com/articles/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise/#article","headline":"Nvidia Open-Sources NOCA Controls for Computer-Use AI Agents Amid Coding-Skill Malware Warnings","description":"Nvidia released NOCA to govern autonomous computer-use agents from outside the model, just as JFrog flagged thousands of malicious fake AI coding skills targeting Windows users.","image":[{"@type":"ImageObject","url":"https://pulsebriefdaily.com/assets/images/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise.jpg","width":1280,"height":720,"caption":"An NVIDIA DGX Spark desktop AI supercomputer on a wooden desk"}],"thumbnailUrl":"https://pulsebriefdaily.com/assets/images/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise.jpg","datePublished":"2026-12-22T11:00:00+05:30","dateModified":"2026-12-22T11:00:00+05:30","author":{"@type":"Organization","name":"PulseBrief Daily Editorial Desk","url":"https://pulsebriefdaily.com/about/#editor"},"publisher":{"@type":"NewsMediaOrganization","@id":"https://pulsebriefdaily.com/#organization","name":"PulseBrief Daily","url":"https://pulsebriefdaily.com/","logo":{"@type":"ImageObject","url":"https://pulsebriefdaily.com/assets/images/logo.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://pulsebriefdaily.com/articles/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise/"},"articleSection":"AI & Tech","keywords":"Nvidia, AI Agents, Cybersecurity, OpenAI","inLanguage":"en-IN","isAccessibleForFree":true}</script>
@@ -340,6 +340,18 @@
       var q = bar.querySelector(".job-search-input");
       var st = bar.querySelector(".job-filter-status");
       var cur = "all";
+      var lov = section.querySelector("[data-state-lov]") || bar.querySelector("[data-state-lov]");
+      var stateSel = lov ? lov.querySelector("[data-state-select]") : null;
+      var stateEmpty = lov ? lov.querySelector("[data-state-empty]") : null;
+      var lovAlways = !!(lov && lov.hasAttribute("data-state-lov-always"));
+      var curState = "all";
+      function stateActive() { return !!lov && (lovAlways || cur === "State Govt Jobs"); }
+      function syncLov() {
+        if (!lov) return;
+        var on = stateActive();
+        lov.hidden = !on;
+        if (!on && curState !== "all") { curState = "all"; if (stateSel) stateSel.value = "all"; }
+      }
       var homeLimit = parseInt(grid.getAttribute("data-home-limit") || "0", 10);
       var expanded = false;
       var moreBtn = section.querySelector("[data-show-all-jobs]");
@@ -351,6 +363,8 @@
         var shown = 0;
         cards.forEach(function (c) {
           var okC = cur === "all" || c.getAttribute("data-jobcat") === cur;
+          var okS = !(stateActive() && curState !== "all") || c.getAttribute("data-state") === curState;
+          okC = okC && okS;
           var hay = (c.getAttribute("data-search") || "") + " " + (c.textContent || "").toLowerCase();
           var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
           var match = okC && okQ;
@@ -363,6 +377,11 @@
           var wrap = moreBtn.parentElement;
           if (wrap) wrap.style.display = (useLimit && n > homeLimit) ? "" : "none";
         }
+        if (stateEmpty) {
+          var none = stateActive() && curState !== "all" && n === 0 && !text;
+          stateEmpty.hidden = !none;
+          stateEmpty.textContent = none ? "No active verified State Govt openings listed for " + curState + " right now. Check All States or All India Govt Jobs, updated every day." : "";
+        }
         if (st) st.textContent = (cur === "all" && !text) ? "" : "Showing " + n + (n === 1 ? " job" : " jobs") + (cur !== "all" ? " in " + cur : "") + (text ? ' for "' + q.value.trim() + '"' : "") + (n === 0 ? ". Try another category or search." : "");
       }
       if (moreBtn) {
@@ -371,11 +390,15 @@
       pillsJ.forEach(function (b) {
         b.addEventListener("click", function () {
           cur = b.getAttribute("data-job-filter-value");
+          syncLov();
           pillsJ.forEach(function (x) { var on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
           run();
         });
       });
       if (q) q.addEventListener("input", run);
+      if (stateSel) stateSel.addEventListener("change", function () { curState = stateSel.value || "all"; run(); });
+      syncLov();
+      run();
     });
 
     // Homepage category filter + instant search
