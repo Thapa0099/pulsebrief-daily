@@ -1,5 +1,210 @@
 [
   {
+    "slug": "meity-ai-regulation-consultation-paper-accountability-across-lifecycle",
+    "title": "MeitY Opens Consultation on AI Rules, Seeking Accountability Across the Model Lifecycle Without Blanket Liability",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "The IT Ministry has published a consultation paper on an AI regulatory framework, inviting comments until 31 January 2027 on impersonation, fraud, agentic systems, synthetic content and the proposed IndiaAI Safety Institute.",
+    "keyTakeaways": [
+      "MeitY released a consultation paper on 24 December 2026 seeking views on gaps in preventive safeguards for highly capable, general-purpose, autonomous and agentic AI systems.",
+      "The draft asks whether accountability should extend beyond frontier-model developers to application developers, integrators, deploying enterprises, platforms and end users, while avoiding blanket liability for every harmful output.",
+      "Stakeholders have until 31 January 2027 to comment, including on risk tiers, synthetic content, post-quantum cryptography and whether cyber-capable models should be made available to critical infrastructure operators."
+    ],
+    "body": [
+      "India's Ministry of Electronics and Information Technology has put a long-promised consultation paper on artificial intelligence regulation into the public domain, opening a formal conversation about where existing law is enough and where new safeguards may be needed. The paper, published on 24 December 2026, does not announce a statute modelled on the European Union's AI Act. It instead asks industry, researchers, civil society and public bodies to identify harms, map the laws and institutions that already apply, and say where preventive controls, monitoring or remedies are missing.",
+      "The ministry says existing laws provide an important foundation, but that gaps remain in preventive safeguards across the AI sector, in monitoring risks from highly capable, general-purpose, autonomous or agentic systems, and in providing remedies when harm occurs. Stakeholders are invited to explain which harms require attention and to propose technical, institutional, market-based or legal measures, alone or in combination. Any intervention, the paper says, should be tested for necessity, proportionality, enforceability, cost, impact on innovation and competition, and consistency with constitutional rights and existing statutory mandates.",
+      "A central theme is accountability across the AI lifecycle. Business Standard reported that the draft could extend responsibility beyond developers of frontier models to application developers, system integrators, enterprises that deploy AI, platforms and end users. At the same time, the paper seeks to avoid blanket liability for every harmful output. Obligations on documentation, cooperation, information-sharing, audit, incident response and grievance redressal should be feasible and proportionate to the actor's role and the stage of the lifecycle. Mere reliance on AI, or the probabilistic nature of its outputs, should not by itself absolve an actor of responsibilities that properly rest with it.",
+      "The consultation specifically flags AI-enabled impersonation and fraud, and safeguards for uses that materially influence employment, education, healthcare, finance or public services. It also asks how duties should differ for synthetic content, depending on whether an actor builds a generation tool, runs a platform, deploys the tool in a service, or knowingly uses it to cause harm. The paper says any approach should account for technical limits, privacy, freedom of expression, satire, research, artistic use and the risk of false positives, with particular attention to children, women and people targeted through impersonation or non-consensual content.",
+      "Institutional design is another open question. The paper asks what arrangements are needed for technical assessment, coordination and enforcement among MeitY, the AI Safety Institute, CERT-In, law-enforcement bodies and sectoral regulators. It also asks what role standards, accredited assessment, certification, voluntary codes and sandboxes should play, and how assessor independence should be ensured. Separately, it proposes establishing the IndiaAI Safety Institute as a specialised technical institution that could support government and sectoral regulators through strategic evaluations, incident monitoring, tools, technical guardrails and AI safety research.",
+      "Cybersecurity is woven into the draft. The ministry seeks views on criteria to distinguish low, limited, high, and systemic or frontier-risk systems. It suggests that the framework consider risk-based cryptographic inventories, migration toward appropriately standardised post-quantum cryptography, crypto-agility, hybrid deployment where appropriate, and secure implementation and interoperability testing. Those measures, it says, should be coordinated with cybersecurity authorities and sectoral regulators, and should account for system criticality, technical feasibility and evolving evidence. One consultation point is whether access to cyber-capable AI models should be mandated for operators of critical information infrastructure and digital public infrastructure.",
+      "Agentic AI receives separate attention because agents can increasingly carry out financial transactions, share data and provide consent on behalf of individuals. That raises questions about authorisation, audit trails and who is responsible when an automated action causes harm. For Indian companies building or deploying AI, the practical significance is that compliance may eventually depend less on a single model label and more on the role each organisation plays in development, integration, deployment and use.",
+      "Responses will be accepted until 31 January 2027. The consultation is therefore not a finished rulebook. It is the government's attempt to decide, with public input, whether India's AI safeguards should remain largely within existing statutes or be supplemented by targeted duties, a stronger safety institute and clearer lines of accountability. For startups, IT services firms, banks, platforms and public agencies, the comment window is the moment to say which obligations would be workable and which would slow adoption without reducing harm."
+    ],
+    "date": "2026-12-25",
+    "publishedIso": "2026-12-25T12:35:00+05:30",
+    "readTime": "5 min read",
+    "image": "assets/images/meity-ai-regulation-consultation-paper-accountability-across-lifecycle.jpg",
+    "imageAlt": "A speaker at a podium during an event at Electronics Niketan, New Delhi, the headquarters associated with India's electronics and IT ministry",
+    "imageCredit": "Photo: Ministry of Communications, Government of India · GODL-India, via Wikimedia Commons",
+    "tags": [
+      "MeitY",
+      "AI Regulation",
+      "IndiaAI Safety Institute",
+      "AI Policy",
+      "Agentic AI",
+      "Synthetic Content"
+    ],
+    "featured": true,
+    "verifiedAt": "2026-12-25T12:35:00+05:30",
+    "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
+  },
+  {
+    "slug": "indiaai-244-data-ai-labs-43-supercomputers-100-petaflops",
+    "title": "India Expands AI Skilling to 244 Data and AI Labs as National Supercomputing Capacity Reaches About 100 Petaflops",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Written replies in the Lok Sabha say India is setting up 244 Data and AI Labs across 23 states and Union Territories, while 43 supercomputers under the National Supercomputing Mission provide about 100 petaflops of computing capacity.",
+    "keyTakeaways": [
+      "Of 244 Data and AI Labs planned under the IndiaAI Mission's FutureSkills pillar, 27 at NIELIT centres are operational and 217 are being set up at ITIs and polytechnics.",
+      "The 27 operational NIELIT labs have registered 9,906 students, of whom 8,446 completed training and 4,374 received certifications.",
+      "The National Supercomputing Mission has deployed 43 supercomputers with about 100 petaflops of combined capacity, and seven more systems are expected to take cumulative capacity beyond 125 petaflops."
+    ],
+    "body": [
+      "India is widening both the training pipeline and the computing base for artificial intelligence, according to written replies by Minister of State for Electronics and Information Technology Jitin Prasada in the Lok Sabha on 23 December 2026. The government said it is establishing 244 Data and AI Labs across 23 states and Union Territories, and that 43 indigenous supercomputers with a combined capacity of around 100 petaflops have been deployed under the National Supercomputing Mission.",
+      "The labs sit under the IndiaAI Mission, approved in March 2024 with an outlay of ₹10,371 crore over five years. They are being set up at government Industrial Training Institutes, polytechnics and National Institute of Electronics and Information Technology centres as part of the mission's FutureSkills pillar. The aim is practical training in artificial intelligence, data science and related emerging technologies, with a stated preference for tier-II and tier-III cities so that access is not limited to the largest urban centres.",
+      "Progress is uneven but measurable. Of the 244 labs, 27 at NIELIT centres are already operational. The remaining 217 are being set up across 23 states and Union Territories at ITIs and polytechnics, where institutions are still procuring equipment and preparing infrastructure. The government is providing financial assistance of ₹68.98 lakh per lab over three years. So far, ₹42.80 crore has been released to states and Union Territories for the 217 labs, and ₹8.198 crore has been released towards establishment and training at the 27 operational NIELIT labs.",
+      "The operational centres have registered 9,906 students. Of these, 8,446 have completed training, 7,851 have appeared for examinations and 4,374 have received certifications. Courses include fundamentals of data annotation, data curation and other foundational AI modules intended to improve employability. Those numbers matter for India's AI jobs debate: much of the near-term demand is not only for research scientists, but for people who can prepare data, support model operations and work with AI tools in ordinary workplaces.",
+      "On the infrastructure side, the National Supercomputing Mission was launched in April 2015 with an outlay of ₹4,500 crore. It is jointly implemented by MeitY and the Department of Science and Technology through C-DAC in Pune and the Indian Institute of Science in Bengaluru. The 43 deployed supercomputers together offer approximately 100 petaflops. Deployment of seven additional systems is underway and is expected to take cumulative capacity beyond 125 petaflops.",
+      "The mission has also emphasised domestic hardware and software. The government has developed the Rudra server board, a high-performance computing software stack and a 200 Gbps high-speed interconnection network. Technology behind the Rudra servers has been transferred to six Indian electronics manufacturing services partners for domestic production. Indigenous cooling technology has been developed and is at the deployment stage. Eleven PARAM Rudra supercomputers with a combined capacity of 64 petaflops have been deployed, and seven additional systems with about 25 petaflops are being deployed. PARAM Shavak, described as a supercomputer-in-a-box, is meant for high-performance computing and AI needs of educational and research institutions.",
+      "Use is no longer confined to academic research. More than 19,000 researchers, including over 3,000 PhD scholars across more than 400 academic and research institutions, have benefited from the facilities. More than 120 startups, MSMEs and industries have accessed the infrastructure for research, product development, simulation and modelling.",
+      "Taken together, the two disclosures describe a capacity-building strategy rather than a single product launch. Labs in ITIs and polytechnics are meant to create a broader base of AI-literate workers, while shared supercomputing is meant to give researchers and smaller firms access to machines they could not buy themselves. The remaining gap is execution: 217 labs are still being set up, and the next seven supercomputers are still being deployed. For students outside the major metros, the useful test will be whether those labs open with working equipment, trainers and courses that employers recognise."
+    ],
+    "date": "2026-12-25",
+    "publishedIso": "2026-12-25T12:36:00+05:30",
+    "readTime": "5 min read",
+    "image": "assets/images/indiaai-244-data-ai-labs-43-supercomputers-100-petaflops.jpg",
+    "imageAlt": "Students working at desktop computers in a college computer laboratory in India",
+    "imageCredit": "Photo: Arjuna Rao Chavala · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "IndiaAI Mission",
+      "AI Skilling",
+      "NIELIT",
+      "Supercomputing",
+      "PARAM Rudra",
+      "FutureSkills"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-25T12:35:00+05:30",
+    "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
+    "sourceName": "Fortune India",
+    "sourceUrl": "https://www.fortuneindia.com/business-news/india-expands-ai-skilling-network-deploys-43-supercomputers-with-100-petaflops-capacity/177767"
+  },
+  {
+    "slug": "centre-rdi-second-cohort-1214-crore-23-deeptech-projects-sarvam",
+    "title": "Centre Commits ₹1,214 Crore to 23 Deep-Tech Projects in Second RDI Cohort, Including ₹250 Crore for Sarvam AI",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "The Technology Development Board has selected 23 projects under the second cohort of the Research, Development and Innovation Scheme, committing ₹1,214.33 crore against combined project investment of ₹5,699.68 crore.",
+    "keyTakeaways": [
+      "TDB announced ₹1,214.33 crore in support for 23 projects whose combined investment is ₹5,699.68 crore, spanning AI, robotics, quantum, space, batteries and advanced manufacturing.",
+      "Bengaluru accounts for 10 selected projects, followed by Chennai, Telangana and Delhi with three each.",
+      "Mint reported that Sarvam AI and Lohum Magnets and Energy Solutions each received ₹250 crore in RDI assistance, and that TDB's sanctioned allocation reached ₹5,000 crore after an additional ₹3,000 crore agreement on 18 December."
+    ],
+    "body": [
+      "The Centre has committed ₹1,214.33 crore to 23 research and development projects under the second cohort of the Research, Development and Innovation Scheme. The Technology Development Board, which functions under the Department of Science and Technology, announced the cohort on 24 December 2026. The selected projects involve a combined investment of ₹5,699.68 crore, so the public commitment is intended to catalyse a larger pool of private and project spending rather than finance every rupee of development.",
+      "The projects cover strategic and emerging technology areas, including artificial intelligence, humanoid and industrial robotics, quantum technologies, space technologies, medical diagnostics, surgical robotics, next-generation batteries, rare-earth-free motors and permanent magnet manufacturing. The stated purpose is to build indigenous technological capability, address critical national requirements, reduce import dependence and speed the commercialisation of research-led innovations.",
+      "Geography is concentrated. Bengaluru accounts for the largest share, with 10 projects, followed by Chennai, Telangana and Delhi with three each, Pune with two, and Mumbai and other parts of Tamil Nadu with one each. The three Chennai companies named by The Hindu are Big Bang Boom Solutions Private Limited, Meine Electric Private Limited and XYMA Analytics Private Limited. Meine Electric is developing iron-air battery technology for long-duration energy storage, Big Bang Boom Solutions focuses on defence technologies, and XYMA Analytics works on industrial measurement solutions.",
+      "Mint reported that Sarvam AI received ₹250 crore in RDI assistance for a project worth ₹3,150 crore, and that Lohum Magnets and Energy Solutions also received ₹250 crore for a project valued at ₹566 crore. The same report named Bengaluru-based Vyuti Systems, which develops robotics and industrial automation technologies, and Chara Technologies, which makes rare-earth-free electric motors for electric vehicles and industrial applications and secured ₹107 crore against a project cost of ₹214.57 crore. Mint also said funding commitments in the cohort range from ₹2.5 crore to ₹285 crore, with about 19 to 20 projects in the ₹10 crore to ₹50 crore range.",
+      "TDB Secretary Rajesh Kumar Pathak said the board had evaluated around 160 projects and approved 45 in the 11 months since the first call under the scheme. He described that as an average of nearly 15 project evaluations and four approvals every month. The first cohort, approved in April 2026, covered 22 startups for ₹2,192.32 crore in assistance. TDB temporarily paused fresh applications on 30 September to clear the existing pipeline. Pathak said the board had received around 350 applications, representing a cumulative project cost of ₹72,000 crore and funding requests of about ₹34,000 crore.",
+      "The second announcement follows a 18 December agreement between TDB and the Anusandhan National Research Foundation to provide an additional ₹3,000 crore under the RDI Scheme. Mint reported that this took TDB's total sanctioned allocation to ₹5,000 crore. TDB is one of the designated second-level fund managers under the government's ₹1 trillion RDI scheme, which is designed to channel support to startups and companies working on research-intensive technologies.",
+      "Prof. Umesh V. Waghmare, chairperson of TDB and secretary of DST, said the selected projects reflected India's ambition to develop and own critical technologies across strategic and emerging sectors. He said the financial commitment would strengthen indigenous capabilities, support high-impact research and advance technological self-reliance.",
+      "For India's AI and deep-tech ecosystem, the cohort is notable because it mixes model companies such as Sarvam AI with hardware, energy-storage and advanced-manufacturing projects. That mix matters if India wants AI capability to rest on domestic compute, materials and industrial supply chains rather than software alone. The larger constraint is pipeline pressure: hundreds of applications and tens of thousands of crores in requested funding mean selection will remain competitive even after the additional allocation. Companies that were not selected will be watching whether later cohorts reopen and how quickly sanctioned money reaches project milestones."
+    ],
+    "date": "2026-12-25",
+    "publishedIso": "2026-12-25T12:37:00+05:30",
+    "readTime": "5 min read",
+    "image": "assets/images/centre-rdi-second-cohort-1214-crore-23-deeptech-projects-sarvam.jpg",
+    "imageAlt": "Close-up of a semiconductor wafer patterned with microelectronic test circuits",
+    "imageCredit": "Photo: DrHughManning · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "RDI Scheme",
+      "Deep Tech",
+      "Sarvam AI",
+      "Technology Development Board",
+      "Startup Funding",
+      "India AI"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-25T12:35:00+05:30",
+    "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/business/Industry/centre-commits-1214-cr-to-23-rd-projects-under-second-rdi-cohort/article71853217.ece"
+  },
+  {
+    "slug": "openai-altman-urgent-moment-ai-federal-oversight-superintelligence",
+    "title": "Sam Altman Calls This an 'Urgent Moment for AI', Saying Models Are Now Smarter Than People in Some Important Ways",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "OpenAI CEO Sam Altman has renewed his call for stronger federal oversight of advanced AI, saying models now outperform people in some important ways and that the shift requires government attention.",
+    "keyTakeaways": [
+      "Altman wrote that this is an urgent moment for AI because models are now smarter than people in some important ways, a qualitative shift he said requires federal attention.",
+      "He reiterated a proposal for a federal agency that would protect people from serious harms while ensuring abundant access to AI and its benefits.",
+      "Altman said the agency should focus on the handful of companies developing the most advanced systems and only on systems reasonably capable of causing catastrophic harm."
+    ],
+    "body": [
+      "OpenAI chief executive Sam Altman has again urged stronger federal oversight of artificial intelligence, arguing that the technology has crossed a point where models can outperform humans in some important areas. In a post on Wednesday, 23 December 2026, he wrote: \"This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\"",
+      "The appeal comes as leading American AI companies face both safety concerns and competitive pressure to stay ahead of one another and of Chinese rivals. Altman said OpenAI's commitment to safety does not depend on whether or how governments regulate AI, and that the company has substantially slowed the rate of its capability improvement to focus on safety and security on its own initiative. He added that the American people and the industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world.",
+      "The proposal itself is not new. Altman and OpenAI President Greg Brockman were in Washington earlier in December to pitch lawmakers on creating a federal agency that would work with a similar new international body, while keeping the United States at the forefront of AI technology. What is new in the latest statement is the explicit claim that model capability has already moved past people in some important ways, and that this change is qualitative rather than incremental.",
+      "Altman described a dual mandate for the agency he envisions: to protect people from the serious harms AI could cause, and to ensure that all people have abundant access to the technology and its benefits. He listed tenets that include limits on how smart AI can be relative to people, so that people stay in control of the future. He also said the agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.",
+      "That narrow focus is important for how the proposal would land on the wider industry. If oversight is limited to frontier developers and catastrophic-risk systems, most application companies, including Indian firms building products on top of existing models, would not be the direct target of such a US agency. They would still be affected if rules on model access, safety cases or release standards change what frontier labs make available.",
+      "The safety debate has been building for months. In the fall, the resignation of an Anthropic researcher contributed to a broader argument that AI labs needed to slow down, or pace, development. Safety advocates say progress remains too rapid. A November report from the independent monitoring group METR found that Anthropic is developing its AI systems around twice as quickly as it was a year ago.",
+      "Neel Nanda, a former Google DeepMind researcher whose resignation and warning about AI safety drew wide attention, said on Thursday that he agrees with the urgent need for standards, safety cases and a federal agency on AI. He also said establishing those standards could be difficult, because there is still much that is not understood about the technology, including how to reliably measure safety and which safety techniques robustly work. He warned that unsafe models may try to mislead evaluations.",
+      "For India, the statement is relevant because domestic policy is moving on a parallel track. MeitY has just opened a consultation on AI safeguards, including monitoring of highly capable and agentic systems and the role of an IndiaAI Safety Institute. Altman's call is aimed at Washington, but it adds to the global argument that frontier capability is advancing faster than the institutions meant to evaluate it. Whether governments adopt a dedicated agency, rely on existing regulators, or combine both, the practical issue is the same: how to test safety claims when the systems being tested are themselves becoming more capable."
+    ],
+    "date": "2026-12-25",
+    "publishedIso": "2026-12-25T12:38:00+05:30",
+    "readTime": "5 min read",
+    "image": "assets/images/openai-altman-urgent-moment-ai-federal-oversight-superintelligence.jpg",
+    "imageAlt": "A magnifying glass held over the OpenAI logo on a computer screen",
+    "imageCredit": "Photo: Jernej Furman · CC BY 2.0, via Wikimedia Commons",
+    "tags": [
+      "OpenAI",
+      "Sam Altman",
+      "AI Safety",
+      "Federal Oversight",
+      "Superintelligence",
+      "AI Policy"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-25T12:35:00+05:30",
+    "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
+    "sourceName": "Mint",
+    "sourceUrl": "https://www.livemint.com/ai/artificial-intelligence/urgent-moment-for-ai-openais-sam-altman-says-models-are-now-smarter-than-people-urges-stronger-federal-oversight-11798166930072.html"
+  },
+  {
+    "slug": "nvidia-jensen-huang-frontier-open-models-nemotron-coalition",
+    "title": "Jensen Huang Says Nvidia Will Push Its Open Nemotron Models Toward the Language Frontier With Partners",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Nvidia CEO Jensen Huang said the chipmaker already defines the frontier in several open-model areas except language, and that it will now push Nemotron toward the frontier through a coalition that includes Perplexity, Mistral and Cognition.",
+    "keyTakeaways": [
+      "Huang said that, except for language, Nvidia defines the frontier across its open model families for physical AI, humanoid robots, navigation and biology.",
+      "He said Nvidia will build a fundamental core model and partners will fine-tune and reinforcement-learn it, and that Nemotron 4 is going to put the company very close to the frontier.",
+      "Huang argued that most corporate cybersecurity work should be done with open and free models, saying one attacking model should be defended by swarms of free models."
+    ],
+    "body": [
+      "Nvidia, best known as the supplier of chips used to train and run artificial intelligence, is making a more explicit claim to be a frontier model company. Chief executive Jensen Huang said on a special episode of the No Priors podcast with Sarah Guo and Gavin Baker, published on 22 December 2026, that Nvidia intends to push its open language models toward the frontier, the one area where he said its own models do not already lead.",
+      "Asked whether Nvidia's open-source models would be at or behind the frontier, Huang listed five model areas: Nemotron for language, Cosmos for physical AI, GR00T for humanoid and articulated robots, Alpamayo for navigation, and the BioNeMo family for biology. \"With the exception of language, we are the frontier. We define the frontier on every other sector,\" he said. \"We are going to be now pushing ourselves to be at the frontier.\"",
+      "The route he described is a coalition rather than a direct attempt to replace general-purpose leaders. Huang named Perplexity, Mistral and Cognition as partners. \"We build a fundamental core. They fine tune it and they reinforcement learn it into extraordinary levels,\" he said, adding that \"Nemotron 4 is going to put us very close to the frontier.\" He described Mistral 5 as built on a foundation of Nemotron 4.",
+      "That partnership claim has some public context. Mistral released Mistral 5 Nano and Mistral 5 Flash as previews in mid-December. Nvidia's Bryan Catanzaro said they were built from Nemotron 4 Lightning and Super base models, while Mistral's launch post did not mention Nemotron 4, according to iTWire as cited by MLQ.ai. The distinction matters because open-model ecosystems often share base models while product branding stays with the company that tunes and releases them.",
+      "Huang also drew a line between general-purpose leadership and specialised strength. He said Nvidia's model does not need to be a frontier general-purpose model, and that he fully expects OpenAI, Anthropic, Google's Gemini and Elon Musk's Grok to be incredibly good there. \"Our goal is to be close, but through that post-training to be super,\" he said. \"Nemotron's gotta stay close to it.\" In other words, the commercial bet is not necessarily to win every general benchmark, but to supply a strong open base that partners can specialise for domains, products and enterprise use.",
+      "Cybersecurity was part of the same argument for openness. Huang said the vast majority of cybersecurity work that every company needs to do, which he put at 99 percent, really ought to be done with open models and free models, because one model attacking a company should be defended by swarms of free models. He named CrowdStrike as a partner where Nemotron plays a role. Nvidia has also recently joined the Frontier Model Forum, the industry AI safety group.",
+      "For India, the significance is practical rather than ceremonial. Indian startups, IT services firms and public AI efforts increasingly depend on open models that can be hosted, fine-tuned and audited locally, especially where data residency or cost rules out exclusive use of closed frontier systems. A stronger open language base from Nvidia, paired with specialised post-training by partners, could widen the set of models available to those builders. It also ties model strategy back to Nvidia's core business: open models that are easy to run still need accelerators, software stacks and deployment infrastructure.",
+      "The claim should be read as a statement of intent, not as a published benchmark result showing that Nemotron has already matched the leading closed models. Huang's own wording was that Nemotron 4 is going to put Nvidia very close to the frontier, and that the company wants to be close in general capability and stronger after post-training in specialised domains. The next test is whether released Nemotron models and partner derivatives show that gap closing in independent evaluations."
+    ],
+    "date": "2026-12-25",
+    "publishedIso": "2026-12-25T12:39:00+05:30",
+    "readTime": "5 min read",
+    "image": "assets/images/nvidia-jensen-huang-frontier-open-models-nemotron-coalition.jpg",
+    "imageAlt": "Nvidia headquarters building and entrance sign in Santa Clara, California",
+    "imageCredit": "Photo: Coolcaesar · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "Nvidia",
+      "Jensen Huang",
+      "Nemotron",
+      "Open Models",
+      "Mistral",
+      "AI Chips"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-25T12:35:00+05:30",
+    "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
+    "sourceName": "MLQ.ai",
+    "sourceUrl": "https://mlq.ai/news/huang-says-nvidia-will-push-its-nemotron-models-to-the-language-frontier/"
+  },
+  {
     "slug": "india-rajya-sabha-ai-job-risks-junior-it-customer-support",
     "title": "India Tells Rajya Sabha AI Poses Job Risks to Junior QA Engineers and Level-1 Support Staff, Even as IT Remains a Net Hirer",
     "category": "ai",
@@ -32,7 +237,7 @@
       "FutureSkills PRIME",
       "AI Careers"
     ],
-    "featured": true,
+    "featured": false,
     "verifiedAt": "2026-12-25T10:25:00+05:30",
     "verifiedLabel": "Verified on 25 Dec 2026 (IST)",
     "sourceName": "The Tribune (ANI)",

@@ -167,6 +167,27 @@
       }
     ]
   },
+  "assets/images/anthropic-claude-opus-sonnet-5-6-duet-agent-ai-restrictions.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/anthropic-claude-opus-sonnet-5-6-duet-agent-ai-restrictions-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/anthropic-claude-opus-sonnet-5-6-duet-agent-ai-restrictions-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/anthropic-claude-opus-sonnet-5-6-duet-agent-ai-restrictions-1200w.webp"
+      }
+    ]
+  },
   "assets/images/ar-rahman-harrison-mixer-michael-jackson-moonwalk-soundtrack.jpg": {
     "width": 1280,
     "height": 720,
@@ -290,6 +311,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/ben-stokes-appointed-kolkata-knight-riders-captain-ipl-2027-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/centre-rdi-second-cohort-1214-crore-23-deeptech-projects-sarvam.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/centre-rdi-second-cohort-1214-crore-23-deeptech-projects-sarvam-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/centre-rdi-second-cohort-1214-crore-23-deeptech-projects-sarvam-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/centre-rdi-second-cohort-1214-crore-23-deeptech-projects-sarvam-1200w.webp"
       }
     ]
   },
@@ -734,6 +776,27 @@
       }
     ]
   },
+  "assets/images/india-rajya-sabha-ai-job-risks-junior-it-customer-support.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-rajya-sabha-ai-job-risks-junior-it-customer-support-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-rajya-sabha-ai-job-risks-junior-it-customer-support-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-rajya-sabha-ai-job-risks-junior-it-customer-support-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-vs-sri-lanka-1st-t20i-rajkot-young-stars-take-center-stage.jpg": {
     "width": 1280,
     "height": 720,
@@ -797,6 +860,27 @@
       }
     ]
   },
+  "assets/images/indiaai-244-data-ai-labs-43-supercomputers-100-petaflops.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/indiaai-244-data-ai-labs-43-supercomputers-100-petaflops-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/indiaai-244-data-ai-labs-43-supercomputers-100-petaflops-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/indiaai-244-data-ai-labs-43-supercomputers-100-petaflops-1200w.webp"
+      }
+    ]
+  },
   "assets/images/indian-cinema-2026-domestic-box-office-13406-crore-dhurandhar-2-ramayana.jpg": {
     "width": 1280,
     "height": 720,
@@ -815,6 +899,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/indian-cinema-2026-domestic-box-office-13406-crore-dhurandhar-2-ramayana-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/indian-it-firms-end-bulk-hiring-2027-gcc-ai-skills-shift.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/indian-it-firms-end-bulk-hiring-2027-gcc-ai-skills-shift-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/indian-it-firms-end-bulk-hiring-2027-gcc-ai-skills-shift-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/indian-it-firms-end-bulk-hiring-2027-gcc-ai-skills-shift-1200w.webp"
       }
     ]
   },
@@ -1112,6 +1217,27 @@
       }
     ]
   },
+  "assets/images/meity-ai-regulation-consultation-paper-accountability-across-lifecycle.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/meity-ai-regulation-consultation-paper-accountability-across-lifecycle-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/meity-ai-regulation-consultation-paper-accountability-across-lifecycle-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/meity-ai-regulation-consultation-paper-accountability-across-lifecycle-1200w.webp"
+      }
+    ]
+  },
   "assets/images/meta-muse-network-ai-agents-coordinate-shared-spaces.jpg": {
     "width": 1280,
     "height": 720,
@@ -1364,6 +1490,27 @@
       }
     ]
   },
+  "assets/images/nvidia-jensen-huang-frontier-open-models-nemotron-coalition.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/nvidia-jensen-huang-frontier-open-models-nemotron-coalition-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/nvidia-jensen-huang-frontier-open-models-nemotron-coalition-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/nvidia-jensen-huang-frontier-open-models-nemotron-coalition-1200w.webp"
+      }
+    ]
+  },
   "assets/images/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise.jpg": {
     "width": 1280,
     "height": 720,
@@ -1382,6 +1529,195 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/og-jobs-all-india-govt.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/og-jobs-all-india-govt-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/og-jobs-all-india-govt-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/og-jobs-all-india-govt-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/og-jobs-bank.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/og-jobs-bank-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/og-jobs-bank-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/og-jobs-bank-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/og-jobs-engineering.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/og-jobs-engineering-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/og-jobs-engineering-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/og-jobs-engineering-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/og-jobs-it.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/og-jobs-it-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/og-jobs-it-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/og-jobs-it-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/og-jobs-police-defence.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/og-jobs-police-defence-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/og-jobs-police-defence-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/og-jobs-police-defence-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/og-jobs-railway.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/og-jobs-railway-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/og-jobs-railway-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/og-jobs-railway-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/og-jobs-state-govt.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/og-jobs-state-govt-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/og-jobs-state-govt-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/og-jobs-state-govt-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/og-jobs-teaching.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/og-jobs-teaching-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/og-jobs-teaching-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/og-jobs-teaching-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/openai-altman-urgent-moment-ai-federal-oversight-superintelligence.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/openai-altman-urgent-moment-ai-federal-oversight-superintelligence-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/openai-altman-urgent-moment-ai-federal-oversight-superintelligence-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/openai-altman-urgent-moment-ai-federal-oversight-superintelligence-1200w.webp"
       }
     ]
   },
@@ -1424,6 +1760,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/openai-pauses-experimental-eim1-model-agents-virtual-wedding-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/openai-resumes-internal-ai-experiment-after-rogue-agent-incident.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/openai-resumes-internal-ai-experiment-after-rogue-agent-incident-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/openai-resumes-internal-ai-experiment-after-rogue-agent-incident-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/openai-resumes-internal-ai-experiment-after-rogue-agent-incident-1200w.webp"
       }
     ]
   },
@@ -1550,6 +1907,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/sarvam-ai-fy26-operating-revenue-45-crore-net-loss-366-crore-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/science-2026-breakthrough-of-the-year-ai-transformation-mathematics.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/science-2026-breakthrough-of-the-year-ai-transformation-mathematics-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/science-2026-breakthrough-of-the-year-ai-transformation-mathematics-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/science-2026-breakthrough-of-the-year-ai-transformation-mathematics-1200w.webp"
       }
     ]
   },
