@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/anthropic-ai-agents-outnumber-staff-10-to-1-metr-audit/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:25:00+05:30</news:publication_date>
+      <news:title>Inside Anthropic, AI Agents Outnumber Staff Nearly 10 to 1 as Independent METR Audit Flags Control Gaps</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/indiaai-27-of-244-labs-operational-nielit-iti-polytechnics/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:25:00+05:30</news:publication_date>
+      <news:title>Only 27 of 244 IndiaAI Data and AI Labs Operational Across 23 States and UTs, Lok Sabha Informed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/cohere-aleph-alpha-complete-business-combination-sovereign-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:25:00+05:30</news:publication_date>
+      <news:title>Cohere and Germany&#39;s Aleph Alpha Complete Business Combination to Build Transatlantic Sovereign AI Platform</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/google-discloses-debian-anacron-root-backdoor-cve-2026-159651-ubuntu-26-10/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:25:00+05:30</news:publication_date>
+      <news:title>Google Security Discloses Year-Old Root Backdoor in Debian Anacron That Shipped With Ubuntu 26.10</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/microsoft-agentic-ai-attackers-cyberstrikeai-30-dollar-bank-probes/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:25:00+05:30</news:publication_date>
+      <news:title>Microsoft Finds Agentic AI Attackers Probed 25 Financial Institutions Over Five Days for Just $30 in Inference Costs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/india-sovereign-ai-cdac-3300-gpu-cluster-delay-chip-shortage/</loc>
     <news:news>
       <news:publication>
