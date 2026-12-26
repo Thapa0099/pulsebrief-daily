@@ -1,5 +1,196 @@
 [
   {
+    "slug": "meity-ai-consultation-mandatory-cyber-ai-models-encryption-safeguards",
+    "title": "India's MeitY Seeks Public Views on Mandatory Cyber-Capable AI Access for Critical Infrastructure and Autonomous Agent Safeguards",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "The Ministry of Electronics and Information Technology (MeitY) has opened a 26-question public consultation through 31 January 2027 to evaluate whether India needs a dedicated AI law, mandatory defensive access to cyber-capable AI models for critical infrastructure, and strict guardrails for autonomous AI agents.",
+    "keyTakeaways": [
+      "MeitY released a consultation paper posing 26 questions to industry, researchers, and civil society, with public comments open until 31 January 2027.",
+      "The paper explicitly asks whether operators of India's Critical Information Infrastructure (CII) and Digital Public Infrastructure (DPI) should receive mandatory access to advanced cyber-capable AI models.",
+      "Officials flagged emerging risks around AI-accelerated cryptanalysis and proposed verifiable identities, permission boundaries, human approvals, and kill-switch mechanisms for autonomous AI agents."
+    ],
+    "body": [
+      "India's technology policymakers have taken their most concrete step yet toward deciding whether the country needs a standalone artificial intelligence statute or targeted amendments across existing digital laws. On Thursday, the Ministry of Electronics and Information Technology (MeitY) published a wide-ranging consultation paper posing 26 structured questions to industry stakeholders, cybersecurity practitioners, and legal experts, with public submissions open until 31 January 2027.",
+      "At the heart of the document is an unusual policy question with direct operational implications for India's banks, telecom networks, power grids, and national digital rails: should operators of Critical Information Infrastructure (CII) and Digital Public Infrastructure (DPI) be mandatorily granted access to frontier AI models possessing advanced cybersecurity capabilities? While the paper stops short of naming specific model providers or prescribing how mandatory access would be structured commercially, the framing underscores New Delhi's growing urgency around defensive readiness.",
+      "MeitY's consultation reflects rapid shifts in how frontier models are being tested for offensive and defensive security tasks. The ministry pointed to recent technical developments indicating that advanced AI systems can discover previously unknown software vulnerabilities at machine speed and potentially accelerate cryptanalysis—the discipline of finding structural weaknesses in cryptographic systems—including algorithms being designed to withstand future quantum computing attacks.",
+      "If malicious actors gain asymmetric access to AI-assisted vulnerability discovery before national infrastructure defenders deploy comparable automated auditing tools, India's vast DPI stack—spanning identity, payments, and public service platforms—could face heightened systemic exposure. Asking whether defensive access should be mandated signals that the government is weighing proactive institutional safeguards rather than waiting for a high-profile incident.",
+      "Equally consequential for software enterprises and startups is MeitY's focus on autonomous AI agents. As companies move from passive chat interfaces to agentic systems capable of executing code, calling APIs, and triggering financial or operational workflows, the consultation paper seeks views on a clear technical governance baseline: verifiable digital identities for agents, strict permission scoping, mandatory human-in-the-loop approvals for sensitive actions, and reliable kill-switch mechanisms to disable misbehaving agents immediately.",
+      "For India's rapidly expanding AI engineering and compliance ecosystem, the consultation marks a pivotal inflection point. Rather than rushing into rigid, one-size-fits-all licensing rules that could slow domestic startups, MeitY is testing whether sector-specific regulations combined with amendments to existing IT and cybersecurity laws can balance innovation with accountability—or whether a dedicated Indian AI Act is warranted.",
+      "For technology professionals, CISOs, and AI product teams across Bengaluru, Hyderabad, Pune, and Delhi-NCR, the direction of travel is unmistakable: demand for AI security engineers, red-teaming specialists, cryptographic auditors, and agent governance architects is set to accelerate sharply in 2027 regardless of the final legislative vehicle."
+    ],
+    "date": "2026-12-26",
+    "publishedIso": "2026-12-26T12:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/meity-ai-consultation-mandatory-cyber-ai-models-encryption-safeguards.jpg",
+    "imageAlt": "The Secretariat Building on Raisina Hill in New Delhi, India",
+    "imageCredit": "Photo: Matthew T Rader · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "MeitY",
+      "India AI Policy",
+      "Cybersecurity",
+      "AI Agents",
+      "DPI"
+    ],
+    "featured": true,
+    "verifiedAt": "2026-12-26T12:25:00+05:30",
+    "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
+    "sourceName": "The Indian Express",
+    "sourceUrl": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/"
+  },
+  {
+    "slug": "ant-group-inclusionai-ling-3-3-flash-560b-open-weights-mit",
+    "title": "Ant Group's InclusionAI Open-Sources Ling-3.3-Flash, a 560B Multimodal MoE Model Under MIT License With 1M Context",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Ant Group's AI research lab inclusionAI released Ling-3.3-flash on Hugging Face under a permissive MIT license—a 560-billion-parameter native multimodal Mixture-of-Experts model activating 25 billion parameters per token with a 1-million-token context window.",
+    "keyTakeaways": [
+      "Ling-3.3-flash packs 560 billion total parameters in a Mixture-of-Experts architecture while activating only 25 billion parameters per token for lower inference cost.",
+      "Despite keeping the exact parameter footprint of Ling-3.2-flash released 18 days earlier, the model jumped 11 points to a score of 41 on the Artificial Analysis Intelligence Index.",
+      "Shipped under the MIT license with native text, image, and video understanding across a 1-million-token context window, developers can fine-tune and deploy it commercially without royalty restrictions."
+    ],
+    "body": [
+      "While most major US artificial intelligence laboratories paused releases over the Christmas holiday, Ant Group's AI research arm inclusionAI dropped one of the most closely watched open-weights releases of late 2026. Published directly to Hugging Face on 25 December under a permissive MIT license, Ling-3.3-flash is a 560-billion-parameter native multimodal Mixture-of-Experts (MoE) model designed to deliver frontier-class reasoning across text, images, and video at a fraction of dense-model serving costs.",
+      "Architecturally, Ling-3.3-flash activates only 25 billion parameters per generated token despite its 560-billion-parameter total capacity, paired with a massive 1-million-token context window. That sparse MoE footprint allows enterprise engineering teams and cloud inference providers to run long-context multimodal workloads—from full codebase analysis to interactive 3D game prototyping and long-form video comprehension—at substantially lower latency and GPU memory overhead than dense models of comparable capability.",
+      "What stood out most to independent evaluators was not raw scale, but training efficiency. Ling-3.3-flash retains the exact same model size as Ling-3.2-flash, which inclusionAI open-sourced just 18 days earlier on 7 December 2026. Yet on the Artificial Analysis Intelligence Index, the updated release jumped 11 points—from 30 to 41—while also exhibiting sharply lower hallucination rates. That leap placed Ling-3.3-flash second among 19 tracked open-weights models exceeding 150 billion parameters.",
+      "The release reinforces a structural shift that has reshaped global AI economics throughout 2026: open-weights models are closing the capability gap with closed commercial APIs not merely by scaling up parameter counts, but through rapid post-training, reinforcement learning, and data-curation iterations that compound every few weeks.",
+      "Because inclusionAI chose the MIT license rather than a restrictive custom community license, startups, independent developers, and enterprise teams in India and globally can download the weights, fine-tune them on proprietary domain datasets, quantise them for private clusters, and embed them into commercial SaaS products without per-token API lock-in.",
+      "For Indian AI startups, system integrators, and sovereign cloud builders wrestling with tight GPU budgets and data-residency requirements, high-performing MIT-licensed MoE models like Ling-3.3-flash meaningfully lower the barrier to deploying private multimodal assistants, document-intelligence pipelines, and developer tools in 2027."
+    ],
+    "date": "2026-12-26",
+    "publishedIso": "2026-12-26T12:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/ant-group-inclusionai-ling-3-3-flash-560b-open-weights-mit.jpg",
+    "imageAlt": "Modern commercial skyline of Hangzhou Central Business District, home to major Chinese technology firms",
+    "imageCredit": "Photo: Huandy618 · CC BY-SA 3.0, via Wikimedia Commons",
+    "tags": [
+      "Open Source AI",
+      "Ant Group",
+      "InclusionAI",
+      "MoE",
+      "Multimodal AI"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-26T12:25:00+05:30",
+    "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
+    "sourceName": "In The World of AI",
+    "sourceUrl": "https://intheworldofai.com/p/ant-ling-3-3-flash-open-weights-thinking-machines-llava-onevision-2-5"
+  },
+  {
+    "slug": "us-congress-ai-chip-export-crackdown-nvidia-blackwell-china",
+    "title": "US Congress Passes Bipartisan AI Chip Export Crackdown Blocking Advanced Shipments to China as Beijing Warns of Retaliation",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Bipartisan legislation passed unanimously by both houses of the US Congress—which President Donald Trump said he will sign—blocks exports of Nvidia Blackwell and similarly powerful AI processors to China for at least 18 months, prompting Beijing to warn of economic disruption.",
+    "keyTakeaways": [
+      "The US House passed the AI chip export control legislation by a 331–0 vote after unanimous passage across Congress, with President Donald Trump confirming he intends to sign it.",
+      "The measure bars exports of Nvidia Blackwell-class and comparably powerful AI accelerators to China for at least 18 months to curb backdoor access and chip smuggling.",
+      "China's Foreign Ministry condemned the bill as a severe disruption to global trade order, while Western analysts estimate the curbs could extend the US frontier AI lead by at least two months."
+    ],
+    "body": [
+      "Washington has moved to harden the geopolitical perimeter around frontier artificial intelligence hardware. Following unanimous passage through both chambers of Congress—including a 331–0 House vote—President Donald Trump confirmed on Thursday that he plans to sign bipartisan legislation blocking exports of Nvidia's Blackwell processors and similarly powerful AI accelerators to China for at least 18 months.",
+      "Even though Trump had earlier voiced concern that sweeping export restrictions could unsettle semiconductor markets, the overwhelming bipartisan consensus left little doubt that Capitol Hill views advanced compute access as a core national security choke point. Analysts and former officials noted that even a presidential veto would likely have triggered swift re-enactment by the incoming Congress in January.",
+      "Western intelligence and industry assessments estimate that leading US AI laboratories—including OpenAI, Anthropic, and Google—currently hold roughly a six-month capability lead over their top Chinese counterparts. National security analysts quoted in US reporting argue that tightening hardware export controls alongside stricter enforcement against third-country chip smuggling could widen that margin by at least two additional months, buying time as rival nations race to deploy AI across cybersecurity, cryptanalysis, and defence applications.",
+      "Former US Commerce Secretary Gina Raimondo welcomed the legislative action while arguing that stronger controls should have been enacted earlier, noting that in a fast-moving technological race measured in months rather than years, every margin of lead time matters. Skeptics of strict export bans, however, continue to caution that cutting off US silicon accelerates China's domestic semiconductor self-reliance and pushes global customers to diversify hardware stacks.",
+      "Beijing reacted sharply on Friday. Chinese Foreign Ministry spokesperson Guo Jiakun warned at a press briefing that the legislation 'seriously deviates' from recent leadership understandings—coming just days after Washington and Beijing agreed to extend a truce easing Chinese rare-earth export restrictions in exchange for US tariff relief—and cautioned that enactment would 'severely disrupt the international economic and trade order.'",
+      "For India's semiconductor ambitions and enterprise cloud planners, the escalation carries two immediate takeaways. First, tightened US export scrutiny over third-country transshipment means data-centre operators across Asia face stricter compliance and end-user verification audits when procuring top-tier Nvidia clusters. Second, persistent US-China compute friction reinforces the strategic value of India's domestic Semicon 2.0 design push and diversified sovereign GPU capacity—making semiconductor engineering, AI systems infrastructure, and supply-chain compliance some of the most resilient tech career tracks heading into 2027."
+    ],
+    "date": "2026-12-26",
+    "publishedIso": "2026-12-26T12:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/us-congress-ai-chip-export-crackdown-nvidia-blackwell-china.jpg",
+    "imageAlt": "Full exterior view of the United States Capitol building in Washington, D.C.",
+    "imageCredit": "Photo: Noclip · Public Domain, via Wikimedia Commons",
+    "tags": [
+      "AI Chips",
+      "Nvidia",
+      "Export Controls",
+      "Semiconductors",
+      "Geopolitics"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-26T12:25:00+05:30",
+    "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
+    "sourceName": "The Boston Globe",
+    "sourceUrl": "https://www.bostonglobe.com/2026/12/25/business/us-chip-crackdown-ai-race-china/"
+  },
+  {
+    "slug": "anand-mahindra-ai-indian-it-services-business-models-2027",
+    "title": "Anand Mahindra Says AI Will Reshape Indian IT Services Business Models and Create Bigger Opportunities for India",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "In his New Year 2027 message, Mahindra Group Chairman Anand Mahindra pushed back against fears that AI coding tools will erase Indian IT services, arguing that enterprise AI value depends on complex business integration, domain expertise, and human judgement.",
+    "keyTakeaways": [
+      "Anand Mahindra stated in his 2027 New Year message that AI will transform Indian IT services business models rather than render the sector obsolete.",
+      "Comparing artificial intelligence to the smartphone era, Mahindra argued that the largest economic value lies in real-world enterprise applications and integration rather than raw models alone.",
+      "For Indian software engineers and IT job seekers, the shift places a growing premium on domain knowledge, systems architecture, and AI workflow integration over routine boilerplate coding."
+    ],
+    "body": [
+      "As debates intensify over how generative coding assistants and autonomous software agents will reshape India's $250-billion-plus IT services sector, Mahindra Group Chairman Anand Mahindra has offered a sharply optimistic counter-narrative in his New Year message for 2027. Addressing concerns that automated code generation could shrink demand for Indian software talent, Mahindra argued that artificial intelligence will fundamentally change traditional IT services business models rather than make the industry disappear—and will ultimately unlock larger global opportunities for India.",
+      "Reflecting on his previous year's outlook, Mahindra noted that while AI is unmistakably disrupting established ways of working across corporate functions, it is simultaneously generating new commercial possibilities that were difficult to imagine even a short time ago. Rather than framing AI purely as a headcount-reduction tool, he reiterated that it functions most powerfully as an accelerator of human capabilities.",
+      "To illustrate where durable value will accrue, Mahindra drew an analogy to the rise of the smartphone. Just as the smartphone's transformative impact came not merely from handheld hardware but from the vast ecosystem of applications, payments, logistics, and enterprise workflows built atop it, AI's real economic return will come from how effectively it is embedded into messy, complex business environments.",
+      "Large global enterprises, Mahindra emphasised, cannot simply purchase an off-the-shelf AI model and expect overnight operational transformation. Legacy databases, regulatory compliance rules, fragmented workflows, and mission-critical industry processes require implementation partners who deeply understand domain realities and apply human judgement to convert raw AI capability into reliable business outcomes—precisely the advisory and systems-integration muscle Indian IT firms have spent decades building.",
+      "That perspective aligns closely with hiring patterns already visible across India's IT corridors and Global Capability Centres (GCCs) entering 2027. While entry-level demand for repetitive manual testing and routine boilerplate coding has softened, enterprises are actively recruiting engineers who can orchestrate AI agents, modernise cloud data pipelines, audit model reliability, and bridge business domain problems with production AI systems.",
+      "For Indian engineering graduates, mid-career IT professionals, and job seekers preparing for 2027 placements, the career takeaway is straightforward: pure syntax fluency is no longer enough, but combining core software engineering with domain literacy, AI integration skills, and architectural judgement positions Indian tech talent at the centre of the next wave of global enterprise transformation."
+    ],
+    "date": "2026-12-26",
+    "publishedIso": "2026-12-26T12:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/anand-mahindra-ai-indian-it-services-business-models-2027.jpg",
+    "imageAlt": "Bagmane Tech Park in Bengaluru, a major hub for Indian IT services and global engineering centres",
+    "imageCredit": "Photo: Gpkp · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "India IT",
+      "Anand Mahindra",
+      "AI Careers",
+      "Tech Services",
+      "Bengaluru"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-26T12:25:00+05:30",
+    "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
+    "sourceName": "Mint",
+    "sourceUrl": "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html"
+  },
+  {
+    "slug": "tiiny-openfrognano-4b-open-source-coding-agent-apache-2",
+    "title": "Tiiny Open-Sources OpenFrogNano-4B Coding Agent With Full Reinforcement Learning Pipeline Under Apache-2.0",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Tiiny has released OpenFrogNano-4B, a compact 4-billion-parameter coding agent built on Qwen3.5-4 that reaches 61.33% avg@3 on SWE-bench Verified, complete with its Loop RL training stack, 794-task synthetic dataset, sequential checkpoints, and containerised runtime under Apache-2.0.",
+    "keyTakeaways": [
+      "OpenFrogNano-4B boosts SWE-bench Verified performance from 40.73% on base Qwen3.5-4 to 61.33% avg@3, and scores 51.61% avg@3 on SWE-bench Pro V2.",
+      "The Apache-2.0 release includes the entire reproducible stack: TaskPilot for repository-level task synthesis, OpenFrogNano-RL for asynchronous Loop RL, and a Hermes Agent-adapted container runtime.",
+      "By shipping sequential training checkpoints and a 794-task dataset, Tiiny gives startups and academic labs a blueprint to train small, low-cost local coding agents."
+    ],
+    "body": [
+      "Small, specialised coding models are rapidly proving they do not need hundreds of billions of parameters to solve real-world software engineering bugs. On 25 December, AI developer Tiiny open-sourced OpenFrogNano-4B—a 4-billion-parameter coding agent built on top of Qwen3.5-4 that reproduces and extends Microsoft's FrogNano-4B research—along with the full training pipeline, synthetic datasets, sequential checkpoints, and evaluation harness under an Apache-2.0 license.",
+      "On software engineering benchmarks, the compact model delivered a striking jump over its base checkpoint. According to Tiiny's published results, OpenFrogNano-4B lifted accuracy on SWE-bench Verified from 40.73 percent for base Qwen3.5-4 to 61.33 percent (avg@3), while also achieving 51.61 percent (avg@3) on the harder SWE-bench Pro V2 benchmark. Reaching above 61 percent on real GitHub repository issue resolution with a 4B model underscores how much performance can be unlocked through targeted reinforcement learning rather than sheer model size.",
+      "Central to the release is a training methodology called Loop RL, which tightly couples automated task synthesis, online difficulty calibration, and reinforcement learning optimisation across successive training rounds. Rather than training passively on static code completions, the agent learns iteratively inside containerised software repositories where tests pass or fail deterministically.",
+      "To address reproducibility gaps in earlier closed-pipeline research, Tiiny published all three pillars of its engineering stack: TaskPilot for generating and calibrating repository-level coding tasks, OpenFrogNano-RL for running asynchronous reinforcement learning at scale, and an execution runtime adapted from Hermes Agent to handle multi-turn debugging episodes inside isolated containers. The release also includes a 794-task dataset and sequential checkpoints so researchers can inspect exactly how agent capabilities emerge over training steps.",
+      "For engineering teams, indie developers, and Indian AI startups building developer productivity tools, fully open Apache-2.0 coding-agent recipes matter enormously. A 4-billion-parameter model can run locally on consumer GPUs or low-cost edge servers with strict code-privacy guarantees—allowing enterprises in regulated sectors such as banking, healthcare, and government IT to deploy automated bug-fixing and code-review assistants without sending proprietary repositories to external cloud APIs.",
+      "As 2027 begins, releases like OpenFrogNano-4B highlight a dual track in AI engineering: massive frontier models for complex reasoning, paired with nimble, reinforcement-learned small language models that developers can inspect, customise, and run privately on modest hardware."
+    ],
+    "date": "2026-12-26",
+    "publishedIso": "2026-12-26T12:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/tiiny-openfrognano-4b-open-source-coding-agent-apache-2.jpg",
+    "imageAlt": "Laptop screen displaying software code during an open-source development session",
+    "imageCredit": "Photo: Tirza van Dijk · CC0, via Wikimedia Commons",
+    "tags": [
+      "Coding Agents",
+      "Open Source AI",
+      "Small Language Models",
+      "Reinforcement Learning",
+      "Developer Tools"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-26T12:25:00+05:30",
+    "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
+    "sourceName": "TechGig",
+    "sourceUrl": "https://techgig.com/news/ai/tiiny-releases-open-source-openfrognano-4b-coding-agent-with-complete-training-pipeline/137030594"
+  },
+  {
     "slug": "anthropic-ai-agents-outnumber-staff-10-to-1-metr-audit",
     "title": "Inside Anthropic, AI Agents Outnumber Staff Nearly 10 to 1 as Independent METR Audit Flags Control Gaps",
     "category": "ai",
@@ -32,7 +223,7 @@
       "AI Safety",
       "Enterprise AI"
     ],
-    "featured": true,
+    "featured": false,
     "verifiedAt": "2026-12-26T06:25:00+05:30",
     "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
     "sourceName": "METR",

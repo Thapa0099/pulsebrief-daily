@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/meity-ai-consultation-mandatory-cyber-ai-models-encryption-safeguards/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:25:00+05:30</news:publication_date>
+      <news:title>India&#39;s MeitY Seeks Public Views on Mandatory Cyber-Capable AI Access for Critical Infrastructure and Autonomous Agent Safeguards</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/ant-group-inclusionai-ling-3-3-flash-560b-open-weights-mit/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:25:00+05:30</news:publication_date>
+      <news:title>Ant Group&#39;s InclusionAI Open-Sources Ling-3.3-Flash, a 560B Multimodal MoE Model Under MIT License With 1M Context</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/us-congress-ai-chip-export-crackdown-nvidia-blackwell-china/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:25:00+05:30</news:publication_date>
+      <news:title>US Congress Passes Bipartisan AI Chip Export Crackdown Blocking Advanced Shipments to China as Beijing Warns of Retaliation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/anand-mahindra-ai-indian-it-services-business-models-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:25:00+05:30</news:publication_date>
+      <news:title>Anand Mahindra Says AI Will Reshape Indian IT Services Business Models and Create Bigger Opportunities for India</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/tiiny-openfrognano-4b-open-source-coding-agent-apache-2/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:25:00+05:30</news:publication_date>
+      <news:title>Tiiny Open-Sources OpenFrogNano-4B Coding Agent With Full Reinforcement Learning Pipeline Under Apache-2.0</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/anthropic-ai-agents-outnumber-staff-10-to-1-metr-audit/</loc>
     <news:news>
       <news:publication>
