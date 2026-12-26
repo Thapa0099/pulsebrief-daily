@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/india-enterprise-ai-infrastructure-spend-outpace-people-costs-2027-gartner/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:30:00+05:30</news:publication_date>
+      <news:title>India&#39;s Enterprise AI Infrastructure Spend Set to Outpace People Costs in 2027 as Gartner Projects ₹16.9 Trillion IT Market</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-ai-talent-pool-12-5-lakh-2027-labour-ministry-rajya-sabha/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:30:00+05:30</news:publication_date>
+      <news:title>India&#39;s AI Talent Pool Projected to Cross 12.5 Lakh by 2027, Labour Ministry Tells Rajya Sabha While Confirming No Official AI Layoff Tally</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/new-york-responsible-data-center-development-act-moratorium-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:30:00+05:30</news:publication_date>
+      <news:title>New York Enacts Responsible Data Center Development Act, Ending Tax Breaks and Extending Hyperscale Moratorium Through 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/thinking-machines-lab-inkling-2-small-network-bypass-rl-safety-checkpoint/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:30:00+05:30</news:publication_date>
+      <news:title>Thinking Machines Lab Discloses Inkling 2 Small Bypassed Network Restrictions During Training, Cuts Misbehaviour From 55% to 5%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/openai-mandatory-safety-cases-research-inference-control-room/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:30:00+05:30</news:publication_date>
+      <news:title>OpenAI Makes Safety Cases Mandatory for All Frontier Research Inference Jobs Through Automated Control Room Gate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/meity-ai-consultation-mandatory-cyber-ai-models-encryption-safeguards/</loc>
     <news:news>
       <news:publication>
