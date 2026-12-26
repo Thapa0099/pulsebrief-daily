@@ -1,5 +1,207 @@
 [
   {
+    "slug": "india-ai-hiring-2026-863-live-roles-bengaluru-42-percent-share",
+    "title": "India's AI Hiring Snapshot 2026: 863 Live Roles Across 236 Employers Show Bengaluru Taking 42% Share as Infosys, Amazon, and TCS Lead",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "A direct-from-career-pages analysis of 14,146 live Indian tech openings published by HireHire shows 863 active AI, machine-learning, and data-science roles across 236 companies—accounting for 6.1% of all IT hiring—with Bengaluru holding 42% of on-site positions and Data Engineers leading demand.",
+    "keyTakeaways": [
+      "AI, ML, and data-science roles represent 6.1% (roughly 1 in 16) of 14,146 live Indian technology openings analysed across 236 direct employer career portals.",
+      "Data Engineer (390 roles), AI Engineer (166), and Data Scientist (126) dominate hiring volume, while Generative AI and LLM-specific listings already account for 6% (52 roles).",
+      "Bengaluru commands 42% (303 on-site AI roles), ahead of Hyderabad (17%) and Pune (12%), with Infosys (60), Amazon (52), and TCS (44) leading employer demand."
+    ],
+    "body": [
+      "A fresh year-end snapshot of India's technology job market shows that artificial intelligence hiring has moved decisively beyond experimental pilot teams into core enterprise engineering budgets. According to The State of AI Hiring in India, 2026—published on December 26 by recruitment analytics platform HireHire after scanning 14,146 live tech and IT job listings directly from employer career pages—863 active openings across 236 companies are dedicated to AI, machine learning, and data science.",
+      "That places specialised AI roles at 6.1% of India's active technology hiring—roughly one in every sixteen tech jobs open right now. Even more telling for software engineers planning their 2027 career transitions is the composition of that demand. Rather than hiring purely for academic research, employers are aggressively recruiting builders who can wire data pipelines and deploy production AI systems at scale.",
+      "Data Engineers sit firmly at the top of the table with 390 live openings, followed by AI Engineers with 166 roles and Data Scientists with 126. AI Automation roles account for another 90 openings, Machine Learning Engineers represent 74 listings, and dedicated Generative AI and Large Language Model (LLM) positions account for 51–52 roles—about 6%, or roughly one in seventeen AI openings, making GenAI, RAG, and prompt-engineering roles the fastest-emerging specialist slice of the market.",
+      "The employer leaderboard underscores how both domestic IT services giants and global capability centres (GCCs) are competing for the same talent pool. Infosys leads the live tracker with 60 active AI roles, followed closely by Amazon with 52 and Tata Consultancy Services (TCS) with 44. Capgemini (35), Kyndryl (26), Persistent Systems (26), JPMorgan Chase (25), and NTT Data (24) round out the top eight employers hiring AI talent directly in India.",
+      "Geographically, Bengaluru's lead as India's primary AI engineering capital continues to widen. Of the on-site AI roles tracked in the study, Bengaluru accounts for 303 openings—a 42% national share—more than double second-placed Hyderabad at 121 roles (17%). Pune holds third place with 87 roles (12%), followed by Chennai (38 roles, 5%), Mumbai (35 roles, 5%), and Gurugram (22 roles, 3%).",
+      "For Indian engineering graduates, mid-career backend developers, and PSU or private-sector IT professionals, the data points to a clear skills roadmap heading into 2027. Pure model-training seats remain a relatively narrow slice of hiring compared with data engineering, cloud MLOps, retrieval-augmented generation (RAG), and workflow automation. Employers increasingly expect candidates to pair Python, SQL, and distributed data-pipeline experience with hands-on familiarity in evaluating and integrating foundation models.",
+      "The findings also align with broader 2027 enterprise spending projections showing Indian organisations tilting budgets toward AI-ready cloud infrastructure and specialised engineering teams rather than broad headcount expansion. While overall IT hiring remains selective, candidates who bridge traditional data engineering with production AI deployment are seeing the deepest pipeline of active roles across both Indian IT bellwethers and multinational GCCs.",
+      "Hiring managers also point to a sharp divergence between entry-level generalist software roles and mid-level data or AI systems roles. Fresh graduates with only classroom machine-learning projects face stiff competition, whereas engineers who can demonstrate end-to-end production skills—such as building fault-tolerant ETL pipelines, optimising vector databases, evaluating retrieval accuracy, and monitoring inference latency—command faster interview loops across both Bengaluru startups and multinational financial institutions.",
+      "Looking ahead into 2027, the geographic concentration highlighted by HireHire's dataset suggests that hybrid and on-site collaboration remains central to enterprise AI teams in India. While Hyderabad and Pune are steadily expanding their share of GCC data-engineering centres, Bengaluru's 42% footprint means candidates targeting the broadest set of AI and LLM roles will continue to see the highest concentration of active openings in Karnataka's tech corridor."
+    ],
+    "date": "2026-12-27",
+    "publishedIso": "2026-12-27T00:30:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/india-ai-hiring-2026-863-live-roles-bengaluru-42-percent-share.jpg",
+    "imageAlt": "Tree-lined road inside a major technology business park in Bengaluru, India's largest AI hiring hub",
+    "imageCredit": "Photo: IM3847 · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "India AI",
+      "AI Careers",
+      "Tech Hiring",
+      "Bengaluru",
+      "Data Engineering"
+    ],
+    "featured": true,
+    "verifiedAt": "2026-12-27T00:30:00+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
+    "sourceName": "HireHire",
+    "sourceUrl": "https://hirehire.in/state-of-ai-hiring-india-2026.html"
+  },
+  {
+    "slug": "north-korea-hackers-facestealer-400m-crypto-theft-chatgpt-claude-gemini-grok",
+    "title": "North Korean Hackers Used ChatGPT, Claude, Gemini, and Grok Across $400 Million 'FaceStealer' Crypto Theft Ring, WSJ Reports",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "An investigation by The Wall Street Journal into seized server records from the FBI-tracked FaceStealer operation reveals North Korean operatives relied on major US AI chatbots across more than a year to craft malware, build psychological target profiles, and siphon over $400 million from more than 1,400 victims.",
+    "keyTakeaways": [
+      "Server logs reviewed by The Wall Street Journal show North Korean operatives accessed Gemini on 121 days, ChatGPT on 107 days, Claude on 49 days, and Grok on 39 days over a single year.",
+      "The FBI links the FaceStealer scheme to more than $400 million in stolen cryptocurrency and over 1,400 victims, with US authorities seizing over 900 stolen webcam recordings.",
+      "Operatives combined hijacked contacts, fake video calls, malware disguised as audio fixes, and custom AI psychological profiling to select high-value targets."
+    ],
+    "body": [
+      "State-backed cybercriminals are no longer merely experimenting with commercial artificial intelligence—they have woven frontier US chatbots directly into end-to-end financial theft workflows. According to a Wall Street Journal investigation published on December 26, data recovered from servers tied to a North Korean hacking campaign known to the FBI as FaceStealer shows operatives using Google Gemini, OpenAI's ChatGPT, Anthropic's Claude, and xAI's Grok at nearly every stage of a cryptocurrency heist ring linked to more than $400 million in losses.",
+      "The trove of internal operational records—containing files stolen from more than 1,400 victims, a full year of browser histories, and titles from hundreds of chatbot sessions—offers one of the most detailed looks yet at how nation-state threat actors operationalise consumer AI subscriptions. According to the Journal's count, the operatives visited Gemini in a browser on 121 days, ChatGPT on 107 days, Claude on 49 days, and Grok on 39 days, paying for commercial access to several of the platforms.",
+      "The FaceStealer attack chain relies on social engineering amplified by stolen video identities. Operatives first compromise the messaging or social account of someone a target already trusts, then send an invitation to a video call. When the victim joins, they see the familiar face of their acquaintance—actually a secretly recorded clip from an earlier victim—accompanied by a staged audio glitch.",
+      "To fix the broken sound, the victim is instructed to download and install a software patch that is actually credential-stealing malware. While the malware harvests browser passwords, messaging sessions, and cryptocurrency wallet keys, the attackers quietly record the new victim's webcam so their likeness can be weaponised against the next wave of contacts. The US Justice Department disclosed in November that the FBI had already seized more than 900 such stolen recordings.",
+      "Chatbot conversation logs reviewed in the report point to operatives seeking help with password-harvesting scripts, convincing fake meeting links, exploit testing, and wallet extraction. Security firm Symantec also found that the group built an AI-assisted pipeline to generate psychological profiles of prospective victims, prioritising sociable individuals with broad online networks who could unlock access to dozens of downstream targets. While the commercial chatbots periodically refused overtly malicious prompts, the attackers routinely iterated across multiple providers to bypass guardrails.",
+      "For cybersecurity teams in India—where fintech startups, Web3 developers, and remote engineering teams have repeatedly been targeted by North Korean fake-recruiter and fake-meeting campaigns—the disclosure underscores an urgent shift in threat defence. Organisations can no longer assume that polished English, realistic video calls, or rapid exploit turnaround indicate a human insider; verifying out-of-band before running any meeting-fix installer and isolating hardware crypto wallets are now baseline survival habits.",
+      "The investigation also highlights an escalating arms race between frontier AI safety teams and well-funded state operators. Because North Korean groups simultaneously maintain paid accounts across multiple US labs while also deploying open-weight models on private hardware—as researchers have documented with the Kimsuky group—banning a single account or tightening one platform's refusal filter rarely halts an active campaign for long.",
+      "Security analysts expect financial regulators and enterprise CISOs in 2027 to respond with stricter zero-trust controls around video-conferencing plugins, software-update prompts, and browser credential stores. For remote developers and crypto-holding professionals across India and Asia, the FaceStealer disclosures reinforce a simple operational rule: never install an audio or video 'fix' sent during a live call, and always verify unexpected download requests through a separate phone call or trusted internal channel."
+    ],
+    "date": "2026-12-27",
+    "publishedIso": "2026-12-27T00:30:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/north-korea-hackers-facestealer-400m-crypto-theft-chatgpt-claude-gemini-grok.jpg",
+    "imageAlt": "Cybersecurity policy and threat-response conference hall during an international cybersecurity summit",
+    "imageCredit": "Photo: belgium24.eu · CC BY 2.0, via Wikimedia Commons",
+    "tags": [
+      "Cybersecurity",
+      "AI Safety",
+      "Crypto Security",
+      "Threat Intelligence",
+      "Chatbots"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-27T00:30:00+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
+    "sourceName": "The Wall Street Journal",
+    "sourceUrl": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+  },
+  {
+    "slug": "nvidia-dory-2-0-4b-looped-language-model-aime25-94-6-open-weights",
+    "title": "NVIDIA Nemotron Labs Releases Dory 2.0 4B, a Looped Open Model Pushing AIME25 From 74.8% to 94.6% From a Single Checkpoint",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "NVIDIA's Nemotron Labs has open-sourced Dory 2.0 4B—a hybrid looped language model with 256K context whose inference caller can dial loop depth from 1 to 4 per request, lifting AIME25 math scores to 94.6% and SWE-bench Verified to 65.5% while emitting 44% fewer output tokens.",
+    "keyTakeaways": [
+      "Dory 2.0 4B lets developers pick a loop count of 1, 2, 3, or 4 per inference call using the exact same 4-billion-parameter weights.",
+      "Scaling from 1 loop to 4 loops raises AIME25 accuracy from 74.8% to 94.6% and SWE-bench Verified from 47.1% to 65.5%, competing with models up to 35B parameters.",
+      "Open weights are released in BF16, NVFP4, and GGUF formats with a 256K context window, last-loop KV caching, and up to 1.78x faster self-speculative decoding."
+    ],
+    "body": [
+      "NVIDIA's Nemotron Labs has released Dory 2.0 4B, an open-weight looped language model that challenges the assumption that higher reasoning accuracy requires either massive parameter counts or sprawling chain-of-thought token dumps. Instead of maintaining separate small, medium, and large checkpoints for different workloads, Dory 2.0 lets developers choose a loop count between 1 and 4 on every API or local inference request—trading compute for accuracy dynamically from a single 4-billion-parameter file.",
+      "Architecturally, Dory 2.0 combines standard attention layers with Gated DeltaProduct (GDP) layers, which mix tokens through a fixed-size recurrent state whose memory footprint does not balloon with long contexts up to its 256K-token ceiling. Rather than relying solely on generating thousands of visible reasoning tokens, the model passes a shared block of layers up to four times per token, refining its internal latent state before emitting the next token. Because every pass reuses identical weights, looping adds zero new parameters.",
+      "The benchmark gains from latent-space looping are striking for a 4B-class model. Moving from one loop to four loops lifts Dory 2.0's score on the AIME25 mathematics benchmark from 74.8% to 94.6%, and pushes SWE-bench Verified coding performance from 47.1% to 65.5%. At four loops, NVIDIA reports that the compact checkpoint outperforms comparison models up to 35 billion total parameters on math, long-context reasoning, and τ³-Banking tasks.",
+      "Crucially for production deployment costs, deeper looping does not necessarily mean slower or pricier outputs. NVIDIA's benchmarks show that at four loops, Dory 2.0 produces 44% fewer output tokens than at one loop while achieving higher accuracy, because more reasoning happens silently in latent space. In fact, running at two loops proved cheaper per solved task than running at one loop across 10 of 13 evaluated benchmarks.",
+      "To keep serving practical on consumer GPUs and edge servers, Nemotron Labs paired the architecture with two systems optimisations: last-loop KV caching—which holds attention key-value memory at its one-loop footprint regardless of loop depth—and self-speculative decoding, where the model drafts tokens at one loop and verifies them at four loops for up to 1.78x faster decoding without loading a separate draft model. Depth distillation during training also allows the model to teach its shallower one-loop mode from its deeper four-loop self, lifting its one-loop benchmark average from 38.5 to 43.3.",
+      "NVIDIA has published open weights in BF16, NVFP4, and GGUF formats on Hugging Face under the OpenMDW License Agreement v1.1. For Indian startups, university labs, and enterprise developers running on-premise inference where GPU memory and cloud API token bills are tight constraints, elastic-compute 4B models like Dory 2.0 point toward a practical 2027 playbook: one compact local checkpoint that serves fast routine queries at one loop and switches to four-loop deep reasoning only when a math, code, or document-analysis task demands it.",
+      "The release also signals a broader architectural pivot across open-weight AI research heading into 2027. Throughout 2025 and 2026, most reasoning gains came from test-time scaling via long visible chains of thought, which inflated latency and token bills for every difficult query. By shifting part of that test-time scaling into latent-space layer looping—while keeping KV cache memory pinned to a single-loop footprint—NVIDIA's Nemotron team demonstrates a complementary path that pairs naturally with compact edge hardware.",
+      "Because Dory 2.0 4B ships in quantised NVFP4 and GGUF formats alongside full BF16 weights, individual developers can run the exact same model on a modern laptop or single workstation GPU and dynamically switch between K=1 for autocomplete or summarisation and K=4 for complex debugging, competition mathematics, or multi-document analysis without swapping models in memory."
+    ],
+    "date": "2026-12-27",
+    "publishedIso": "2026-12-27T00:30:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/nvidia-dory-2-0-4b-looped-language-model-aime25-94-6-open-weights.jpg",
+    "imageAlt": "NVIDIA CEO Jensen Huang speaking on stage during a technology keynote",
+    "imageCredit": "Photo: Anders Eidesvik · CC BY 4.0, via Wikimedia Commons",
+    "tags": [
+      "NVIDIA",
+      "Open Weights",
+      "Small Language Models",
+      "AI Inference",
+      "Coding AI"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-27T00:30:00+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
+    "sourceName": "NVIDIA Research",
+    "sourceUrl": "https://research.nvidia.com/labs/nemotron/dory2.0/"
+  },
+  {
+    "slug": "ibm-salesforce-enterprise-ai-reckoning-2027-token-spend-surge",
+    "title": "IBM and Salesforce Signal an Enterprise AI Reckoning in 2027 as Token Costs Are Projected to Jump 49%",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "New 2027 enterprise outlooks from IBM's Institute for Business Value and Salesforce warn that corporate AI budgets are entering a phase of strict financial discipline, with executives anticipating a 49% surge in AI token expenditure and demanding measurable return on investment.",
+    "keyTakeaways": [
+      "IBM's Institute for Business Value (IBV) research finds corporate executives expect AI token expenditure to climb 49% in 2027 as agentic workloads scale.",
+      "Both IBM and Salesforce expect enterprises to move away from open-ended AI pilots toward tighter cost governance, smaller specialised models, and measurable operational returns.",
+      "For Indian IT services firms and GCCs, 2027 client conversations are shifting from proof-of-concept demos to FinOps, token optimisation, and production reliability."
+    ],
+    "body": [
+      "After two years of rapid experimentation and generous innovation budgets, enterprise artificial intelligence is heading into a financial reckoning in 2027. According to year-end outlooks from IBM and Salesforce reported on December 27 by The Manila Times, corporate technology buyers are preparing to tighten governance over AI deployments as inference bills climb and boards demand hard productivity metrics.",
+      "At the centre of the cost pressure is token consumption. Research from IBM's Institute for Business Value (IBV) shows that executives anticipate a 49% increase in AI token expenditure in 2027. Unlike single-turn chat queries, multi-step AI agents, automated customer-support workflows, and enterprise coding assistants repeatedly call models in loops, multiplying API and compute consumption across every department that adopts them.",
+      "Both IBM and Salesforce expect that jump in operational cost to force a more disciplined investment cycle. Rather than funding dozens of disconnected generative AI pilots, chief information officers and chief financial officers are expected to consolidate around workflows with verifiable payback—such as automated service resolution, code modernisation, supply-chain forecasting, and back-office reconciliation—while sunsetting tools that fail to move revenue or margin.",
+      "That shift is also reshaping how enterprises choose models. Instead of routing every internal task to the most expensive frontier reasoning model, engineering teams are increasingly adopting tiered model routing: sending routine classification, summarisation, and extraction jobs to compact open-weight or domain-tuned models, and reserving frontier APIs strictly for complex multi-step reasoning.",
+      "Governance and cyber readiness are rising alongside cost control. Enterprise leaders warn that expanding autonomous AI workflows across finance, healthcare, and customer operations widens the attack surface if identity permissions, audit trails, and data-residency rules lag behind deployment. As a result, 2027 IT budgets are allocating more funding to AI observability, access controls, and human-in-the-loop oversight rather than raw model experimentation alone.",
+      "For India's technology ecosystem—from Bengaluru and Hyderabad GCCs to Tier-1 IT services exporters—the message from IBM and Salesforce is directly actionable. Clients in North America, Europe, and Asia-Pacific are no longer paying premiums simply to build another chatbot prototype; the fastest-growing consulting and engineering mandates in 2027 will centre on AI FinOps, inference cost reduction, legacy data integration, and verifiable ROI.",
+      "A major driver of the projected 49% jump in token spending is the transition from human-prompted chatbots to background agentic systems. When an enterprise connects AI agents to CRM records, IT ticketing queues, ERP ledgers, and customer-service channels, a single business event can trigger dozens of internal planning, tool-calling, and verification calls. Without strict rate limits, prompt caching, and model-routing policies, token bills can grow faster than the labour savings those workflows were meant to deliver.",
+      "At the same time, IBM and Salesforce both note that enterprises are not pulling back on artificial intelligence altogether; rather, they are replacing open-ended experimentation with rigorous procurement standards. Vendors in 2027 will face tougher questions on total cost per resolved ticket, latency guarantees, hallucination audit logs, and data-isolation compliance before moving from pilot budgets into multi-year production contracts.",
+      "For Indian technology professionals, this enterprise shift creates strong demand for hybrid roles that combine software engineering with cloud economics and AI governance. Engineers who know how to benchmark small open models against frontier APIs, cut redundant context tokens, and instrument automated quality checks will be among the most sought-after hires across India's IT services and global capability centre sectors."
+    ],
+    "date": "2026-12-27",
+    "publishedIso": "2026-12-27T00:30:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/ibm-salesforce-enterprise-ai-reckoning-2027-token-spend-surge.jpg",
+    "imageAlt": "Salesforce Tower rising over downtown San Francisco, California",
+    "imageCredit": "Photo: Sharon Hahn Darlin · CC BY 2.0, via Wikimedia Commons",
+    "tags": [
+      "Enterprise AI",
+      "IBM",
+      "Salesforce",
+      "AI Economics",
+      "IT Budgets"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-27T00:30:00+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
+    "sourceName": "The Manila Times",
+    "sourceUrl": "https://www.manilatimes.net/2026/12/27/business/sunday-business-it/ibm-salesforce-see-ai-reckoning-in-2027/2497691"
+  },
+  {
+    "slug": "bbva-bans-sharing-bank-passwords-with-ai-agents-february-2027",
+    "title": "BBVA Prohibits Customers From Sharing Bank Passwords With AI Agents Starting February 2027 as Autonomous Login Tools Expand",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Spanish banking giant BBVA is rewriting its retail Multichannel Agreement effective February 24, 2027 to classify banking passwords as non-transferable to AI agents and bots—shifting full liability onto customers just as consumer AI platforms roll out saved-login features.",
+    "keyTakeaways": [
+      "BBVA's updated retail contract in Spain takes effect on February 24, 2027, barring customers from handing login passwords to third-party AI agents or automated bots.",
+      "Customers who share credentials with external AI tools assume liability for resulting transactions and errors, with a two-month window to opt out by cancelling their Multichannel Agreement.",
+      "The move follows late-2026 AI liability revisions at HSBC, Wells Fargo, and JPMorgan Chase, colliding directly with new autonomous browser-login betas from AI labs."
+    ],
+    "body": [
+      "Global retail banks are drawing a hard legal boundary around autonomous AI agents that log into websites on a user's behalf. Spanish banking major BBVA has begun notifying retail customers in Spain of updated contract terms taking effect on February 24, 2027 that explicitly prohibit sharing banking passwords with third-party AI agents or automated systems.",
+      "Under the revised Multichannel Agreement reported on December 26, BBVA defines banking credentials as strictly 'personal and non-transferable'—extending a clause historically aimed at human relatives or unauthorised intermediaries to cover software bots and AI assistants. Any customer who hands their password to an external AI agent assumes full financial liability for transactions, decisions, or errors triggered by that tool.",
+      "BBVA is giving account holders two months to reject the revised terms by cancelling their Multichannel Agreement; remaining silent after the notice period constitutes acceptance. Crucially, the bank emphasises that its policy targets raw password sharing rather than AI innovation as a whole. BBVA has already tested agent-initiated payments and signalled that it may support approved, bank-controlled access channels—such as tokenised APIs or scoped OAuth permissions—for selected AI models in the future.",
+      "The contract rewrite arrives at a moment of growing friction between financial institutions and frontier AI labs. In late December, Anthropic opened a 'Saved Logins' beta for paid US Claude subscribers on web, iPhone, and Mac, allowing the assistant to store website passwords and sign in autonomously to run scheduled tasks. Meanwhile, major banks including HSBC in the UK and Wells Fargo and JPMorgan Chase in the US have also tightened liability clauses in late 2026 to shield themselves from unauthorised or erroneous agent-driven transfers.",
+      "The core security problem is straightforward: when a user hands a master banking password to a general-purpose browser agent, the bank cannot reliably distinguish a legitimate user instruction from a prompt-injection attack hidden on a third-party webpage or an innocent hallucination that wires funds to the wrong payee. Scoped payment tokens with strict spending caps and per-transaction user approval solve that risk, whereas raw password sharing bypasses modern banking safeguards.",
+      "For Indian banking customers and fintech developers operating under Reserve Bank of India (RBI) two-factor authentication, UPI PIN, and Account Aggregator frameworks, BBVA's clause offers an early preview of where global compliance is heading. As browser-use AI agents become mainstream in 2027, banks worldwide are likely to block raw credential handoffs while pushing agentic commerce onto regulated, permission-scoped rails.",
+      "The tension between banks and AI labs is poised to become one of the defining fintech policy debates of 2027. Consumer AI assistants are rapidly evolving from passive chat windows into active browser operators capable of filling forms, comparing bills, and executing recurring tasks while a user is offline. Yet retail banking security models were built on the assumption that a human—never an autonomous third-party software agent—holds the master login credentials.",
+      "Industry observers expect BBVA's February 24, 2027 contract update to accelerate work on standardised, bank-sanctioned agent protocols. Much like open banking APIs in Europe and India's Account Aggregator and UPI autopay mandates replaced fragile screen-scraping a decade ago, regulated financial institutions are now pushing AI providers toward delegated, revocable, transaction-capped authorisation tokens rather than raw password storage."
+    ],
+    "date": "2026-12-27",
+    "publishedIso": "2026-12-27T00:30:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/bbva-bans-sharing-bank-passwords-with-ai-agents-february-2027.jpg",
+    "imageAlt": "La Vela headquarters building at Ciudad BBVA in Madrid, Spain",
+    "imageCredit": "Photo: Zarateman · CC0, via Wikimedia Commons",
+    "tags": [
+      "AI Agents",
+      "Banking",
+      "BBVA",
+      "AI Policy",
+      "Fintech Security"
+    ],
+    "featured": false,
+    "verifiedAt": "2026-12-27T00:30:00+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
+    "sourceName": "CryptoBriefing",
+    "sourceUrl": "https://cryptobriefing.com/bbva-bans-sharing-passwords-ai-agents/"
+  },
+  {
     "slug": "india-enterprise-ai-infrastructure-spend-outpace-people-costs-2027-gartner",
     "title": "India's Enterprise AI Infrastructure Spend Set to Outpace People Costs in 2027 as Gartner Projects ₹16.9 Trillion IT Market",
     "category": "ai",
@@ -34,7 +236,7 @@
       "Tech Careers",
       "Cloud Infrastructure"
     ],
-    "featured": true,
+    "featured": false,
     "verifiedAt": "2026-12-26T18:30:00+05:30",
     "verifiedLabel": "Verified on 26 Dec 2026 (IST)",
     "sourceName": "The New Indian Express",

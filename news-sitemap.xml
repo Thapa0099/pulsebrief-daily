@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/india-ai-hiring-2026-863-live-roles-bengaluru-42-percent-share/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T00:30:00+05:30</news:publication_date>
+      <news:title>India&#39;s AI Hiring Snapshot 2026: 863 Live Roles Across 236 Employers Show Bengaluru Taking 42% Share as Infosys, Amazon, and TCS Lead</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/north-korea-hackers-facestealer-400m-crypto-theft-chatgpt-claude-gemini-grok/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T00:30:00+05:30</news:publication_date>
+      <news:title>North Korean Hackers Used ChatGPT, Claude, Gemini, and Grok Across $400 Million &#39;FaceStealer&#39; Crypto Theft Ring, WSJ Reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/nvidia-dory-2-0-4b-looped-language-model-aime25-94-6-open-weights/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T00:30:00+05:30</news:publication_date>
+      <news:title>NVIDIA Nemotron Labs Releases Dory 2.0 4B, a Looped Open Model Pushing AIME25 From 74.8% to 94.6% From a Single Checkpoint</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/ibm-salesforce-enterprise-ai-reckoning-2027-token-spend-surge/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T00:30:00+05:30</news:publication_date>
+      <news:title>IBM and Salesforce Signal an Enterprise AI Reckoning in 2027 as Token Costs Are Projected to Jump 49%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/bbva-bans-sharing-bank-passwords-with-ai-agents-february-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T00:30:00+05:30</news:publication_date>
+      <news:title>BBVA Prohibits Customers From Sharing Bank Passwords With AI Agents Starting February 2027 as Autonomous Login Tools Expand</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/india-enterprise-ai-infrastructure-spend-outpace-people-costs-2027-gartner/</loc>
     <news:news>
       <news:publication>
