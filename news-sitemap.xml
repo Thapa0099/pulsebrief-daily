@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/openai-eight-manuscripts-full-birch-swinnerton-dyer-abelian-varieties-claim/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T18:27:00+05:30</news:publication_date>
+      <news:title>OpenAI Posts Eight Manuscripts Claiming the Full Birch and Swinnerton-Dyer Formula, but Independent Verification Is Still Pending</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-ai-data-centre-boom-crossroads-states-power-water-jobs-costs/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T18:24:00+05:30</news:publication_date>
+      <news:title>India&#39;s AI Data Centre Boom Hits a Crossroads as Officials Urge States to Weigh Power, Water and Job Trade-Offs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/sk-hynix-begins-mass-production-8-high-32gb-hbm4e-ai-memory/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T18:21:00+05:30</news:publication_date>
+      <news:title>SK hynix Begins Early Mass Production of 8-High 32GB HBM4E AI Memory, Claiming Over 16Gbps Per Pin and 20% Better Power Efficiency</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/rajasthan-govt-websites-offline-suspected-ransomware-bhamashah-data-centre/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T18:18:00+05:30</news:publication_date>
+      <news:title>Rajasthan Took Government Websites Offline Over a Suspected Ransomware Threat, Disrupting Cooperative Banks and Costing an Estimated ₹150 Crore in Registration Revenue</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/meity-support-two-players-india-first-one-trillion-parameter-ai-model/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T18:15:00+05:30</news:publication_date>
+      <news:title>MeitY Says It Is Backing at Least Two Players to Build India&#39;s First One-Trillion-Parameter AI Model as 9 Startups Launch 15 Indigenous Models</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/india-tech-funding-holds-11-9-billion-2026-deal-count-falls-38-percent-tracxn/</loc>
     <news:news>
       <news:publication>
@@ -384,61 +439,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T18:35:00+05:30</news:publication_date>
       <news:title>India&#39;s Data Centre Capacity Reaches About 1,800 MW, Nearly Five Times Its 2020 Level, as Power Demand Is Seen Hitting 26.3 GW by 2031-32</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/nvidia-jensen-huang-frontier-open-models-nemotron-coalition/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:39:00+05:30</news:publication_date>
-      <news:title>Jensen Huang Says Nvidia Will Push Its Open Nemotron Models Toward the Language Frontier With Partners</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/openai-altman-urgent-moment-ai-federal-oversight-superintelligence/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:38:00+05:30</news:publication_date>
-      <news:title>Sam Altman Calls This an &#39;Urgent Moment for AI&#39;, Saying Models Are Now Smarter Than People in Some Important Ways</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/centre-rdi-second-cohort-1214-crore-23-deeptech-projects-sarvam/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:37:00+05:30</news:publication_date>
-      <news:title>Centre Commits ₹1,214 Crore to 23 Deep-Tech Projects in Second RDI Cohort, Including ₹250 Crore for Sarvam AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/indiaai-244-data-ai-labs-43-supercomputers-100-petaflops/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:36:00+05:30</news:publication_date>
-      <news:title>India Expands AI Skilling to 244 Data and AI Labs as National Supercomputing Capacity Reaches About 100 Petaflops</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/meity-ai-regulation-consultation-paper-accountability-across-lifecycle/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:35:00+05:30</news:publication_date>
-      <news:title>MeitY Opens Consultation on AI Rules, Seeking Accountability Across the Model Lifecycle Without Blanket Liability</news:title>
     </news:news>
   </url>
 </urlset>

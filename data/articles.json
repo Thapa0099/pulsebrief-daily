@@ -1,5 +1,204 @@
 [
   {
+    "slug": "meity-support-two-players-india-first-one-trillion-parameter-ai-model",
+    "title": "MeitY Says It Is Backing at Least Two Players to Build India's First One-Trillion-Parameter AI Model as 9 Startups Launch 15 Indigenous Models",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "MeitY Secretary S. Krishnan says the government is working to support at least two IndiaAI Mission-backed players to build India's first one-trillion-parameter frontier model, after nine startups launched 15 indigenous foundation models under the mission's Foundation Models pillar.",
+    "keyTakeaways": [
+      "MeitY Secretary S. Krishnan told businessline the government is working on supporting at least two players to create India's first one-trillion-parameter model so they can become frontier models.",
+      "Under the IndiaAI Mission's Foundation Models pillar, nine startups have launched 15 indigenous foundation models, including Sarvam 30B and 105B, BharatGen's Param2-17B and Soket AI's EKA-1, as of December.",
+      "As of FY26, 237 end users had been approved for compute support, with about 111.26 million GPU hours allocated for indigenous AI development and deployment, according to MeitY data."
+    ],
+    "body": [
+      "India's push to build its own frontier artificial intelligence models has moved from releasing smaller indigenous systems toward a far more ambitious target. In an interaction with The Hindu businessline published on December 27, 2026, Ministry of Electronics and Information Technology (MeitY) Secretary S. Krishnan said the government is working to help at least two homegrown players build India's first one-trillion-parameter model.",
+      "\"Many of them are on track and 6-7 of them have released high-quality models already. We also working on supporting at least two of the players to actually create India's first one trillion parameter model; so that they truly become frontier models,\" Krishnan said. Frontier models are generally understood as the most capable AI systems available at a given time, trained on very large datasets. The report noted that OpenAI's ChatGPT, Google's Gemini and Anthropic's Claude are among the best-known examples.",
+      "The effort sits inside the IndiaAI Mission, which the government approved in March 2024 with an outlay of ₹10,371.92 crore. The mission subsidises computing capacity for startups, researchers and other developers, and is meant to build a scalable, sovereign AI computing ecosystem. According to MeitY data cited in the report, 237 end users had been approved for compute support as of FY26, with approximately 111.26 million GPU hours allocated for indigenous AI development and deployment.",
+      "Under the mission's Foundation Models pillar, nine startups have launched 15 indigenous foundation models, according to MeitY's information as of December. The list includes Sarvam 30B and Sarvam 105B; Gnani AI's Evon; BharatGen's Param2-17B, Patram-7B, Shrutam and Sooktam 2B; Avataar AI's Varya; Soket AI's EKA-1; and Shodh AI's LUCAN-Sci-32B and LUCAN-10B-Physics, among others. A committee has also been constituted to evaluate the supported models against benchmarks, a step that matters because claims about model quality are difficult to compare without shared tests.",
+      "Industry voices quoted by businessline welcomed the ambition but cautioned that scale alone will not be enough. Srikanth Velamakkani, co-founder and group CEO of Fractal Analytics, another government-backed model maker under the IndiaAI Mission, said building a one-trillion-parameter model would require a \"coordinated and concerted effort,\" and added that no private player in India currently has the resources to build a frontier-level model from scratch. \"The government may have the financial resources and the intent, but that alone will not be sufficient,\" he said, arguing that the effort should be treated as a national mission, much like ISRO. \"What I really want to see is a model that can reach frontier-level performance, or at least remain within three months of the global frontier,\" Velamakkani said.",
+      "BharatGen, the sovereign AI initiative anchored at IIT Bombay, offered a measure of adoption. Its CEO, Rishi Bal, recently told businessline that BharatGen's models have been downloaded more than 2.6 lakh times on Hugging Face, with Param 2-17B accounting for more than 1.6 lakh of those downloads and Patram 1.5-7B crossing 16,000 in its first four weeks. Bal said financial services moved early, with deployments in banking, financial services and insurance as well as in governance, and that building the foundational layer India needs, with open weights central to that effort, is BharatGen's key priority for 2027.",
+      "For Indian developers, researchers and AI startups, the trillion-parameter goal signals that public compute support is being steered toward much larger systems rather than only language-specific or domain models. It also raises practical questions that the report itself flags: whether subsidised GPU access, shared benchmarks and coordinated funding can close the gap with global frontier labs, and whether Indian models can show enterprise traction while they scale. The committee set up to benchmark supported models will be one of the clearest ways to judge progress, especially as buyers in banking, government and other regulated sectors decide which indigenous models to deploy."
+    ],
+    "date": "2026-12-27",
+    "publishedIso": "2026-12-27T18:15:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/meity-support-two-players-india-first-one-trillion-parameter-ai-model.jpg",
+    "imageAlt": "A liquid-cooled GPU compute blade from the MareNostrum 5 supercomputer laid out with its processors, memory modules and cooling hardware",
+    "imageCredit": "Photo: Steve Jurvetson · CC BY 4.0, via Wikimedia Commons",
+    "tags": [
+      "IndiaAI Mission",
+      "MeitY",
+      "Foundation Models",
+      "Sovereign AI",
+      "Frontier AI"
+    ],
+    "sourceName": "The Hindu businessline",
+    "sourceUrl": "https://www.thehindubusinessline.com/info-tech/we-are-working-to-support-at-least-two-players-to-build-one-trillion-parameter-ai-models-meity-secretary/article71861711.ece",
+    "verifiedAt": "2026-12-27T18:15:00+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
+    "featured": true
+  },
+  {
+    "slug": "rajasthan-govt-websites-offline-suspected-ransomware-bhamashah-data-centre",
+    "title": "Rajasthan Took Government Websites Offline Over a Suspected Ransomware Threat, Disrupting Cooperative Banks and Costing an Estimated ₹150 Crore in Registration Revenue",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Rajasthan shut down a large number of government websites and portals as a precaution after its Bhamashah State Data Centre detected a suspected ransomware threat, disrupting cooperative banking for farmers and online property registration before services were restored in phases.",
+    "keyTakeaways": [
+      "Rajasthan's IT department said its Bhamashah State Data Centre cybersecurity team detected early indicators of a suspected ransomware threat and shut systems down as a precaution, and the state said no government data had been stolen.",
+      "The Hindu reported that the interruption in online property registrations led to an estimated ₹150-crore revenue loss, while the Financial Inclusion Gateway shutdown affected online banking at 29 District Central Cooperative Banks and the Apex Bank.",
+      "By Saturday evening, December 26, officials said more than 60% of the affected digital services had been restored, with remaining systems checked alongside CERT-In and NIC teams."
+    ],
+    "body": [
+      "A suspected ransomware threat forced Rajasthan to take a large number of its official websites and digital portals offline, disrupting citizen services for days and showing how a precautionary shutdown can carry a real economic cost even when officials say no data was stolen.",
+      "The disruption began on Thursday, December 24, 2026. Officials told PTI that several official websites remained inaccessible that day after a suspected ransomware attack was detected and blocked early by the state's cybersecurity team, according to Livemint. The Department of Information Technology and Communication said preparations were underway to target websites of various state departments as part of a global wave of ransomware attacks on Microsoft-based platforms. The department said the cybersecurity team at the Bhamashah State Data Centre detected initial indicators of the suspected attack and took immediate preventive action by shutting down systems, averting any data loss.",
+      "The outage spread across the state's online administration. Livemint, citing LiveHindustan, reported that more than 100 websites of government departments, boards and corporations were inaccessible, including portals linked to the Personnel, Finance, General Administration, Information and Public Relations, Information Technology, Panchayati Raj and Commercial Tax departments and the Chief Secretary's Office. The Hindu later reported that inaccessible sites included those of the Chief Minister's Office, the Finance Department, the Department of Personnel, the Information and Public Relations Department, the State Assembly and the State Election Commission, along with several district administrations. The Week listed district portals such as Jaipur, Jodhpur, Ajmer, Udaipur, Kota, Bikaner, Alwar, Bhilwara and Sikar among those taken offline.",
+      "The practical impact went beyond websites that failed to load. The Hindu reported that a large number of official websites and portals remained inoperative for a third consecutive day on Saturday, December 26. It said the prolonged disruption of cooperative banking services affected lakhs of farmers, and that the interruption in online property registrations led to an estimated ₹150-crore loss of revenue to the state government. The shutdown of the Financial Inclusion Gateway system affected online banking services at 29 District Central Cooperative Banks and the Apex Bank. Crop loan disbursement and repayment were disrupted because biometric verification of farmers became inaccessible, and operations at nearly 10,000 cooperative societies were also affected.",
+      "Parliamentary Affairs Minister Jogaram Patel said no government data had been stolen, The Hindu reported. The department said it was restoring websites and applications in phases, giving the highest priority to cybersecurity. More than 300 websites and applications hosted at the Bhamashah State Data Centre started operating on Saturday evening, including e-Mitra, Raj Sampark, Single Sign-On, Jan Aadhaar, Raj Kaj, the Rajasthan Government Health Scheme, the e-Public Distribution System, the Integrated Health Management System and the Online Booking Management System.",
+      "Later on Saturday, PTI reported that officials said more than 60 per cent of the digital services shut down as a precaution had been restored by Saturday evening, with work on the remaining services continuing under prescribed security protocols. The department said key services including e-PDS, RajSSO, RajKaj, Rajasthan Sampark, RGHS and CM Jansunwai were fully operational. It said more than 4.76 lakh patients availed themselves of outpatient services through the Integrated Health Management System on Saturday, and around 78,000 transactions were carried out through e-Mitra that day. The department did not specify a timeline for complete restoration.",
+      "The episode also became a political dispute. Rajasthan Congress chief Govind Singh Dotasra accused the BJP government of compromising digital infrastructure through a nearly 44 per cent cut in the cyber security budget, while minister Jawahar Singh Bedham said the government had contained a major cyber attack and prevented any loss of data. All relevant system logs were being shared with CERT-In for detailed technical analysis, and an expert National Informatics Centre team was monitoring, updating and checking applications before they returned online.",
+      "For state governments running citizen services on shared data centres, the Rajasthan shutdown is a reminder that ransomware risk is not limited to encrypted files. Taking systems offline early can prevent data loss, but it can also halt land registration, cooperative credit and welfare delivery. The incident lands in a year when Indian authorities have repeatedly warned that attackers are using faster, more automated methods, making tested backups, segmented networks and rehearsed restoration plans as important as perimeter defences."
+    ],
+    "date": "2026-12-27",
+    "publishedIso": "2026-12-27T18:18:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/rajasthan-govt-websites-offline-suspected-ransomware-bhamashah-data-centre.jpg",
+    "imageAlt": "The Rajasthan Legislative Assembly building in Jaipur seen at the end of a wide avenue in daylight",
+    "imageCredit": "Photo: Viraat Kothare · CC BY-SA 3.0, via Wikimedia Commons",
+    "tags": [
+      "Ransomware",
+      "Rajasthan",
+      "Cybersecurity",
+      "CERT-In",
+      "E-Governance"
+    ],
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
+    "verifiedAt": "2026-12-27T18:18:00+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "sk-hynix-begins-mass-production-8-high-32gb-hbm4e-ai-memory",
+    "title": "SK hynix Begins Early Mass Production of 8-High 32GB HBM4E AI Memory, Claiming Over 16Gbps Per Pin and 20% Better Power Efficiency",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "SK hynix said on December 27 that it has completed development of HBM4E and started mass production ahead of schedule, leading with an 8-High 32GB stack that it says exceeds 16Gbps per pin and improves power efficiency by more than 20% over HBM4.",
+    "keyTakeaways": [
+      "SK hynix announced on December 27, 2026 that it completed development of HBM4E and began mass production, starting with the 8-High 32GB configuration.",
+      "The company says HBM4E delivers speeds exceeding 16Gbps per pin and more than 20% better power efficiency than the previous-generation HBM4.",
+      "The stack uses 32Gb DRAM dies on a sixth-generation 10nm-class (1c) process, a 12nm base die and Advanced MR-MUF packaging; Samsung has said it plans to begin HBM4E mass production in the first half of 2027."
+    ],
+    "body": [
+      "South Korean memory maker SK hynix said on Sunday, December 27, 2026, that it has completed development of HBM4E, its next-generation high-bandwidth memory for AI systems, and has started mass production. The company is leading with an 8-High, 32-gigabyte version, a choice it tied to changing customer demand for capacity, layer counts and efficiency in AI infrastructure.",
+      "High-bandwidth memory is stacked DRAM placed close to AI accelerators so that large models can be fed data quickly. It has become one of the tightest bottlenecks in AI servers, and competition among SK hynix, Samsung Electronics and Micron has compressed product cycles. In its official newsroom release, SK hynix said HBM4E delivers industry-leading data processing speeds of over 16Gbps per pin and more than 20% better power efficiency than the previous-generation HBM4.",
+      "The mass-production rollout features the 8-High HBM4E, which vertically stacks eight 32-gigabit DRAM dies to reach 32GB. SK hynix said customer requirements are shifting toward that configuration as advances in AI algorithms drive greater efficiency in HBM-equipped system architectures and demand for HBM cubes rises. The company said it began sampling 12-High 48GB HBM4E in June to stay aligned with customer roadmaps, while preparing the 8-High version in parallel. That preparation, it said, allowed it to respond to the market shift and pull mass production ahead of schedule. It added that the 8-High product has earned strong recognition during qualification with major Big Tech customers since early sampling, with performance and stability that exceeded expectations.",
+      "On construction, SK hynix said HBM4E integrates 32Gb DRAM dies built on its sixth-generation 10nm-class (1c) process, a 12nm base die, and its Advanced MR-MUF packaging technology. The base die sits at the bottom of the stack and controls data transmission between the stacked DRAM chips and external systems. The company said it chose the 12nm base-die process after weighing performance, quality and supply stability, using a process with proven mass-production stability.",
+      "\"By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level optimization tailored to their needs,\" said Justin Kim, President and Head of AI Infra and Chief Marketing Officer at SK hynix. He said the company would work with customers to deliver at scale when they need it, aligned with their product launch schedules. Cha Seon-Yong, President and Head of Development, said HBM4E was the result of optimising DRAM, base die design and packaging, and that the company would keep pushing to combine performance, quality and manufacturability.",
+      "Yonhap reported that SK hynix described the eight-layer HBM4E as the first of its kind to enter mass production in the semiconductor industry. The agency also placed the announcement in the context of competition with Samsung. It reported that Samsung became the first in the industry to mass-produce and supply HBM4 chips in February, followed by shipments of the industry's first 12-layer HBM4E samples to major global customers in May. Samsung said during an earnings conference call in October that it plans to begin mass producing HBM4E in the first half of next year and ramp up production in the second half, according to Yonhap.",
+      "Analysts cautioned against reading the announcement as immediate high-volume supply. The Business Times quoted MS Song, a senior principal analyst at Omdia, as saying the production appears aimed at supplying commercial samples to multiple customers rather than large-volume shipments. Song said actual mass production would depend on the timing of the later version of Rubin Ultra, which he said is likely to begin as early as the second half of next year, referring to Nvidia's next-generation platform. The Business Times also noted that Samsung has been quickly narrowing the gap with SK hynix in 2026.",
+      "For India's AI and data-centre build-out, the memory race matters because accelerator availability is only part of the constraint. Training and inference clusters depend on HBM supply, pricing and power efficiency, and those costs flow into cloud capacity used by Indian startups, IT services firms and global capability centres. SK hynix said it plans to expand standard HBM4E across 8-High and 12-High configurations and to develop custom HBM with key customers. Whether early production-grade units translate into volume shipments will depend on customer qualification and the launch schedules of next-generation AI accelerators."
+    ],
+    "date": "2026-12-27",
+    "publishedIso": "2026-12-27T18:21:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/sk-hynix-begins-mass-production-8-high-32gb-hbm4e-ai-memory.jpg",
+    "imageAlt": "SK hynix HBM4E high-bandwidth memory packages, showing the labelled top package and the exposed stacked memory dies",
+    "imageCredit": "Photo: SK hynix Newsroom",
+    "tags": [
+      "SK hynix",
+      "HBM4E",
+      "AI Chips",
+      "Semiconductors",
+      "Samsung"
+    ],
+    "sourceName": "SK hynix Newsroom",
+    "sourceUrl": "https://news.skhynix.com/en/mass-production-hbm4e/",
+    "verifiedAt": "2026-12-27T18:21:00+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "india-ai-data-centre-boom-crossroads-states-power-water-jobs-costs",
+    "title": "India's AI Data Centre Boom Hits a Crossroads as Officials Urge States to Weigh Power, Water and Job Trade-Offs",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "After about US$200 billion in investment announcements in 2026, India's AI data centre expansion is facing questions over electricity, water, subsidies and limited permanent jobs, with MeitY Secretary S. Krishnan urging states not to offer electricity subsidies and protests emerging around projects in Visakhapatnam and Thane.",
+    "keyTakeaways": [
+      "The Straits Times reported that India's installed data-centre power capacity rose from around 375MW in 2020 to 1.57GW as of August 2026, with plans to expand to nearly 8GW by 2030.",
+      "MeitY Secretary S. Krishnan said India cannot afford to go slow on data centres, but advised state finance ministers not to give electricity subsidies, saying that is not prudent industrial policy.",
+      "Local protests in Visakhapatnam have cited freshwater scarcity around Google's US$15 billion AI data centre hub, while Mordor Intelligence estimates Indian data-centre water demand could rise from 150 billion litres in 2025 to 359 billion litres by 2030."
+    ],
+    "body": [
+      "India's AI data centre build-out, fuelled by a wave of investment announcements, is entering a more contested phase as officials and analysts warn that power, water, subsidies and limited long-term jobs could constrain growth even as the country tries to capture demand shifting away from bottlenecks overseas.",
+      "The Straits Times reported on December 27, 2026, that after winning a blockbuster US$200 billion in investment announcements in 2026, India may see a more measured year ahead for data centres. Analysts cited by the newspaper believe commissioning could cool as electricity grid strain, low job returns and community protests come to the fore. Officials and analysts told the paper that India sees an opening to capitalise on bottlenecks overseas, but must avoid triggering the same resource constraints at home.",
+      "\"We need to be realistic and diversify our growth across sectors. We will not place all our eggs in one basket,\" MeitY Secretary S. Krishnan told The Straits Times. He also said, \"India cannot afford to go slow on data centres because we need them and must plug into the global supply chain of AI-based expansion.\" On December 4 in Andhra Pradesh, chief economic adviser V. Anantha Nageswaran said state governments must carefully weigh the economic returns from AI data centres that require large quantities of power and water but do not generate jobs or foreign exchange commensurate with the investment deployed, much of which flows out to pay for imported equipment.",
+      "The scale of the planned expansion explains the concern. The Straits Times reported that installed data-centre power capacity went from around 375MW in 2020 to 1.57GW as of August 2026, with a further expansion plan to nearly 8GW by 2030. It said India generates nearly 20% of the world's data but hosts only about 3% of global data-centre capacity.",
+      "Power is the first bottleneck. The World Energy Council India estimates cited by the newspaper say data-centre power demand is likely to rise from around 10 terawatt-hours in 2025 to 50TWh in 2030. Krishnan said the government integrated its national power network in mid-2026, allowing power generated in one part of the country to be used elsewhere. He said MeitY does not offer subsidies to data centres, and that he advised state finance ministers not to give electricity subsidies. \"Some have done it anyway (to attract investment), but that is not prudent industrial policy,\" he said.",
+      "States, however, are competing. In the absence of a national data centre policy, The Straits Times reported that Maharashtra offers relaxed clearances and up to 60% exemption on electricity duty for 15 years, Telangana gives extra benefits for data centres sourcing more than half of their power from renewables, Tamil Nadu has concessional tariffs, and Gujarat gives power tariff subsidies in special industrial zones.",
+      "Water is another pressure point. Mordor Intelligence estimates that data centres in India could raise water demand from 150 billion litres in 2025 to 359 billion litres by 2030. More than half of India's data centres are built in regions classified as having high or extremely high water stress, according to the Water Resources Institute, India. In Visakhapatnam, farmers and communities have cited freshwater scarcity to oppose Google's US$15 billion AI data centre hub, being developed with partners including AdaniConneX and Airtel. The city, with a population of 2.5 million, receives about 410 million litres of water a day against a need of 480 million, and protesters have used the slogan \"We Cannot Drink Data.\" Google's Alexander Smith told AFP the facility would use air-cooling instead of water-based cooling, while noting that air-cooling would require more electricity. Amazon, building a US$20 billion data centre in Thane, has also said it will not use water for cooling, amid local protests over water use, noise and jobs.",
+      "Jobs are part of the political argument. Gartner senior principal analyst Ashish Banerjee said data centres create substantial activity during construction, but that once the first 18 to 24 months are over, direct employment tends to be relatively limited. The newspaper reported that a 100MW hyperscale data centre typically supports around 120 to 150 full-time jobs. In Bhogapuram, near Visakhapatnam, a farmers' collective opposing acquisition of nearly 346 hectares of agricultural land for Reliance's proposed 1GW AI data centre won two of three local council seats it contested in November. Krishnan said the government has been nudging hyperscalers to make electronic parts and servers in India. For states courting AI infrastructure, the debate is shifting from how many announcements they can attract to whether power, water and employment returns justify the incentives."
+    ],
+    "date": "2026-12-27",
+    "publishedIso": "2026-12-27T18:24:00+05:30",
+    "readTime": "5 min read",
+    "image": "assets/images/india-ai-data-centre-boom-crossroads-states-power-water-jobs-costs.jpg",
+    "imageAlt": "Aerial view of Visakhapatnam, Andhra Pradesh, with the coastline and dense urban neighbourhoods under a hazy sky",
+    "imageCredit": "Photo: Paul bethapudi · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "Data Centres",
+      "India AI",
+      "Visakhapatnam",
+      "MeitY",
+      "AI Infrastructure"
+    ],
+    "sourceName": "The Straits Times",
+    "sourceUrl": "https://www.straitstimes.com/asia/south-asia/indias-ai-data-centre-boom-hits-a-crossroads-as-officials-urge-states-to-weigh-costs",
+    "verifiedAt": "2026-12-27T18:24:00+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "openai-eight-manuscripts-full-birch-swinnerton-dyer-abelian-varieties-claim",
+    "title": "OpenAI Posts Eight Manuscripts Claiming the Full Birch and Swinnerton-Dyer Formula, but Independent Verification Is Still Pending",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "OpenAI merged eight manuscripts dated December 25 into its openai/math repository on December 27, claiming the full Birch and Swinnerton-Dyer formula for every abelian variety over every number field, while the company itself notes that global meromorphic continuation remains open in general and no independent verification had been published by midday.",
+    "keyTakeaways": [
+      "OpenAI's GitHub pull request adding the December 25 mathematics manuscripts and Lean formalizations was merged on December 27, 2026, at 07:10 UTC.",
+      "The repository's history says that for every abelian variety over a number field, the leading coefficient of its L-function at 1 is exactly the value predicted by Birch and Swinnerton-Dyer, and that the order of vanishing equals the Mordell-Weil rank.",
+      "Neural Brew counted 2,478 pages across the eight manuscripts and said that by midday on December 27 it found no published independent verification of the Lean build or examination by number theorists."
+    ],
+    "body": [
+      "OpenAI has published a new set of mathematics manuscripts claiming a much broader form of the Birch and Swinnerton-Dyer conjecture, one of the Clay Mathematics Institute's Millennium Prize Problems. The claim is significant on paper, but it remains a claim: independent checking of the arguments and of the accompanying Lean formalization had not been published when early accounts of the release appeared.",
+      "The primary record is OpenAI's public openai/math repository. A pull request titled \"Add December 25 mathematics manuscripts and Lean formalizations\" was merged on December 27, 2026, at 07:10 UTC, which is 12:40 PM IST. The repository's history entry for December 25 lists eight manuscripts under family 387. It states: \"For every abelian variety over a number field, we prove that the leading coefficient of its L-function at 1 is exactly the value predicted by Birch and Swinnerton-Dyer. The order of vanishing equals the Mordell–Weil rank.\"",
+      "The eight papers listed are \"Artin holomorphy and positive interpolation\"; three parts of \"Synthetic arithmetic cohomology\" covering construction and Riemann-Roch, comparison to Galois cohomology, and periods, heights and regulators; \"The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ\"; \"Synthetic arithmetic cohomology IV. L-functions of abelian varieties\"; \"The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields\"; and \"Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture.\" The same history entry records a one-sentence correction to the generator count in the proof of Proposition 18.3 on page 479 of the December 19 paper on finiteness of Tate-Shafarevich groups, and says the theorem statement is unchanged.",
+      "Neural Brew, which reviewed the repository on December 27, reported that the eight manuscripts total 2,478 pages and that OpenAI researcher Dan Roberts announced the update on X. It said Greg Brockman later described the release as a proof of the full Birch and Swinnerton-Dyer conjecture. Neural Brew counted eleven Lean Comparator statements accompanying the release and said that in the 20,907 Lean files in the lean/OAI directory touched by the commit, it found no occurrence of sorry and no axiom declaration. It cautioned that this text search does not replace an actual build, and that the challenge files themselves end with sorry, which is normal because they state the theorems to be proved.",
+      "The scope is wider than the official Millennium Prize statement, which Andrew Wiles wrote for an elliptic curve over the rational numbers. Wiles noted that the conjecture can also be stated over any number field and for abelian varieties. The December 25 claim, if correct, would add the formula for the leading coefficient and extend the result from elliptic curves to abelian varieties of arbitrary dimension and from the rationals to arbitrary number fields. The leading coefficient in the claimed formula involves the period, the regulator, the order of the Tate-Shafarevich group and Tamagawa numbers, divided by torsion orders.",
+      "There are limits written into OpenAI's own materials, as Neural Brew described them. The continuation claimed is not global: the main manuscript is described as giving a continuation on the union of the half-plane where the real part of s is greater than 1 and a disk about 1, while global meromorphic continuation and the functional equation remain open in general. For Artin twists, the equivariant version is partial, with a general arithmetic formula for the phase and the integral equivariant Tamagawa number conjecture left open. Neural Brew also noted that the main formal statement uses definitions specific to OpenAI's library, so a kernel accepting a proof would not by itself show that those definitions match the objects number theorists intend.",
+      "Caution is reinforced by the repository's history. Neural Brew reported that on October 7, 2026, OpenAI withdrew three manuscripts related to the Hodge conjecture after a sign error was discovered, and revised fourteen others. By midday on December 27, Neural Brew said it found no published independent verification of the Lean build of family 387 and no examination by number theorists.",
+      "For mathematics students and AI researchers in India, the episode is less a settled theorem than a test of how AI-assisted research should be judged. Formal proof assistants such as Lean can check logical steps, but specialists still need to confirm that the formal statements encode the intended conjecture and that the surrounding analytic claims are as strong as public descriptions suggest. Until an independent build and expert review are published, describing the Birch and Swinnerton-Dyer conjecture as solved would go beyond what the repository and the early reporting establish."
+    ],
+    "date": "2026-12-27",
+    "publishedIso": "2026-12-27T18:27:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/openai-eight-manuscripts-full-birch-swinnerton-dyer-abelian-varieties-claim.jpg",
+    "imageAlt": "A university blackboard covered in chalk calculations of a mathematical limit using the squeeze theorem",
+    "imageCredit": "Photo: Giuseppe Basile 99 · CC BY 4.0, via Wikimedia Commons",
+    "tags": [
+      "OpenAI",
+      "Mathematics",
+      "Birch and Swinnerton-Dyer",
+      "Lean",
+      "AI Research"
+    ],
+    "sourceName": "OpenAI math repository on GitHub",
+    "sourceUrl": "https://github.com/openai/math/blob/main/history.md",
+    "verifiedAt": "2026-12-27T18:27:00+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
     "slug": "india-tech-funding-holds-11-9-billion-2026-deal-count-falls-38-percent-tracxn",
     "title": "India's Tech Funding Holds at $11.9 Billion in 2026 Even as Deal Count Drops 38%, Led by AI-Era Data Centre Mega-Rounds",
     "category": "ai",
@@ -35,7 +234,7 @@
     "sourceUrl": "https://www.business-standard.com/technology/tech-news/india-s-tech-funding-stays-flat-at-11-9-bn-in-2026-deal-count-falls-38-126122301244_1.html",
     "verifiedAt": "2026-12-27T12:25:00+05:30",
     "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
-    "featured": true
+    "featured": false
   },
   {
     "slug": "ai-pace-quitting-openai-anthropic-deepmind-16-safety-researchers-exit-2026",
