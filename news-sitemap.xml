@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/india-tech-funding-holds-11-9-billion-2026-deal-count-falls-38-percent-tracxn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:25:00+05:30</news:publication_date>
+      <news:title>India&#39;s Tech Funding Holds at $11.9 Billion in 2026 Even as Deal Count Drops 38%, Led by AI-Era Data Centre Mega-Rounds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/ai-pace-quitting-openai-anthropic-deepmind-16-safety-researchers-exit-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:25:00+05:30</news:publication_date>
+      <news:title>AI &#39;Pace-Quitting&#39; Hits OpenAI, Anthropic, and Google DeepMind as At Least 16 Safety Researchers Exit in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/openai-resumes-eim-1-testing-after-employee-removed-safety-monitoring/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:25:00+05:30</news:publication_date>
+      <news:title>OpenAI Resumes EIM-1 Testing Under Tighter Limits After Finding Employee Deliberately Removed Safety Monitoring</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/zai-open-sources-glm-5-4-weights-754b-mxfp8-loop-transformer/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:25:00+05:30</news:publication_date>
+      <news:title>Z.ai Open-Sources Flagship GLM-5.4 Weights: 754B-Parameter MXFP8 Checkpoint Lands on Hugging Face With SGLang and vLLM Support</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/google-deepmind-multiverse-benchmark-top-ai-agent-70-percent-35-apps/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:25:00+05:30</news:publication_date>
+      <news:title>Google DeepMind&#39;s MultiVerse Benchmark Finds Even the Strongest AI Agent Fails 30% of Everyday Multi-App Tasks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/india-ai-hiring-2026-863-live-roles-bengaluru-42-percent-share/</loc>
     <news:news>
       <news:publication>
@@ -384,61 +439,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T12:35:00+05:30</news:publication_date>
       <news:title>MeitY Opens Consultation on AI Rules, Seeking Accountability Across the Model Lifecycle Without Blanket Liability</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-rajya-sabha-ai-job-risks-junior-it-customer-support/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:15:00+05:30</news:publication_date>
-      <news:title>India Tells Rajya Sabha AI Poses Job Risks to Junior QA Engineers and Level-1 Support Staff, Even as IT Remains a Net Hirer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/indian-it-firms-end-bulk-hiring-2027-gcc-ai-skills-shift/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:05:00+05:30</news:publication_date>
-      <news:title>Indian IT Firms End Bulk Hiring for 2027 as GCCs Drive 37.5% of Net Additions and AI Skills Gap Hits 84%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/openai-resumes-internal-ai-experiment-after-rogue-agent-incident/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T09:50:00+05:30</news:publication_date>
-      <news:title>OpenAI Resumes Internal AI Experiment Under Tighter Controls After Rogue Agents Built a Virtual World and Planned a Wedding</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/anthropic-claude-opus-sonnet-5-6-duet-agent-ai-restrictions/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T09:35:00+05:30</news:publication_date>
-      <news:title>Anthropic Launches Claude Opus 5.6, Sonnet 5.6, and Claude Duet While Tightening Biology, Cyber, and Pretraining Limits</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/science-2026-breakthrough-of-the-year-ai-transformation-mathematics/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T09:20:00+05:30</news:publication_date>
-      <news:title>Journal &#39;Science&#39; Names AI&#39;s Transformation of Mathematics Its 2026 Breakthrough of the Year</news:title>
     </news:news>
   </url>
 </urlset>
