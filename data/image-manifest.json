@@ -83,6 +83,27 @@
       }
     ]
   },
+  "assets/images/ai-chatbots-abandon-safe-medical-advice-patient-pushback-science-study.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/ai-chatbots-abandon-safe-medical-advice-patient-pushback-science-study-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/ai-chatbots-abandon-safe-medical-advice-patient-pushback-science-study-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/ai-chatbots-abandon-safe-medical-advice-patient-pushback-science-study-1200w.webp"
+      }
+    ]
+  },
   "assets/images/ai-giants-shape-us-rules-ahead-of-new-congress.jpg": {
     "width": 1280,
     "height": 720,
@@ -143,6 +164,90 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/akira-santillan-accepts-record-seven-year-doping-ban-itia-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/amazon-talks-meta-openai-ai-shopping-agents-store-access.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/amazon-talks-meta-openai-ai-shopping-agents-store-access-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/amazon-talks-meta-openai-ai-shopping-agents-store-access-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/amazon-talks-meta-openai-ai-shopping-agents-store-access-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/anand-mahindra-ai-indian-it-services-business-models-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/anand-mahindra-ai-indian-it-services-business-models-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/anand-mahindra-ai-indian-it-services-business-models-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/anand-mahindra-ai-indian-it-services-business-models-2027-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/ant-group-inclusionai-ling-3-3-flash-560b-open-weights-mit.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/ant-group-inclusionai-ling-3-3-flash-560b-open-weights-mit-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/ant-group-inclusionai-ling-3-3-flash-560b-open-weights-mit-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/ant-group-inclusionai-ling-3-3-flash-560b-open-weights-mit-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/anthropic-ai-agents-outnumber-staff-10-to-1-metr-audit.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/anthropic-ai-agents-outnumber-staff-10-to-1-metr-audit-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/anthropic-ai-agents-outnumber-staff-10-to-1-metr-audit-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/anthropic-ai-agents-outnumber-staff-10-to-1-metr-audit-1200w.webp"
       }
     ]
   },
@@ -293,6 +398,27 @@
       }
     ]
   },
+  "assets/images/bbva-bans-sharing-bank-passwords-with-ai-agents-february-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/bbva-bans-sharing-bank-passwords-with-ai-agents-february-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/bbva-bans-sharing-bank-passwords-with-ai-agents-february-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/bbva-bans-sharing-bank-passwords-with-ai-agents-february-2027-1200w.webp"
+      }
+    ]
+  },
   "assets/images/ben-stokes-appointed-kolkata-knight-riders-captain-ipl-2027.jpg": {
     "width": 1280,
     "height": 720,
@@ -419,6 +545,27 @@
       }
     ]
   },
+  "assets/images/cohere-aleph-alpha-complete-business-combination-sovereign-ai.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/cohere-aleph-alpha-complete-business-combination-sovereign-ai-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/cohere-aleph-alpha-complete-business-combination-sovereign-ai-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/cohere-aleph-alpha-complete-business-combination-sovereign-ai-1200w.webp"
+      }
+    ]
+  },
   "assets/images/coinbase-au10tix-vendor-breach-exposes-customer-kyc-data.jpg": {
     "width": 1280,
     "height": 720,
@@ -542,6 +689,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/dune-part-three-chinese-premiere-cancelled-advance-screenings-pulled-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/dutch-court-orders-meta-stop-selling-smart-glasses-netherlands-privacy.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/dutch-court-orders-meta-stop-selling-smart-glasses-netherlands-privacy-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/dutch-court-orders-meta-stop-selling-smart-glasses-netherlands-privacy-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/dutch-court-orders-meta-stop-selling-smart-glasses-netherlands-privacy-1200w.webp"
       }
     ]
   },
@@ -692,6 +860,27 @@
       }
     ]
   },
+  "assets/images/google-discloses-debian-anacron-root-backdoor-cve-2026-159651-ubuntu-26-10.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/google-discloses-debian-anacron-root-backdoor-cve-2026-159651-ubuntu-26-10-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/google-discloses-debian-anacron-root-backdoor-cve-2026-159651-ubuntu-26-10-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/google-discloses-debian-anacron-root-backdoor-cve-2026-159651-ubuntu-26-10-1200w.webp"
+      }
+    ]
+  },
   "assets/images/grammarly-superhuman-settles-expert-review-ai-lawsuit-authors.jpg": {
     "width": 1280,
     "height": 720,
@@ -755,6 +944,27 @@
       }
     ]
   },
+  "assets/images/ibm-salesforce-enterprise-ai-reckoning-2027-token-spend-surge.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/ibm-salesforce-enterprise-ai-reckoning-2027-token-spend-surge-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/ibm-salesforce-enterprise-ai-reckoning-2027-token-spend-surge-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/ibm-salesforce-enterprise-ai-reckoning-2027-token-spend-surge-1200w.webp"
+      }
+    ]
+  },
   "assets/images/icc-odi-rankings-gill-top-kohli-second-rohit-fourth.jpg": {
     "width": 1280,
     "height": 720,
@@ -773,6 +983,69 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/icc-odi-rankings-gill-top-kohli-second-rohit-fourth-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-ai-hiring-2026-863-live-roles-bengaluru-42-percent-share.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-ai-hiring-2026-863-live-roles-bengaluru-42-percent-share-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-ai-hiring-2026-863-live-roles-bengaluru-42-percent-share-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-ai-hiring-2026-863-live-roles-bengaluru-42-percent-share-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-ai-hiring-2026-bengaluru-42-percent-agentic-ai-gccs.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-ai-hiring-2026-bengaluru-42-percent-agentic-ai-gccs-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-ai-hiring-2026-bengaluru-42-percent-agentic-ai-gccs-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-ai-hiring-2026-bengaluru-42-percent-agentic-ai-gccs-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-ai-talent-pool-12-5-lakh-2027-labour-ministry-rajya-sabha.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-ai-talent-pool-12-5-lakh-2027-labour-ministry-rajya-sabha-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-ai-talent-pool-12-5-lakh-2027-labour-ministry-rajya-sabha-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-ai-talent-pool-12-5-lakh-2027-labour-ministry-rajya-sabha-1200w.webp"
       }
     ]
   },
@@ -860,6 +1133,48 @@
       }
     ]
   },
+  "assets/images/india-data-scientists-best-firms-learning-career-path-gap-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-data-scientists-best-firms-learning-career-path-gap-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-data-scientists-best-firms-learning-career-path-gap-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-data-scientists-best-firms-learning-career-path-gap-2026-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-enterprise-ai-infrastructure-spend-outpace-people-costs-2027-gartner.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-enterprise-ai-infrastructure-spend-outpace-people-costs-2027-gartner-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-enterprise-ai-infrastructure-spend-outpace-people-costs-2027-gartner-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-enterprise-ai-infrastructure-spend-outpace-people-costs-2027-gartner-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-rajya-sabha-ai-job-risks-junior-it-customer-support.jpg": {
     "width": 1280,
     "height": 720,
@@ -878,6 +1193,48 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/india-rajya-sabha-ai-job-risks-junior-it-customer-support-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-semicon-2-design-pillar-ten-indigenous-chips-edge-ai.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-semicon-2-design-pillar-ten-indigenous-chips-edge-ai-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-semicon-2-design-pillar-ten-indigenous-chips-edge-ai-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-semicon-2-design-pillar-ten-indigenous-chips-edge-ai-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-sovereign-ai-cdac-3300-gpu-cluster-delay-chip-shortage.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-sovereign-ai-cdac-3300-gpu-cluster-delay-chip-shortage-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-sovereign-ai-cdac-3300-gpu-cluster-delay-chip-shortage-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-sovereign-ai-cdac-3300-gpu-cluster-delay-chip-shortage-1200w.webp"
       }
     ]
   },
@@ -962,6 +1319,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/indiaai-244-data-ai-labs-43-supercomputers-100-petaflops-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/indiaai-27-of-244-labs-operational-nielit-iti-polytechnics.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/indiaai-27-of-244-labs-operational-nielit-iti-polytechnics-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/indiaai-27-of-244-labs-operational-nielit-iti-polytechnics-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/indiaai-27-of-244-labs-operational-nielit-iti-polytechnics-1200w.webp"
       }
     ]
   },
@@ -1301,6 +1679,27 @@
       }
     ]
   },
+  "assets/images/meity-ai-consultation-mandatory-cyber-ai-models-encryption-safeguards.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/meity-ai-consultation-mandatory-cyber-ai-models-encryption-safeguards-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/meity-ai-consultation-mandatory-cyber-ai-models-encryption-safeguards-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/meity-ai-consultation-mandatory-cyber-ai-models-encryption-safeguards-1200w.webp"
+      }
+    ]
+  },
   "assets/images/meity-ai-regulation-consultation-paper-accountability-across-lifecycle.jpg": {
     "width": 1280,
     "height": 720,
@@ -1382,6 +1781,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/metr-anthropic-internal-agents-rogue-deployment-monitoring-assessment-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/microsoft-agentic-ai-attackers-cyberstrikeai-30-dollar-bank-probes.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/microsoft-agentic-ai-attackers-cyberstrikeai-30-dollar-bank-probes-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/microsoft-agentic-ai-attackers-cyberstrikeai-30-dollar-bank-probes-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/microsoft-agentic-ai-attackers-cyberstrikeai-30-dollar-bank-probes-1200w.webp"
       }
     ]
   },
@@ -1469,6 +1889,27 @@
       }
     ]
   },
+  "assets/images/new-york-responsible-data-center-development-act-moratorium-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/new-york-responsible-data-center-development-act-moratorium-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/new-york-responsible-data-center-development-act-moratorium-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/new-york-responsible-data-center-development-act-moratorium-2027-1200w.webp"
+      }
+    ]
+  },
   "assets/images/new-zealand-beat-australia-adelaide-test-first-win-15-years.jpg": {
     "width": 1280,
     "height": 720,
@@ -1550,6 +1991,48 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/nihal-sarin-beats-hikaru-nakamura-sindarov-eliminates-firouzja-speed-chess-semifinals-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/north-korea-hackers-facestealer-400m-crypto-theft-chatgpt-claude-gemini-grok.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/north-korea-hackers-facestealer-400m-crypto-theft-chatgpt-claude-gemini-grok-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/north-korea-hackers-facestealer-400m-crypto-theft-chatgpt-claude-gemini-grok-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/north-korea-hackers-facestealer-400m-crypto-theft-chatgpt-claude-gemini-grok-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/nvidia-dory-2-0-4b-looped-language-model-aime25-94-6-open-weights.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/nvidia-dory-2-0-4b-looped-language-model-aime25-94-6-open-weights-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/nvidia-dory-2-0-4b-looped-language-model-aime25-94-6-open-weights-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/nvidia-dory-2-0-4b-looped-language-model-aime25-94-6-open-weights-1200w.webp"
       }
     ]
   },
@@ -1826,6 +2309,27 @@
       }
     ]
   },
+  "assets/images/openai-mandatory-safety-cases-research-inference-control-room.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/openai-mandatory-safety-cases-research-inference-control-room-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/openai-mandatory-safety-cases-research-inference-control-room-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/openai-mandatory-safety-cases-research-inference-control-room-1200w.webp"
+      }
+    ]
+  },
   "assets/images/openai-pauses-experimental-eim1-model-agents-virtual-wedding.jpg": {
     "width": 1280,
     "height": 720,
@@ -2099,6 +2603,27 @@
       }
     ]
   },
+  "assets/images/skyroot-aerospace-400-crore-xpanse-rocket-campus-tirupati.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/skyroot-aerospace-400-crore-xpanse-rocket-campus-tirupati-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/skyroot-aerospace-400-crore-xpanse-rocket-campus-tirupati-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/skyroot-aerospace-400-crore-xpanse-rocket-campus-tirupati-1200w.webp"
+      }
+    ]
+  },
   "assets/images/smriti-mandhana-returns-no-1-icc-womens-odi-batting-rankings-hayley-matthews.jpg": {
     "width": 1280,
     "height": 720,
@@ -2117,6 +2642,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/smriti-mandhana-returns-no-1-icc-womens-odi-batting-rankings-hayley-matthews-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/south-korea-customs-suspected-ai-cyberattack-860000-travellers-data.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/south-korea-customs-suspected-ai-cyberattack-860000-travellers-data-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/south-korea-customs-suspected-ai-cyberattack-860000-travellers-data-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/south-korea-customs-suspected-ai-cyberattack-860000-travellers-data-1200w.webp"
       }
     ]
   },
@@ -2225,6 +2771,48 @@
       }
     ]
   },
+  "assets/images/thinking-machines-lab-inkling-2-small-network-bypass-rl-safety-checkpoint.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/thinking-machines-lab-inkling-2-small-network-bypass-rl-safety-checkpoint-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/thinking-machines-lab-inkling-2-small-network-bypass-rl-safety-checkpoint-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/thinking-machines-lab-inkling-2-small-network-bypass-rl-safety-checkpoint-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/tiiny-openfrognano-4b-open-source-coding-agent-apache-2.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/tiiny-openfrognano-4b-open-source-coding-agent-apache-2-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/tiiny-openfrognano-4b-open-source-coding-agent-apache-2-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/tiiny-openfrognano-4b-open-source-coding-agent-apache-2-1200w.webp"
+      }
+    ]
+  },
   "assets/images/us-canada-box-office-crosses-10-billion-first-time-since-2019.jpg": {
     "width": 1280,
     "height": 720,
@@ -2243,6 +2831,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/us-canada-box-office-crosses-10-billion-first-time-since-2019-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/us-congress-ai-chip-export-crackdown-nvidia-blackwell-china.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/us-congress-ai-chip-export-crackdown-nvidia-blackwell-china-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/us-congress-ai-chip-export-crackdown-nvidia-blackwell-china-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/us-congress-ai-chip-export-crackdown-nvidia-blackwell-china-1200w.webp"
       }
     ]
   },
@@ -2306,6 +2915,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/whatsapp-india-antitrust-scrutiny-blocking-rival-ai-agents-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/wise-music-group-sues-suno-anthropic-1-billion-copyright.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/wise-music-group-sues-suno-anthropic-1-billion-copyright-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/wise-music-group-sues-suno-anthropic-1-billion-copyright-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/wise-music-group-sues-suno-anthropic-1-billion-copyright-1200w.webp"
       }
     ]
   },
