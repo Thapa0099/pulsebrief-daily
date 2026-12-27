@@ -146,6 +146,27 @@
       }
     ]
   },
+  "assets/images/ai-pace-quitting-openai-anthropic-deepmind-16-safety-researchers-exit-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/ai-pace-quitting-openai-anthropic-deepmind-16-safety-researchers-exit-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/ai-pace-quitting-openai-anthropic-deepmind-16-safety-researchers-exit-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/ai-pace-quitting-openai-anthropic-deepmind-16-safety-researchers-exit-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/akira-santillan-accepts-record-seven-year-doping-ban-itia.jpg": {
     "width": 1280,
     "height": 720,
@@ -839,6 +860,48 @@
       }
     ]
   },
+  "assets/images/google-deepmind-gemini-cryptanalysis-safeguards-post-quantum-migration.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/google-deepmind-gemini-cryptanalysis-safeguards-post-quantum-migration-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/google-deepmind-gemini-cryptanalysis-safeguards-post-quantum-migration-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/google-deepmind-gemini-cryptanalysis-safeguards-post-quantum-migration-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/google-deepmind-multiverse-benchmark-top-ai-agent-70-percent-35-apps.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/google-deepmind-multiverse-benchmark-top-ai-agent-70-percent-35-apps-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/google-deepmind-multiverse-benchmark-top-ai-agent-70-percent-35-apps-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/google-deepmind-multiverse-benchmark-top-ai-agent-70-percent-35-apps-1200w.webp"
+      }
+    ]
+  },
   "assets/images/google-deepmind-security-oversight-agent-prompt-injection.jpg": {
     "width": 1280,
     "height": 720,
@@ -983,6 +1046,48 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/icc-odi-rankings-gill-top-kohli-second-rohit-fourth-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-ai-data-centre-boom-crossroads-states-power-water-jobs-costs.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-ai-data-centre-boom-crossroads-states-power-water-jobs-costs-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-ai-data-centre-boom-crossroads-states-power-water-jobs-costs-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-ai-data-centre-boom-crossroads-states-power-water-jobs-costs-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-ai-driven-cyber-threats-2026-cert-in-1-075-million-incidents-first-half.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-ai-driven-cyber-threats-2026-cert-in-1-075-million-incidents-first-half-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-ai-driven-cyber-threats-2026-cert-in-1-075-million-incidents-first-half-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-ai-driven-cyber-threats-2026-cert-in-1-075-million-incidents-first-half-1200w.webp"
       }
     ]
   },
@@ -1175,6 +1280,27 @@
       }
     ]
   },
+  "assets/images/india-it-sector-2027-inflection-ai-disruption-h1b-costs-low-single-digit-growth.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-it-sector-2027-inflection-ai-disruption-h1b-costs-low-single-digit-growth-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-it-sector-2027-inflection-ai-disruption-h1b-costs-low-single-digit-growth-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-it-sector-2027-inflection-ai-disruption-h1b-costs-low-single-digit-growth-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-rajya-sabha-ai-job-risks-junior-it-customer-support.jpg": {
     "width": 1280,
     "height": 720,
@@ -1217,6 +1343,27 @@
       }
     ]
   },
+  "assets/images/india-semiconductor-five-units-commercial-production-2027-customers-products-test.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-semiconductor-five-units-commercial-production-2027-customers-products-test-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-semiconductor-five-units-commercial-production-2027-customers-products-test-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-semiconductor-five-units-commercial-production-2027-customers-products-test-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-sovereign-ai-cdac-3300-gpu-cluster-delay-chip-shortage.jpg": {
     "width": 1280,
     "height": 720,
@@ -1235,6 +1382,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/india-sovereign-ai-cdac-3300-gpu-cluster-delay-chip-shortage-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-tech-funding-holds-11-9-billion-2026-deal-count-falls-38-percent-tracxn.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-tech-funding-holds-11-9-billion-2026-deal-count-falls-38-percent-tracxn-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-tech-funding-holds-11-9-billion-2026-deal-count-falls-38-percent-tracxn-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-tech-funding-holds-11-9-billion-2026-deal-count-falls-38-percent-tracxn-1200w.webp"
       }
     ]
   },
@@ -1721,6 +1889,27 @@
       }
     ]
   },
+  "assets/images/meity-support-two-players-india-first-one-trillion-parameter-ai-model.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/meity-support-two-players-india-first-one-trillion-parameter-ai-model-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/meity-support-two-players-india-first-one-trillion-parameter-ai-model-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/meity-support-two-players-india-first-one-trillion-parameter-ai-model-1200w.webp"
+      }
+    ]
+  },
   "assets/images/meta-muse-network-ai-agents-coordinate-shared-spaces.jpg": {
     "width": 1280,
     "height": 720,
@@ -1739,6 +1928,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/meta-muse-network-ai-agents-coordinate-shared-spaces-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/meta-news-licensing-north-of-100-million-annual-run-rate-court-filing.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/meta-news-licensing-north-of-100-million-annual-run-rate-court-filing-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/meta-news-licensing-north-of-100-million-annual-run-rate-court-filing-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/meta-news-licensing-north-of-100-million-annual-run-rate-court-filing-1200w.webp"
       }
     ]
   },
@@ -2309,6 +2519,27 @@
       }
     ]
   },
+  "assets/images/openai-eight-manuscripts-full-birch-swinnerton-dyer-abelian-varieties-claim.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/openai-eight-manuscripts-full-birch-swinnerton-dyer-abelian-varieties-claim-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/openai-eight-manuscripts-full-birch-swinnerton-dyer-abelian-varieties-claim-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/openai-eight-manuscripts-full-birch-swinnerton-dyer-abelian-varieties-claim-1200w.webp"
+      }
+    ]
+  },
   "assets/images/openai-mandatory-safety-cases-research-inference-control-room.jpg": {
     "width": 1280,
     "height": 720,
@@ -2348,6 +2579,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/openai-pauses-experimental-eim1-model-agents-virtual-wedding-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/openai-resumes-eim-1-testing-after-employee-removed-safety-monitoring.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/openai-resumes-eim-1-testing-after-employee-removed-safety-monitoring-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/openai-resumes-eim-1-testing-after-employee-removed-safety-monitoring-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/openai-resumes-eim-1-testing-after-employee-removed-safety-monitoring-1200w.webp"
       }
     ]
   },
@@ -2411,6 +2663,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/pluto-security-ai-coding-ides-zero-click-folder-vulnerability-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/rajasthan-govt-websites-offline-suspected-ransomware-bhamashah-data-centre.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/rajasthan-govt-websites-offline-suspected-ransomware-bhamashah-data-centre-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/rajasthan-govt-websites-offline-suspected-ransomware-bhamashah-data-centre-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/rajasthan-govt-websites-offline-suspected-ransomware-bhamashah-data-centre-1200w.webp"
       }
     ]
   },
@@ -2600,6 +2873,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/sk-hynix-10-billion-ai-semiconductor-fund-2027-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/sk-hynix-begins-mass-production-8-high-32gb-hbm4e-ai-memory.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/sk-hynix-begins-mass-production-8-high-32gb-hbm4e-ai-memory-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/sk-hynix-begins-mass-production-8-high-32gb-hbm4e-ai-memory-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/sk-hynix-begins-mass-production-8-high-32gb-hbm4e-ai-memory-1200w.webp"
       }
     ]
   },
@@ -2957,6 +3251,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/yung-dsa-wins-bigg-boss-20-beats-qazi-touqeer-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/zai-open-sources-glm-5-4-weights-754b-mxfp8-loop-transformer.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/zai-open-sources-glm-5-4-weights-754b-mxfp8-loop-transformer-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/zai-open-sources-glm-5-4-weights-754b-mxfp8-loop-transformer-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/zai-open-sources-glm-5-4-weights-754b-mxfp8-loop-transformer-1200w.webp"
       }
     ]
   }
