@@ -46,6 +46,7 @@ For major multi-stage recruitments (UPSC, SSC, RRB, IBPS, SBI, State PSC):
 
 ## 6. Author, Trust & Standing Rules
 - Author / Verifier: **Vicky, Founder & Editor** (`/authors/vicky/`). Never include the founder's surname anywhere on the site.
+- Public contact email: **`contact@pulsebriefdaily.com`**, set once in `data/site.json` (`contactEmail` and `editor.email`). Every page, mailto link, and structured-data block takes it from there, so do not hardcode any other address. Never publish the founder's personal Gmail or any older Gmail contact address. Leave official recruitment contact emails in job listings unchanged.
 - Never mention FreeJobAlert anywhere.
 - Never mention exact daily posting hours (say "updated every day").
 - Keep no count numbers in job category filter pills.
