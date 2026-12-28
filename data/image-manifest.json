@@ -839,6 +839,27 @@
       }
     ]
   },
+  "assets/images/global-ai-mega-rounds-record-410-billion-2026-sp-global.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/global-ai-mega-rounds-record-410-billion-2026-sp-global-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/global-ai-mega-rounds-record-410-billion-2026-sp-global-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/global-ai-mega-rounds-record-410-billion-2026-sp-global-1200w.webp"
+      }
+    ]
+  },
   "assets/images/google-admits-ai-search-fewer-website-visits-removed-blog-post.jpg": {
     "width": 1280,
     "height": 720,
@@ -1406,6 +1427,27 @@
       }
     ]
   },
+  "assets/images/india-startup-funding-10-32-billion-2026-early-stage-ai-surge.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-startup-funding-10-32-billion-2026-early-stage-ai-surge-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-startup-funding-10-32-billion-2026-early-stage-ai-surge-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-startup-funding-10-32-billion-2026-early-stage-ai-surge-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-tech-funding-holds-11-9-billion-2026-deal-count-falls-38-percent-tracxn.jpg": {
     "width": 1280,
     "height": 720,
@@ -1823,6 +1865,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/legend-of-zelda-live-action-movie-official-trailer-nintendo-direct-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-ai-factory-india.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-ai-factory-india-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-ai-factory-india-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-ai-factory-india-1200w.webp"
       }
     ]
   },
@@ -2369,6 +2432,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/nvidia-open-sources-noca-agent-governance-as-coding-agent-threats-rise-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/nvidia-vera-rubin-custom-ai-asics-taiwan-server-makers-foxconn-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/nvidia-vera-rubin-custom-ai-asics-taiwan-server-makers-foxconn-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/nvidia-vera-rubin-custom-ai-asics-taiwan-server-makers-foxconn-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/nvidia-vera-rubin-custom-ai-asics-taiwan-server-makers-foxconn-2027-1200w.webp"
       }
     ]
   },
@@ -3188,6 +3272,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/tiiny-openfrognano-4b-open-source-coding-agent-apache-2-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/unacademy-founders-700-crore-longshot-capital-ai-deeptech-fund.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/unacademy-founders-700-crore-longshot-capital-ai-deeptech-fund-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/unacademy-founders-700-crore-longshot-capital-ai-deeptech-fund-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/unacademy-founders-700-crore-longshot-capital-ai-deeptech-fund-1200w.webp"
       }
     ]
   },

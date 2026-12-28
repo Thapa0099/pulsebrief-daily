@@ -1,5 +1,203 @@
 [
   {
+    "slug": "lt-vyoma-ai-nvidia-ltn-compute-gigawatt-ai-factory-india",
+    "title": "L&T's Vyoma.AI Unveils Nvidia-Backed LTN Compute Platform to Build a Gigawatt-Scale AI Factory in India",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "28 Dec 2026",
+    "publishedIso": "2026-12-28T12:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-ai-factory-india.jpg",
+    "imageAlt": "High-density server cluster racks inside a modern enterprise data centre",
+    "imageCredit": "Photo: ChrisDag · CC BY 2.0, via Wikimedia Commons",
+    "summary": "Larsen & Toubro's digital infrastructure unit Vyoma.AI has launched LTN Compute with Nvidia as a founding investor, aiming to establish a gigawatt-scale AI factory in India aligned with Nvidia's DSX platform.",
+    "keyTakeaways": [
+      "Vyoma.AI, Larsen & Toubro's digital infrastructure arm, unveiled LTN Compute (LTN) on December 28, 2026, with Nvidia Corporation joining as a founding investor.",
+      "LTN plans to build a gigawatt-scale AI factory in India aligned with Nvidia's DSX architecture to serve both sovereign domestic workloads and global AI compute demand.",
+      "The integrated stack spans power, hyperscale AI data-centre infrastructure, GPU cloud, software, and managed services for training and inference.",
+      "L&T linked the rollout directly to Digital India, the IndiaAI Mission, and the long-term Viksit Bharat 2047 digital infrastructure roadmap."
+    ],
+    "body": [
+      "Larsen & Toubro's digital infrastructure arm, Vyoma.AI, on Monday unveiled LTN Compute (LTN), a dedicated artificial intelligence computing platform backed by Nvidia Corporation as a founding investor. The partnership targets one of the biggest bottlenecks facing India's AI ecosystem: large-scale, energy-efficient compute built inside the country rather than leased exclusively from overseas hyperscalers.",
+      "Under the plan announced on December 28, 2026, LTN intends to build a gigawatt-scale AI factory in India aligned with Nvidia's DSX reference platform. Unlike conventional enterprise colocation facilities designed around general-purpose CPU servers, an AI factory integrates high-density liquid-cooled GPU racks, high-bandwidth networking, power distribution, and orchestration software as a single engineered system built specifically for large-scale model training and high-throughput inference.",
+      "L&T said LTN Compute will operate as an end-to-end platform covering power, physical AI infrastructure, accelerated computing, cloud services, software tooling, and managed operations. That vertical integration matters in India, where industrial conglomerates with heavy engineering and power-execution capabilities hold a distinct advantage over pure-play cloud startups trying to secure grid connections, substation capacity, and cooling infrastructure at gigawatt scale.",
+      "Prashant Chiranjive Jain, Managing Director of L&T's Data Center Business, said building the right digital infrastructure is essential to unlocking AI's economic impact across industries and positioned LTN as a major step toward strengthening India's long-term digital foundation. From Nvidia's side, Raj Mirpuri, Vice President of Global AI Clouds and Infrastructure Ecosystem, noted that aligning LTN's facility with Nvidia's DSX platform is designed to maximize performance per watt while widening access to accelerated computing for Indian developers, researchers, and global enterprise customers.",
+      "The announcement lands at a pivotal moment for India's sovereign AI ambitions. The Union government's IndiaAI Mission has been expanding shared domestic GPU capacity and backing indigenous foundation-model teams, while Indian enterprises, banks, telecom operators, and public-sector agencies face tightening expectations around data residency and low-latency local inference. Having an Indian engineering major team up directly with Nvidia as a founding investor signals that domestic hyperscale AI factories are moving from policy slides into concrete capital projects.",
+      "Vyoma.AI already focuses on AI-ready hyperscale data centres, colocation, GPU cloud, and cloud-native platforms across India. Adding a gigawatt-scale DSX-aligned AI factory positions L&T to compete not only for domestic government and enterprise AI workloads, but also for multinational companies seeking geographically diversified inference and training hubs in Asia.",
+      "For India's broader tech workforce, projects of this magnitude also create a second wave of infrastructure careers beyond pure machine learning research—spanning data-centre power engineering, thermal management, cluster networking, Kubernetes and GPU scheduling, and managed MLOps. How quickly LTN brings its first megawatts online and how competitively it prices GPU hours for Indian startups will determine how much of the country's next generation of AI products is trained and served on home soil."
+    ],
+    "tags": [
+      "India AI",
+      "L&T",
+      "Vyoma.AI",
+      "Nvidia",
+      "AI Infrastructure",
+      "Data Centres"
+    ],
+    "sourceName": "Business Standard",
+    "sourceUrl": "https://www.business-standard.com/companies/news/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-scale-ai-factory-india-126122800204_1.html",
+    "verifiedAt": "2026-12-28T12:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "featured": true
+  },
+  {
+    "slug": "india-startup-funding-10-32-billion-2026-early-stage-ai-surge",
+    "title": "India Startup Funding Dips 7.4% to $10.32 Billion in 2026 as Early-Stage AI Investments Jump 34%",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "28 Dec 2026",
+    "publishedIso": "2026-12-28T12:20:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/india-startup-funding-10-32-billion-2026-early-stage-ai-surge.jpg",
+    "imageAlt": "Modern glass corporate technology office tower in Gurugram, India",
+    "imageCredit": "Photo: Sahil Dhiman · CC BY-SA 4.0, via Wikimedia Commons",
+    "summary": "Indian startups raised $10.32 billion in 2026, down 7.4% from 2025, as growth-stage deals contracted 21.2% while early-stage funding surged 34% to $3.74 billion on strong AI and deeptech demand.",
+    "keyTakeaways": [
+      "Total Indian startup funding reached $10.32 billion in 2026 versus $11.14 billion in 2025, a 7.4% decline, according to Venture Intelligence data.",
+      "Early-stage investments jumped 34% to $3.74 billion (up from $2.79 billion), with AI and ML startups alone attracting $3.01 billion across 372 deals and deeptech raising $1.85 billion across 202 deals.",
+      "Average early-stage cheque sizes climbed 31.5% to $5.34 million as AI and deeptech founders require larger upfront capital for compute, prototyping, and testing.",
+      "Growth-stage funding dropped 21.2% to $6.58 billion, while domestic VC fundraises nearly halved to $1.97 billion and 14 new-age companies tapped Indian public markets via IPOs."
+    ],
+    "body": [
+      "India's startup funding landscape closed 2026 with a sharp internal split: overall venture capital inflows slipped 7.4 percent to $10.32 billion from $11.14 billion in 2025, yet early-stage investment accelerated by 34 percent as investors pivoted aggressively toward artificial intelligence and deeptech. The figures, compiled by market research firm Venture Intelligence and reported on December 28, highlight a market that has left behind the indiscriminate growth-at-all-costs rounds of earlier cycles in favor of technical depth and clearer paths to profitability.",
+      "Early-stage capital rose from $2.79 billion in 2025 to $3.74 billion in 2026, expanding from roughly a quarter of all Indian venture funding to more than a third. According to Prime Venture Partners Managing Partner Sanjay Swamy, AI accounted for roughly half of that early-stage momentum. Across the full year, AI and machine learning startups raised $3.01 billion over 372 transactions, while deeptech ventures secured $1.85 billion across 202 deals.",
+      "That sectoral shift is also changing the structure of seed and Series A rounds in India. Unlike traditional consumer or SaaS startups that could launch with lean cloud bills, AI-native and hardware-oriented deeptech teams need significant upfront capital for GPU compute, model evaluation, prototyping, and certification before meaningful revenue arrives. As a result, average early-stage cheque sizes climbed 31.5 percent from $4.06 million in 2025 to $5.34 million in 2026, concentrating larger pools of capital into fewer, higher-conviction rounds.",
+      "By contrast, growth-stage funding contracted 21.2 percent to $6.58 billion. Investors noted two structural drivers behind that pullback. First, late-stage backers are scrutinizing unit economics, governance, and public-market valuation comparables far more closely than in 2021, making it difficult for cash-burning Series C and Series D companies to raise large private rounds on top-line growth alone. Second, mature, profitable startups are increasingly opting for domestic stock-market listings rather than another private round: 14 new-age Indian companies went public in 2026, nearly matching the 15 IPOs recorded in 2025, though total capital raised via those listings declined 42 percent to nearly ₹23,000 crore.",
+      "The tightening is also visible upstream in fund formation. Indian venture capital firms themselves raised $1.97 billion in fresh funds during 2026—almost half the $3.91 billion collected in 2025—as domestic and global limited partners demanded stronger realized distributions before committing new capital.",
+      "For Indian engineers, product managers, and startup job seekers heading into 2027, the capital flows send a clear signal. Hiring budgets and founder creation are shifting steadily away from generic workflow software—where investors worry incumbents and AI agents could compress margins—toward applied AI, agentic enterprise tools, semiconductor and hardware engineering, and regulated deeptech verticals where technical moats remain defensible."
+    ],
+    "tags": [
+      "India Startups",
+      "AI Funding",
+      "Venture Capital",
+      "Deeptech",
+      "India Tech"
+    ],
+    "sourceName": "Moneycontrol",
+    "sourceUrl": "https://www.moneycontrol.com/news/business/funding/startup-funding-dips-7-to-10-3-billion-in-2026-as-growth-stage-deals-dip-early-ai-bets-take-shape-14112289.html",
+    "verifiedAt": "2026-12-28T12:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "unacademy-founders-700-crore-longshot-capital-ai-deeptech-fund",
+    "title": "Unacademy Co-Founders Launch ₹700 Crore Longshot Capital Fund Targeting Early-Stage Indian AI and Deeptech Startups",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "28 Dec 2026",
+    "publishedIso": "2026-12-28T12:15:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/unacademy-founders-700-crore-longshot-capital-ai-deeptech-fund.jpg",
+    "imageAlt": "Startup office building in Bengaluru, India's largest technology and venture capital hub",
+    "imageCredit": "Photo: Soumendra Kumar Sahoo · CC BY-SA 4.0, via Wikimedia Commons",
+    "summary": "Unacademy co-founders Sumit Jain and Roman Saini have launched Longshot Capital, a ₹700 crore Category II AIF with Gaurav Munjal as advisory partner, to back 25–28 seed and pre-Series A AI and deeptech startups.",
+    "keyTakeaways": [
+      "Sumit Jain and Roman Saini have launched Longshot Capital as a Category II AIF with a ₹700 crore target corpus, joined by former Unacademy CEO Gaurav Munjal as advisory partner.",
+      "The fund has already secured ₹250–300 crore in commitments and is targeting its first close in January 2027.",
+      "Longshot Capital plans to back 25–28 seed and pre-Series A startups over three years with initial cheques of $500,000 to $1.5 million for 8–12% ownership.",
+      "Its 10–11 year fund life is tailored for longer R&D cycles across AI-led businesses, manufacturing, space, defence, and robotics."
+    ],
+    "body": [
+      "Unacademy co-founders Sumit Jain and Roman Saini have launched Longshot Capital, an institutional venture capital fund targeting ₹700 crore to back early-stage artificial intelligence and deeptech startups in India and across the Indian-origin founder diaspora. Fellow Unacademy co-founder and former CEO Gaurav Munjal is joining the firm as an advisory partner.",
+      "Structured as a Category II Alternative Investment Fund (AIF), Longshot Capital has reportedly lined up commitments of ₹250 crore to ₹300 crore so far and is working toward its first close in January 2027. The launch formalizes years of personal angel investing by the trio: Munjal and Saini have previously deployed more than ₹25 crore across over 200 angel bets spanning Pine Labs, Dhan, Seekho, Ultrahuman, STAGE, Third Wave Coffee, and AI-native CRM startup Superleap.",
+      "Under its investment mandate, Longshot Capital expects to deploy capital over a three-year window into 25 to 28 startups at the seed and pre-Series A stages. Initial cheques will range from $500,000 to $1.5 million, targeting an ownership stake of 8 to 12 percent. Equally notable is the fund's planned 10-to-11-year lifespan—longer than many traditional consumer-internet funds—designed specifically to accommodate the extended research, prototyping, and commercialization timelines required in AI infrastructure, advanced manufacturing, space tech, defence, and robotics.",
+      "The fund's prospective limited partner base spans fellow startup founders, Indian family offices, and overseas institutional investors. Its launch places the Unacademy co-founders within a rapidly expanding cohort of Indian operator-turned-investors institutionalizing their capital, alongside Snapdeal co-founders Kunal Bahl and Rohit Bansal at Titan Capital, Freshworks founder Girish Mathrubootham at Together Fund, and Myntra founder Mukesh Bansal at Meraki Labs.",
+      "Timing favors specialist early-stage capital. Even as overall Indian venture funding moderated in 2026, investor appetite for technical startups remained resilient: Indian AI startups raised $438 million across 28 deals in the third quarter of 2026 alone, while deeptech startups attracted $290 million across another 28 deals during the same quarter.",
+      "For early-stage Indian technical founders building in defence electronics, autonomous robotics, industrial AI, or applied foundation models, domestic operator-led funds writing $500K–$1.5M first cheques fill a critical gap between small angel syndicates and larger Series A institutional firms. If Longshot Capital hits its January 2027 first close on schedule, it will add fresh local risk capital right as India's AI and deeptech founder pipeline enters a more capital-intensive phase."
+    ],
+    "tags": [
+      "Longshot Capital",
+      "India AI",
+      "Deeptech",
+      "Venture Capital",
+      "Startups"
+    ],
+    "sourceName": "BW Disrupt",
+    "sourceUrl": "https://www.bwdisrupt.com/article/unacademy-co-founders-introduce-rs-700-cr-longshot-capital-fund-for-ai-deeptech-startups-639837",
+    "verifiedAt": "2026-12-28T12:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "global-ai-mega-rounds-record-410-billion-2026-sp-global",
+    "title": "Global AI Mega-Rounds Hit Record $410 Billion Through November 2026 as Model and Software Firms Capture 67%",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "28 Dec 2026",
+    "publishedIso": "2026-12-28T12:10:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/global-ai-mega-rounds-record-410-billion-2026-sp-global.jpg",
+    "imageAlt": "San Francisco waterfront and financial district skyline in California",
+    "imageCredit": "Photo: King of Hearts · CC BY-SA 4.0, via Wikimedia Commons",
+    "summary": "Global venture and private equity rounds of $1 billion or more reached a record $410 billion across 82 deals through November 2026, with AI model and software companies taking $273 billion—nearly 67% of the total.",
+    "keyTakeaways": [
+      "S&P Global Market Intelligence tracked 82 global rounds of at least $1 billion totaling $410 billion through November 30, 2026—more than double the $179 billion across 46 rounds in all of 2025.",
+      "AI model and software companies captured $273 billion across 27 rounds (nearly 67% of total mega-round capital), while AI infrastructure—data centres, chips, and energy—ranked second at $55 billion across 21 rounds.",
+      "Just two frontier labs, OpenAI ($122 billion) and Anthropic ($65 billion), accounted for roughly 46% of all mega-round money raised in 2026.",
+      "Six rounds worth $10 billion or more absorbed $241 billion (59% of capital) despite representing only 7% of deal count, prompting warnings over concentration risk and valuation discipline."
+    ],
+    "body": [
+      "Global private-market capital concentrated into artificial intelligence at an unprecedented scale in 2026. According to S&P Global Market Intelligence figures reported by ANI and AI Affairs, venture capital and private equity rounds worth at least $1 billion reached a record $410 billion across 82 deals through November 30, 2026—the highest annual tally since at least 2020 and more than double the $179 billion recorded across 46 mega-rounds in all of 2025.",
+      "Artificial intelligence dominated nearly every layer of that surge. AI model developers and AI software companies alone raised $273 billion across 27 rounds, representing almost 67 percent of all $1 billion-plus private funding globally. Physical AI infrastructure—encompassing hyperscale data centres, specialized semiconductors, and power generation—placed second with $55 billion across 21 transactions, underscoring how compute and energy supply chains have become co-equal pillars alongside model research.",
+      "Yet the headline numbers also reveal extreme concentration at the top of the market. OpenAI's $122 billion and Anthropic's $65 billion in funding together accounted for roughly 46 percent of the entire 2026 mega-round total. More broadly, just six financings of $10 billion or more pulled in $241 billion through November—nearly 59 percent of all mega-round dollars—compared with $104 billion across four such rounds in 2025.",
+      "Investors quoted in the report highlighted both the rationale and the risks behind writing ten-figure cheques. Evolution Equity Partners founder Richard Seewald noted that war chests of this size allow leading AI firms to accelerate foundational research, compute buildouts, and global enterprise sales simultaneously. Meanwhile, Alpha Partners Management founder Steve Brotman observed that top enterprise AI vendors are reaching $20 million in annual revenue in roughly two years while delivering measurable customer gains—even though chip, data-centre, and electricity bills can reach billions before business models fully mature.",
+      "At the same time, fund managers warned of mounting portfolio overlap and discipline risks. Institutional investors backing multiple venture funds may inadvertently hold concentrated exposure to the exact same frontier labs at lofty valuations, compressing future upside. Refinery Ventures Managing Partner Tim Schigel also cautioned that oversized capital cushions can tempt companies to hire aggressively at elevated compensation without maintaining strict productivity metrics.",
+      "For India's AI industry and engineering workforce, the $410 billion global wave cuts two ways. On one hand, massive capital at US and global frontier labs sustains heavy global R&D hiring, cloud partnerships, and enterprise software modernization across Indian engineering centres. On the other, competing head-on with $100 billion-scale frontier model budgets is impossible without focused niches—reinforcing why Indian startups and policy initiatives are prioritizing sovereign compute efficiency, domain-specific enterprise workflows, multilingual models, and cost-effective inference."
+    ],
+    "tags": [
+      "AI Funding",
+      "Venture Capital",
+      "OpenAI",
+      "Anthropic",
+      "Global Tech"
+    ],
+    "sourceName": "AI Affairs / S&P Global Market Intelligence",
+    "sourceUrl": "https://www.aiaffairs.com/markets/ai-models-software-record-410-billion-mega-rounds-2026/",
+    "verifiedAt": "2026-12-28T12:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "nvidia-vera-rubin-custom-ai-asics-taiwan-server-makers-foxconn-2027",
+    "title": "Nvidia Vera Rubin Volume Ramp and Custom AI Chips Push Foxconn Past NT$10 Trillion as Taiwan Server Makers Eye 2027 Surge",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "28 Dec 2026",
+    "publishedIso": "2026-12-28T12:05:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/nvidia-vera-rubin-custom-ai-asics-taiwan-server-makers-foxconn-2027.jpg",
+    "imageAlt": "Taipei skyline in Taiwan, home to the world's largest AI server and semiconductor manufacturing ecosystem",
+    "imageCredit": "Photo: Sinchen.Lin · CC BY 2.0, via Wikimedia Commons",
+    "summary": "Foxconn surpassed NT$10.24 trillion ($312 billion) in 11-month 2026 revenue as Taiwan's four largest AI server makers—Foxconn, Quanta, Wistron, and Wiwynn—ramp Nvidia Vera Rubin racks, custom ASIC servers, and US assembly for 2027.",
+    "keyTakeaways": [
+      "Foxconn's revenue hit NT$10.24 trillion ($312 billion) in the first 11 months of 2026, making it the first Taiwanese company to cross NT$10 trillion in a single year.",
+      "Quanta Computer expects volume shipments of Nvidia Vera Rubin-based servers starting in Q1 2027 and projects servers will account for 85–90% of its total revenue in 2027.",
+      "Custom cloud AI chips (ASICs) and co-packaged optics are becoming major growth pillars, with Foxconn forecasting 10,000 optical switches in 2026 and multiples of that in 2027.",
+      "To overcome capacity bottlenecks, Taiwan's ODMs are expanding factories in Taiwan, Thailand, and Texas—including Foxconn's Houston campus building pre-tested Nvidia DSX POD modules."
+    ],
+    "body": [
+      "Taiwan's four largest AI server manufacturers—Foxconn, Quanta Computer, Wistron, and Wiwynn—are entering 2027 with record order books driven by two simultaneous hardware cycles: the volume ramp of Nvidia's next-generation Vera Rubin platform and accelerating deployments of custom AI chips built for hyperscale cloud operators. According to a December 28 report by TVBS World Taiwan, Foxconn generated NT$10.24 trillion (US$312 billion) in revenue during the first eleven months of 2026 alone, becoming the first company in Taiwan's history to surpass the NT$10 trillion mark in a single year.",
+      "That milestone reflects how rapidly cloud capital expenditure on rack-scale AI infrastructure has reshaped the global electronics supply chain. Quanta Computer expects servers built around Nvidia's Vera Rubin architecture to begin volume shipments in the first quarter of 2027 following a fourth-quarter platform transition, and forecasts high double-digit AI server revenue growth for the coming year. Illustrating the structural pivot away from traditional PCs, Quanta expects servers to represent 85 to 90 percent of its overall revenue in 2027 as notebook assembly continues to shrink.",
+      "Alongside Nvidia and AMD GPU systems, custom silicon—application-specific integrated circuits (ASICs) designed by major cloud providers—has matured into a massive second revenue engine. Wistron subsidiary Wiwynn designs and manufactures custom-chip server systems directly for hyperscalers, while Foxconn is co-developing ASIC platforms with cloud customers to diversify beyond a single accelerator vendor. Networking inside AI clusters is undergoing a parallel upgrade: Foxconn expects to ship 10,000 switches using co-packaged optics in 2026 and several times that volume in 2027 as optical interconnects replace copper over short data-centre distances.",
+      "Physical manufacturing capacity remains the primary constraint across the supply chain. Wistron Chairman Simon Lin noted that customers have pressed for additional production lines for two consecutive years, prompting Wistron to expand plants in Hukou and Kaohsiung and acquire a second facility at the Southern Taiwan Science Park. Quanta plans capital spending of NT$40 billion to NT$45 billion ($1.22 billion to $1.37 billion) in 2027 to expand manufacturing capacity across Thailand and the United States.",
+      "Even the way data centres are constructed is shifting upstream into server factories. Beginning in early 2027, Foxconn's Houston campus will assemble complete, factory-tested data-centre modules aligned with Nvidia's DSX POD design—integrating server racks, power distribution, and liquid-cooling piping before shipment—while Wistron's Fort Worth, Texas facility supports local US assembly close to hyperscale buyers. Foxconn has also begun leasing GPU compute directly through its Visionbay.ai unit, which runs a 5-megawatt Nvidia HGX B300 cluster in Taiwan.",
+      "For global and Indian AI infrastructure planners, Taiwan's 2027 ramp offers a clear preview of where enterprise AI hardware is headed: pre-integrated, liquid-cooled pods, optical switching, and parallel adoption of both Vera Rubin GPUs and custom cloud ASICs. As Indian conglomerates and cloud operators roll out gigawatt-scale AI factories at home, supply-chain allocation from these exact Taiwanese ODMs will shape deployment timelines and compute costs throughout 2027."
+    ],
+    "tags": [
+      "Nvidia",
+      "Vera Rubin",
+      "AI Hardware",
+      "Foxconn",
+      "Semiconductors",
+      "AI Servers"
+    ],
+    "sourceName": "TVBS World Taiwan",
+    "sourceUrl": "https://t.media/3284894",
+    "verifiedAt": "2026-12-28T12:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
     "slug": "vaishnaw-ai-firms-not-intermediaries-india-new-tech-rules-2026",
     "title": "Generative AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw Signals Tighter Tech Accountability as India Weighs New AI and Privacy Rules",
     "category": "ai",
@@ -36,7 +234,7 @@
     "sourceUrl": "https://www.livemint.com/ai/artificial-intelligence/ashwini-vaishnaw-generative-ai-service-providers-intermediaries-section-79-it-act-india-11798352357840.html",
     "verifiedAt": "2026-12-28T06:25:00+05:30",
     "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
-    "featured": true
+    "featured": false
   },
   {
     "slug": "ai-jobs-report-december-2026-6550-open-roles-no-coding-median-pay",

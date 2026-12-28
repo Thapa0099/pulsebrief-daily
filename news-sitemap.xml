@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-ai-factory-india/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:25:00+05:30</news:publication_date>
+      <news:title>L&amp;T&#39;s Vyoma.AI Unveils Nvidia-Backed LTN Compute Platform to Build a Gigawatt-Scale AI Factory in India</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-startup-funding-10-32-billion-2026-early-stage-ai-surge/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:20:00+05:30</news:publication_date>
+      <news:title>India Startup Funding Dips 7.4% to $10.32 Billion in 2026 as Early-Stage AI Investments Jump 34%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/unacademy-founders-700-crore-longshot-capital-ai-deeptech-fund/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:15:00+05:30</news:publication_date>
+      <news:title>Unacademy Co-Founders Launch ₹700 Crore Longshot Capital Fund Targeting Early-Stage Indian AI and Deeptech Startups</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/global-ai-mega-rounds-record-410-billion-2026-sp-global/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:10:00+05:30</news:publication_date>
+      <news:title>Global AI Mega-Rounds Hit Record $410 Billion Through November 2026 as Model and Software Firms Capture 67%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/nvidia-vera-rubin-custom-ai-asics-taiwan-server-makers-foxconn-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:05:00+05:30</news:publication_date>
+      <news:title>Nvidia Vera Rubin Volume Ramp and Custom AI Chips Push Foxconn Past NT$10 Trillion as Taiwan Server Makers Eye 2027 Surge</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/vaishnaw-ai-firms-not-intermediaries-india-new-tech-rules-2026/</loc>
     <news:news>
       <news:publication>
@@ -439,61 +494,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T12:25:00+05:30</news:publication_date>
       <news:title>Tiiny Open-Sources OpenFrogNano-4B Coding Agent With Full Reinforcement Learning Pipeline Under Apache-2.0</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/anthropic-ai-agents-outnumber-staff-10-to-1-metr-audit/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T06:25:00+05:30</news:publication_date>
-      <news:title>Inside Anthropic, AI Agents Outnumber Staff Nearly 10 to 1 as Independent METR Audit Flags Control Gaps</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/indiaai-27-of-244-labs-operational-nielit-iti-polytechnics/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T06:25:00+05:30</news:publication_date>
-      <news:title>Only 27 of 244 IndiaAI Data and AI Labs Operational Across 23 States and UTs, Lok Sabha Informed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/cohere-aleph-alpha-complete-business-combination-sovereign-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T06:25:00+05:30</news:publication_date>
-      <news:title>Cohere and Germany&#39;s Aleph Alpha Complete Business Combination to Build Transatlantic Sovereign AI Platform</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/google-discloses-debian-anacron-root-backdoor-cve-2026-159651-ubuntu-26-10/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T06:25:00+05:30</news:publication_date>
-      <news:title>Google Security Discloses Year-Old Root Backdoor in Debian Anacron That Shipped With Ubuntu 26.10</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/microsoft-agentic-ai-attackers-cyberstrikeai-30-dollar-bank-probes/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T06:25:00+05:30</news:publication_date>
-      <news:title>Microsoft Finds Agentic AI Attackers Probed 25 Financial Institutions Over Five Days for Just $30 in Inference Costs</news:title>
     </news:news>
   </url>
 </urlset>
