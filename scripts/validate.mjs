@@ -316,6 +316,33 @@ for (const f of walkFiles(join(ROOT, "articles"))) {
 if (badJobByline) errors.push(`${badJobByline}/${jobPagesChecked} job pages lack exact byline "Verified by Vicky, Founder & Editor"`);
 if (badArticleByline) errors.push(`${badArticleByline}/${articlePagesChecked} article pages lack exact byline "By Vicky, Founder & Editor"`);
 
+// Job SEO title/description quality guards (all active job pages)
+{
+  const seoIssues = [];
+  const seenT = new Map();
+  const decode = (x) => String(x || "").replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+  for (const j of jobs) {
+    const file = join(ROOT, "jobs", j.slug, "index.html");
+    if (!existsSync(file)) continue;
+    const html = readFileSync(file, "utf8");
+    const t = decode((html.match(/<title>(.*?)<\/title>/s) || [])[1]);
+    const d = decode((html.match(/<meta name="description" content="(.*?)"/) || [])[1]);
+    const isPrivate = j.sector === "private";
+    if (!/\| PulseBrief Daily$/.test(t)) seoIssues.push(`${j.slug}: title missing brand suffix`);
+    if (!isPrivate && !/\b(Recruitment|Apprenticeship|Engagement)\b/.test(t)) seoIssues.push(`${j.slug}: govt title lacks Recruitment structure`);
+    if (!isPrivate && /\b\d{1,2}\s+[A-Z][a-z]{2}\s+\d{4}\b/.test(String(j.lastDate || "")) && !/Last Date \d{1,2} [A-Z][a-z]{2}\b/.test(t)) seoIssues.push(`${j.slug}: title missing Last Date`);
+    if (/\b1 Posts\b/.test(t) || /\bAdvt\b|Vacancy Notice|Notification No/i.test(t)) seoIssues.push(`${j.slug}: title has plural error or advertisement number`);
+    if (/\(\s*\d[\d,]*\s*\(/.test(d) || /\.\./.test(d) || /\)\s*vacancies\)/i.test(d)) seoIssues.push(`${j.slug}: description has nested vacancy parentheses or double punctuation`);
+    if (!/\.$/.test(d.trim())) seoIssues.push(`${j.slug}: description is not a complete sentence`);
+    if (/\b(in|of|and|or|with|for|the|a|an|across|including|registered)\.$/i.test(d.trim())) seoIssues.push(`${j.slug}: description ends with a dangling word`);
+    if (/Eligibility:\s*(Eligible|Second-class|Students registered)\b/i.test(d)) seoIssues.push(`${j.slug}: description has a fragmented eligibility`);
+    if (/Location:\s*All India\b/i.test(d) && j.state && !/all india/i.test(j.state)) seoIssues.push(`${j.slug}: description says All India but state is ${j.state}`);
+    if (seenT.has(t)) seoIssues.push(`${j.slug}: duplicate title with ${seenT.get(t)}`);
+    seenT.set(t, j.slug);
+  }
+  if (seoIssues.length) errors.push(`Job SEO title/description issues (${seoIssues.length}): ${seoIssues.slice(0, 20).join("; ")}`);
+}
+
 // 4. AFTER metrics
 const homeHtml = readFileSync(join(ROOT, "index.html"), "utf8");
 const homeImgs = (homeHtml.match(/<img\b/g) || []).length;

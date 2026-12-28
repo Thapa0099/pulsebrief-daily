@@ -1785,58 +1785,261 @@ function shortLastDateLabel(raw) {
   if (!m) return "";
   return `${m[1]} ${m[2]}`;
 }
-function buildJobSeoTitle(j, isIT) {
-  const cleanTitle = cleanSchemaJobTitle(j.title);
-  if (isIT) {
-    const base = `${cleanTitle} at ${j.company} (${j.location})`;
-    return `${truncateAtWord(base, 62)} | ${site.name}`;
+function seoCleanSpaces(s) {
+  return String(s || "").replace(/\\'/g, "'").replace(/\s+/g, " ").trim();
+}
+function seoRepairTitle(j) {
+  let t = seoCleanSpaces(j.title);
+  // Repair a source title that was cut mid-word, using the post names in the verified vacancy table.
+  if (/Assistant Genera\s+\d/.test(t) && j.vacancyTable && j.vacancyTable.rows && j.vacancyTable.rows[0]) {
+    const posts = String(j.vacancyTable.rows[0][0] || "");
+    if (/Assistant General Manager/.test(posts)) t = "NHB " + posts + " Recruitment " + (t.match(/20\d\d(?:-\d\d)?/) || [""])[0] + " - 2 Posts";
   }
-  const vac = formatVacancyLabel(j.vacancies);
+  return t;
+}
+function seoStripAdvt(t) {
+  return t.replace(/\s*\(([^()]*(?:\([^()]*\)[^()]*)*)\)/g, (m, inner) => {
+    if (/\bcourse\b/i.test(inner)) return m;
+    if (/advt|advertisement|notification\s*no|vacancy notice|rectt|cat\.?\s*no|notice no/i.test(inner)) return "";
+    if (/\d/.test(inner) && /[\/:]/.test(inner)) return "";
+    return m;
+  }).replace(/\s+/g, " ").trim();
+}
+function seoVacancyInfo(j) {
+  const v = seoCleanSpaces(j.vacancies);
+  const title = String(j.title || "");
+  let m = v.match(/^(\d[\d,]*)(\+)?/);
+  if (!m) {
+    const tm = title.match(/(\d[\d,]*)\s*\+?\s*(?:[A-Za-z& ]{0,30}?\s)?(Posts?|Vacancies|Seats|Positions)\b/i);
+    if (tm) m = [tm[0], tm[1], ""];
+  }
+  const seats = /\bseats?\b|\bslots?\b/i.test(v) || /\bseats?\b/i.test(title);
+  const backlog = /backlog/i.test(v) || /backlog/i.test(title);
+  if (m) {
+    const n = m[1];
+    const plus = m[2] || "";
+    const one = n.replace(/,/g, "") === "1" && !plus;
+    return { n: n + plus, one, seats, backlog, multiple: false };
+  }
+  if (/multiple/i.test(v) || /multiple/i.test(title)) return { n: "", one: false, seats, backlog, multiple: true };
+  return null;
+}
+function seoYear(j, t) {
+  const m = t.match(/\b(20\d\d(?:\s*[-–]\s*\d{2})?)\b/);
+  if (m) return m[1];
+  const p = String(j.postedDate || "").match(/(20\d\d)/);
+  return p ? p[1] : "";
+}
+function seoShortOrg(company) {
+  const c = seoCleanSpaces(company);
+  const ac = c.match(/\(([A-Z][A-Z&.\-]{1,14})\)/);
+  if (ac) return ac[1];
+  return c.split(/,|—|–|\(/)[0].trim();
+}
+function seoGovtHead(j) {
+  let t = seoStripAdvt(seoRepairTitle(j));
+  t = t.replace(/\s*[—–-]\s*\d[\d,]*\+?\s*(?:[A-Za-z& ]{0,30}?\s)?(?:Posts?|Vacancies|Seats|Positions)\b.*$/i, "");
+  t = t.replace(/\s*\((?:\d[\d,]*\s+)?(?:Posts?|Vacancies|Seats)\)\s*$/i, "");
+  t = t.replace(/\s-\s\d[\d,]*\s+[A-Za-z-]+\s+(?:Posts?|Vacancies|Seats)\b\s*$/i, "");
+  t = t.replace(/\s*\(1 Post\)\s*$/i, "");
+  const year = seoYear(j, t);
+  let head = t;
+  let noun = "Recruitment";
+  const rm = t.match(/^(.*?)\b(Recruitment|Apprenticeship|Engagement)\b(.*)$/i);
+  if (rm) {
+    head = rm[1].trim();
+    noun = rm[2];
+    let tail = rm[3];
+    if (year && !/\([^)]*\bcourse\b[^)]*\)/i.test(tail)) tail = tail.replace(year, "");
+    else if (year) tail = tail.replace(new RegExp("^\\s*" + year), "");
+    tail = tail.replace(/^[\s:—–-]+|[\s:—–-]+$/g, "").trim();
+    tail = tail.replace(/^[—–-]\s*/, "").trim();
+    tail = tail.replace(/\s*-\s*\d[\d,]*\s*(?:City-Wise\s+)?(?:Posts?|Vacancies|Seats)\b.*$/i, "").trim();
+    if (/^\((.*)\)$/.test(tail)) tail = tail.replace(/^\((.*)\)$/, "$1").trim();
+    const dep = tail.match(/^on (Deputation|Contract)\b[,\s]*(.*)$/i);
+    if (dep) {
+      const depPlace = dep[2].replace(/^[\s—–-]+/, "").trim();
+      head = head + " (" + dep[1][0].toUpperCase() + dep[1].slice(1).toLowerCase() + (depPlace ? ", " + depPlace : "") + ")";
+    } else if (tail) {
+      head = head + (/\b(Course|Entry)\b/i.test(tail) || /^[A-Z]{2,}\b/.test(tail) && tail.length < 12 ? " (" + tail + ")" : " – " + tail);
+    }
+  } else {
+    head = t.replace(/\b20\d\d(?:-\d\d)?\b/, "").replace(/[\s:—–-]+$/, "").trim();
+    let org = seoShortOrg(j.company);
+    const zone = seoCleanSpaces(j.company).match(/,\s*([A-Za-z ]+Railway)\s*\(([^)]+)\)/);
+    if (zone) org = zone[2];
+    const orgWords = seoCleanSpaces(j.company).toLowerCase();
+    if (org && !head.toLowerCase().includes(org.toLowerCase()) && !orgWords.split(/\W+/).some((w) => w.length > 3 && head.toLowerCase().includes(w))) {
+      head = org + " " + head;
+    } else if (org && !head.toLowerCase().includes(org.toLowerCase())) {
+      head = org + " " + head;
+    }
+  }
+  head = head.replace(/\s*[—–-]\s*(?=\()/g, " ").replace(/\s*[—–-]\s*$/, "").replace(/\(\s+/g, "(").replace(/\s+\)/g, ")").replace(/\s+/g, " ").trim();
+  return { head, noun, year };
+}
+function seoShortQual(j) {
+  let q = seoCleanSpaces(j.qualification);
+  if (!q || /^(other|as per official notification|required:)/i.test(q)) return "";
+  q = q.replace(/\b10TH\b/g, "10th").replace(/\b12TH\b/g, "12th").replace(/\b8TH\b/g, "8th");
+  if (q.length > 34) return "";
+  return q;
+}
+function buildJobSeoTitle(j, isIT) {
+  if (isIT) {
+    let role = seoCleanSpaces(j.title);
+    const company = seoCleanSpaces(j.company);
+    if (role.includes("—")) role = role.split("—").slice(1).join("—").trim();
+    role = role.replace(/\s*\((?:Bengaluru|Bangalore|Hyderabad|Mumbai|Gurugram|Chennai|Noida|Pune)(?:\s*\/\s*[A-Za-z]+)?\)\s*$/i, "");
+    const city = seoCityOf(j);
+    const base = role.toLowerCase().includes(company.toLowerCase()) ? role : role + " at " + company;
+    return base + (city ? " (" + city + ")" : "") + " | " + site.name;
+  }
+  const { head, noun, year } = seoGovtHead(j);
+  const vi = seoVacancyInfo(j);
   const ld = shortLastDateLabel(j.lastDate);
-  const parts = [cleanTitle];
-  if (vac && !cleanTitle.toLowerCase().includes(vac.toLowerCase())) parts.push(vac);
-  if (ld) parts.push(`Last Date ${ld}`);
-  const full = parts.join(" — ") + " | " + site.name;
-  if (full.length <= 78) return full;
-  const compact = `${truncateAtWord(cleanTitle, 48)}${ld ? ` (Last Date ${ld})` : ""} | ${site.name}`;
-  return compact;
+  const detail = [];
+  if (vi && vi.n) {
+    const unit = vi.seats ? (vi.one ? "Seat" : "Seats") : (vi.one ? "Post" : "Posts");
+    detail.push(vi.n + (vi.backlog ? " Backlog" : "") + " " + unit);
+  } else if (vi && vi.multiple) {
+    detail.push("Multiple Posts");
+  }
+  const q = seoShortQual(j);
+  if (q) detail.push("Eligibility: " + q);
+  if (ld) detail.push("Last Date " + ld);
+  const left = head + " " + noun + (year ? " " + year : "");
+  return left + (detail.length ? ": " + detail.join(", ") : "") + " | " + site.name;
+}
+function seoCityOf(j) {
+  const loc = seoCleanSpaces(j.location);
+  if (/remote\s*\(global\)/i.test(loc)) return "Remote";
+  if (/^india\s*\(remote\)/i.test(loc)) return "Remote, India";
+  const m = loc.match(/^(?:Remote\s*-\s*)?([A-Za-z]+)/);
+  if (!m) return "";
+  const c = m[1];
+  if (/^(india|remote|across|all)$/i.test(c)) return /remote/i.test(loc) ? "Remote, India" : "";
+  return c;
+}
+function seoDescQual(j) {
+  let q = seoCleanSpaces(j.qualification);
+  if (!q || /^(other|as per official notification|required:)/i.test(q)) return "";
+  q = q.replace(/\b10TH\b/g, "10th pass").replace(/\b12TH\b/g, "12th pass").replace(/\b8TH\b/g, "8th pass").replace(/\b4th\b/g, "4th pass");
+  q = q.replace(/\.$/, "");
+  return q;
+}
+function seoStripDangling(text) {
+  let acc = seoCleanSpaces(text);
+  let prev;
+  do {
+    prev = acc;
+    acc = acc.replace(/[\s,;:\/\-–—+]+$/, "").replace(/\s+(in|of|or|and|with|for|the|a|an|to|plus|from|as|per|across|including|any|under|recognised|registered|&)$/i, "");
+    if ((acc.match(/\(/g) || []).length > (acc.match(/\)/g) || []).length) acc = acc.slice(0, acc.lastIndexOf("(")).trim();
+  } while (acc !== prev);
+  return acc;
+}
+// Return a complete qualification phrase that fits in max chars, or "" if only a fragment would fit.
+function seoQualFit(q, max) {
+  const s = seoCleanSpaces(q).replace(/[.;]+$/, "");
+  if (!s) return "";
+  if (s.length <= max) return s;
+  if (max < 12) return "";
+  const clauses = s.split(/;\s*/);
+  if (clauses[0].length <= max && clauses[0].length >= 12) return seoStripDangling(clauses[0]);
+  const items = clauses[0].split(/,\s+/);
+  let acc = "";
+  for (const p of items) {
+    const next = acc ? acc + ", " + p : p;
+    if (next.length > max) break;
+    acc = next;
+  }
+  acc = seoStripDangling(acc);
+  if (acc && acc !== clauses[0] && /\sin\s/i.test(acc)) return "";
+  if (acc.length >= 12 && !/:/.test(acc)) return acc;
+  return "";
+}
+const SEO_PLACE_STATE = [
+  [/\b(jalgaon|amalner|erandol|pachora)\b/i, "Jalgaon district, Maharashtra"],
+  [/\bgoa\b/i, "Goa"]
+];
+function seoDescLocation(j) {
+  let loc = seoCleanSpaces(j.location).replace(/,\s*India\b/g, "").trim();
+  const state = jobStateOf(j);
+  if (/^all india\b/i.test(loc) || !loc) {
+    if (state && !/^all india$/i.test(state)) return state;
+    const blob = [j.title, j.summary, j.company, JSON.stringify(j.about || "")].join(" ");
+    for (const [re, st] of SEO_PLACE_STATE) if (re.test(blob)) return st;
+    return loc ? "All India" : "";
+  }
+  if (/^(various|across|multiple)\b/i.test(loc)) return /india/i.test(loc) ? "Across India" : seoStripDangling(loc);
+  loc = loc.replace(/\s*\((?:or )?anywhere in India[^)]*\)/i, " / anywhere in India");
+  if (loc.length > 60) {
+    const first = loc.split(/\s*\/\s*|\s*\(/)[0].replace(/[,\s]+$/, "").trim();
+    if (first && first.length <= 60 && !/^all india$/i.test(first) && !/^(various|across)/i.test(first)) return first;
+    if (state && !/^all india$/i.test(state)) return state;
+    return seoStripDangling(truncateAtWord(loc, 60));
+  }
+  return loc;
+}
+function seoLastDateText(j) {
+  const s = seoCleanSpaces(j.lastDate).replace(/\s*\([^)]*\)\s*$/, "");
+  return s;
 }
 function buildJobSeoDesc(j, isIT) {
   if (isIT) {
-    const d = `${j.title} at ${j.company} (${j.location}). ${j.summary} Check role details, eligibility, and official apply link on ${site.name}.`;
-    const dt = d.replace(/\s+/g, " ").trim();
-    if (dt.length <= 160) return dt;
-    let acc = "";
-    for (const part of dt.split(/(?<=[.!?])\s+/)) {
-      const next = acc ? acc + " " + part : part;
-      if (next.length > 160) break;
-      acc = next;
+    let role = seoCleanSpaces(j.title);
+    if (role.includes("—")) role = role.split("—").slice(1).join("—").trim();
+    role = role.replace(/\s*\((?:Bengaluru|Bangalore|Hyderabad|Mumbai|Gurugram|Chennai)(?:\s*\/\s*[A-Za-z]+)?\)\s*$/i, "");
+    const company = seoCleanSpaces(j.company);
+    const loc = seoCleanSpaces(j.location).replace(/,\s*India\b/g, "");
+    const article = /^([aeiou]|ML\b|MBA\b|HR\b)/i.test(role) ? "an" : "a";
+    let where = loc ? " in " + loc : "";
+    if (/^remote\s*\(global\)$/i.test(loc)) where = " for a remote (global) role";
+    const sentences = [company + " is hiring " + article + " " + role + where + "."];
+    const reqs = Array.isArray(j.requirements) ? j.requirements.map(seoCleanSpaces).filter(Boolean) : [];
+    const q = seoDescQual(j) || reqs[0] || "";
+    const qFit = seoQualFit(q.replace(/[.;]+$/, ""), 80);
+    if (qFit && qFit === seoCleanSpaces(q).replace(/[.;]+$/, "") && !/^strong hands-on software engineering, ai\/ml, cloud/i.test(qFit)) sentences.push("Key requirement: " + qFit + ".");
+    sentences.push("View role details and the official apply link.");
+    let out = "";
+    for (const s of sentences) {
+      const next = out ? out + " " + s : s;
+      if (next.length > 165 && out) break;
+      out = next;
     }
-    if (acc.length >= 70) return acc;
-    const shortIt = truncateAtWord(dt, 159).replace(/[\s,;:]+$/, "");
-    return /[.!?]$/.test(shortIt) ? shortIt : shortIt + ".";
+    return out;
   }
-  const vac = formatVacancyLabel(j.vacancies);
-  const bits = [`${cleanSchemaJobTitle(j.title)}`];
-  if (vac) bits.push(`(${vac})`);
-  if (j.qualification) bits.push(`Eligibility: ${truncateAtWord(String(j.qualification), 55)}`);
-  if (j.location) bits.push(`Location: ${j.location}`);
-  if (j.lastDate) bits.push(`Last date: ${j.lastDate}`);
-  const core = bits.join(". ").replace(/\.\./g, ".").replace(/\s+/g, " ").trim().replace(/\.$/, "");
-  const cta = ". Apply via official notification.";
-  if ((core + "." + cta).length <= 160) return core + "." + cta;
-  if ((core + ".").length <= 160) return core + ".";
-  // Too long: keep whole sentences/clauses up to 160 chars instead of a cut-off call to action.
-  let acc = "";
-  for (const part of core.split(/(?<=\.)\s+/)) {
-    const next = acc ? acc + " " + part : part;
-    if (next.length > 160) break;
-    acc = next;
+  const { head, noun, year } = seoGovtHead(j);
+  const subject = head + " " + noun + (year ? " " + year : "");
+  const vi = seoVacancyInfo(j);
+  let vacText = "";
+  if (vi && vi.n) {
+    const unit = vi.seats ? (vi.one ? "seat" : "seats") : (vi.one ? "vacancy" : "vacancies");
+    vacText = vi.n + (vi.backlog ? " backlog" : "") + " " + unit;
+  } else if (vi && vi.multiple) vacText = "multiple posts";
+  const first = vacText ? subject + ": " + vacText + "." : subject + ".";
+  const qual = seoDescQual(j);
+  const loc = seoDescLocation(j);
+  const ld = seoLastDateText(j);
+  const tail = [];
+  if (loc) tail.push("Location: " + loc + ".");
+  if (ld) tail.push("Last date: " + ld + ".");
+  const tailText = tail.join(" ");
+  const budget = 165 - first.length - (tailText ? tailText.length + 1 : 0) - (qual ? " Eligibility: .".length + 1 : 0);
+  const parts = [first];
+  if (qual) {
+    const q = seoQualFit(qual, Math.max(0, budget));
+    if (q) parts.push("Eligibility: " + q + ".");
   }
-  if (acc.length >= 70) return /[.!?]$/.test(acc) ? acc : acc + ".";
-  const short = truncateAtWord(core, 159).replace(/[\s,;:]+$/, "");
-  return /[.!?]$/.test(short) ? short : short + ".";
+  if (tailText) parts.push(tailText);
+  let out = parts.join(" ");
+  if (out.length > 170 && qual) {
+    // Drop eligibility before dropping location or last date.
+    out = [first, tailText].filter(Boolean).join(" ");
+  }
+  return out.replace(/\.\.+/g, ".").replace(/\s+/g, " ").trim();
 }
+
 function relatedJobsFor(j) {
   const myState = jobStateOf(j);
   const myQual = jobQualGroup(j);
