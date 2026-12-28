@@ -272,11 +272,49 @@ const lastmods = [...sitemapXml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m
 const badLastmods = lastmods.filter((d) => !/^\d{4}-\d{2}-\d{2}$/.test(d));
 if (badLastmods.length) errors.push(`Inconsistent sitemap lastmod format (${badLastmods.length} non-YYYY-MM-DD entries)`);
 
-// Check no "1 vacancies" or "vacancies) vacancies" on jobs index and sample pages
-const sampleJobsHtml = readFileSync(join(ROOT, "jobs/index.html"), "utf8");
-if (/\b1 vacancies\b/i.test(sampleJobsHtml) || /vacancies\) vacancies/i.test(sampleJobsHtml)) {
-  errors.push("Grammar regression: '1 vacancies' or 'vacancies) vacancies' found on /jobs/");
+// Site-wide grammar/excerpt guards: standalone "1 vacancies" (not 11/21/101), "vacancies) vacancies",
+// and "Google News" excerpt prefixes, across every generated HTML/XML/JSON output and data file.
+const grammarHits = [];
+const googleNewsHits = [];
+for (const f of walkFiles(ROOT)) {
+  const rel = f.replace(ROOT + "/", "");
+  if (/^(scripts|templates)\//.test(rel) || /\.md$/i.test(rel)) continue;
+  if (!/\.(html|xml|json|txt)$/i.test(rel)) continue;
+  const txt = readFileSync(f, "utf8");
+  if (/(^|[^\d,.])1\s+vacancies\b/i.test(txt)) grammarHits.push(rel + " [1 vacancies]");
+  if (/vacancies\)\s*vacancies/i.test(txt)) grammarHits.push(rel + " [vacancies) vacancies]");
+  const gn = [
+    /(?:class="(?:article-lead|job-summary|card-summary|hero-summary)"[^>]*>\s*)Google News\s/i,
+    /<meta[^>]+(?:name="description"|property="og:description"|name="twitter:description")[^>]+content="Google News\s/i,
+    /"(?:description|summary)"\s*:\s*"(?:<p>)?Google News\s/i,
+    /<description>(?:<!\[CDATA\[)?\s*Google News\s/i
+  ];
+  if (gn.some((re) => re.test(txt))) googleNewsHits.push(rel);
 }
+for (const [file, arr] of [["data/jobs.json", jobs], ["data/articles.json", articles]]) {
+  for (const rec of arr) if (/^\s*Google News\s/i.test(String(rec.summary || ""))) googleNewsHits.push(file + ":" + rec.slug);
+}
+if (grammarHits.length) errors.push(`Grammar regression in ${grammarHits.length} file(s): ${grammarHits.slice(0, 25).join(", ")}`);
+if (googleNewsHits.length) errors.push(`"Google News" excerpt prefix in ${googleNewsHits.length} place(s): ${googleNewsHits.slice(0, 25).join(", ")}`);
+
+// Byline wording guards
+let badJobByline = 0, badArticleByline = 0, jobPagesChecked = 0, articlePagesChecked = 0;
+for (const f of walkFiles(join(ROOT, "jobs"))) {
+  if (!f.endsWith("index.html")) continue;
+  const txt = readFileSync(f, "utf8");
+  if (!txt.includes("job-dates-bar")) continue;
+  jobPagesChecked++;
+  if (txt.includes("Verified by:") || !/Verified by <a href="\/authors\/vicky\/"[^>]*>Vicky, Founder &amp; Editor<\/a>/.test(txt)) badJobByline++;
+}
+for (const f of walkFiles(join(ROOT, "articles"))) {
+  if (!f.endsWith("index.html")) continue;
+  const txt = readFileSync(f, "utf8");
+  if (!txt.includes("article-meta")) continue;
+  articlePagesChecked++;
+  if (!/By <a href="\/authors\/vicky\/"[^>]*>Vicky, Founder &amp; Editor<\/a>/.test(txt)) badArticleByline++;
+}
+if (badJobByline) errors.push(`${badJobByline}/${jobPagesChecked} job pages lack exact byline "Verified by Vicky, Founder & Editor"`);
+if (badArticleByline) errors.push(`${badArticleByline}/${articlePagesChecked} article pages lack exact byline "By Vicky, Founder & Editor"`);
 
 // 4. AFTER metrics
 const homeHtml = readFileSync(join(ROOT, "index.html"), "utf8");

@@ -35,6 +35,36 @@ const IMAGE_MANIFEST = existsSync(join(ROOT, "data/image-manifest.json"))
   ? JSON.parse(readFileSync(join(ROOT, "data/image-manifest.json"), "utf8"))
   : {};
 
+
+// Grammar/source cleanup applied to every job, expired job and article at build time,
+// so future posts are corrected automatically. Only a standalone "1" is singularised
+// (11, 21, 101 etc. are untouched). URLs/slugs are never modified.
+function fixVacancyGrammar(str) {
+  return str
+    .replace(/(^|[^\d,.])1(\s+)vacancies\b/gi, (m, pre, sp) => pre + "1" + sp + "vacancy")
+    .replace(/\bvacancies\)\s*vacancies\b/gi, "vacancies)");
+}
+function stripGoogleNewsPrefix(str) {
+  return str.replace(/^\s*Google News\s*[:\-\u2013\u2014]?\s+/i, "");
+}
+function normalizeRecord(rec) {
+  const walk = (o, key) => {
+    if (typeof o === "string") {
+      if (/^(slug|url|applyUrl|orgSite|image|canonical)$/i.test(key || "") || /^https?:\/\//i.test(o) || o.startsWith("/")) return o;
+      let v = fixVacancyGrammar(o);
+      if (/^(summary|description|excerpt|seoDescription|metaDescription)$/i.test(key || "")) v = stripGoogleNewsPrefix(v);
+      return v;
+    }
+    if (Array.isArray(o)) return o.map((x) => walk(x, key));
+    if (o && typeof o === "object") { for (const k of Object.keys(o)) o[k] = walk(o[k], k); return o; }
+    return o;
+  };
+  return walk(rec, "");
+}
+for (const j of jobs) normalizeRecord(j);
+for (const j of EXPIRED_JOBS) normalizeRecord(j);
+for (const a of articles) normalizeRecord(a);
+
 const RAW_CSS = readFileSync(join(ROOT, "assets/styles.css"), "utf8");
 const MIN_CSS = RAW_CSS
   .replace(/\/\*[\s\S]*?\*\//g, "")
@@ -1646,6 +1676,23 @@ function jobLdDescription(j) {
   return parts.join("");
 }
 
+
+// Remote (TELECOMMUTE) jobs: Google allows jobLocationType + applicantLocationRequirements
+// instead of jobLocation for 100%-remote roles. Where the listing is tied to a verified
+// country, we ALSO emit jobLocation with addressCountry (and a city/region only when the
+// official listing names that place as the role's location). Nothing is invented: if no
+// country is verified (e.g. "Remote (Global)"), jobLocation is left out.
+function remoteJobLocation(j) {
+  const loc = String(j.location || "");
+  if (j.country === "IN") {
+    const address = { "@type": "PostalAddress", addressCountry: "IN" };
+    if (/^Noida,\s*Uttar Pradesh/i.test(loc)) { address.addressLocality = "Noida"; address.addressRegion = "Uttar Pradesh"; }
+    else if (/^Bangalore,\s*India/i.test(loc)) { address.addressLocality = "Bangalore"; }
+    return { "@type": "Place", address };
+  }
+  return null;
+}
+
 // Quick FAQ for job pages: answers are built ONLY from verified fields in data/jobs.json.
 const endDot = (s) => { s = String(s || "").trim(); return /[.!?]$/.test(s) ? s : s + "."; };
 function jobFaqs(j) {
@@ -1662,7 +1709,7 @@ function jobFaqs(j) {
     const v = String(j.vacancies).trim();
     faqs.push({
       q: `How many vacancies are available in ${j.title}?`,
-      a: /^\d[\d,]*$/.test(v) ? `${j.title} has ${v} vacancies.` : `${j.title}: ${endDot(v)}`
+      a: /^\d[\d,]*$/.test(v) ? `${j.title} has ${v} ${v.replace(/,/g, "") === "1" ? "vacancy" : "vacancies"}.` : `${j.title}: ${endDot(fixVacancyGrammar(v))}`
     });
   }
   if (!isIT && (j.qualification || (j.ageLimit && j.ageLimit.length))) {
@@ -1713,6 +1760,18 @@ function faqLd(faqs) {
   };
 }
 
+// Truncate at a word boundary (never mid-word) and drop dangling punctuation/connectors.
+function truncateAtWord(str, max) {
+  const s = String(str || "").trim();
+  if (s.length <= max) return s;
+  let cut = s.slice(0, max + 1);
+  const sp = Math.max(cut.lastIndexOf(" "), cut.lastIndexOf(","));
+  cut = sp > 0 ? cut.slice(0, sp) : s.slice(0, max);
+  cut = cut.replace(/[\s,;:\-\u2013\u2014(\/&]+$/, "");
+  cut = cut.replace(/\s+(and|or|of|the|for|in|at|to|with|&)$/i, "");
+  if ((cut.match(/\(/g) || []).length > (cut.match(/\)/g) || []).length) cut = cut.slice(0, cut.lastIndexOf("(")).trim().replace(/[\s,;:\-]+$/, "");
+  return cut.trim();
+}
 const VALID_EMP_TYPES = new Set(["FULL_TIME", "PART_TIME", "CONTRACTOR", "TEMPORARY", "INTERN", "VOLUNTEER", "PER_DIEM", "OTHER"]);
 function cleanSchemaJobTitle(rawTitle) {
   return String(rawTitle || "")
@@ -1730,7 +1789,7 @@ function buildJobSeoTitle(j, isIT) {
   const cleanTitle = cleanSchemaJobTitle(j.title);
   if (isIT) {
     const base = `${cleanTitle} at ${j.company} (${j.location})`;
-    return `${base.slice(0, 62)} | ${site.name}`;
+    return `${truncateAtWord(base, 62)} | ${site.name}`;
   }
   const vac = formatVacancyLabel(j.vacancies);
   const ld = shortLastDateLabel(j.lastDate);
@@ -1739,21 +1798,44 @@ function buildJobSeoTitle(j, isIT) {
   if (ld) parts.push(`Last Date ${ld}`);
   const full = parts.join(" — ") + " | " + site.name;
   if (full.length <= 78) return full;
-  const compact = `${cleanTitle.slice(0, 48)}${ld ? ` (Last Date ${ld})` : ""} | ${site.name}`;
+  const compact = `${truncateAtWord(cleanTitle, 48)}${ld ? ` (Last Date ${ld})` : ""} | ${site.name}`;
   return compact;
 }
 function buildJobSeoDesc(j, isIT) {
   if (isIT) {
     const d = `${j.title} at ${j.company} (${j.location}). ${j.summary} Check role details, eligibility, and official apply link on ${site.name}.`;
-    return d.replace(/\s+/g, " ").trim().slice(0, 160);
+    const dt = d.replace(/\s+/g, " ").trim();
+    if (dt.length <= 160) return dt;
+    let acc = "";
+    for (const part of dt.split(/(?<=[.!?])\s+/)) {
+      const next = acc ? acc + " " + part : part;
+      if (next.length > 160) break;
+      acc = next;
+    }
+    if (acc.length >= 70) return acc;
+    const shortIt = truncateAtWord(dt, 159).replace(/[\s,;:]+$/, "");
+    return /[.!?]$/.test(shortIt) ? shortIt : shortIt + ".";
   }
   const vac = formatVacancyLabel(j.vacancies);
   const bits = [`${cleanSchemaJobTitle(j.title)}`];
   if (vac) bits.push(`(${vac})`);
-  if (j.qualification) bits.push(`Eligibility: ${String(j.qualification).slice(0, 55)}`);
+  if (j.qualification) bits.push(`Eligibility: ${truncateAtWord(String(j.qualification), 55)}`);
   if (j.location) bits.push(`Location: ${j.location}`);
   if (j.lastDate) bits.push(`Last date: ${j.lastDate}`);
-  return (bits.join(". ") + ". Apply via official notification.").replace(/\.\./g, ".").replace(/\s+/g, " ").trim().slice(0, 160);
+  const core = bits.join(". ").replace(/\.\./g, ".").replace(/\s+/g, " ").trim().replace(/\.$/, "");
+  const cta = ". Apply via official notification.";
+  if ((core + "." + cta).length <= 160) return core + "." + cta;
+  if ((core + ".").length <= 160) return core + ".";
+  // Too long: keep whole sentences/clauses up to 160 chars instead of a cut-off call to action.
+  let acc = "";
+  for (const part of core.split(/(?<=\.)\s+/)) {
+    const next = acc ? acc + " " + part : part;
+    if (next.length > 160) break;
+    acc = next;
+  }
+  if (acc.length >= 70) return /[.!?]$/.test(acc) ? acc : acc + ".";
+  const short = truncateAtWord(core, 159).replace(/[\s,;:]+$/, "");
+  return /[.!?]$/.test(short) ? short : short + ".";
 }
 function relatedJobsFor(j) {
   const myState = jobStateOf(j);
@@ -1823,7 +1905,7 @@ for (const j of jobs) {
       sameAs: officialSite
     },
     ...(j.locationType
-      ? { jobLocationType: j.locationType, applicantLocationRequirements: { "@type": "Country", name: j.country === "IN" ? "India" : "Worldwide" } }
+      ? { jobLocationType: j.locationType, applicantLocationRequirements: { "@type": "Country", name: j.country === "IN" ? "India" : "Worldwide" }, ...(remoteJobLocation(j) ? { jobLocation: remoteJobLocation(j) } : {}) }
       : { jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", addressLocality: j.location, addressCountry: "IN" } } }),
     ...(j.salaryLd ? { baseSalary: j.salaryLd } : {}),
     ...(j.advtNo ? { identifier: { "@type": "PropertyValue", name: j.company, value: j.advtNo } } : {}),
@@ -1925,7 +2007,7 @@ for (const j of jobs) {
       <div class="job-dates-bar">
         <span><strong>Published:</strong> <time datetime="${esc(j.postedDate)}">${esc(j.postedDate)}</time></span>
         <span><strong>Last Updated:</strong> <time datetime="${esc(updatedIso)}">${esc(j.verifiedLabel ? j.verifiedLabel.replace(/^Verified on\s*/i, "") : updatedIso)}</time></span>
-        <span><strong>Verified by:</strong> <a href="/authors/vicky/" style="text-decoration:underline;">${esc(AUTHOR_NAME)}, ${esc(AUTHOR_ROLE)}</a></span>
+        <span>Verified by <a href="/authors/vicky/" style="text-decoration:underline;">${esc(AUTHOR_NAME)}, ${esc(AUTHOR_ROLE)}</a></span>
         <span><strong>Official Source:</strong> <a href="${esc(officialSite)}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">${esc(orgShort)}</a></span>
       </div>
       <div class="job-meta" style="margin-bottom:10px;">
@@ -2007,12 +2089,12 @@ for (const j of jobs) {
   </div>`;
 
   let seoTitle = buildJobSeoTitle(j, isIT);
-  if (usedJobTitles.has(seoTitle)) seoTitle = `${cleanSchemaJobTitle(j.title).slice(0, 50)} (${j.company.slice(0, 18)}) | ${site.name}`;
+  if (usedJobTitles.has(seoTitle)) seoTitle = `${truncateAtWord(cleanSchemaJobTitle(j.title), 50)} (${truncateAtWord(j.company, 18)}) | ${site.name}`;
   if (usedJobTitles.has(seoTitle)) seoTitle = `${j.title} | ${site.name}`;
   usedJobTitles.add(seoTitle);
 
   let seoDesc = buildJobSeoDesc(j, isIT);
-  if (usedJobDescs.has(seoDesc)) seoDesc = `${seoDesc.slice(0, 130)} (${j.slug.slice(0, 24)})`;
+  if (usedJobDescs.has(seoDesc)) seoDesc = `${truncateAtWord(seoDesc, 130)} (${j.company})`;
   usedJobDescs.add(seoDesc);
 
   writeOut("jobs/" + j.slug + "/index.html", renderLayout({
@@ -2424,7 +2506,7 @@ for (const ej of EXPIRED_JOBS) {
       <div class="job-dates-bar">
         <span><strong>Published:</strong> <time datetime="${esc(ej.postedDate)}">${esc(ej.postedDate)}</time></span>
         <span><strong>Status:</strong> Closed (Last date: ${esc(ej.lastDate)})</span>
-        <span><strong>Verified by:</strong> <a href="/authors/vicky/" style="text-decoration:underline;">${esc(AUTHOR_NAME)}, ${esc(AUTHOR_ROLE)}</a></span>
+        <span>Verified by <a href="/authors/vicky/" style="text-decoration:underline;">${esc(AUTHOR_NAME)}, ${esc(AUTHOR_ROLE)}</a></span>
       </div>
       <div class="job-expired-banner"><strong>Applications Closed:</strong> The application deadline for this recruitment (${esc(ej.lastDate)}) has passed. This listing is preserved as a closed reference archive and is no longer accepting applications. <a href="/jobs/">Browse active verified openings &rarr;</a></div>
       <p class="article-lead">${esc(ej.summary)}</p>

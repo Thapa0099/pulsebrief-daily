@@ -1503,3 +1503,22 @@ body { transition: background-color 0.2s ease, color 0.2s ease; }
 }
 .error-404-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 12px; }
 
+
+/* NB-26 follow-up: mobile header/trending horizontal padding + single-line trending labels.
+   Earlier mobile rules used padding shorthand with 0 horizontal, which wiped the .container side padding. */
+@media (max-width: 768px) {
+  .site-header .header-inner.container,
+  .trending-strip .trending-inner.container { padding-left: 16px; padding-right: 16px; }
+  .topbar .container { padding-left: 16px; padding-right: 16px; }
+  .trending-item { align-items: baseline; column-gap: 8px; }
+  .trending-cat {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    display: inline-block;
+    line-height: 1.35;
+  }
+}
+@media (max-width: 360px) {
+  .site-header .header-inner.container,
+  .trending-strip .trending-inner.container { padding-left: 14px; padding-right: 14px; }
+}
