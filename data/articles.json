@@ -1,121 +1,5 @@
 [
   {
-    "slug": "india-trillion-parameter-ai-model-indiaai-mission-sarvam-soket-2026",
-    "title": "India Sets Sights on First Trillion-Parameter AI Model as Centre Plans to Back at Least Two Domestic Firms",
-    "category": "ai",
-    "categoryLabel": "AI & Tech",
-    "date": "29 Dec 2026",
-    "publishedIso": "2026-12-29T00:25:00+05:30",
-    "readTime": "4 min read",
-    "image": "assets/images/india-trillion-parameter-ai-model-indiaai-mission-sarvam-soket-2026.jpg",
-    "imageAlt": "High-performance computing server racks inside a large-scale research data centre",
-    "imageCredit": "Photo: Marián Hubinský · CC BY-SA 4.0, via Wikimedia Commons",
-    "summary": "Electronics and Information Technology Secretary S. Krishnan says the Union government is working to support at least two Indian companies in building one-trillion-parameter frontier AI models under the ₹10,371 crore IndiaAI Mission, as startups Sarvam AI and Soket AI pursue trillion-scale roadmaps.",
-    "keyTakeaways": [
-      "MeitY Secretary S. Krishnan confirmed the Centre plans to back at least two Indian players to build India's first one-trillion-parameter AI models.",
-      "Six to seven government-backed domestic firms have already released models, with additional teams advancing toward their milestones under the ₹10,371 crore IndiaAI Mission.",
-      "Bengaluru-based Sarvam AI and Soket AI have independently announced trillion-parameter model ambitions, with Soket raising $27 million in December including $21 million in government compute and storage support."
-    ],
-    "body": [
-      "India is moving into the next tier of sovereign artificial intelligence ambition. In an interview with BusinessLine reported by Moneycontrol, Electronics and Information Technology Secretary S. Krishnan said the Union government is actively working to support at least two domestic companies in building India's first one-trillion-parameter foundation models, signaling a decisive shift from small regional language models toward full frontier-scale systems.",
-      "According to Krishnan, six to seven companies supported under the government's ₹10,371 crore IndiaAI Mission have already released high-quality models, while several other selected teams are progressing toward their development milestones. Backing at least two teams to cross the one-trillion-parameter threshold is intended to ensure India builds genuinely frontier-class domestic capability rather than relying indefinitely on foreign proprietary APIs for advanced reasoning, scientific simulation, and enterprise software engineering.",
-      "While Krishnan did not name the specific companies or disclose the final funding envelope and timelines under discussion, two Indian AI startups have already publicly staked out trillion-parameter roadmaps. Bengaluru-based Sarvam AI announced plans in July 2026 to develop a model exceeding one trillion parameters aimed at high-stakes domains including software coding, cybersecurity, scientific research, and complex simulation. Sarvam had previously released its Sarvam 30B and Sarvam 105B models, meaning a trillion-parameter architecture would represent nearly a tenfold jump in scale over its largest public release.",
-      "Earlier in December 2026, Soket AI closed a $27 million seed round led by the IndiaAI Mission specifically to advance its trillion-parameter foundation model plans. Of that total, $21 million came from government support—primarily structured as compute and storage infrastructure—while private investors contributed the remaining $6 million. That hybrid structure illustrates how New Delhi is deploying public GPU capacity to lower the single largest barrier facing Indian model builders: the prohibitive capital cost of pre-training runs.",
-      "Parameters are the learned numerical weights that shape how a neural network processes language, code, and reasoning tasks. Although raw parameter count alone does not guarantee superior benchmark performance—architecture choices such as Mixture-of-Experts routing, training data quality, and post-training reinforcement learning matter just as much—crossing the trillion-parameter mark places a lab in the same engineering league as leading US and Chinese frontier developers.",
-      "For India's broader technology and enterprise ecosystem, the strategic implications are significant. Domestic banks, telecom operators, defence research agencies, and public digital infrastructure platforms increasingly face regulatory and data-sovereignty requirements that complicate sending sensitive workloads to offshore models. A locally trained, sovereign frontier model optimised for Indian languages, regulatory frameworks, and enterprise workflows could anchor a new wave of domestic AI applications while creating high-end research and systems-engineering careers inside India.",
-      "Execution, however, will test India's compute supply chain and engineering depth. Training trillion-parameter models reliably requires thousands of tightly networked GPUs, high-bandwidth interconnects, curated multilingual and scientific datasets, and resilient power infrastructure. With private sector players such as L&T's Vyoma.AI and Nvidia also announcing gigawatt-scale AI factory plans in India, the convergence of government compute subsidies and domestic data-centre expansion may give Indian labs their most realistic runway yet to compete at the global frontier."
-    ],
-    "tags": [
-      "IndiaAI Mission",
-      "Trillion-Parameter AI",
-      "Sarvam AI",
-      "Soket AI",
-      "MeitY",
-      "India Tech"
-    ],
-    "sourceName": "Moneycontrol",
-    "sourceUrl": "https://www.moneycontrol.com/artificial-intelligence/india-sets-sights-on-its-first-trillion-parameter-ai-model-centre-looks-to-back-at-least-two-firms-article-14112234.html",
-    "verifiedAt": "2026-12-29T00:25:00+05:30",
-    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
-    "featured": true
-  },
-  {
-    "slug": "google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon-2026",
-    "title": "Google DeepMind Rolls Out Dedicated Cryptanalysis Safeguards on Gemini Carbon and Neon Models",
-    "category": "ai",
-    "categoryLabel": "AI & Tech",
-    "date": "29 Dec 2026",
-    "publishedIso": "2026-12-29T00:25:00+05:30",
-    "readTime": "4 min read",
-    "image": "assets/images/google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon-2026.jpg",
-    "imageAlt": "Google UK headquarters building at 6 Pancras Square in King's Cross, London",
-    "imageCredit": "Photo: Acabashi · CC BY-SA 4.0, via Wikimedia Commons",
-    "summary": "Google DeepMind has begun deploying dedicated cryptanalysis guardrails on its latest Gemini Carbon and Neon models to block prompts aimed at breaking widely used encryption schemes, following a December 2 US cyber advisory urging faster migration to post-quantum cryptography.",
-    "keyTakeaways": [
-      "Google DeepMind is rolling out dedicated cryptanalysis safeguards on its latest Gemini models, currently identified as Carbon and Neon.",
-      "The company is updating its Generative AI Prohibited Use Policy to explicitly bar using Gemini to break widely used cryptographic schemes or weaken underlying hardness assumptions.",
-      "The move follows a December 2 joint advisory from the NSA, CISA, and the Office of the National Cyber Director urging accelerated transition to post-quantum encryption."
-    ],
-    "body": [
-      "Google DeepMind has announced a new class of frontier AI safety controls targeting one of the most sensitive foundations of modern digital security: cryptography. In a policy and engineering update published on December 27, 2026, the lab confirmed it has begun rolling out dedicated cryptanalysis safeguards on its latest Gemini models—presently Carbon and Neon—designed to stop users from leveraging the models to weaken or break widely deployed cryptographic schemes.",
-      "Modern encryption protects virtually every layer of the internet, from online banking and UPI-style digital payments to software updates, government communications, and enterprise cloud traffic. DeepMind warned that recent advances in cryptanalysis demonstrate that some widely used cryptographic algorithms may not remain as resilient as previously assumed against adversaries equipped with either quantum computers or increasingly capable AI systems. Crucially, the lab noted that AI-assisted cryptanalysis is accelerating the timeline of risk well ahead of large-scale fault-tolerant quantum machines.",
-      "The rollout follows a December 2, 2026 joint advisory from the US National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA), and the Office of the National Cyber Director (ONCD), which urged organisations to accelerate migration toward post-quantum cryptography. Google DeepMind joined seven other AI labs and major internet companies in pledging support for that transition.",
-      "Alongside the technical mitigations on Carbon and Neon, Google is updating its Generative AI Prohibited Use Policy to state explicitly that using its models to reduce the security of widely used cryptography is prohibited—placing cryptanalysis misuse alongside existing red lines covering cyberattacks and chemical, biological, radiological, or nuclear (CBRN) threats. Specifically, the new safeguards are engineered to prevent Gemini from assisting in breaking deployed cryptographic schemes, weakening mathematical hardness assumptions underlying encryption, or narrowing gaps between computational complexity classes in ways that compromise practical security.",
-      "DeepMind acknowledged the delicate balance between security and legitimate academic or developer work. Security engineers, mathematics researchers, and software developers regularly use AI assistants to implement standard encryption libraries, audit protocol configurations, or study theoretical computer science. The company said it has taken care to minimise unnecessary refusals so legitimate defensive work and routine development continue without disruption, though some prompts touching cryptanalysis may now trigger policy refusals.",
-      "For Indian fintechs, banks, SaaS builders, and cybersecurity teams, the announcement carries two clear takeaways. First, frontier AI models have crossed a capability threshold where major labs and national cyber agencies treat AI-driven mathematical and cryptographic research as a dual-use national security risk. Second, organisations managing long-lived sensitive data—especially financial records, healthcare databases, and public digital infrastructure—can no longer treat post-quantum migration as a distant decade-away project. Inventorying legacy cryptographic dependencies and planning staged upgrades to post-quantum standards is rapidly becoming an immediate 2027 engineering priority."
-    ],
-    "tags": [
-      "Google DeepMind",
-      "Gemini",
-      "AI Security",
-      "Cryptography",
-      "Post-Quantum"
-    ],
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "verifiedAt": "2026-12-29T00:25:00+05:30",
-    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
-    "featured": false
-  },
-  {
-    "slug": "us-ai-chip-export-controls-modernization-act-law-2026",
-    "title": "US AI Chip Export Control Bill Set to Become Law Without Presidential Signature as Congress Tightens China Restrictions",
-    "category": "ai",
-    "categoryLabel": "AI & Tech",
-    "date": "29 Dec 2026",
-    "publishedIso": "2026-12-29T00:25:00+05:30",
-    "readTime": "4 min read",
-    "image": "assets/images/us-ai-chip-export-controls-modernization-act-law-2026.jpg",
-    "imageAlt": "Close-up of a multicrystalline silicon semiconductor wafer showing thin-film iridescence",
-    "imageCredit": "Photo: Radiotrefoil · CC BY-SA 4.0, via Wikimedia Commons",
-    "summary": "US President Donald Trump says he will refuse to sign the Export Controls Modernization Act of 2026 but will allow the unanimously passed bipartisan bill to become law, introducing mandatory chip security tracking mechanisms and stiffer penalties to curb diversion of advanced AI semiconductors to China.",
-    "keyTakeaways": [
-      "The Export Controls Modernization Act of 2026 passed the US Senate by unanimous consent on December 20 and the House by 331–0 on December 21.",
-      "President Donald Trump criticised the bill as 'misguided' in a December 27 post but said he would not block it from becoming law.",
-      "The legislation requires 'chip security mechanisms' on covered hardware to verify against illegal diversion to destinations of concern and raises enforcement penalties."
-    ],
-    "body": [
-      "The United States is poised to enact its strictest statutory tightening of advanced AI semiconductor export rules in years—even without the president's signature. On December 27, 2026, President Donald Trump announced he will refuse to sign the Export Controls Modernization Act of 2026, calling the measure 'misguided' and warning it could damage Washington's relationship with Beijing, while confirming he will allow the legislation to take effect rather than vetoing it.",
-      "The bill represents an extraordinary display of bipartisan alignment in the closing days of the 119th Congress. On December 20, the US Senate approved the legislation through unanimous consent, meaning not a single senator objected to fast-tracking the measure. One day later, on December 21, the House of Representatives passed the same bill by an overwhelming 331–0 margin—well above the two-thirds supermajority required to override any presidential veto.",
-      "At the heart of the Export Controls Modernization Act is an effort to close smuggling and grey-market diversion loopholes that lawmakers say have allowed restricted high-end AI accelerators to reach China through third-party countries and shell entities. One of its central provisions mandates that covered semiconductor products be equipped with a 'chip security mechanism' enabling US authorities to verify whether regulated hardware has been illegally diverted to destinations of concern.",
-      "In addition to hardware-level verification requirements, the legislation strengthens export-enforcement capacity by increasing penalties for violations and tightening oversight of how advanced US compute hardware is distributed internationally. For semiconductor designers, server OEMs, and hyperscale cloud operators, the new law shifts compliance from paperwork-based end-user attestations toward verifiable technical telemetry and stricter supply-chain auditing.",
-      "The law's arrival lands at a pivotal moment for global AI infrastructure. Demand for frontier training clusters continues to outstrip supply across the United States, Europe, the Middle East, and Asia, while server manufacturers in Taiwan and chipmakers across the Pacific face mounting compliance complexity when shipping next-generation GPU racks across borders.",
-      "For India's fast-growing AI data-centre and cloud sector, the tightening US export regime underscores both an opportunity and a compliance imperative. As global enterprises and chipmakers diversify sovereign AI buildouts away from China—illustrated by major recent India infrastructure partnerships—Indian data-centre operators, cloud providers, and system integrators importing top-tier US accelerators will need rock-solid end-use verification, physical security, and export-compliance controls to maintain seamless access to cutting-edge compute in 2027 and beyond."
-    ],
-    "tags": [
-      "AI Chips",
-      "Semiconductors",
-      "US Export Controls",
-      "Geopolitics",
-      "Hardware"
-    ],
-    "sourceName": "Al Jazeera",
-    "sourceUrl": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
-    "verifiedAt": "2026-12-29T00:25:00+05:30",
-    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
-    "featured": false
-  },
-  {
     "slug": "databricks-4-billion-funding-236-billion-valuation-8-billion-run-rate-2026",
     "title": "Databricks Crosses $8 Billion Revenue Run-Rate and Raises $4 Billion at $236 Billion Valuation for Enterprise AI Agents",
     "category": "ai",
@@ -149,6 +33,120 @@
     ],
     "sourceName": "Databricks Newsroom",
     "sourceUrl": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+    "verifiedAt": "2026-12-29T00:25:00+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "featured": true
+  },
+  {
+    "slug": "anthropic-disables-umber-finch-claude-desktop-device-scanner-2026",
+    "title": "Anthropic Disables Hidden 'Umber Finch' Device-Inspection Module in Claude Desktop Following Privacy Backlash",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T00:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/anthropic-disables-umber-finch-claude-desktop-device-scanner-2026.jpg",
+    "imageAlt": "Hands typing on a desktop computer keyboard at a workstation",
+    "imageCredit": "Photo: Chief Photographer · OGL v1.0, via Wikimedia Commons",
+    "summary": "Anthropic has disabled and removed a previously undisclosed Claude Desktop telemetry component nicknamed 'Umber Finch' after third-party reverse engineering showed it ran 153 system queries to collect hardware IDs, open ports, and input tallies in a test aimed at catching account farms and grey-market resellers.",
+    "keyTakeaways": [
+      "Independent analysis by LiteLoaderCC found the hidden 'Umber Finch' module in Claude Desktop executed 153 system queries and assembled a 136-field device report on Windows.",
+      "Anthropic technical staff member Addy Osmani stated the test did not read user chats and was intended to detect account farms and unauthorised access resellers.",
+      "Anthropic subsequently disabled the test and shipped Claude Desktop 20.3155.2 without the Umber Finch component following widespread developer criticism."
+    ],
+    "body": [
+      "Anthropic has disabled and stripped out an undisclosed device-inspection module inside its Claude Desktop application after independent reverse-engineering researchers revealed the software was collecting extensive host-machine telemetry without user notice. The component, internally named 'Umber Finch', drew sharp criticism across developer communities over the weekend before Anthropic confirmed the experiment had been turned off and removed it in Claude Desktop build 20.3155.2.",
+      "The controversy began after a third-party inspection published by LiteLoaderCC documented that the Windows version of Claude Desktop ran 153 local system queries and compiled a 136-field fingerprint report during offline testing. According to the analysis, the module inspected hardware identifiers, network configuration including open ports, and local session activity—including aggregate tallies of keyboard and mouse interactions. Researchers also observed related telemetry hooks inside Claude Desktop for macOS and the Claude Code CLI.",
+      "As accusations of 'spyware-like' behaviour circulated across X and developer forums, Anthropic Member of Technical Staff Addy Osmani clarified that Umber Finch 'didn't read your chats' and described it as a limited test on select Claude Desktop accounts built to 'catch account farms and people who resell access to Claude.' Osmani added that the test had been disabled and promised clearer disclosure if similar mechanisms ever become a formal part of Anthropic's abuse-prevention stack.",
+      "The episode highlights an escalating tension across the frontier AI industry between anti-abuse enforcement and user trust. Leading AI labs face sustained commercial pressure from grey-market resellers, credential-sharing rings, and automated scraping farms that harvest frontier model outputs at scale—often to distil competing models at a fraction of original training costs. Anthropic had previously deployed geolocation and environment checks to curb unauthorised access from restricted jurisdictions.",
+      "Yet deploying aggressive host-level fingerprinting inside a desktop AI assistant without transparent opt-in disclosure or updated privacy documentation crosses a bright line for enterprise security teams and individual developers alike. Unlike web apps confined to browser sandboxes, native desktop AI clients and coding CLIs run with local operating-system privileges alongside proprietary source code, internal credentials, and confidential business documents.",
+      "For Indian software engineers, startups, and enterprise IT security teams evaluating desktop AI tools for 2027, the Umber Finch incident is a timely reminder to audit local telemetry, network egress, and data-governance policies before rolling out native AI clients across corporate laptops. As AI assistants embed deeper into operating systems, transparent security documentation and verifiable privacy boundaries are becoming just as decisive for enterprise adoption as benchmark scores."
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude Desktop",
+      "AI Privacy",
+      "Cybersecurity",
+      "Developer Tools"
+    ],
+    "sourceName": "Tom's Hardware",
+    "sourceUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+    "verifiedAt": "2026-12-29T00:25:00+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "ai-clearing-32-million-series-b-infrastructure-ai-theo-3-clara-2026",
+    "title": "AI Clearing Raises $32 Million Series B to Scale Autonomous Construction Tracking for Global Energy and Data Infrastructure",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T00:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/ai-clearing-32-million-series-b-infrastructure-ai-theo-3-clara-2026.jpg",
+    "imageAlt": "Wind turbine and large-scale solar energy infrastructure site under open skies",
+    "imageCredit": "Photo: Captain Galaxy · CC BY 4.0, via Wikimedia Commons",
+    "summary": "Infrastructure construction AI platform AI Clearing has secured $32 million in Series B funding led by Future Energy Ventures to expand its Theo-3 computer-vision model and Clara agentic reporting layer across utility-scale renewable energy, power grid, and data-centre builds.",
+    "keyTakeaways": [
+      "AI Clearing closed a $32 million Series B led by Palo Alto-based Future Energy Ventures, joined by Prudence, Vinci VC, ORLEN VC, Movens, A&R Investments, and several major customers.",
+      "Its proprietary Theo-3 model—trained on over 50 million construction objects across 2 million acres—analyses drone, satellite, LiDAR, and field data to verify physical build progress in real time.",
+      "An agentic layer named Clara converts site-verification outputs into automated alerts, answers, and financier-ready reports following sevenfold US business growth over two years."
+    ],
+    "body": [
+      "As governments and hyperscalers race to construct power grids, solar parks, and gigawatt-scale AI data centres, industrial AI startup AI Clearing has raised $32 million in Series B funding to automate physical verification across mega-infrastructure sites. The round was led by Palo Alto-based Future Energy Ventures, with participation from existing backer Prudence alongside new investors Vinci VC, ORLEN VC, Movens, A&R Investments Limited, and several of the company's largest enterprise customers.",
+      "AI Clearing builds AI-native progress-tracking and quality-verification software tailored for large-scale energy and civil infrastructure projects. Rather than relying on slow manual site inspections and disconnected spreadsheets, the platform ingests drone imagery, satellite captures, LiDAR scans, and mobile field inputs to determine exactly what has been installed on-site and whether physical work matches engineering blueprints.",
+      "At the technical core of the platform is Theo-3, a proprietary domain-specific AI model trained on more than 50 million infrastructure objects spanning over 2 million acres of active construction data. Sitting on top of Theo-3 is Clara, an agentic software layer that translates raw geospatial and computer-vision detections into natural-language answers, milestone verification reports, and proactive schedule or quality alerts for project owners, EPC contractors, and project-finance lenders.",
+      "The financing follows roughly sevenfold growth in AI Clearing's US business over the past two years. Co-founder and CEO Michael Mazur noted that the world is entering the largest simultaneous buildout of data infrastructure, transmission grids, and renewable energy in history, yet project tracking has lagged far behind—creating costly schedule overruns and financing friction when lenders cannot independently verify physical milestones.",
+      "The deal reflects a broader late-2026 shift in venture capital toward 'physical AI' and vertical industrial platforms backed by proprietary real-world datasets. While generic horizontal software startups face intense competition from foundation-model providers, companies that combine specialised computer-vision datasets with domain-specific agent workflows are attracting strategic capital from industrial giants and energy operators such as Vinci and ORLEN.",
+      "For India—which is executing massive multi-year expansions in solar and wind capacity, national highway corridors, railway electrification, and hyperscale AI data centres—automated site verification carries clear operational value. Indian EPC firms and infrastructure developers adopting drone-and-AI progress auditing can tighten project timelines, reduce rework, and unlock faster milestone disbursements from domestic and global infrastructure financiers."
+    ],
+    "tags": [
+      "AI Clearing",
+      "Physical AI",
+      "Infrastructure Tech",
+      "Series B Funding",
+      "Clean Energy"
+    ],
+    "sourceName": "The AI Insider",
+    "sourceUrl": "https://theaiinsider.tech/2026/12/28/ai-clearing-secures-32m-series-b-to-scale-its-ai-native-platform-for-the-global-infrastructure-buildout/",
+    "verifiedAt": "2026-12-29T00:25:00+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "meta-launches-muse-video-2-muse-image-2-synchronized-audio-api-2026",
+    "title": "Meta Launches Muse Video 2 and Muse Image 2 With 30-Second Synchronised-Audio Clips and Developer API",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T00:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/meta-launches-muse-video-2-muse-image-2-synchronized-audio-api-2026.jpg",
+    "imageAlt": "Meta Platforms corporate headquarters campus in Menlo Park, California",
+    "imageCredit": "Photo: LPS.1 · CC0, via Wikimedia Commons",
+    "summary": "Meta has introduced Muse Video 2 and Muse Image 2 across Muse, Meta AI, Instagram, Edits, and WhatsApp—plus developer access via the Meta Model API—bringing 30-second video generation with native synchronised dialogue, sound effects, and character-consistent multi-scene editing.",
+    "keyTakeaways": [
+      "Muse Video 2 generates individual clips up to 30 seconds long with native audio synchronised to on-screen action, dialogue, and scene transitions.",
+      "Users can chain multi-scene stories, extend clips seamlessly with consistent lighting and motion, and supply reference images or videos to preserve character continuity.",
+      "Both Muse Video 2 and Muse Image 2 are rolling out across Meta AI, Instagram, Edits, and WhatsApp, alongside programmatic access through the Meta Model API and Muse Code."
+    ],
+    "body": [
+      "Meta has sharply raised the stakes in generative media with the launch of Muse Video 2 and Muse Image 2, its most capable multimodal creation and editing models to date. Announced on Meta's official newsroom, the new models power expanded creative workflows across Muse as well as Meta's massive consumer distribution network—including Meta AI, Instagram, Edits, and WhatsApp—while opening direct developer access through the Meta Model API and Muse Code.",
+      "A central upgrade in Muse Video 2 is clip length paired with native audio-visual coherence. The model generates individual video clips up to 30 seconds long with dialogue and sound effects synchronised directly to on-screen motion, eliminating the separate audio-dubbing step that has traditionally made short AI clips feel stitched together. Creators can also ask Muse to assemble multi-scene narratives from a single prompt, automatically generating and sequencing linked shots.",
+      "Equally important for practical production workflows is continuity control. Earlier generative video tools frequently struggled to keep the same character, wardrobe, or visual style intact across cuts. Meta says Muse Video 2 lets creators extend existing footage while preserving motion, lighting, and audio continuity, and accepts reference images or video clips so characters remain recognisable across new scenes. Muse Image 2 similarly focuses on iterative refinement, letting users adjust specific details without discarding earlier creative choices.",
+      "By exposing both models through the Meta Model API alongside consumer apps like Instagram and WhatsApp, Meta is positioning itself not only as a social-media creative suite but also as an infrastructure vendor competing directly against Google's Veo, OpenAI's video stack, and specialist generative media studios.",
+      "For India's enormous creator economy, digital marketing agencies, and short-form video businesses—where Instagram Reels and WhatsApp serve as primary discovery and commerce channels—native access to 30-second synchronised-audio video generation lowers production barriers dramatically. Small brands, independent educators, and regional-language creators can prototype ad concepts, storyboards, and social explainers in minutes rather than days.",
+      "At the same time, rapid improvements in realistic dialogue and multi-scene video synthesis intensify the urgency around content provenance, watermarking, and platform disclosure labels heading into 2027—both to protect creators' likenesses and to help audiences distinguish synthetic media from real-world journalism."
+    ],
+    "tags": [
+      "Meta AI",
+      "Muse Video 2",
+      "Generative Video",
+      "Multimodal AI",
+      "Creator Economy"
+    ],
+    "sourceName": "Meta Newsroom",
+    "sourceUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
     "verifiedAt": "2026-12-29T00:25:00+05:30",
     "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
     "featured": false

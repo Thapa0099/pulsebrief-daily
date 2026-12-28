@@ -2,39 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://pulsebriefdaily.com/articles/india-trillion-parameter-ai-model-indiaai-mission-sarvam-soket-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:25:00+05:30</news:publication_date>
-      <news:title>India Sets Sights on First Trillion-Parameter AI Model as Centre Plans to Back at Least Two Domestic Firms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:25:00+05:30</news:publication_date>
-      <news:title>Google DeepMind Rolls Out Dedicated Cryptanalysis Safeguards on Gemini Carbon and Neon Models</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/us-ai-chip-export-controls-modernization-act-law-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:25:00+05:30</news:publication_date>
-      <news:title>US AI Chip Export Control Bill Set to Become Law Without Presidential Signature as Congress Tightens China Restrictions</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://pulsebriefdaily.com/articles/databricks-4-billion-funding-236-billion-valuation-8-billion-run-rate-2026/</loc>
     <news:news>
       <news:publication>
@@ -43,6 +10,39 @@
       </news:publication>
       <news:publication_date>2026-12-29T00:25:00+05:30</news:publication_date>
       <news:title>Databricks Crosses $8 Billion Revenue Run-Rate and Raises $4 Billion at $236 Billion Valuation for Enterprise AI Agents</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/anthropic-disables-umber-finch-claude-desktop-device-scanner-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T00:25:00+05:30</news:publication_date>
+      <news:title>Anthropic Disables Hidden &#39;Umber Finch&#39; Device-Inspection Module in Claude Desktop Following Privacy Backlash</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/ai-clearing-32-million-series-b-infrastructure-ai-theo-3-clara-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T00:25:00+05:30</news:publication_date>
+      <news:title>AI Clearing Raises $32 Million Series B to Scale Autonomous Construction Tracking for Global Energy and Data Infrastructure</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/meta-launches-muse-video-2-muse-image-2-synchronized-audio-api-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T00:25:00+05:30</news:publication_date>
+      <news:title>Meta Launches Muse Video 2 and Muse Image 2 With 30-Second Synchronised-Audio Clips and Developer API</news:title>
     </news:news>
   </url>
   <url>
