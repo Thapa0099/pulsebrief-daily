@@ -1,5 +1,198 @@
 [
   {
+    "slug": "vaishnaw-ai-firms-not-intermediaries-india-new-tech-rules-2026",
+    "title": "Generative AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw Signals Tighter Tech Accountability as India Weighs New AI and Privacy Rules",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Union IT Minister Ashwini Vaishnaw told Mint and Financial Express on December 28, 2026 that India treats generative AI builders as service firms rather than Section 79 intermediaries, and that existing privacy laws including the DPDP Act must be revisited alongside MeitY's two new consultation papers on AI and online safety.",
+    "keyTakeaways": [
+      "Union Electronics and IT Minister Ashwini Vaishnaw stated that companies building generative AI applications are viewed by India as service firms, not passive intermediaries—a distinction with direct implications for legal safe-harbour protections.",
+      "Vaishnaw also said the Digital Personal Data Protection (DPDP) Act, enacted prior to the latest wave of generative AI systems, will not by itself be sufficient to address how AI collects and reuses personal data.",
+      "The remarks follow two consultation papers released by MeitY in late December 2026 seeking stakeholder inputs on AI governance, preventive safeguards for autonomous or agentic systems, and online user safety."
+    ],
+    "body": [
+      "New Delhi is drawing a sharper legal boundary around artificial intelligence companies as it prepares the next phase of India's technology governance. In interviews published on December 28, 2026 with Mint and The Financial Express, Union Electronics and Information Technology Minister Ashwini Vaishnaw said the Indian government views companies that build generative AI applications as service providers rather than intermediaries—a classification that could reshape platform liability across the country's fast-growing AI market.",
+      "Under India's Information Technology Act, intermediaries such as telecom pipes and passive hosting platforms enjoy conditional safe-harbour protection from liability for third-party user content, provided they follow due-diligence rules. By distinguishing generative AI developers as service firms, Vaishnaw indicated that organisations whose models actively synthesise outputs and whose algorithms shape what citizens see online must carry greater direct responsibility for user safety and redressal.",
+      "The minister's comments come days after the Ministry of Electronics and Information Technology (MeitY) published two consultation papers on artificial intelligence governance and online safety. As reported by The Hindu, MeitY's AI consultation paper notes that while existing statutes provide an important baseline, there are clear regulatory gaps in preventive safeguards across the AI lifecycle, in monitoring risks from highly capable, general-purpose, autonomous or agentic AI systems, and in giving affected citizens effective remedies.",
+      "The consultation specifically invites public and industry inputs on countering AI-enabled impersonation and fraud, establishing safeguards when AI materially influences high-stakes areas such as employment, education, healthcare, finance, and public services, and defining the mandate of India's AI Safety Institute. Rather than copying the European Union's single horizontal AI Act verbatim, Vaishnaw described an architecture that blends cross-sector laws covering data privacy and cybersecurity with targeted sector-specific rules for AI and online harms.",
+      "In his separate remarks to The Financial Express, Vaishnaw also highlighted the need to revisit India's privacy framework in the generative AI era. He observed that the Digital Personal Data Protection (DPDP) Act was drafted before the rapid proliferation of modern generative AI models and therefore requires fresh examination to handle how personal information is scraped, inferred, and repurposed by AI systems. Alongside privacy, the minister voiced support for a digital public infrastructure-style interoperability framework for messaging platforms so services such as WhatsApp can communicate with rival messaging apps, citing similar interoperability mandates already adopted in Europe.",
+      "For Indian startups, global AI labs operating in Bengaluru and Hyderabad, and enterprise buyers deploying generative tools in banking, hiring, and citizen services, the policy direction carries practical weight. If generative AI providers are regulated as active service firms rather than shielded intermediaries, compliance engineering, red-teaming, provenance controls, and audit trails will move from voluntary best practices to core operational requirements across India's AI ecosystem in 2027."
+    ],
+    "date": "2026-12-28",
+    "publishedIso": "2026-12-28T06:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/vaishnaw-ai-firms-not-intermediaries-india-new-tech-rules-2026.jpg",
+    "imageAlt": "Union Minister of Electronics and Information Technology Ashwini Vaishnaw speaking at an official event",
+    "imageCredit": "Photo: Editorinchiefindia · CC0, via Wikimedia Commons",
+    "tags": [
+      "India AI Policy",
+      "Ashwini Vaishnaw",
+      "MeitY",
+      "DPDP Act",
+      "AI Regulation",
+      "Online Safety"
+    ],
+    "sourceName": "Mint & The Financial Express",
+    "sourceUrl": "https://www.livemint.com/ai/artificial-intelligence/ashwini-vaishnaw-generative-ai-service-providers-intermediaries-section-79-it-act-india-11798352357840.html",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "featured": true
+  },
+  {
+    "slug": "ai-jobs-report-december-2026-6550-open-roles-no-coding-median-pay",
+    "title": "December 2026 AI Jobs Report Tracks 6,550 Open Roles Across 66 Companies — Nearly Half Require No Coding, Median Pay Hits $255,000, and Entry-Level Share Sits at 3%",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "A twice-daily crawl of 66 leading AI employers compiled by AI Understanding shows 6,550 open AI roles as of December 27, 2026—down 307 over 30 days—with 47% in non-coding functions, a $255,000 median US-dollar posted salary, and just 3% open to entry-level candidates or interns.",
+    "keyTakeaways": [
+      "Across 66 tracked AI companies, 6,550 positions were open on December 27, 2026, led by OpenAI (877), Anthropic (738), Databricks (716), CoreWeave (332), and Harvey (329).",
+      "While Engineering remains the single largest hiring track at 39% (2,561 roles), 47% of all openings (3,096 roles) require no coding—spanning sales, operations, product, legal and policy, finance, recruiting, marketing, and design.",
+      "Only 3% of tracked roles are entry-level or internships, underscoring that AI labs are overwhelmingly hiring experienced specialists, with a median posted annual salary of $255,000 across 3,576 pay-disclosed US listings."
+    ],
+    "body": [
+      "Anyone tracking AI careers at the close of 2026 might assume the hiring boom belongs exclusively to PhD researchers and systems programmers. Fresh hiring data compiled by AI Understanding from the official careers pages of 66 major AI companies—updated twice daily and refreshed on December 27, 2026—paints a far more nuanced picture of where headcount budgets are actually flowing.",
+      "As of December 27, the tracker counted 6,550 active openings across the 66 companies, a net decline of 307 roles over the preceding 30 days. Engineering remains the single biggest function with 2,561 openings, or 39% of the market, while dedicated Research accounts for 266 roles and Data for 229. Yet nearly half of all active openings—3,096 roles, or 47%—require no coding at all. Enterprise Sales alone accounts for 1,091 open positions (17% of the entire tracker), followed by Operations (444), Product (398), Legal and Policy (337), Finance (269), Recruiting and People (212), Marketing (186), and Design (178).",
+      "That functional mix reflects a structural shift across frontier and applied AI firms: once models reach enterprise deployment scale, commercial distribution, compliance, customer operations, and deal-making expand as rapidly as core engineering. OpenAI leads overall hiring volume with 877 open roles, followed closely by Anthropic with 738 and Databricks with 716. Infrastructure and vertical AI specialists round out the top ten, including CoreWeave (332), legal-AI platform Harvey (329), Waymo (303), xAI (298), Zoox (284), Applied Intuition (239), and Sierra (195).",
+      "Compensation remains steep where employers publish salary bands. Across 3,576 listings carrying annual US-dollar pay figures, the median posted salary stands at $255,000. At the same time, work arrangements remain heavily office-centric in major hubs: 30% of tracked openings are fully remote and 4% are hybrid, leaving roughly two-thirds on-site. San Francisco dominates on-site and hybrid demand with 3,398 openings, well ahead of New York at 1,099.",
+      "The starkest warning sign in the December 2026 dataset is the narrow pipeline for newcomers. Just 3% of all tracked openings are classified as entry-level roles or internships, reinforcing a hiring climate that heavily favours experienced engineers, enterprise account executives, and domain specialists who can ship immediately.",
+      "For Indian engineering graduates, mid-career IT professionals, and non-technical specialists targeting AI companies or global capability centres (GCCs) in Bengaluru, Hyderabad, and Pune, the takeaways are direct. First, AI career entry is no longer confined to coding—product operations, enterprise sales engineering, AI policy, legal compliance, and customer deployment represent nearly half of industry demand. Second, because entry-level lab seats are scarce, fresh graduates face much better odds by building demonstrable production portfolios, contributing to open-source deployments, or entering through applied enterprise AI teams before targeting frontier labs."
+    ],
+    "date": "2026-12-28",
+    "publishedIso": "2026-12-28T06:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/ai-jobs-report-december-2026-6550-open-roles-no-coding-median-pay.jpg",
+    "imageAlt": "Professional working on a laptop at an office desk",
+    "imageCredit": "Photo: U.S. Fish and Wildlife Service Northeast Region · Public Domain, via Flickr",
+    "tags": [
+      "AI Jobs",
+      "AI Careers",
+      "Tech Hiring",
+      "OpenAI",
+      "Anthropic",
+      "Databricks"
+    ],
+    "sourceName": "AI Understanding",
+    "sourceUrl": "https://aiunderstanding.org/ai-jobs/report",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "minimax-m4-ai-designed-55nm-accelerator-china-eda-fpga-efficiency",
+    "title": "MiniMax Says Its M4 Model Designed a 55nm AI Accelerator With Chinese EDA Software, Reporting Up to 7.86x Energy Efficiency Over Nvidia's RTX PRO 6000 on FPGA Tests",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "Chinese AI lab MiniMax reports that its M4 model took a sparse-attention accelerator from hardware specification to 55nm layout using seven China-made design tools, passing 49.2 million FPGA test inputs—though silicon tape-out has not yet occurred.",
+    "keyTakeaways": [
+      "MiniMax says its M4 AI model generated the RTL, testbenches, and iterative design revisions for a dedicated 55nm AI accelerator using seven domestically produced Chinese EDA tools, building on architecture work by the Chinese Academy of Sciences' ChipGPT team.",
+      "Rather than competing as a general-purpose GPU, the chip targets MiniMax Sparse Attention (MSA), a memory-jumping attention workload where MiniMax claims up to 7.86x the energy efficiency of an Nvidia RTX PRO 6000 in one benchmarked workload.",
+      "The design has so far been validated only on two FPGA platforms running at 100 MHz—passing 49.2 million test input sets with zero bit errors and helping generate a five-second video with sound—and has not yet been fabricated in silicon."
+    ],
+    "body": [
+      "A new hardware experiment from Chinese AI lab MiniMax illustrates two converging trends in global semiconductors: the use of large AI models to automate chip design itself, and China's push to extract higher AI inference efficiency from mature domestic manufacturing nodes. As reported by Tom's Hardware on December 27, 2026, MiniMax says its M4 model took a specialised AI accelerator from a written hardware specification all the way to a finished 55-nanometre foundry layout using seven Chinese-made electronic design automation (EDA) tools.",
+      "A 55nm process node sits many generations behind the TSMC 4N process used for Nvidia's RTX PRO 6000 workstation GPUs. Yet mature nodes such as 55nm are widely accessible at domestic Chinese foundries without relying on restricted extreme ultraviolet (EUV) lithography equipment. Instead of trying to build a general-purpose graphics processor on an older node, MiniMax narrowed the chip's scope to a single computational bottleneck: attention—the step where a transformer model determines which earlier parts of a long context matter for the next generated token.",
+      "MiniMax's technique, called MiniMax Sparse Attention (MSA), skips most attention computation by operating only on selected blocks. Because that approach requires irregular jumps across memory, MiniMax argues general-purpose GPUs are poorly matched to it, creating an opening for dedicated fixed-function silicon. In the reported workflow, researchers from the ChipGPT team at the Chinese Academy of Sciences' Institute of Computing Technology first mapped MSA into a hardware architecture. MiniMax's M4 model then ingested the hardware specification and MSA paper, wrote the register-transfer level (RTL) circuit code and verification tests, and iterated through the Chinese EDA toolchain to eliminate errors, while human engineers retained architecture definition, pass/fail criteria, and final signoff.",
+      "Crucially, the accelerator has not yet been manufactured in silicon. So far, the design has been verified on two Field-Programmable Gate Array (FPGA) systems running at 100 MHz, where MiniMax says it passed 49.2 million sets of test inputs without a single incorrect output bit and helped generate a five-second video clip with audio. Based on those FPGA-level and layout projections, MiniMax claims up to 7.86 times the energy efficiency of Nvidia's RTX PRO 6000 in a specific sparse-attention workload.",
+      "Industry observers will treat efficiency multiples derived before actual silicon tape-out with caution: moving from a 100 MHz FPGA prototype to mass-produced 55nm silicon involves real-world thermal, yield, packaging, and memory-bandwidth constraints that only post-silicon benchmarks can settle. Even with that caveat, the demonstration highlights how AI-assisted RTL generation and domestic EDA stacks are shortening hardware iteration cycles.",
+      "For India's own nascent semiconductor and fabless design ecosystem—where five commercial units have recently entered production and university-linked design initiatives are expanding—the lesson is strategic. Competing head-on at 2nm or 3nm requires tens of billions of dollars in leading-edge fabs, but domain-specific accelerators targeting inference bottlenecks on mature nodes, paired with AI-assisted verification tools, offer a far more accessible path to specialised silicon."
+    ],
+    "date": "2026-12-28",
+    "publishedIso": "2026-12-28T06:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/minimax-m4-ai-designed-55nm-accelerator-china-eda-fpga-efficiency.jpg",
+    "imageAlt": "Close-up of a circuit board and programmable hardware interface",
+    "imageCredit": "Photo: AMagill · CC BY 2.0, via Flickr",
+    "tags": [
+      "MiniMax",
+      "AI Chips",
+      "Semiconductors",
+      "FPGA",
+      "EDA",
+      "Nvidia"
+    ],
+    "sourceName": "Tom's Hardware",
+    "sourceUrl": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "openmoss-eta-rl-27b-open-weight-robot-agent-simulation-rlvr",
+    "title": "OpenMOSS Releases ETA-RL-27B, an Open-Weight 27B Robot Agent Trained Purely Through Simulation Reinforcement Learning With Zero Human Demonstrations",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "OpenMOSS has published Apache 2.0-licensed weights and code for ETA-RL-27B, a 27-billion-parameter multimodal embodied agent fine-tuned from Qwen3.8-27B using simulation RLVR—reporting major benchmark jumps that await independent reproduction.",
+    "keyTakeaways": [
+      "OpenMOSS released ETA-RL-27B on Hugging Face under the Apache 2.0 licence alongside its OpenETA-RL GitHub repository, offering an ungated 54.71 GB BF16 checkpoint fine-tuned from Qwen3.8-27B.",
+      "The team says the robot agent learned purely via end-to-end reinforcement learning with verifiable rewards (RLVR) across 186 simulation tasks, without any recorded human teleoperation demonstrations.",
+      "OpenMOSS reports 79.27% success on Full-Bench (up from 11.2% for the base model), 76.00% on unseen VLABench, and 82.2% combined on LIBERO-Pro and LIBERO-Pro2—though all figures are self-reported and have not yet been independently reproduced."
+    ],
+    "body": [
+      "One of the biggest bottlenecks in robotics AI has been data collection: training general-purpose manipulation policies typically requires thousands of hours of expensive, labour-intensive human teleoperation demonstrations. On December 26–27, 2026, the OpenMOSS research team challenged that assumption by releasing ETA-RL-27B, an open-weight 27-billion-parameter multimodal embodied agent that the group says was trained purely through simulation reinforcement learning with verifiable rewards (RLVR) and zero human demonstrations.",
+      "As documented by TSN Media from the release materials, ETA-RL-27B is fine-tuned from Qwen3.8-27B and published as an ungated, unquantised BF16 checkpoint (labelled RL Step 436) on Hugging Face under the permissive Apache 2.0 licence. The full checkpoint spans eight safetensors shards totalling 54.71 GB (50.96 GiB), meaning local deployment requires high-VRAM workstation or server hardware. OpenMOSS simultaneously published the OpenETA-RL code repository on GitHub and a companion draft model named ETA-RL-27B-DSpine.",
+      "The core technical claim centres on how the agent acquires manipulation skills. Instead of imitating human-recorded trajectories, ETA-RL-27B trained on 186 simulated tasks where task completion can be checked automatically by programmatic reward signals—mirroring the verifiable-reward reinforcement learning paradigm that drove major reasoning leaps in language and coding models over the past two years.",
+      "On internal evaluations reported by OpenMOSS, the jump over the base checkpoint is substantial. Across Full-Bench—a suite of 438 simulation tasks—ETA-RL-27B succeeded in 1,736 of 2,190 episodes (79.27%), compared with 11.2% for the base model. On the unseen, out-of-distribution VLABench five-track suite, success rose from 23.89% (59 of 247) to 76.00% (190 of 250). On 200 unseen perturbation tasks spanning LIBERO-Pro and LIBERO-Pro2, OpenMOSS reported a combined 82.2% success rate, broken down into 81.25% on LIBERO-Pro (650 of 800) and 86.00% on LIBERO-Pro2 (172 of 200), alongside claimed transfers to a physical robot arm.",
+      "Crucially, every benchmark number currently comes directly from OpenMOSS, and independent robotics labs have not yet reproduced the results on third-party hardware setups. Sim-to-real transfer in manipulation—handling lighting changes, deformable objects, and sensor noise—remains notoriously unforgiving once models leave controlled test rigs.",
+      "Even so, releasing full Apache 2.0 weights and training code lowers the barrier for academic labs and robotics startups in India and worldwide. Teams at IITs, IISc, and warehouse-automation startups that lack multi-million-dollar teleoperation fleets can now inspect, audit, and fine-tune a 27B RLVR-trained embodied checkpoint directly on their own simulation pipelines."
+    ],
+    "date": "2026-12-28",
+    "publishedIso": "2026-12-28T06:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/openmoss-eta-rl-27b-open-weight-robot-agent-simulation-rlvr.jpg",
+    "imageAlt": "Industrial KUKA robotic arm in operation",
+    "imageCredit": "Photo: Oleg Yunakov · CC BY-SA 4.0, via Wikimedia Commons",
+    "tags": [
+      "OpenMOSS",
+      "Robotics AI",
+      "RLVR",
+      "Open Source AI",
+      "Embodied AI"
+    ],
+    "sourceName": "TSN Media",
+    "sourceUrl": "https://tsnmedia.org/openmoss-eta-rl-27b-robot-agent/",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "mistral-discovery-open-science-ai-team-cern-cnrs-inria",
+    "title": "Mistral AI Launches 'Mistral Discovery' Open Science Research Team, Partnering With CERN, CNRS, and INRIA on Sovereign Scientific AI Models",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "summary": "French AI lab Mistral AI has formally unveiled Mistral Discovery, a Bell Labs-inspired scientific research division collaborating with CERN, CNRS, and INRIA to build open physical simulation models and compact frontier reasoning tools for scientists.",
+    "keyTakeaways": [
+      "Mistral AI launched Mistral Discovery, a dedicated scientific research unit currently comprising around a dozen scientists with plans to expand significantly, focused on open and reproducible AI tools for physics, chemistry, materials, and clean energy.",
+      "With CERN, Mistral signed a statement of intent to build a specialised Large Physics Model trained on billions of simulated Large Hadron Collider (LHC) collisions to aid particle physics and next-generation detector design.",
+      "Mistral says its compact open-weight models—Mistral 5 Flash and Nano—are designed to run on academic hardware and even single laptops rather than locking scientific discovery behind proprietary hyperscaler paywalls."
+    ],
+    "body": [
+      "As frontier AI labs increasingly pitch closed, cloud-hosted models as automated scientific assistants, French AI developer Mistral AI is staking out an explicitly open alternative. In an official announcement on December 22, 2026 that has drawn fresh attention across the European and global research community this week, the company unveiled Mistral Discovery—a dedicated scientific research team and external partnership initiative modelled in the spirit of Bell Labs.",
+      "Mistral framed the launch around what it calls scientific sovereignty: the principle that breakthroughs in mathematics, physics, and computer science should not depend on proprietary APIs controlled by a handful of hyperscalers who decide what researchers are permitted to run or inspect. According to Mistral, the Discovery unit has already been operating quietly for several months with roughly a dozen scientists and will expand substantially over the next year, backed by Mistral's engineering and compute infrastructure.",
+      "Rather than focusing only on literature summaries or routine lab automation, Mistral Discovery is pursuing two tracks: building new AI-powered physical simulation instruments and advancing compact open-weight reasoning models. On the simulation side, the team is targeting quantum matter, molecular dynamics, chemical engineering, clean energy, and drug discovery, collaborating with public European research powerhouses including France's CNRS and INRIA as well as CERN.",
+      "With CERN, Mistral signed a statement of intent to develop a specialised Large Physics Model pretrained on billions of simulated Large Hadron Collider (LHC) particle collisions, aimed at accelerating particle physics analysis and informing the design of future detectors. On the reasoning side, Mistral says its Discovery researchers are working directly with core model teams so frontier scientific reasoning can run cheaply on university clusters—and even on a single laptop. Mistral highlighted its Mistral 5 Flash and Nano open-weight models as leading open-weight benchmarks in physics and mathematics such as CritPt and RiemannBench while remaining seven times smaller than competing open-weight model Kimi K3.1.",
+      "While statements of intent with institutions like CERN are early-stage research frameworks rather than commercial deployment contracts, the contrast with closed scientific AI platforms is clear. Reproducibility is foundational to peer-reviewed science: when a model's weights, versioning, and inference environment can be inspected and run locally inside a university lab, findings can be audited years later even if a commercial API is retired.",
+      "For Indian scientific institutions—including IITs, IISERs, TIFR, and researchers under the National Quantum Mission and IndiaAI compute initiative—open-weight scientific models that run on modest local clusters represent a practical force multiplier, reducing dependence on costly foreign API credits for computational physics, materials discovery, and mathematical modelling."
+    ],
+    "date": "2026-12-28",
+    "publishedIso": "2026-12-28T06:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/mistral-discovery-open-science-ai-team-cern-cnrs-inria.jpg",
+    "imageAlt": "Optical fibres and detector cabling at CERN",
+    "imageCredit": "Photo: µµ · CC BY-SA 2.0, via Flickr",
+    "tags": [
+      "Mistral AI",
+      "Mistral Discovery",
+      "CERN",
+      "Open Science",
+      "AI Research"
+    ],
+    "sourceName": "Mistral AI",
+    "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
     "slug": "india-it-sector-2027-inflection-ai-disruption-h1b-costs-low-single-digit-growth",
     "title": "India's $315 Billion IT Industry Heads Into 2027 at an Inflection Point as AI Disrupts the Headcount Model and US Visa Costs Rise",
     "category": "ai",
@@ -37,7 +230,7 @@
     "sourceUrl": "https://www.business-standard.com/industry/news/it-sector-faces-ai-led-disruption-as-growth-slows-visa-curbs-raise-costs-126122700152_1.html",
     "verifiedAt": "2026-12-28T00:30:00+05:30",
     "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
-    "featured": true
+    "featured": false
   },
   {
     "slug": "india-ai-driven-cyber-threats-2026-cert-in-1-075-million-incidents-first-half",

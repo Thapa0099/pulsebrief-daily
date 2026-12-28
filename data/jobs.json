@@ -1,5 +1,893 @@
 [
   {
+    "slug": "iit-tirupati-jrf-computer-vision-ml-recruitment-2026",
+    "title": "IIT Tirupati Junior Research Fellow (JRF) Recruitment 2026 — Computer Vision & Machine Learning (1 Post)",
+    "company": "Indian Institute of Technology (IIT) Tirupati — Centre for Sponsored Research and Consultancy (CSRC)",
+    "location": "Tirupati, Andhra Pradesh",
+    "state": "Andhra Pradesh",
+    "type": "CONTRACTOR",
+    "typeLabel": "IIT Project · Temporary",
+    "category": "Engineering Jobs",
+    "jobCategory": "Engineering Jobs",
+    "vacancies": "1 (Junior Research Fellow — Department of Chemical Engineering)",
+    "qualification": "M.E/M.Tech/MS(R) or 5-year Integrated Master's/Dual Degree in Engineering; or 4-year B.Tech/B.E from a CFTI with CGPA >= 8.0 (7.5 EWS/OBC-NCL, 7.0 SC/ST/PwD); or 4-year B.Tech/B.E with CGPA >= 7.0 and valid GATE score",
+    "startDate": "23 December 2026",
+    "lastDate": "07 January 2027 (5:00 PM)",
+    "lastDateIso": "2027-01-07",
+    "applyMode": "Online",
+    "summary": "IIT Tirupati's Centre for Sponsored Research and Consultancy (CSRC) has invited online applications under Advt/IITT/CSRC/26-27/17 dated 23 December 2026 for 1 Junior Research Fellow (JRF) post in the Department of Chemical Engineering on an Indian Knowledge Systems (IKS) Division, Ministry of Education sponsored project on computer vision and machine learning for healthcare diagnostics. Selected candidate receives Rs. 37,000 + HRA per month; online applications close on 07 January 2027 at 5:00 PM.",
+    "requirements": [
+      "M.E/M.Tech/MS(R) in Engineering or 5-year Integrated Master's / B.Tech + M.Tech Dual Degree; OR 4-year Bachelor's degree from a CFTI with minimum CGPA 8.0/10 (7.5 for EWS/OBC-NCL, 7.0 for SC/ST/PwD); OR 4-year Bachelor's degree from a recognised university with minimum CGPA 7.0/10 (6.5 EWS/OBC-NCL, 6.0 SC/ST/PwD) and a valid GATE score.",
+      "Preferred disciplines: Chemical, Mechanical, Electrical, Computer Science or equivalent.",
+      "Proficiency in Python programming and strong interest in linear algebra, probability, computer vision, machine learning, and deep learning.",
+      "Age limit: Below 30 years as on the last date of application (07 January 2027)."
+    ],
+    "applyUrl": "https://forms.gle/RB9ud9CJg3jLXWFS9",
+    "advtNo": "Advt/IITT/CSRC/26-27/17 (Dated 23-12-2026)",
+    "orgSite": "https://iittp.ac.in",
+    "about": [
+      "Indian Institute of Technology (IIT) Tirupati has advertised a sponsored research fellowship under Project No. CHE2526006MOEXTRIV titled 'Development of a Computer vision based diagnostic system for Tailabindu Pariksha', funded by the Indian Knowledge Systems Division (IKS) of the Ministry of Education, Government of India.",
+      "The role is hosted in the Department of Chemical Engineering under Principal Investigator Dr. Trivikram Nallamilli and focuses on building computer vision models for healthcare applications, analysing experimental datasets, and preparing technical reports.",
+      "The engagement is for a maximum tenure of one year, with the selected candidate required to join within two weeks of accepting the offer."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post",
+        "Department",
+        "Vacancies",
+        "Consolidated Pay",
+        "Tenure"
+      ],
+      "rows": [
+        [
+          "Junior Research Fellow (JRF)",
+          "Chemical Engineering (CV/ML/DL)",
+          "1",
+          "Rs. 37,000 + HRA per month",
+          "1 Year (Maximum)"
+        ]
+      ]
+    },
+    "eligibilityIntro": "Indian nationals with postgraduate engineering degrees or high-CGPA/GATE-qualified B.Tech degrees in Chemical, Mechanical, Electrical, Computer Science, or allied branches with Python skills can apply online.",
+    "experience": [
+      "Proficiency in Python programming is required.",
+      "Strong grounding in linear algebra, probability, machine learning, and deep learning is expected."
+    ],
+    "ageLimit": [
+      "Below 30 years as on the last date of application (07 January 2027)."
+    ],
+    "payAndTenure": [
+      "Consolidated Monthly Salary: Rs. 37,000 + HRA (as per applicable rules).",
+      "Maximum Tenure: 1 year; IIT Tirupati reserves the right to discontinue with 1 month's notice if performance is unsatisfactory."
+    ],
+    "selectionProcess": [
+      "Shortlisting of applications based on academic qualifications, Statement of Purpose (SoP), and relevant experience.",
+      "Interview (online or offline); shortlisted candidates will be notified by email only."
+    ],
+    "applicationFee": [
+      "No application fee is prescribed in the official notification."
+    ],
+    "howToApply": [
+      "Compile a detailed CV, scanned copies of all marksheets and certificates from Class X onwards, and a brief Statement of Purpose (SoP) into a single PDF file.",
+      "Submit the compiled PDF through the official IIT Tirupati application form link on or before 07 January 2027 (5:00 PM).",
+      "For queries, candidates may email csrc_recruitment@iittp.ac.in."
+    ],
+    "documentsRequired": [
+      "Detailed Curriculum Vitae (CV) specifying qualifications and experience.",
+      "Scanned copies of marksheets and degree certificates from Class X onwards.",
+      "Brief Statement of Purpose (SoP) and GATE scorecard / category certificate (if applicable), merged into a single PDF."
+    ],
+    "importantInstructions": [
+      "No TA/DA will be paid for attending the interview.",
+      "Selected candidates must join duty within two weeks of accepting the offer."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Date",
+          "23 December 2026"
+        ],
+        [
+          "Last Date to Apply Online",
+          "07 January 2027 (by 5:00 PM)"
+        ],
+        [
+          "Interview Date",
+          "To be intimated by email to shortlisted candidates"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "IIT Tirupati Official Notification PDF (Advt/IITT/CSRC/26-27/17)",
+        "detail": "Complete eligibility, project details & instructions",
+        "url": "https://files.iittp.ac.in/2027/recruitment/project/AdvtIITTCSRC26-2717.pdf"
+      },
+      {
+        "label": "Apply Online (Official Application Form)",
+        "detail": "Upload single compiled PDF by 07 January 2027, 5:00 PM",
+        "url": "https://forms.gle/RB9ud9CJg3jLXWFS9"
+      },
+      {
+        "label": "IIT Tirupati Official Website",
+        "detail": "iittp.ac.in",
+        "url": "https://iittp.ac.in"
+      }
+    ],
+    "salaryLd": {
+      "@type": "MonetaryAmount",
+      "currency": "INR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 37000,
+        "maxValue": 37000,
+        "unitText": "MONTH"
+      }
+    },
+    "seoTitle": "IIT Tirupati JRF Recruitment 2026: Computer Vision & ML Project Fellowship (Rs. 37,000 + HRA) | PulseBrief Daily",
+    "seoDescription": "IIT Tirupati invites online applications for Junior Research Fellow (Computer Vision & ML) at Rs. 37,000 + HRA/month. Check eligibility, GATE norms & last date 07 Jan 2027.",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "postedDate": "2026-12-28",
+    "official": true,
+    "country": "IN"
+  },
+  {
+    "slug": "rites-dgm-civil-tunnel-construction-specialist-recruitment-2026",
+    "title": "RITES Limited DGM (Civil – Tunnel Construction Specialist) Recruitment 2026 — Regular Post (Rs. 70,000–2,00,000)",
+    "company": "RITES Limited (Navratna CPSE, Ministry of Railways)",
+    "location": "Gurugram, Haryana / All India",
+    "state": "Haryana",
+    "type": "FULL_TIME",
+    "typeLabel": "Railway CPSE · Regular",
+    "category": "Railway Jobs",
+    "jobCategory": "Railway Jobs",
+    "vacancies": "1 (UR — Deputy General Manager, Civil – Tunnel Construction Specialist)",
+    "qualification": "Full-time Bachelor's degree in Civil Engineering with 11 years post-qualification experience in supervision and management of tunnel construction",
+    "startDate": "23 December 2026",
+    "lastDate": "27 January 2027",
+    "lastDateIso": "2027-01-27",
+    "applyMode": "Online",
+    "summary": "RITES Limited, a Navratna CPSE under the Ministry of Railways, has released VC No. RG/02-R2/26 for regular recruitment of 1 Deputy General Manager (Civil – Tunnel Construction Specialist) in the IDA pay scale of Rs. 70,000–2,00,000. Eligible civil engineering graduates with 11 years of tunnel construction experience can apply online from 23 December 2026 to 27 January 2027.",
+    "requirements": [
+      "Full-time Bachelor's degree in Civil Engineering from a recognised university/institution.",
+      "Minimum 11 years of post-qualification experience in supervision and management of tunnel construction.",
+      "Candidates from Central/State Govt/PSU/Autonomous bodies in CDA/IDA scales must have at least 2 years in Rs. 60,000–1,80,000 (IDA) or Level-11 (7th CPC CDA) or equivalent.",
+      "Maximum age limit: 41 years as on 27 January 2027 (cut-off date)."
+    ],
+    "applyUrl": "https://www.rites.com",
+    "advtNo": "VC No. RG/02-R2/26",
+    "orgSite": "https://www.rites.com",
+    "about": [
+      "RITES Limited, headquartered at Shikhar, Sector-29, Gurugram, is a Navratna Central Public Sector Enterprise under the Ministry of Railways specialising in transport, infrastructure, and engineering consultancy.",
+      "Under Vacancy Circular No. RG/02-R2/26, RITES is recruiting a regular Deputy General Manager (Civil – Tunnel Construction Specialist) to lead tunnel supervision and infrastructure management assignments.",
+      "All eligibility parameters including age and post-qualification experience are reckoned as on the closing date of 27 January 2027."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "VC No.",
+        "Post Name",
+        "Category",
+        "Vacancies",
+        "Max Age",
+        "IDA Pay Scale"
+      ],
+      "rows": [
+        [
+          "RG/02-R2/26",
+          "Deputy General Manager (Civil – Tunnel Construction Specialist)",
+          "UR",
+          "1",
+          "41 Years",
+          "Rs. 70,000 – 2,00,000"
+        ]
+      ]
+    },
+    "eligibilityIntro": "Experienced civil engineers with 11 years in tunnel construction supervision and management (including required pay-scale residency for PSU/Govt candidates) are eligible to apply online on the RITES Careers portal.",
+    "experience": [
+      "Minimum 11 years of post-qualification work experience in supervision and management of tunnel construction.",
+      "For CDA/IDA scale candidates: at least 2 years in Rs. 60,000–1,80,000 (IDA) or Pay Matrix Level-11 (CDA)."
+    ],
+    "ageLimit": [
+      "Maximum age: 41 years as on 27 January 2027.",
+      "Age relaxation as applicable under Government of India / RITES norms."
+    ],
+    "payAndTenure": [
+      "IDA Pay Scale: Rs. 70,000–2,00,000 plus applicable perks, allowances, and benefits as per RITES rules.",
+      "Regular appointment under RITES Limited."
+    ],
+    "selectionProcess": [
+      "Written test (where applicable as per RITES norms) followed by scrutiny of uploaded documents.",
+      "Shortlisted candidates will be called for document verification and personal interview."
+    ],
+    "applicationFee": [
+      "General / OBC candidates: Rs. 600 + applicable taxes.",
+      "EWS / SC / ST / PwD candidates: Rs. 300 + applicable taxes (payable online)."
+    ],
+    "howToApply": [
+      "Visit the official RITES website at https://www.rites.com and open the Career / Online Registration section.",
+      "Register against VC No. RG/02-R2/26, fill out the online application form, upload required educational and experience documents, and pay the applicable fee.",
+      "Submit the online application on or before 27 January 2027 and retain a printout for interview verification."
+    ],
+    "documentsRequired": [
+      "B.E./B.Tech Civil Engineering degree certificate and marksheets.",
+      "Detailed experience certificates covering 11 years in tunnel construction and pay-scale proof.",
+      "Date of birth proof, photo ID, and category/PwD certificate (if applicable)."
+    ],
+    "importantInstructions": [
+      "All eligibility criteria are calculated as on 27 January 2027.",
+      "For payment gateway queries, candidates may contact the helpline listed in the official notification (011-33557000 Ext. 13221 / pg.service@hdfc.bank.in)."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Online Application & Fee Payment Start",
+          "23 December 2026"
+        ],
+        [
+          "Last Date for Online Application & Fee Payment",
+          "27 January 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "RITES Official Notification PDF (VC No. RG/02-R2/26)",
+        "detail": "Complete eligibility, pay scale, fee & selection process",
+        "url": "https://rites.com/Upload/Career/Rg_02-r2_adv_hindi_pdf-2026-Dec-23-23-27-45.pdf"
+      },
+      {
+        "label": "RITES Official Website — Careers & Apply Online",
+        "detail": "rites.com",
+        "url": "https://www.rites.com"
+      }
+    ],
+    "salaryLd": {
+      "@type": "MonetaryAmount",
+      "currency": "INR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 70000,
+        "maxValue": 200000,
+        "unitText": "MONTH"
+      }
+    },
+    "seoTitle": "RITES DGM Civil Tunnel Specialist Recruitment 2026: Regular Post (Rs. 70,000–2,00,000) | PulseBrief Daily",
+    "seoDescription": "RITES Limited (VC No. RG/02-R2/26) invites online applications for regular DGM (Civil – Tunnel Construction Specialist). Check eligibility, fee & last date 27 Jan 2027.",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "postedDate": "2026-12-28",
+    "official": true,
+    "country": "IN"
+  },
+  {
+    "slug": "rvnl-sr-dgm-dgm-sr-manager-electrical-deputation-secunderabad-2026",
+    "title": "RVNL Sr. DGM / DGM / Sr. Manager (Electrical) Recruitment 2026 on Deputation — Secunderabad (1 Post)",
+    "company": "Rail Vikas Nigam Limited (RVNL)",
+    "location": "Secunderabad, Telangana",
+    "state": "Telangana",
+    "type": "CONTRACTOR",
+    "typeLabel": "Railway PSU · Deputation",
+    "category": "Railway Jobs",
+    "jobCategory": "Railway Jobs",
+    "vacancies": "1 (Sr. Deputy General Manager / Deputy General Manager / Senior Manager — Electrical)",
+    "qualification": "Serving officers in Electrical Department holding substantive CDA/IDA grades as specified for Sr. DGM (Level-12/E-5), DGM (Level-11/E-4), or Sr. Manager (Level-10/E-3)",
+    "startDate": "22 December 2026",
+    "lastDate": "21 January 2027",
+    "lastDateIso": "2027-01-21",
+    "applyMode": "Offline / Email Advance Copy",
+    "summary": "Rail Vikas Nigam Limited (RVNL) has issued Vacancy Notice No. 2026/RVNL/74-ELEC dated 22 December 2026 for 1 post of Sr. DGM / DGM / Sr. Manager (Electrical) on deputation at Secunderabad for a 5-year tenure. Eligible serving officers below 56 years must apply through proper channel with an advance PDF copy emailed to rvnl.deputation@rvnl.org within 30 days (by 21 January 2027).",
+    "requirements": [
+      "For Sr. DGM (Level-12 CDA / E-5 IDA Rs. 80,000–2,20,000): Substantive analogous grade, or Level-11, or Level-10 with 10 years Group 'B' Gazetted service, or 4 years in IDA E-4 (Rs. 70,000–2,00,000).",
+      "For DGM (Level-11 CDA / E-4 IDA Rs. 70,000–2,00,000): Substantive analogous grade, or Level-10/8 Group 'B' with 4 years Gazetted service, or 4 years in IDA E-3 (Rs. 60,000–1,80,000).",
+      "For Sr. Manager (Level-10 CDA / E-3 IDA Rs. 60,000–1,80,000): Substantive analogous grade, or Level-8 Group 'B' Gazetted, or 4 years in IDA E-2 (Rs. 50,000–1,60,000).",
+      "Age limit: Below 56 years as on the closing date of the vacancy notice."
+    ],
+    "applyUrl": "https://www.rvnl.org",
+    "advtNo": "Vacancy Notice No. 2026/RVNL/74-ELEC (RVNL/2026/INDENT/6/1, Dated 22.12.2026)",
+    "orgSite": "https://www.rvnl.org",
+    "about": [
+      "Rail Vikas Nigam Limited (RVNL), a Navratna CPSE under the Ministry of Railways, executes rail infrastructure, electrification, metro, and multimodal projects across India.",
+      "Vacancy Notice No. 2026/RVNL/74-ELEC invites applications on deputation basis for 1 Electrical Department officer at Secunderabad for a five-year duration, subject to government exemption norms.",
+      "Preference is given to officers with experience in planning, execution, and management of infrastructure projects."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post",
+        "Department",
+        "Location",
+        "Vacancies",
+        "Tenure",
+        "Pay"
+      ],
+      "rows": [
+        [
+          "Sr. DGM / DGM / Sr. Manager",
+          "Electrical",
+          "Secunderabad",
+          "1",
+          "5 Years (Deputation)",
+          "Parent Pay + Deputation Allowance"
+        ]
+      ]
+    },
+    "eligibilityIntro": "Serving Railway / Government / PSU Electrical officers meeting substantive CDA or IDA grade criteria and aged below 56 years are eligible to apply through proper channel.",
+    "experience": [
+      "Preference will be given to candidates having experience in planning, execution, and management of infrastructure projects."
+    ],
+    "ageLimit": [
+      "Below 56 years as on the closing date (21 January 2027)."
+    ],
+    "payAndTenure": [
+      "Scale of Pay: Parent Pay plus Deputation Allowance on deputation.",
+      "Duration: 5 years subject to government approval for exemption to RVNL from the rule of immediate absorption."
+    ],
+    "selectionProcess": [
+      "Screening of applications forwarded through proper channel along with Vigilance/DAR clearance and last 5 years APAR gradings.",
+      "Shortlisting and selection as per RVNL deputation norms."
+    ],
+    "applicationFee": [
+      "No application fee is required."
+    ],
+    "howToApply": [
+      "Download the prescribed deputation proforma from www.rvnl.org (Career -> Jobs).",
+      "Submit the duly filled and signed application through proper channel (controlling officer / Zonal Railways) with Vigilance/DAR clearance and last 5 years APAR gradings.",
+      "Send a scanned PDF advance copy directly via email to rvnl.deputation@rvnl.org within 30 days of issue (by 21 January 2027)."
+    ],
+    "documentsRequired": [
+      "Duly filled and signed prescribed deputation proforma.",
+      "Vigilance / DAR clearance certificate forwarded by controlling officer.",
+      "Last 5 years APAR gradings."
+    ],
+    "importantInstructions": [
+      "Cut-off date for age and eligibility is reckoned as on the closing date of the vacancy notice (21 January 2027).",
+      "Both proper-channel forwarding and advance email copy to rvnl.deputation@rvnl.org are required."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Vacancy Notice Issue Date",
+          "22 December 2026"
+        ],
+        [
+          "Closing Date (30 Days from Issue)",
+          "21 January 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "RVNL Official Vacancy Notice PDF (2026/RVNL/74-ELEC)",
+        "detail": "Eligibility grades, tenure & proforma instructions",
+        "url": "https://rvnl.org/RVNL_cms/uploads/careers/74_elec.pdf"
+      },
+      {
+        "label": "RVNL Official Website — Career / Jobs",
+        "detail": "rvnl.org",
+        "url": "https://www.rvnl.org"
+      }
+    ],
+    "salaryLd": {
+      "@type": "MonetaryAmount",
+      "currency": "INR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 60000,
+        "maxValue": 220000,
+        "unitText": "MONTH"
+      }
+    },
+    "seoTitle": "RVNL Electrical Recruitment 2026 (Secunderabad): Sr. DGM / DGM / Sr. Manager on Deputation | PulseBrief Daily",
+    "seoDescription": "RVNL Vacancy Notice 2026/RVNL/74-ELEC: Apply for Sr. DGM / DGM / Sr. Manager (Electrical) on deputation at Secunderabad. Check CDA/IDA grades & closing date 21 Jan 2027.",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "postedDate": "2026-12-28",
+    "official": true,
+    "country": "IN"
+  },
+  {
+    "slug": "drdo-dgmcc-delhi-consultant-recruitment-2026",
+    "title": "DRDO (Office of DG MED & CoS, Delhi) Consultant Recruitment 2026 — Administrative/Secretariat (1 Post)",
+    "company": "Defence Research and Development Organisation (DRDO), Ministry of Defence",
+    "location": "Timarpur, Delhi",
+    "state": "Delhi",
+    "type": "CONTRACTOR",
+    "typeLabel": "Defence · Retired Govt Contract",
+    "category": "Police/Defence Jobs",
+    "jobCategory": "Police/Defence Jobs",
+    "vacancies": "1 (Post Code 2026/DG(MCC)/363 — Administrative/Secretariat)",
+    "qualification": "Retired Central/State Government official (Pay Level 10 or equivalent; or retired with 5 yrs in Level 7 / 4 yrs in Level 8 / 2 yrs in Level 9), Graduate in any discipline with procurement, budget, GeM & stores management experience",
+    "startDate": "23 December 2026",
+    "lastDate": "13 January 2027",
+    "lastDateIso": "2027-01-13",
+    "applyMode": "Offline",
+    "summary": "DRDO's Office of Director General (MED & CoS) at SSPL Complex, Timarpur, Delhi has issued Advt. No. DRDO/DGMCC/09/01/2026/363 inviting applications from retired Central/State Government officials for 1 Administrative/Secretariat Consultant post on a 1-year extendable contract. Maximum age is 63 years and applications close within 21 days of publication (13 January 2027).",
+    "requirements": [
+      "Retired from Central/State Government in Pay Level 10 or equivalent, OR retired after serving at least 5 years in Pay Level 7, 4 years in Pay Level 8, or 2 years in Pay Level 9.",
+      "Graduate in any discipline with practical experience in Procurement, Budget, Project Expenditure, GeM activities, and Stores Management (DRDO exposure preferred).",
+      "Adequate computer proficiency related to assigned secretariat and procurement duties.",
+      "Maximum age limit: 63 years as on the closing date of application."
+    ],
+    "applyUrl": "https://www.drdo.gov.in",
+    "advtNo": "DRDO/DGMCC/09/01/2026/363 (Opening Date: 23 Dec 2026)",
+    "orgSite": "https://www.drdo.gov.in",
+    "about": [
+      "The Office of Director General (MED & CoS), Defence Research and Development Organisation (DRDO), Ministry of Defence, located at SSPL Complex, Timarpur, Delhi-110054, has invited offline applications for engaging a retired government official as Consultant.",
+      "The engagement (Post Code 2026/DG(MCC)/363) is initially for one year and extendable as per DRDO norms.",
+      "Retired officials with prior DRDO procurement and administrative experience are accorded preference during selection."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Code",
+        "Category",
+        "Retired Pay Level",
+        "Vacancies",
+        "Location",
+        "Tenure"
+      ],
+      "rows": [
+        [
+          "2026/DG(MCC)/363",
+          "Administrative / Secretariat",
+          "Level 10 / 9 / 8 / 7 (7th CPC)",
+          "1",
+          "Timarpur, Delhi",
+          "1 Year (Extendable)"
+        ]
+      ]
+    },
+    "eligibilityIntro": "Retired Central or State Government graduates in Pay Levels 7–10 with hands-on procurement, GeM, budget, and stores management experience can submit offline applications.",
+    "experience": [
+      "Relevant experience in Procurement, Budget, Project Expenditure, GeM portal activities, and Stores Management.",
+      "Preference for candidates with prior work experience in DRDO."
+    ],
+    "ageLimit": [
+      "Maximum age limit: 63 years as on the closing date of application (13 January 2027)."
+    ],
+    "payAndTenure": [
+      "For pensioners: Fixed monthly remuneration calculated by deducting basic pension from pay drawn at retirement (unchanged during the contract term), plus applicable conveyance allowance as per norms.",
+      "Tenure: Initially 1 year, extendable as per DRDO rules."
+    ],
+    "selectionProcess": [
+      "Scrutiny of applications and shortlisting based on eligibility and relevant DRDO/government experience.",
+      "Interview / interaction conducted by the DRDO selection committee."
+    ],
+    "applicationFee": [
+      "No application fee is required."
+    ],
+    "howToApply": [
+      "Download the official notification and prescribed application format from drdo.gov.in.",
+      "Fill in the application form, attach self-attested copies of PPO, retirement order, educational certificates, and experience documents.",
+      "Send the completed application to the Office of Director General (MED & CoS), DRDO, SSPL Complex, Timarpur, Delhi-110054 within 21 days from 23 December 2026 (by 13 January 2027)."
+    ],
+    "documentsRequired": [
+      "Completed application in prescribed DRDO proforma.",
+      "Copy of Pension Payment Order (PPO) / Last Pay Certificate and retirement proof.",
+      "Copies of graduation certificate, experience records, and identity proof."
+    ],
+    "importantInstructions": [
+      "Incomplete applications or those received after the 21-day closing deadline will not be entertained.",
+      "Remuneration carries no annual increment during the contract period."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Opening Date",
+          "23 December 2026"
+        ],
+        [
+          "Closing Date (21 Days from Publication)",
+          "13 January 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "DRDO DGMCC Consultant Official Notification PDF",
+        "detail": "Advt. No. DRDO/DGMCC/09/01/2026/363 & Application Proforma",
+        "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/AdvtMCC_Consultant24122026.pdf"
+      },
+      {
+        "label": "DRDO Official Website",
+        "detail": "drdo.gov.in",
+        "url": "https://www.drdo.gov.in"
+      }
+    ],
+    "seoTitle": "DRDO DGMCC Delhi Consultant Recruitment 2026: Administrative Post (Last Date 13 Jan 2027) | PulseBrief Daily",
+    "seoDescription": "DRDO Office of DG (MED & CoS), Timarpur, Delhi invites retired govt officials for 1 Administrative Consultant post. Check eligibility, remuneration & deadline 13 Jan 2027.",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "postedDate": "2026-12-28",
+    "official": true,
+    "country": "IN"
+  },
+  {
+    "slug": "drdo-rci-hyderabad-technical-consultant-recruitment-2026",
+    "title": "DRDO RCI Hyderabad Consultant (Technical) Recruitment 2026 — Level 13/13A Retired Official (1 Post)",
+    "company": "DRDO — Research Centre Imarat (RCI), Hyderabad",
+    "location": "Hyderabad, Telangana",
+    "state": "Telangana",
+    "type": "CONTRACTOR",
+    "typeLabel": "Defence R&D · Contract",
+    "category": "Police/Defence Jobs",
+    "jobCategory": "Police/Defence Jobs",
+    "vacancies": "1 (Post Code 2026/RCI/387 — Technical Consultant)",
+    "qualification": "Retired official from Central/State Govt, PSU, Autonomous Body, or Govt R&D Organisation in Pay Level 13 / 13A with domain technical experience as per TOR",
+    "startDate": "23 December 2026",
+    "lastDate": "12 January 2027",
+    "lastDateIso": "2027-01-12",
+    "applyMode": "Offline",
+    "summary": "Research Centre Imarat (RCI), DRDO at Dr. APJ Abdul Kalam Missile Complex, Hyderabad has issued Advt. No. RCI/HRD/2026/Consultant/387 dated 23 December 2026 for 1 Technical Consultant post (Pay Level 13/13A retired officials) on a 1-year extendable contract. Eligible retired officers aged up to 63 years can submit offline applications by 12 January 2027.",
+    "requirements": [
+      "Retired from Central/State Government, PSUs, Autonomous Bodies, or Government R&D Organisations in Pay Level 13 / 13A.",
+      "Practical technical knowledge and experience matching the Terms of Reference (Appendix-A of the notification).",
+      "Strong oral and written communication skills; prior DRDO experience receives preference.",
+      "Maximum age limit: 63 years as on 12 January 2027."
+    ],
+    "applyUrl": "https://www.drdo.gov.in",
+    "advtNo": "RCI/HRD/2026/Consultant/387 (Dated 23 Dec 2026)",
+    "orgSite": "https://www.drdo.gov.in",
+    "about": [
+      "Research Centre Imarat (RCI), part of the Dr. APJ Abdul Kalam Missile Complex at Vignyana Kancha, Hyderabad, is a premier DRDO laboratory under the Ministry of Defence.",
+      "Under Circular No. RCI/HRD/2026/Consultant/387, RCI invites retired senior technical officials (Level 13/13A) for a one-year short-term contract consultancy (Post Code 2026/RCI/387), extendable as per DRDO norms."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Code",
+        "Category",
+        "Retired Pay Level",
+        "Vacancies",
+        "Location",
+        "Tenure"
+      ],
+      "rows": [
+        [
+          "2026/RCI/387",
+          "Technical",
+          "Level 13 / 13A",
+          "1",
+          "RCI, Hyderabad",
+          "1 Year (Extendable)"
+        ]
+      ]
+    },
+    "eligibilityIntro": "Retired Level 13 / 13A officials from Central/State Government, PSUs, Autonomous Bodies, or Government R&D laboratories can apply in the prescribed Annexure-II format.",
+    "experience": [
+      "Domain technical experience as specified in Appendix-A (Terms of Reference) of the official RCI notification.",
+      "Retired DRDO scientists/officers are accorded preference."
+    ],
+    "ageLimit": [
+      "Maximum age limit: 63 years as on the closing date (12 January 2027)."
+    ],
+    "payAndTenure": [
+      "For pensioners: Fixed monthly remuneration equal to last pay drawn minus basic pension, plus conveyance allowance as per DRDO/GoI norms.",
+      "Tenure: One year, extendable as per norms."
+    ],
+    "selectionProcess": [
+      "Shortlisting of offline applications based on technical profile and TOR fit.",
+      "Selection by DRDO RCI committee."
+    ],
+    "applicationFee": [
+      "No application fee is required."
+    ],
+    "howToApply": [
+      "Download the official circular and Annexure-II application format from drdo.gov.in.",
+      "Send the filled application with copies of supporting documents to Research Centre Imarat (RCI), Dr. APJ Abdul Kalam Missile Complex, Vignyana Kancha, Hyderabad – 500069 on or before 12 January 2027."
+    ],
+    "documentsRequired": [
+      "Filled application form in Annexure-II format.",
+      "Copy of PPO, retirement order, last pay certificate, and technical experience records."
+    ],
+    "importantInstructions": [
+      "Applications must reach RCI Hyderabad on or before 12 January 2027.",
+      "No annual increment applies to the fixed monthly consultancy remuneration."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "23 December 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "12 January 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "DRDO RCI Consultant Official Notification PDF (RCI/HRD/2026/Consultant/387)",
+        "detail": "Full Terms of Reference (Appendix-A) & Annexure-II format",
+        "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtRCI_cons23122026.pdf"
+      },
+      {
+        "label": "DRDO Official Website",
+        "detail": "drdo.gov.in",
+        "url": "https://www.drdo.gov.in"
+      }
+    ],
+    "seoTitle": "DRDO RCI Hyderabad Technical Consultant Recruitment 2026: Level 13/13A Post (Last Date 12 Jan 2027) | PulseBrief Daily",
+    "seoDescription": "DRDO Research Centre Imarat (RCI), Hyderabad invites retired Level 13/13A officials for 1 Technical Consultant post. Check TOR, age limit & deadline 12 Jan 2027.",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "postedDate": "2026-12-28",
+    "official": true,
+    "country": "IN"
+  },
+  {
+    "slug": "deshbandhu-college-du-guest-faculty-assistant-professor-2026",
+    "title": "Deshbandhu College (University of Delhi) Assistant Professor (Guest Faculty) Walk-in Recruitment 2026 — 5 Posts",
+    "company": "Deshbandhu College (University of Delhi), Kalkaji, New Delhi",
+    "location": "Kalkaji, New Delhi",
+    "state": "Delhi",
+    "type": "CONTRACTOR",
+    "typeLabel": "Central University College · Guest Faculty",
+    "category": "Teaching Jobs",
+    "jobCategory": "Teaching Jobs",
+    "vacancies": "5 (Bengali: 1 UR; Commerce: 1 SC, 1 UR; Bio-Chemistry: 1 SC, 1 UR)",
+    "qualification": "Same as prescribed for regular Assistant Professor in Universities/Colleges under UGC Regulations (Master's degree with 55% + UGC NET / Ph.D. as applicable)",
+    "startDate": "26 December 2026",
+    "lastDate": "06 January 2027",
+    "lastDateIso": "2027-01-06",
+    "applyMode": "Walk-in Interview",
+    "summary": "Deshbandhu College (University of Delhi), Kalkaji, New Delhi has issued a walk-in interview notice dated 26 December 2026 for 5 Assistant Professor (Guest Faculty) positions across Bengali (1), Commerce (2), and Bio-Chemistry (2). Walk-in interviews will be held on 04 January 2027 and 06 January 2027; UGC-qualified candidates should report with their CV and documents.",
+    "requirements": [
+      "Qualifications prescribed for regular Assistant Professor under UGC Regulations and University of Delhi norms.",
+      "Candidate must not hold any other teaching assignment at the time of appointment.",
+      "Retired teachers may also be considered subject to a maximum age limit of 70 years."
+    ],
+    "applyUrl": "https://www.deshbandhucollege.ac.in",
+    "advtNo": "Deshbandhu College Notice Dated 26 December 2026",
+    "orgSite": "https://www.deshbandhucollege.ac.in",
+    "about": [
+      "Deshbandhu College, a constituent college of the University of Delhi located in Kalkaji, New Delhi-110019, is conducting walk-in interviews to appoint Guest Faculty Assistant Professors in three departments.",
+      "Separate interview dates and reporting times have been fixed for Bengali, Commerce, and Bio-Chemistry on 04 January 2027 and 06 January 2027."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Department",
+        "Vacancies & Category",
+        "Interview Date",
+        "Reporting Time"
+      ],
+      "rows": [
+        [
+          "Bengali",
+          "1 (UR-01)",
+          "04 January 2027",
+          "09:00 AM"
+        ],
+        [
+          "Commerce",
+          "2 (SC-01, UR-01)",
+          "04 January 2027",
+          "11:00 AM"
+        ],
+        [
+          "Bio-Chemistry",
+          "2 (SC-01, UR-01)",
+          "06 January 2027",
+          "02:00 PM"
+        ]
+      ]
+    },
+    "eligibilityIntro": "Candidates fulfilling UGC Regulations for Assistant Professor (and not holding another teaching assignment) may appear directly for the walk-in interview at Deshbandhu College.",
+    "experience": [
+      "Not mandatory beyond UGC Assistant Professor eligibility; retired faculty up to 70 years may also appear."
+    ],
+    "ageLimit": [
+      "No upper age bar for regular UGC-qualified applicants; retired teachers eligible up to a maximum age of 70 years."
+    ],
+    "payAndTenure": [
+      "Guest Faculty honorarium as per University of Delhi / UGC norms.",
+      "Purely Guest Faculty engagement; no TA/DA is paid for attending the interview."
+    ],
+    "selectionProcess": [
+      "Direct Walk-in Interview conducted by the college selection committee on 04 January 2027 (Bengali, Commerce) and 06 January 2027 (Bio-Chemistry)."
+    ],
+    "applicationFee": [
+      "No application fee."
+    ],
+    "howToApply": [
+      "Prepare an updated CV along with original and self-attested copies of academic degrees, NET/Ph.D. certificates, and category certificate (if applicable).",
+      "Report in person at Deshbandhu College, Kalkaji, New Delhi-110019 at the scheduled reporting time on 04 January 2027 or 06 January 2027."
+    ],
+    "documentsRequired": [
+      "Updated Curriculum Vitae (CV).",
+      "Original and photocopies of marksheets, postgraduate degree, UGC NET / Ph.D. certificates, and SC/category certificate where applicable."
+    ],
+    "importantInstructions": [
+      "No TA/DA will be paid to candidates.",
+      "The College reserves the right to alter the number or nature of vacancies."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date & Time"
+      ],
+      "rows": [
+        [
+          "Notice Date",
+          "26 December 2026"
+        ],
+        [
+          "Walk-in Interview — Bengali",
+          "04 January 2027 (09:00 AM)"
+        ],
+        [
+          "Walk-in Interview — Commerce",
+          "04 January 2027 (11:00 AM)"
+        ],
+        [
+          "Walk-in Interview — Bio-Chemistry",
+          "06 January 2027 (02:00 PM)"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Deshbandhu College Official Walk-in Notice PDF",
+        "detail": "Department-wise schedule & eligibility conditions",
+        "url": "https://www.deshbandhucollege.ac.in/pdf/Walk-in-interview%20for%20appointment%20of%20guest%20faculty%20advetisement.pdf"
+      },
+      {
+        "label": "Deshbandhu College Official Website",
+        "detail": "deshbandhucollege.ac.in",
+        "url": "https://www.deshbandhucollege.ac.in"
+      }
+    ],
+    "seoTitle": "Deshbandhu College DU Guest Faculty Recruitment 2026: 5 Assistant Professor Posts (Walk-in 4 & 6 Jan 2027) | PulseBrief Daily",
+    "seoDescription": "Deshbandhu College (University of Delhi) holds walk-in interviews on 04 & 06 Jan 2027 for 5 Guest Faculty Assistant Professor posts in Bengali, Commerce & Bio-Chemistry.",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "postedDate": "2026-12-28",
+    "official": true,
+    "country": "IN"
+  },
+  {
+    "slug": "kamala-nehru-college-du-guest-faculty-journalism-2026",
+    "title": "Kamala Nehru College (University of Delhi) Assistant Professor (Guest Faculty – Journalism) Walk-in Recruitment 2026",
+    "company": "Kamala Nehru College (University of Delhi), New Delhi",
+    "location": "August Kranti Marg, New Delhi",
+    "state": "Delhi",
+    "type": "CONTRACTOR",
+    "typeLabel": "Central University College · Guest Faculty",
+    "category": "Teaching Jobs",
+    "jobCategory": "Teaching Jobs",
+    "vacancies": "1 (UR — Department of Journalism)",
+    "qualification": "Regular Assistant Professor eligibility under UGC Regulations & University of Delhi norms, with minimum API score 55 (UR/EWS/OBC) or 50 (SC/ST/PwBD)",
+    "startDate": "23 December 2026",
+    "lastDate": "31 December 2026 (11:00 AM)",
+    "lastDateIso": "2026-12-31",
+    "applyMode": "Walk-in Interview",
+    "summary": "Kamala Nehru College (University of Delhi), August Kranti Marg, New Delhi has issued Advt. No. KNC/2026 dated 23 December 2026 for 1 Assistant Professor (Guest Basis) post in Journalism (UR). Walk-in interview is scheduled for 31 December 2026 at 11:00 AM in the College Committee Room; honorarium is Rs. 1,500 per lecture up to Rs. 50,000 per month.",
+    "requirements": [
+      "Eligibility as prescribed for regular Assistant Professor under UGC Regulations and University of Delhi norms.",
+      "Minimum API score for shortlisting: 55 for UR/EWS/OBC candidates and 50 for SC/ST/PwBD candidates.",
+      "Candidates must bring a duly signed Resume, API Score Calculation Sheet, and all original certificates/testimonials."
+    ],
+    "applyUrl": "https://knc.du.ac.in",
+    "advtNo": "Advt. No. KNC/2026 (Dated 23 December 2026)",
+    "orgSite": "https://knc.du.ac.in",
+    "about": [
+      "Kamala Nehru College, a NAAC 'A' Grade constituent college of the University of Delhi located at August Kranti Marg, New Delhi-110049, has invited UGC-qualified candidates for a walk-in interview for 1 Guest Faculty Assistant Professor position in the Department of Journalism.",
+      "The walk-in interview will take place in the Committee Room of the College on 31 December 2026 at 11:00 AM."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Department",
+        "Vacancies",
+        "Category",
+        "Walk-in Interview Date & Time",
+        "Honorarium"
+      ],
+      "rows": [
+        [
+          "Journalism",
+          "1",
+          "UR",
+          "31 December 2026 at 11:00 AM",
+          "Rs. 1,500/lecture (max Rs. 50,000/month)"
+        ]
+      ]
+    },
+    "eligibilityIntro": "UGC-qualified candidates meeting University of Delhi Assistant Professor eligibility and minimum API shortlisting scores (55 UR/EWS/OBC; 50 SC/ST/PwBD) may attend the walk-in interview.",
+    "experience": [
+      "As per UGC / University of Delhi Assistant Professor API scoring guidelines."
+    ],
+    "ageLimit": [
+      "As per UGC and University of Delhi Guest Faculty norms."
+    ],
+    "payAndTenure": [
+      "Honorarium: Rs. 1,500 per lecture, subject to a maximum of Rs. 50,000 per month.",
+      "Benefits such as allowances, pension, gratuity, or leave admissible to regular teachers do not apply to guest faculty."
+    ],
+    "selectionProcess": [
+      "Walk-in interview in the College Committee Room on 31 December 2026 at 11:00 AM after verification of API score and original documents."
+    ],
+    "applicationFee": [
+      "No application fee."
+    ],
+    "howToApply": [
+      "Prepare a duly signed Resume and API Score Calculation Sheet.",
+      "Attend the walk-in interview with all original certificates and testimonials on 31 December 2026 at 11:00 AM in the Committee Room, Kamala Nehru College, August Kranti Marg, New Delhi-110049."
+    ],
+    "documentsRequired": [
+      "Duly signed Resume.",
+      "API Score Calculation Sheet.",
+      "All original educational certificates, NET/Ph.D. proof, and category/PwBD certificate (where applicable)."
+    ],
+    "importantInstructions": [
+      "No TA/DA is admissible for attending the interview.",
+      "The College reserves the right to cancel or postpone the interview or alter the vacancy without assigning any reason."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Date",
+          "23 December 2026"
+        ],
+        [
+          "Walk-in Interview Date & Time",
+          "31 December 2026 at 11:00 AM"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Kamala Nehru College Official Walk-in Notice PDF (KNC/2026)",
+        "detail": "API score criteria, honorarium & walk-in details",
+        "url": "https://knc.du.ac.in/uploads/focus/faed09c7c923a609948f60f9f8bbe876-98041.pdf"
+      },
+      {
+        "label": "Kamala Nehru College Official Website",
+        "detail": "knc.du.ac.in",
+        "url": "https://knc.du.ac.in"
+      }
+    ],
+    "salaryLd": {
+      "@type": "MonetaryAmount",
+      "currency": "INR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 1500,
+        "maxValue": 50000,
+        "unitText": "MONTH"
+      }
+    },
+    "seoTitle": "Kamala Nehru College DU Journalism Guest Faculty Recruitment 2026: Walk-in on 31 Dec 2026 | PulseBrief Daily",
+    "seoDescription": "Kamala Nehru College (University of Delhi) holds a walk-in interview on 31 Dec 2026 for Assistant Professor (Guest Faculty – Journalism), paying up to Rs. 50,000/month.",
+    "verifiedAt": "2026-12-28T06:25:00+05:30",
+    "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
+    "postedDate": "2026-12-28",
+    "official": true,
+    "country": "IN"
+  },
+  {
     "slug": "apcrda-principal-planner-senior-planner-infrastructure-planning-2026",
     "title": "APCRDA Recruitment 2026: Principal Planner, Senior Planner, Associate & Assistant Planner (Contract) — 10 Posts",
     "company": "Andhra Pradesh Capital Region Development Authority (APCRDA), Amaravati",
@@ -13465,136 +14353,6 @@
     "seoTitle": "UP Police Constable Recruitment 2026: Apply Online for 2,954 Posts, Eligibility & Last Date | PulseBrief Daily"
   },
   {
-    "slug": "indian-coast-guard-assistant-commandant-2026",
-    "title": "Assistant Commandant (GD & Technical) – 2028 Course",
-    "company": "Indian Coast Guard",
-    "location": "Across India",
-    "country": "IN",
-    "type": "FULL_TIME",
-    "typeLabel": "Group A Officer · Defence",
-    "category": "Police/Defence Jobs",
-    "jobCategory": "Police/Defence Jobs",
-    "postedDate": "2026-12-22",
-    "vacancies": "170 (tentative)",
-    "qualification": "Graduation or relevant engineering degree; age 21 to 25 years; open to men and women",
-    "lastDate": "27 December 2026",
-    "lastDateIso": "2026-12-27",
-    "applyMode": "Online",
-    "summary": "The Indian Coast Guard is inviting online applications for 170 Assistant Commandant posts (tentative) in the General Duty and Technical branches for the 2028 batch. Applications close on 27 December 2026.",
-    "requirements": [
-      "Vacancies: 119 permanent and 51 short service appointment vacancies (tentative).",
-      "Qualification: Graduation, or a relevant engineering degree for the Technical branch.",
-      "Age: 21 to 25 years.",
-      "Pay: starting basic pay Rs. 56,100 (Pay Level 10).",
-      "Selection: CGCAT, PSB, FSB, medical examination and induction."
-    ],
-    "applyUrl": "https://joinindiancoastguard.cdac.in/",
-    "official": true,
-    "advtNo": "Assistant Commandant - 2028 Course (CGCAT-2028)",
-    "orgSite": "https://joinindiancoastguard.cdac.in",
-    "about": [
-      "The Indian Coast Guard, an Armed Force of the Union under the Ministry of Defence, invites applications from male and female Indian candidates for Assistant Commandant (Group 'A' Gazetted Officer) in the General Duty and Technical branches for the 2028 course.",
-      "Recruitment is for both Permanent Appointment and Short Service Appointment."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Appointment",
-        "Vacancies (tentative)"
-      ],
-      "rows": [
-        [
-          "Permanent Appointment",
-          "119"
-        ],
-        [
-          "Short Service Appointment",
-          "51"
-        ],
-        [
-          "Total",
-          "170"
-        ]
-      ],
-      "note": "Vacancies are tentative and may change."
-    },
-    "eligibilityIntro": "General Duty: a degree from a recognised university with Mathematics and Physics up to Class 12. Technical: a degree in a prescribed engineering discipline.",
-    "eligibilityTable": {
-      "headers": [
-        "Branch",
-        "Educational Qualification"
-      ],
-      "rows": [
-        [
-          "General Duty",
-          "Degree of a recognised university with Mathematics and Physics as subjects up to Intermediate / Class XII of 10+2+3 scheme."
-        ],
-        [
-          "Technical",
-          "Engineering degree in the prescribed discipline from a recognised university."
-        ]
-      ]
-    },
-    "ageLimit": [
-      "21 to 25 years as on 1 July 2027 (born between 2 July 2002 and 1 July 2006, both dates inclusive), with relaxation for eligible serving personnel."
-    ],
-    "payAndTenure": [
-      "Starting basic pay Rs. 56,100 per month (Pay Level 10) plus allowances."
-    ],
-    "selectionProcess": [
-      "Stage I: Coast Guard Common Admission Test (CGCAT 2028).",
-      "Stage II: Preliminary Selection Board (PSB).",
-      "Stage III: Final Selection Board (FSB).",
-      "Stage IV: Medical examination.",
-      "Stage V: Induction."
-    ],
-    "howToApply": [
-      "Register and apply online only through the Indian Coast Guard recruitment website.",
-      "Upload the required documents and pay the application fee online, if applicable."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Online application opens",
-          "14 December 2026 (11:00 AM)"
-        ],
-        [
-          "Last date for online application",
-          "27 December 2026 (11:30 PM)"
-        ],
-        [
-          "CGCAT 2028 (tentative)",
-          "16 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "Apply Online - Indian Coast Guard Recruitment",
-        "detail": "Open till 27.12.2026, 11:30 PM",
-        "url": "https://joinindiancoastguard.cdac.in/"
-      },
-      {
-        "label": "Indian Coast Guard Official Website",
-        "detail": "Updates and results",
-        "url": "https://indiancoastguard.gov.in/"
-      }
-    ],
-    "salaryLd": {
-      "@type": "MonetaryAmount",
-      "currency": "INR",
-      "value": {
-        "@type": "QuantitativeValue",
-        "value": 56100,
-        "unitText": "MONTH"
-      }
-    },
-    "seoTitle": "Indian Coast Guard Assistant Commandant Recruitment 2028: Apply Online for 170 Posts, Eligibility & Last Date | PulseBrief Daily"
-  },
-  {
     "slug": "crpf-paramedical-staff-2027",
     "title": "Paramedical Staff (Inspector to Constable)",
     "company": "Central Reserve Police Force (CRPF)",
@@ -17285,142 +18043,6 @@
     ],
     "seoTitle": "Tehsil Office Chandur Railway Revenue Servant (Kotwal) Recruitment 2026 - 3 Posts | PulseBrief Daily",
     "seoDescription": "Apply for Tehsil Office Chandur Railway Revenue Servant (Kotwal) (3 posts). Eligibility: 4th. Last date: 31 December 2026. Official portal link and full detai",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily"
-  },
-  {
-    "slug": "mrvc-additional-general-manager-joint-general-m-2026",
-    "title": "MRVC Additional General Manager/Joint General Manager/Deputy Ge 2026 - 3 Posts",
-    "company": "Mumbai Railway Vikas Corporation Ltd.",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Indian Railways · Official Notification",
-    "category": "Railway Jobs",
-    "jobCategory": "Railway Jobs",
-    "vacancies": "3",
-    "qualification": "B.Tech/B.E",
-    "startDate": "12/12/2026",
-    "lastDate": "27 December 2026",
-    "lastDateIso": "2026-12-27",
-    "applyMode": "Offline",
-    "summary": "Google News Mumbai Railway Vikas Corporation Ltd. (MRVC) has invited offline applications for 3 Additional General Manager/Joint General Manager/Deputy General Manager posts.",
-    "requirements": [
-      "Educational Qualification: B.Tech/B.E from a recognised board, university, or institute.",
-      "Age Limit: 57 Years (Max).",
-      "Application Mode: Offline via the official MRVC recruitment portal.",
-      "Last Date to Apply: 27 December 2026."
-    ],
-    "applyUrl": "https://mrvc.indianrailways.gov.in",
-    "advtNo": "28/2026",
-    "orgSite": "https://mrvc.indianrailways.gov.in",
-    "about": [
-      "Mumbai Railway Vikas Corporation Ltd. has released an official recruitment notification for Additional General Manager/Joint General Manager/Deputy General Manager (Civil) under the Railway Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 27 December 2026."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Additional General Manager/Joint General Manager/Deputy General Manager (Civil)",
-          "3",
-          "B.Tech/B.E"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official MRVC notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Additional General Manager/Joint General Manager/Deputy General Manager (Civil)",
-          "B.Tech/B.E",
-          "57 Years (Max)"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "57 Years (Max)"
-    ],
-    "payAndTenure": [
-      "Pay scales: Additional General Manager – Level 13A (CDA)/IDA E7 100000-260000; Joint General Manager – Level 13 (CDA)/IDA E6 90000-240000; Deputy General Manager – Level 12 (CDA)/IDA E-5 80000-220000."
-    ],
-    "selectionProcess": [
-      "selection process."
-    ],
-    "applicationFee": [
-      "Refer to the official notification for category-wise application fee and exemptions."
-    ],
-    "howToApply": [
-      "Visit the official MRVC website (https://mrvc.indianrailways.gov.in) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Additional General Manager/Joint General Manager/Deputy General Manager (Civil) carefully.",
-      "Complete registration and fill out the offline application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 27 December 2026."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (B.Tech/B.E)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "12/12/2026"
-        ],
-        [
-          "Last Date to Apply",
-          "27 December 2026"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "https://mrvc.indianrailways.gov.in/",
-        "url": "https://mrvc.indianrailways.gov.in"
-      },
-      {
-        "label": "https://rb.indianrailways.gov.in/",
-        "url": "https://rb.indianrailways.gov.in/"
-      },
-      {
-        "label": "MRVC Vacancy Notification No. 28/2026 PDF",
-        "url": "https://mrvc.indianrailways.gov.in/uploads/VN%2028_2026%20AGM_JGM_DGM%2013_11_2026(2).pdf"
-      },
-      {
-        "label": "Last Date Extension Notice PDF (11 Dec 2026)",
-        "url": "https://mrvc.indianrailways.gov.in/uploads/extension-28_2026(1).pdf"
-      }
-    ],
-    "seoTitle": "MRVC Additional General Manager/Joint General Manager/Deputy Ge 2026 - 3 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for MRVC Additional General Manager/Joint General Manager/Deputy General Manager (Civil) (3 posts). Eligibility: B.Tech/B.E. Last date: 27 December 2026",
     "country": "IN",
     "postedDate": "2026-12-23",
     "official": true,

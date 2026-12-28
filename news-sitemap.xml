@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/vaishnaw-ai-firms-not-intermediaries-india-new-tech-rules-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:25:00+05:30</news:publication_date>
+      <news:title>Generative AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw Signals Tighter Tech Accountability as India Weighs New AI and Privacy Rules</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/ai-jobs-report-december-2026-6550-open-roles-no-coding-median-pay/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:25:00+05:30</news:publication_date>
+      <news:title>December 2026 AI Jobs Report Tracks 6,550 Open Roles Across 66 Companies — Nearly Half Require No Coding, Median Pay Hits $255,000, and Entry-Level Share Sits at 3%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/minimax-m4-ai-designed-55nm-accelerator-china-eda-fpga-efficiency/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:25:00+05:30</news:publication_date>
+      <news:title>MiniMax Says Its M4 Model Designed a 55nm AI Accelerator With Chinese EDA Software, Reporting Up to 7.86x Energy Efficiency Over Nvidia&#39;s RTX PRO 6000 on FPGA Tests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/openmoss-eta-rl-27b-open-weight-robot-agent-simulation-rlvr/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:25:00+05:30</news:publication_date>
+      <news:title>OpenMOSS Releases ETA-RL-27B, an Open-Weight 27B Robot Agent Trained Purely Through Simulation Reinforcement Learning With Zero Human Demonstrations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/mistral-discovery-open-science-ai-team-cern-cnrs-inria/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:25:00+05:30</news:publication_date>
+      <news:title>Mistral AI Launches &#39;Mistral Discovery&#39; Open Science Research Team, Partnering With CERN, CNRS, and INRIA on Sovereign Scientific AI Models</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-semiconductor-five-units-commercial-production-2027-customers-products-test/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T00:38:00+05:30</news:publication_date>
+      <news:title>Five Indian Semiconductor Units Have Begun Commercial Production, and 2027 Will Test Whether They Can Win Customers and Build Homegrown Products</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/meta-news-licensing-north-of-100-million-annual-run-rate-court-filing/</loc>
     <news:news>
       <news:publication>
