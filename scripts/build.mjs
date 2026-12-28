@@ -1889,7 +1889,23 @@ function buildJobSeoTitle(j, isIT) {
   if (isIT) {
     let role = seoCleanSpaces(j.title);
     const company = seoCleanSpaces(j.company);
-    if (role.includes("—")) role = role.split("—").slice(1).join("—").trim();
+    if (role.includes("—")) {
+      const parts = role.split("—");
+      const after = parts.slice(1).join("—").trim();
+      // Titles like "Company Role Hiring 2026 — City" put the city after the dash.
+      // Older titles like "Company — Role (City)" put the role after the dash.
+      if (/^(Bengaluru|Bangalore|Hyderabad|Mumbai|Gurugram|Chennai|Noida|Pune|Delhi|Remote)(\b|\s|\/|$)/i.test(after)) {
+        role = parts[0].trim();
+      } else {
+        role = after;
+      }
+    }
+    if (company && role.toLowerCase().startsWith(company.toLowerCase())) role = role.slice(company.length).trim();
+    else {
+      const shortCompany = company.split(/[,]/)[0].trim().split(/\s+/)[0];
+      if (shortCompany && shortCompany.length > 2 && role.toLowerCase().startsWith(shortCompany.toLowerCase() + " ")) role = role.slice(shortCompany.length).trim();
+    }
+    role = role.replace(/^Hiring\s+/i, "").replace(/\s+Hiring\s+20\d\d\b/i, "").trim();
     role = role.replace(/\s*\((?:Bengaluru|Bangalore|Hyderabad|Mumbai|Gurugram|Chennai|Noida|Pune)(?:\s*\/\s*[A-Za-z]+)?\)\s*$/i, "");
     const city = seoCityOf(j);
     const base = role.toLowerCase().includes(company.toLowerCase()) ? role : role + " at " + company;
@@ -2055,9 +2071,25 @@ function seoLastDateText(j) {
 function buildJobSeoDesc(j, isIT) {
   if (isIT) {
     let role = seoCleanSpaces(j.title);
-    if (role.includes("—")) role = role.split("—").slice(1).join("—").trim();
-    role = role.replace(/\s*\((?:Bengaluru|Bangalore|Hyderabad|Mumbai|Gurugram|Chennai)(?:\s*\/\s*[A-Za-z]+)?\)\s*$/i, "");
     const company = seoCleanSpaces(j.company);
+    if (role.includes("—")) {
+      const parts = role.split("—");
+      const after = parts.slice(1).join("—").trim();
+      // Titles like "Company Role Hiring 2026 — City" put the city after the dash.
+      // Older titles like "Company — Role (City)" put the role after the dash.
+      if (/^(Bengaluru|Bangalore|Hyderabad|Mumbai|Gurugram|Chennai|Noida|Pune|Delhi|Remote)(\b|\s|\/|$)/i.test(after)) {
+        role = parts[0].trim();
+      } else {
+        role = after;
+      }
+    }
+    if (company && role.toLowerCase().startsWith(company.toLowerCase())) role = role.slice(company.length).trim();
+    else {
+      const shortCompany = company.split(/[,]/)[0].trim().split(/\s+/)[0];
+      if (shortCompany && shortCompany.length > 2 && role.toLowerCase().startsWith(shortCompany.toLowerCase() + " ")) role = role.slice(shortCompany.length).trim();
+    }
+    role = role.replace(/^Hiring\s+/i, "").replace(/\s+Hiring\s+20\d\d\b/i, "").trim();
+    role = role.replace(/\s*\((?:Bengaluru|Bangalore|Hyderabad|Mumbai|Gurugram|Chennai)(?:\s*\/\s*[A-Za-z]+)?\)\s*$/i, "");
     const loc = seoCleanSpaces(j.location).replace(/,\s*India\b/g, "");
     const article = /^([aeiou]|ML\b|MBA\b|HR\b)/i.test(role) ? "an" : "a";
     let where = loc ? " in " + loc : "";
