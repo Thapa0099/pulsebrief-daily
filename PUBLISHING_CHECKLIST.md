@@ -58,3 +58,14 @@ node scripts/build.mjs
 node scripts/validate.mjs
 ```
 Do not push unless `node scripts/validate.mjs` exits with `0` (`"passed": true`).
+
+## Job meta description: short qualification (`shortQualification`)
+
+- Every government job should carry a `shortQualification` field in `data/jobs.json` (see `templates/job-template.json`).
+- Write it as a short phrase that reads naturally after "The eligibility requirement is ", for example "a postgraduate degree and 8 years of supervisory experience" or "12th pass or graduation".
+- Use only what the official notification or the verified `qualification` text says. Shorten by dropping marks, age limits and minor conditions, but never add or change eligibility. For multi-post lists, add "depending on the post" or "by post" where the qualifications differ by post.
+- If the qualification is genuinely unknown ("Other", "As per official notification", "To be confirmed"), leave `shortQualification` out. The description will then omit eligibility instead of guessing.
+- If `shortQualification` is missing but `qualification` is known, the build creates a short fallback automatically (it expands 10TH/12TH, joins comma lists with "or", and removes age limits). Review that fallback before publishing.
+- The generated description keeps the post name, total vacancies, qualification, location and last date, and does not repeat "Recruitment <year>".
+- For location, record the specific city or state when the notification gives one. Do not leave "All India" for a job at a specific institution or in a specific state.
+- Run `node scripts/build.mjs && node scripts/validate.mjs`. The validator fails if a known qualification is missing from a government job description.

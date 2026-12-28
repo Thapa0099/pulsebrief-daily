@@ -1921,6 +1921,31 @@ function seoCityOf(j) {
   if (/^(india|remote|across|all)$/i.test(c)) return /remote/i.test(loc) ? "Remote, India" : "";
   return c;
 }
+// Concise qualification for meta descriptions. Prefers the curated shortQualification field;
+// otherwise compresses the stored qualification without inventing anything.
+function seoQualificationUnknown(q) {
+  return !q || /^(other|as per official notification|required:|to be confirmed|not specified|n\/?a$)/i.test(q) || /to be confirmed/i.test(q);
+}
+function seoShortQualification(j) {
+  const stored = seoCleanSpaces(j.shortQualification);
+  if (stored) return seoQualificationUnknown(stored) ? "" : stored;
+  let q = seoCleanSpaces(j.qualification);
+  if (seoQualificationUnknown(q)) return "";
+  q = q.replace(/\b10TH\b/g, "10th pass").replace(/\b12TH\b/g, "12th pass").replace(/\b8TH\b/g, "8th pass").replace(/\b4th\b/gi, "4th pass");
+  q = q.replace(/\s*\([^)]*\)/g, "").replace(/;?\s*age limit.*$/i, "").replace(/;?\s*(maximum |minimum )?age\b.*$/i, "");
+  // A bare comma-separated list of qualifications is read as alternatives.
+  if (!/[;:]/.test(q) && /,/.test(q) && q.length <= 90) {
+    const items = q.split(/,\s*/).map((x) => x.trim()).filter(Boolean);
+    if (items.length > 1) q = items.slice(0, -1).join(", ") + " or " + items[items.length - 1];
+  }
+  q = q.replace(/\s*\/\s*/g, "/");
+  if (/^graduate$/i.test(q)) return "graduation";
+  if (/^(10th|12th|8th|4th) pass$/i.test(q)) return q;
+  if (/^(a|an|the|any|graduation|post ?graduate|class|intermediate|sslc|matric|[0-9])/i.test(q)) return q.replace(/[.;]+$/, "").trim();
+  const vowelSound = /^[aeiou]/i.test(q) || /^(M.?|L.?L.?|N.?|F.?|S.?|X.?|H.?|R.?)/.test(q) || /^ITI/.test(q);
+  return ((vowelSound ? "an " : "a ") + q).replace(/[.;]+$/, "").trim();
+}
+
 function seoDescQual(j) {
   let q = seoCleanSpaces(j.qualification);
   if (!q || /^(other|as per official notification|required:)/i.test(q)) return "";
@@ -1962,7 +1987,49 @@ const SEO_PLACE_STATE = [
   [/\b(jalgaon|amalner|erandol|pachora)\b/i, "Jalgaon district, Maharashtra"],
   [/\bgoa\b/i, "Goa"]
 ];
+const SEO_LOCATION_OVERRIDE = {
+  "iit-kharagpur-assistant-security-officer-gr-ii-securit-2026-27": "Kharagpur",
+  "kudumbashree-buds-teacher-2026": "Kerala",
+  "maha-metro-section-engineer-assistant-manager-and-mo-2026-27": "Maharashtra",
+  "mrvc-assistant-manager-engineering-planning-2026-27": "Mumbai",
+  "mirb-rseti-kolasib-office-assistant-2026": "Kolasib, Mizoram",
+  "jkssb-warder-2026-27": "Jammu and Kashmir",
+  "a-and-n-police-iti-trade-apprentices-2026": "Andaman and Nicobar Islands",
+  "msetcl-assistant-engineer-2026-27": "Maharashtra",
+  "bseidc-assistant-engineer-junior-engineer-2026": "Bihar",
+  "tgpsc-technical-assistant-tracer-and-more-2026-27": "Telangana",
+  "cgssb-sub-engineer-2026-27": "Chhattisgarh",
+  "pdtc-mpmkvvcl-graduate-apprentice-technician-diploma-2026-27": "Madhya Pradesh",
+  "iocl-trade-apprentice-and-technician-apprentice-2026": "Haldia, West Bengal",
+  "iocl-trade-apprentice-technician-apprentice-2026-27-2": "Digboi, Assam",
+  "tmc-scientific-assistant-technician-and-more-2026-27": "Mumbai",
+  "pstcl-graduate-and-technician-apprentices-2026-27": "Punjab",
+  "iiit-kota-junior-assistant-junior-technician-and-mo-2026-27": "Kota",
+  "appsc-senior-lecturer-lecturer-2026": "Andhra Pradesh",
+  "aiims-raebareli-professor-associate-professor-and-more-2026-27": "Raebareli",
+  "ggu-bilaspur-guest-faculty-2026-27": "Bilaspur",
+  "raichur-university-guest-lecturer-2026": "Raichur",
+  "pgich-noida-professor-associate-professor-and-more-2026-27": "Noida",
+  "mpsc-high-school-teacher-2026-27": "Mizoram",
+  "asmc-bahraich-professor-associate-professor-and-more-2026-27": "Bahraich",
+  "aiims-bibinagar-professor-associate-professor-and-more-2026-27": "Bibinagar, Hyderabad",
+  "nit-kolhapur-assistant-professor-associate-professor-a-2026-27": "Kolhapur",
+  "gmc-baramati-professor-associate-professor-and-more-2026": "Baramati",
+  "gmc-doda-professor-associate-professor-2026": "Doda",
+  "sainik-bank-satara-junior-officer-2026": "Satara",
+  "mcc-bank-junior-assistant-senior-manager-and-more-2026": "Mangalore",
+  "dccb-appraiser-2026": "Visakhapatnam",
+  "blw-staff-nurse-pharmacist-and-more-2026-27": "Varanasi",
+  "tehsil-office-chandur-railway-revenue-servant-kotwal-2026": "Chandur Railway, Amravati, Maharashtra",
+  "svnirtar-deo-occupational-therapist-and-more-2026": "Cuttack, Odisha",
+  "arde-computer-operator-and-programming-assistant-2026-27": "Pune, Maharashtra",
+  "arde-graduate-apprentice-diploma-apprentice-2026-27": "Pune, Maharashtra",
+  "drdo-chess-graduate-apprentice-technician-apprentice-2026": "Hyderabad",
+  "echs-clerk-deo-and-more-2026": "Bhubaneswar and Cuttack, Odisha",
+  "dharamputra-college-of-law-clerk-cum-typist-assistant-professor-and-2026-27": "Sonipat, Haryana"
+};
 function seoDescLocation(j) {
+  if (SEO_LOCATION_OVERRIDE[j.slug] && /^all india\b/i.test(seoCleanSpaces(j.location))) return SEO_LOCATION_OVERRIDE[j.slug];
   let loc = seoCleanSpaces(j.location).replace(/,\s*India\b/g, "").trim();
   const state = jobStateOf(j);
   if (/^all india\b/i.test(loc) || !loc) {
@@ -2009,35 +2076,41 @@ function buildJobSeoDesc(j, isIT) {
     }
     return out;
   }
-  const { head, noun, year } = seoGovtHead(j);
-  const subject = head + " " + noun + (year ? " " + year : "");
+  const { head, noun } = seoGovtHead(j);
   const vi = seoVacancyInfo(j);
   let vacText = "";
   if (vi && vi.n) {
     const unit = vi.seats ? (vi.one ? "seat" : "seats") : (vi.one ? "vacancy" : "vacancies");
     vacText = vi.n + (vi.backlog ? " backlog" : "") + " " + unit;
   } else if (vi && vi.multiple) vacText = "multiple posts";
-  const first = vacText ? subject + ": " + vacText + "." : subject + ".";
-  const qual = seoDescQual(j);
+  // Use the post name without repeating "Recruitment <year>" so the qualification fits naturally.
+  let subject = head.replace(/\s+/g, " ").trim();
+  // Drop advertisement codes such as "(CMRL-HR-CON-DEP-11-2026)" from the description subject only.
+  subject = subject.replace(/\s*[\u2013\u2014-]?\s*\(([A-Z0-9]+(?:-[A-Z0-9]+){2,})\)/g, (m, code) => (/\d/.test(code) ? "" : m)).trim();
+  subject = subject.replace(/;/g, ",");
+  subject = subject.replace(/\s*[\u2013\u2014-]\s*[A-Z]{2,}(?:-[A-Z0-9]+){2,}\s*$/, (m) => (/\d/.test(m) ? "" : m)).trim();
+  if (/^Apprenticeship$/i.test(noun) && !/apprentice/i.test(subject)) subject += " Apprenticeship";
+  if (/^Engagement$/i.test(noun) && !/engagement/i.test(subject)) subject += " Engagement";
+  subject = subject.replace(/\s+Walk-in$/i, " Walk-in Interview").replace(/\s+Direct$/i, " Direct Recruitment").replace(/\s+Contract$/i, " Contract Engagement");
+  const first = vacText ? subject + " has " + vacText + "." : subject + " is inviting applications.";
+  const qual = seoShortQualification(j);
   const loc = seoDescLocation(j);
   const ld = seoLastDateText(j);
-  const tail = [];
-  if (loc) tail.push("Location: " + loc + ".");
-  if (ld) tail.push("Last date: " + ld + ".");
-  const tailText = tail.join(" ");
-  const budget = 165 - first.length - (tailText ? tailText.length + 1 : 0) - (qual ? " Eligibility: .".length + 1 : 0);
   const parts = [first];
-  if (qual) {
-    const q = seoQualFit(qual, Math.max(0, budget));
-    if (q) parts.push("Eligibility: " + q + ".");
+  if (qual) parts.push("The eligibility requirement is " + qual.replace(/[.;]+$/, "") + ".");
+  let locPhrase = "";
+  if (loc) {
+    if (/^all india$/i.test(loc)) locPhrase = "The job location is listed as All India";
+    else if (/^across\b/i.test(loc)) locPhrase = "The job is " + loc.charAt(0).toLowerCase() + loc.slice(1);
+    else if (/^anywhere\b/i.test(loc)) locPhrase = "The job can be " + loc.charAt(0).toLowerCase() + loc.slice(1);
+    else if (/^any\b/i.test(loc)) locPhrase = "The job can be at " + loc.charAt(0).toLowerCase() + loc.slice(1);
+    else locPhrase = "The job is in " + loc;
   }
-  if (tailText) parts.push(tailText);
-  let out = parts.join(" ");
-  if (out.length > 170 && qual) {
-    // Drop eligibility before dropping location or last date.
-    out = [first, tailText].filter(Boolean).join(" ");
-  }
-  return out.replace(/\.\.+/g, ".").replace(/\s+/g, " ").trim();
+  const ldText = /^(to be announced|tba)$/i.test(ld) ? "yet to be announced" : (/^to be announced\b/i.test(ld) ? ld.charAt(0).toLowerCase() + ld.slice(1) : ld);
+  if (locPhrase && ld) parts.push(locPhrase + ", and the last date to apply is " + ldText + ".");
+  else if (locPhrase) parts.push(locPhrase + ".");
+  else if (ld) parts.push("The last date to apply is " + ldText + ".");
+  return parts.join(" ").replace(/\.\.+/g, ".").replace(/\s+/g, " ").trim();
 }
 
 function relatedJobsFor(j) {

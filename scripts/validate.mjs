@@ -337,6 +337,17 @@ if (badArticleByline) errors.push(`${badArticleByline}/${articlePagesChecked} ar
     if (/\b(in|of|and|or|with|for|the|a|an|across|including|registered)\.$/i.test(d.trim())) seoIssues.push(`${j.slug}: description ends with a dangling word`);
     if (/Eligibility:\s*(Eligible|Second-class|Students registered)\b/i.test(d)) seoIssues.push(`${j.slug}: description has a fragmented eligibility`);
     if (/Location:\s*All India\b/i.test(d) && j.state && !/all india/i.test(j.state)) seoIssues.push(`${j.slug}: description says All India but state is ${j.state}`);
+    if (!isPrivate) {
+      const sq = String(j.shortQualification || "").trim();
+      const rawQ = String(j.qualification || "").trim();
+      const unknown = !rawQ || /^(other|as per official notification|required:)/i.test(rawQ) || /to be confirmed/i.test(rawQ);
+      if (sq && !d.includes("The eligibility requirement is " + sq.replace(/[.;]+$/, ""))) seoIssues.push(j.slug + ": description omits the short qualification");
+      if (!sq && !unknown && !/The eligibility requirement is /.test(d)) seoIssues.push(j.slug + ": description omits qualification although it is known");
+      if (!sq && unknown && /eligibility requirement/i.test(d)) seoIssues.push(j.slug + ": description states a qualification that is not known");
+      if (/\bRecruitment 20\d\d/.test(d)) seoIssues.push(j.slug + ": description repeats the full recruitment title");
+      if (/The job is in (Across|Anywhere|Any)\b/.test(d)) seoIssues.push(j.slug + ": description has an awkward location phrase");
+      if (/listed as All India/.test(d) && /^(iit-kharagpur-assistant-security|kudumbashree-buds)/.test(j.slug)) seoIssues.push(j.slug + ": institution-specific job still says All India");
+    }
     if (seenT.has(t)) seoIssues.push(`${j.slug}: duplicate title with ${seenT.get(t)}`);
     seenT.set(t, j.slug);
   }
