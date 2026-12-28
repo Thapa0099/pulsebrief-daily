@@ -1,0 +1,88 @@
+{
+  "slug": "organisation-post-name-recruitment-2027",
+  "title": "Organisation Post Name Recruitment 2027 - 10 Posts",
+  "company": "Official Organisation Name",
+  "sector": "govt",
+  "category": "All India Govt Jobs",
+  "jobCategory": "All India Govt Jobs",
+  "advtNo": "ADVT/01/2027",
+  "location": "New Delhi / All India",
+  "state": "Delhi",
+  "vacancies": "10",
+  "qualification": "Graduate / B.Tech (as per official notification)",
+  "type": "FULL_TIME",
+  "typeLabel": "Full-Time · Regular",
+  "applyMode": "Online",
+  "startDate": "01 January 2027",
+  "lastDate": "31 January 2027",
+  "lastDateIso": "2027-01-31",
+  "postedDate": "2027-01-01",
+  "verifiedAt": "2027-01-01T09:00:00+05:30",
+  "verifiedLabel": "Verified on 01 Jan 2027 (IST)",
+  "applyUrl": "https://official-portal.gov.in/apply",
+  "summary": "Official Organisation Name invites online applications for 10 Post Name vacancies. Eligible candidates can apply online by 31 January 2027.",
+  "about": [
+    "Brief verified overview from the official notification."
+  ],
+  "vacancyTable": {
+    "headers": [
+      "Post Name",
+      "Vacancies"
+    ],
+    "rows": [
+      [
+        "Post Name",
+        "10"
+      ]
+    ]
+  },
+  "eligibilityNotes": [
+    "Verified educational qualification from official notification."
+  ],
+  "ageLimit": [
+    "Maximum 30 years as on closing date (relaxation as per govt rules)."
+  ],
+  "payAndTenure": [
+    "Pay Level 7 (₹44,900 – ₹1,42,400) as per 7th CPC."
+  ],
+  "selectionProcess": [
+    "Written Examination",
+    "Document Verification"
+  ],
+  "applicationFee": [
+    "UR / OBC / EWS: ₹500",
+    "SC / ST / PwBD / Women: Nil"
+  ],
+  "howToApply": [
+    "Visit the official portal.",
+    "Complete registration, upload documents, and submit before 31 January 2027."
+  ],
+  "importantDatesTable": {
+    "headers": [
+      "Event",
+      "Date"
+    ],
+    "rows": [
+      [
+        "Application Start",
+        "01 January 2027"
+      ],
+      [
+        "Last Date to Apply",
+        "31 January 2027"
+      ]
+    ]
+  },
+  "officialLinks": [
+    {
+      "label": "Official Notification PDF",
+      "detail": "Detailed advertisement",
+      "url": "https://official-portal.gov.in/notification.pdf"
+    },
+    {
+      "label": "Apply Online (Official Portal)",
+      "detail": "Direct online application link",
+      "url": "https://official-portal.gov.in/apply"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "from": "/jobs/sbi-sco-recruitment-2026/",
+    "to": "/jobs/sbi-sco-market-research-process-analyst-recruitment-2026/",
+    "title": "SBI SCO Market Research Analyst & Process Analyst Recruitment 2026",
+    "reason": "Duplicate listing for Advt CRPD/SCO/2026-27/37 (4 posts, last date 11 Jan 2027); merged direct apply URL and biodata form into canonical page."
+  },
+  {
+    "from": "/jobs/mazagon-dock-graduate-diploma-apprentices-2026-27/",
+    "to": "/jobs/mazagon-dock-mdl-apprentice-trainee-recruitment-2026-27/",
+    "title": "Mazagon Dock (MDL) Graduate & Diploma Apprentice Recruitment 2026-27",
+    "reason": "Duplicate listing for MDL ATS 2026-27 (200 seats, last date 6 Jan 2027); merged free-application fee detail and rules PDF into canonical page."
+  },
+  {
+    "from": "/jobs/canara-bank-internal-ombudsman-and-chief-digital-offic-2026-27/",
+    "to": "/jobs/canara-bank-internal-ombudsman-chief-digital-officer-2026/",
+    "title": "Canara Bank Internal Ombudsman & Chief Digital Officer Recruitment 2026",
+    "reason": "Duplicate listing with truncated slug for the same 2-post notification (io-web-publication-22-12-2026, last date 14 Jan 2027)."
+  },
+  {
+    "from": "/jobs/rrc-southern-railway-alp-technician-and-more-2026-27/",
+    "to": "/jobs/rrc-southern-railway-gdce-2026/",
+    "title": "RRC Southern Railway GDCE Recruitment 2026",
+    "reason": "Duplicate listing for RRC/SR/GDCE/01/2026 (438 posts, last date 22 Jan 2027, same notification PDF)."
+  },
+  {
+    "from": "/jobs/kea-karnataka-pu-lecturer-2026/",
+    "to": "/jobs/kea-karnataka-pu-lecturer-residual-parent-cadre-recruitment-2026/",
+    "title": "KEA Karnataka PU Lecturer Recruitment 2026",
+    "reason": "Stale duplicate of the active 778-post KEA PU Lecturer RPC notification (extended last date 31 Dec 2026)."
+  }
+]

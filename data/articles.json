@@ -817,7 +817,13 @@
     ],
     "sourceName": "The Guardian",
     "sourceUrl": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-    "featured": false
+    "featured": false,
+    "date": "27 Dec 2026",
+    "publishedIso": "2026-12-27T06:35:10+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/ai-chatbots-abandon-safe-medical-advice-patient-pushback-science-study.jpg",
+    "verifiedAt": "2026-12-27T06:35:10+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)"
   },
   {
     "slug": "india-data-scientists-best-firms-learning-career-path-gap-2026",
@@ -855,7 +861,13 @@
     ],
     "sourceName": "Analytics India Magazine",
     "sourceUrl": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-learning-and-career-growth-gap-for-data-scientists",
-    "featured": false
+    "featured": false,
+    "date": "27 Dec 2026",
+    "publishedIso": "2026-12-27T06:35:10+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/india-data-scientists-best-firms-learning-career-path-gap-2026.jpg",
+    "verifiedAt": "2026-12-27T06:35:10+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)"
   },
   {
     "slug": "amazon-talks-meta-openai-ai-shopping-agents-store-access",
@@ -893,7 +905,13 @@
     ],
     "sourceName": "The Next Web (reporting the Financial Times)",
     "sourceUrl": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
-    "featured": false
+    "featured": false,
+    "date": "27 Dec 2026",
+    "publishedIso": "2026-12-27T06:35:10+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/amazon-talks-meta-openai-ai-shopping-agents-store-access.jpg",
+    "verifiedAt": "2026-12-27T06:35:10+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)"
   },
   {
     "slug": "dutch-court-orders-meta-stop-selling-smart-glasses-netherlands-privacy",
@@ -930,7 +948,13 @@
     ],
     "sourceName": "The Verge",
     "sourceUrl": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-    "featured": false
+    "featured": false,
+    "date": "27 Dec 2026",
+    "publishedIso": "2026-12-27T06:35:10+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/dutch-court-orders-meta-stop-selling-smart-glasses-netherlands-privacy.jpg",
+    "verifiedAt": "2026-12-27T06:35:10+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)"
   },
   {
     "slug": "south-korea-customs-suspected-ai-cyberattack-860000-travellers-data",
@@ -967,7 +991,13 @@
     ],
     "sourceName": "The Korea Herald",
     "sourceUrl": "https://www.koreaherald.com/article/10980360",
-    "featured": false
+    "featured": false,
+    "date": "27 Dec 2026",
+    "publishedIso": "2026-12-27T06:35:10+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/south-korea-customs-suspected-ai-cyberattack-860000-travellers-data.jpg",
+    "verifiedAt": "2026-12-27T06:35:10+05:30",
+    "verifiedLabel": "Verified on 27 Dec 2026 (IST)"
   },
   {
     "slug": "india-ai-hiring-2026-863-live-roles-bengaluru-42-percent-share",

@@ -125,6 +125,27 @@
       }
     ]
   },
+  "assets/images/ai-jobs-report-december-2026-6550-open-roles-no-coding-median-pay.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/ai-jobs-report-december-2026-6550-open-roles-no-coding-median-pay-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/ai-jobs-report-december-2026-6550-open-roles-no-coding-median-pay-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/ai-jobs-report-december-2026-6550-open-roles-no-coding-median-pay-1200w.webp"
+      }
+    ]
+  },
   "assets/images/ai-news.jpg": {
     "width": 1280,
     "height": 720,
@@ -2036,6 +2057,48 @@
       }
     ]
   },
+  "assets/images/minimax-m4-ai-designed-55nm-accelerator-china-eda-fpga-efficiency.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/minimax-m4-ai-designed-55nm-accelerator-china-eda-fpga-efficiency-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/minimax-m4-ai-designed-55nm-accelerator-china-eda-fpga-efficiency-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/minimax-m4-ai-designed-55nm-accelerator-china-eda-fpga-efficiency-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/mistral-discovery-open-science-ai-team-cern-cnrs-inria.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/mistral-discovery-open-science-ai-team-cern-cnrs-inria-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/mistral-discovery-open-science-ai-team-cern-cnrs-inria-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/mistral-discovery-open-science-ai-team-cern-cnrs-inria-1200w.webp"
+      }
+    ]
+  },
   "assets/images/mohanlal-ai-misuse-personality-voice-court-protection.jpg": {
     "width": 1280,
     "height": 720,
@@ -2624,6 +2687,27 @@
       }
     ]
   },
+  "assets/images/openmoss-eta-rl-27b-open-weight-robot-agent-simulation-rlvr.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/openmoss-eta-rl-27b-open-weight-robot-agent-simulation-rlvr-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/openmoss-eta-rl-27b-open-weight-robot-agent-simulation-rlvr-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/openmoss-eta-rl-27b-open-weight-robot-agent-simulation-rlvr-1200w.webp"
+      }
+    ]
+  },
   "assets/images/patriots-tommy-devito-beat-chiefs-23-20-last-second-touchdown-arrowhead.jpg": {
     "width": 1280,
     "height": 720,
@@ -3167,6 +3251,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/us-congress-passes-ai-chip-export-controls-sent-to-trump-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/vaishnaw-ai-firms-not-intermediaries-india-new-tech-rules-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/vaishnaw-ai-firms-not-intermediaries-india-new-tech-rules-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/vaishnaw-ai-firms-not-intermediaries-india-new-tech-rules-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/vaishnaw-ai-firms-not-intermediaries-india-new-tech-rules-2026-1200w.webp"
       }
     ]
   },

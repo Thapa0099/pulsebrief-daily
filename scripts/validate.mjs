@@ -232,13 +232,51 @@ function walkFiles(dir) {
 for (const f of walkFiles(ROOT)) {
   if (!/\.(html|xml|json|mjs|js|md|txt|css)$/i.test(f)) continue;
   const txt = readFileSync(f, "utf8");
-  const hits = (txt.match(new RegExp("vi" + "cky\\s+tha" + "pa|\\bvi" + "cky\\b", "gi")) || []).length;
+  const hits = (txt.match(new RegExp("vi" + "cky\\s+tha" + "pa|\\btha" + "pa\\b", "gi")) || []).length;
   if (hits > 0) {
     personalNameHits += hits;
     personalNameFiles.push(f.replace(ROOT + "/", "") + ` (${hits})`);
   }
 }
 if (personalNameHits > 0) errors.push(`Found ${personalNameHits} personal-name mention(s) (owner personal name) in: ${personalNameFiles.slice(0, 10).join(", ")}`);
+
+// 3c. Technical SEO & Content Quality Regression Guards
+for (const reqSeoFile of ["404.html", "authors/vicky/index.html", "jobs/jobs-index.json"]) {
+  if (!existsSync(join(ROOT, reqSeoFile))) errors.push(`Missing required SEO file: ${reqSeoFile}`);
+}
+// Check for duplicate active jobs by (company + advtNo + normalized title)
+const seenJobKeys = new Map();
+for (const j of jobs) {
+  const key = [String(j.company || "").toLowerCase().trim(), String(j.advtNo || "").toLowerCase().trim(), String(j.title || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()].join("|");
+  if (j.advtNo && seenJobKeys.has(key)) errors.push(`Duplicate job detected: ${j.slug} matches ${seenJobKeys.get(key)}`);
+  seenJobKeys.set(key, j.slug);
+  if (/^Google News\s+/i.test(String(j.summary || ""))) errors.push(`Google News prefix in summary: ${j.slug}`);
+  if (j.type === "CONTRACT") errors.push(`Invalid JobPosting employmentType CONTRACT on ${j.slug}`);
+}
+// Check for broken article images/dates
+for (const a of articles.filter((x) => x.category === "ai")) {
+  if (!a.image || !existsSync(join(ROOT, a.image))) errors.push(`Missing article image for ${a.slug}: ${a.image}`);
+  if (!a.publishedIso) errors.push(`Missing publishedIso for ${a.slug}`);
+}
+// Check RSS feed has no sports/entertainment
+const rssXmlText = readFileSync(join(ROOT, "rss.xml"), "utf8");
+if (/<category>(Sports|Entertainment)<\/category>/i.test(rssXmlText)) {
+  errors.push("rss.xml contains legacy Sports/Entertainment items");
+}
+// Check sitemap has no redirected URLs and consistent YYYY-MM-DD lastmod
+const redirectsList = existsSync(join(ROOT, "data/redirects.json")) ? JSON.parse(readFileSync(join(ROOT, "data/redirects.json"), "utf8")) : [];
+for (const rd of redirectsList) {
+  if (sitemapLocs.includes(BASE + rd.from)) errors.push(`Redirected URL still in sitemap.xml: ${rd.from}`);
+}
+const lastmods = [...sitemapXml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => m[1]);
+const badLastmods = lastmods.filter((d) => !/^\d{4}-\d{2}-\d{2}$/.test(d));
+if (badLastmods.length) errors.push(`Inconsistent sitemap lastmod format (${badLastmods.length} non-YYYY-MM-DD entries)`);
+
+// Check no "1 vacancies" or "vacancies) vacancies" on jobs index and sample pages
+const sampleJobsHtml = readFileSync(join(ROOT, "jobs/index.html"), "utf8");
+if (/\b1 vacancies\b/i.test(sampleJobsHtml) || /vacancies\) vacancies/i.test(sampleJobsHtml)) {
+  errors.push("Grammar regression: '1 vacancies' or 'vacancies) vacancies' found on /jobs/");
+}
 
 // 4. AFTER metrics
 const homeHtml = readFileSync(join(ROOT, "index.html"), "utf8");

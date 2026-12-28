@@ -12,6 +12,24 @@ const articles = JSON.parse(readFileSync(join(ROOT, "data/articles.json"), "utf8
 const jobs = JSON.parse(readFileSync(join(ROOT, "data/jobs.json"), "utf8"));
 
 const BASE = site.baseUrl.replace(/\/+$/, "");
+const REDIRECTS = existsSync(join(ROOT, "data/redirects.json"))
+  ? JSON.parse(readFileSync(join(ROOT, "data/redirects.json"), "utf8"))
+  : [];
+const EXPIRED_JOBS = existsSync(join(ROOT, "data/expired-jobs.json"))
+  ? JSON.parse(readFileSync(join(ROOT, "data/expired-jobs.json"), "utf8"))
+  : [];
+const AUTHOR_NAME = (site.editor && site.editor.name) || "Vicky";
+const AUTHOR_ROLE = "Founder & Editor";
+const AUTHOR_URL = `${BASE}/authors/vicky/`;
+const AUTHOR_ID = `${BASE}/authors/vicky/#person`;
+const AUTHOR_LD = {
+  "@type": "Person",
+  "@id": AUTHOR_ID,
+  name: AUTHOR_NAME,
+  jobTitle: AUTHOR_ROLE,
+  url: AUTHOR_URL,
+  worksFor: { "@id": `${BASE}/#organization` }
+};
 const BUILD_TIME_MS = new Date(site.lastUpdated || Date.now()).getTime();
 const IMAGE_MANIFEST = existsSync(join(ROOT, "data/image-manifest.json"))
   ? JSON.parse(readFileSync(join(ROOT, "data/image-manifest.json"), "utf8"))
@@ -219,29 +237,31 @@ function renderNewsletter() {
 }
 
 function trendingItems(p) {
-  const active = jobs.filter((j) => !isJobExpired(j));
-  const jobPicks = (active.length ? active : jobs).slice(0, 3);
+  const activeGovt = jobs.filter((j) => !isJobExpired(j) && j.sector !== "private" && j.lastDateIso)
+    .sort((a, b) => new Date(a.lastDateIso) - new Date(b.lastDateIso));
+  const jobPicks = activeGovt.slice(0, 3);
   const aiPicks = articles
-    .filter((a) => a.category === "ai")
+    .filter((a) => a.category === "ai" && a.publishedIso)
     .sort((a, b) => new Date(b.publishedIso) - new Date(a.publishedIso))
-    .slice(0, 3);
+    .slice(6, 8);
   const items = [
-    ...jobPicks.map((j) => `<a class="trending-item" href="/jobs/${esc(j.slug)}/"><span class="trending-cat cat-jobs">Jobs</span>${esc(j.title)} · ${esc(j.company)}</a>`),
+    ...jobPicks.map((j) => `<a class="trending-item" href="/jobs/${esc(j.slug)}/"><span class="trending-cat cat-jobs">Closing Soon</span>${esc(j.title)}</a>`),
     ...aiPicks.map((a) => `<a class="trending-item" href="/articles/${esc(a.slug)}/"><span class="trending-cat cat-${esc(a.category)}">${esc(a.categoryLabel)}</span>${esc(a.title)}${hasVideo(a) ? ` <span class="trending-video" title="Includes video">${PLAY_SVG}</span>` : ""}</a>`)
   ];
   return items.join("\n        ");
 }
 
-function renderLayout({ title, description, canonicalPath, ogType = "website", ogImage, depth = 0, activeNav = "", jsonLd = null, bodyHtml, pageType = "", articleMeta = null, noindex = false, preloadHtml = "" }) {
+function renderLayout({ title, description, canonicalPath, ogType = "website", ogImage, ogImageAlt = "", depth = 0, activeNav = "", jsonLd = null, bodyHtml, pageType = "", articleMeta = null, noindex = false, preloadHtml = "", extraHead = "" }) {
   const p = relPrefix(depth);
   const canonicalUrl = canonicalPath ? `${BASE}/${canonicalPath.replace(/^\/+/, "")}` : `${BASE}/`;
-  const imageUrl = ogImage ? `${BASE}/${ogImage.replace(/^\/+/, "")}` : `${BASE}/assets/images/ai-news.jpg`;
+  const imageUrl = ogImage ? `${BASE}/${ogImage.replace(/^\/+/, "")}` : `${BASE}/assets/images/job-alerts.jpg`;
+  const resolvedOgAlt = ogImageAlt || title;
   const adsenseHead = ADSENSE_CLIENT
     ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADSENSE_CLIENT)}" crossorigin="anonymous"></script>`
     : "";
 
   const ldList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
-  const ldScript = ldList.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/<\//g, "\\u003c")}</script>`).join("\n  ");
+  const ldScript = ldList.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/<\//g, "\\u003c/")}</script>`).join("\n  ");
   const articleOg = articleMeta
     ? `<meta property="article:published_time" content="${esc(articleMeta.published)}" />
   <meta property="article:modified_time" content="${esc(articleMeta.modified || articleMeta.published)}" />
@@ -272,14 +292,16 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
   <meta property="og:image" content="${esc(imageUrl)}" />
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="720" />
-  <meta property="og:image:alt" content="${esc(title)}" />
+  <meta property="og:image:alt" content="${esc(resolvedOgAlt)}" />
   <meta property="og:locale" content="en_IN" />
   ${articleOg}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(description)}" />
   <meta name="twitter:image" content="${esc(imageUrl)}" />
+  <meta name="twitter:image:alt" content="${esc(resolvedOgAlt)}" />
   ${site.googleSiteVerification ? '<meta name="google-site-verification" content="' + esc(site.googleSiteVerification) + '" />' : ""}
+  ${extraHead}
   ${preloadHtml}
   <link rel="stylesheet" href="/assets/styles.min.css?v=${CSS_VER}" />
   ${/^G-[A-Z0-9]+$/i.test(String(site.ga4MeasurementId || "").trim()) ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(site.ga4MeasurementId.trim())}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${esc(site.ga4MeasurementId.trim())}',{anonymize_ip:true});</script>` : ""}
@@ -287,6 +309,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
   ${ldScript}
 </head>
 <body${pageType === "article" ? ' class="is-article"' : ""}>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   ${pageType === "article" ? '<div class="read-progress" aria-hidden="true"><span id="read-progress-bar"></span></div>' : ""}
   <header class="site-header">
     <div class="container header-inner">
@@ -296,7 +319,8 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
       </a>
       <nav class="main-nav" aria-label="Primary Navigation">
         <a href="/"${activeNav === "home" ? ' class="active"' : ""}>Home</a>
-        <a href="/jobs/"${activeNav === "jobs" ? ' class="active"' : ""}>Govt &amp; IT Jobs</a>
+        <a href="/jobs/"${activeNav === "jobs" ? ' class="active"' : ""}>Govt Jobs</a>
+        <a href="/jobs/it-jobs/"${activeNav === "it-jobs" ? ' class="active"' : ""}>Private AI/IT</a>
         <a href="/ai/"${activeNav === "ai" ? ' class="active"' : ""}>AI &amp; Tech</a>
         <a href="/jobs/#hubs"${activeNav === "hubs" ? ' class="active"' : ""}>Guides</a>
         <a href="/about/"${activeNav === "about" ? ' class="active"' : ""}>About</a>
@@ -319,7 +343,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
     </div>
   </div>
 
-  <main>
+  <main id="main-content">
     ${bodyHtml}
   </main>
 
@@ -333,10 +357,11 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         <div>
           <h4>Sections</h4>
           <ul>
-            <li><a href="/jobs/">Govt &amp; IT Job Alerts</a></li>
+            <li><a href="/jobs/">Indian Govt Job Alerts</a></li>
+            <li><a href="/jobs/it-jobs/">Private AI &amp; IT Jobs</a></li>
             <li><a href="/ai/">AI &amp; Tech News</a></li>
             <li><a href="/jobs/#hubs">Recruitment Guides &amp; Hubs</a></li>
-            <li><a href="/about/#editor">Founder &amp; Editor</a></li>
+            <li><a href="/authors/vicky/">Vicky &mdash; Founder &amp; Editor</a></li>
           </ul>
         </div>
         <div>
@@ -370,7 +395,7 @@ function renderLayout({ title, description, canonicalPath, ogType = "website", o
         </ul>
       </nav>
       <div class="footer-bottom">
-        <span>&copy; 2026 ${esc(site.name)} · Edited by <a href="/about/#editor" style="color:inherit;text-decoration:underline;">PulseBrief Daily Editorial Desk</a>. Verified Indian government &amp; AI/IT job alerts and daily AI coverage.</span>
+        <span>&copy; 2026 ${esc(site.name)} · Edited by <a href="/authors/vicky/" style="color:inherit;text-decoration:underline;">${esc(AUTHOR_NAME)}, ${esc(AUTHOR_ROLE)}</a>. Verified Indian government jobs, Private AI/IT roles &amp; daily AI coverage.</span>
       </div>
     </div>
   </footer>
@@ -695,6 +720,15 @@ function jobOgImageForCategorySlug(categorySlug) {
 function jobOgImageForJob(j) {
   return jobOgImageForCategorySlug(jobCatSlug((j && (j.jobCategory || j.category)) || ""));
 }
+function jobOgMetaForJob(j) {
+  const slug = jobCatSlug((j && (j.jobCategory || j.category)) || "");
+  const entry = JOB_OG_IMAGES[slug];
+  return {
+    image: (entry && entry.image) ? entry.image : "assets/images/job-alerts.jpg",
+    alt: (entry && entry.alt) ? entry.alt : `${(j && j.jobCategory) || "Government"} recruitment alert — ${(j && j.company) || "India"}`,
+    credit: (entry && entry.credit) ? entry.credit : ""
+  };
+}
 
 // Dedicated crawlable landing pages for each job category (/jobs/<cat-slug>/).
 const JOB_CATEGORY_PAGES = [
@@ -802,11 +836,24 @@ function renderJobFilterBar(depth = 0, withSearch = true) {
   </div>`;
 }
 
+function formatVacancyLabel(raw) {
+  const s = String(raw || "").trim();
+  if (!s) return "";
+  if (/vacanc|post|seat|slot|tentative|\+/i.test(s)) return s;
+  const numMatch = s.match(/^(\d[\d,]*)\s*(\((.*)\))?$/);
+  if (numMatch) {
+    const n = parseInt(numMatch[1].replace(/,/g, ""), 10);
+    const word = n === 1 ? "vacancy" : "vacancies";
+    return numMatch[2] ? `${numMatch[1]} ${word} ${numMatch[2]}` : `${numMatch[1]} ${word}`;
+  }
+  return s;
+}
 function jobMetaTags(j) {
   const tags = [`<span class="job-tag">${esc(j.location)}</span>`];
-  if (j.vacancies) tags.push(`<span class="job-tag job-tag-vac">${esc(j.vacancies)} ${/^\d/.test(String(j.vacancies)) && !/slot|tentative/i.test(String(j.vacancies)) ? "vacancies" : ""}</span>${/tentative/i.test(String(j.vacancies)) ? "" : ""}`.replace(/ \(/, " vacancies (").replace(/ $/, ""));
+  const vacLabel = formatVacancyLabel(j.vacancies);
+  if (vacLabel) tags.push(`<span class="job-tag job-tag-vac">${esc(vacLabel)}</span>`);
   if (j.lastDate) tags.push(`<span class="job-tag job-tag-date">Last date: ${esc(j.lastDate)}</span>`);
-  tags.push(`<span class="job-tag">${esc(j.typeLabel)}</span>`);
+  if (j.typeLabel) tags.push(`<span class="job-tag">${esc(j.typeLabel)}</span>`);
   return tags.join("\n    ");
 }
 
@@ -855,9 +902,9 @@ function normalizeStateName(v) {
   return INDIA_STATES_UTS.find((x) => x.toLowerCase() === t) || "";
 }
 
-// Normalized Indian state/UT for a State Govt job: explicit "state" first, then a smart fallback parser.
+// Normalized Indian state/UT for any job: explicit "state" first, then a smart fallback parser.
 function jobStateOf(j) {
-  if (!j || (j.jobCategory || j.category) !== "State Govt Jobs") return "";
+  if (!j) return "";
   const explicit = normalizeStateName(j.state);
   if (explicit) return explicit;
   const fields = [j.location, j.company, j.title].map((x) => String(x || ""));
@@ -869,6 +916,33 @@ function jobStateOf(j) {
     for (const [st, re] of STATE_ALIASES) if (re.test(f)) return st;
   }
   return "";
+}
+
+function jobQualGroup(j) {
+  const q = String(j.qualification || "") + " " + String(j.title || "");
+  if (/\b(10th|matric|sslc|8th)\b/i.test(q)) return "10th";
+  if (/\b(12th|intermediate|hsc|\+2)\b/i.test(q)) return "12th";
+  if (/\b(iti|diploma|polytechnic|apprentice)\b/i.test(q)) return "iti-diploma";
+  if (/\b(b\.?tech|b\.?e\.?|engineering|m\.?tech)\b/i.test(q)) return "btech";
+  if (/\b(mbbs|md|ms|ph\.?d|doctor|medical|nursing|b\.sc nursing|bds)\b/i.test(q)) return "medical-phd";
+  if (/\b(post\s*grad|master|m\.?sc|m\.?a|mba|mca|llm|m\.com)\b/i.test(q)) return "pg";
+  if (/\b(graduat|degree|b\.?sc|b\.?a|b\.?com|llb|b\.ed|any degree)\b/i.test(q)) return "graduate";
+  return "other";
+}
+
+function jobTypeGroup(j) {
+  const t = String(j.typeLabel || "") + " " + String(j.type || "") + " " + String(j.applyMode || "");
+  if (/walk[- ]?in/i.test(t)) return "walk-in";
+  if (/apprentice|intern/i.test(t) || /apprentice|intern/i.test(j.title || "")) return "apprentice";
+  if (/contract/i.test(t)) return "contract";
+  return "full-time";
+}
+
+function daysUntilDeadline(j) {
+  const vt = computeValidThrough(j);
+  if (!vt) return 999;
+  const diff = Math.ceil((new Date(vt).getTime() - BUILD_TIME_MS) / (24 * 3600 * 1000));
+  return diff < 0 ? -1 : diff;
 }
 
 function renderStateLov(id, alwaysVisible = false) {
@@ -884,10 +958,14 @@ function renderStateLov(id, alwaysVisible = false) {
 
 function renderJobCard(j, depth = 0) {
   const expired = isJobExpired(j);
-  return `<article class="job-card" data-cat="jobs" data-jobcat="${esc(j.jobCategory || j.category)}"${jobStateOf(j) ? ` data-state="${esc(jobStateOf(j))}"` : ""} data-search="${searchText(j.title, j.company, j.location, j.category, j.jobCategory, j.qualification)}">
+  const isPrivate = j.sector === "private" || (j.jobCategory || j.category) === "IT Jobs";
+  const st = jobStateOf(j);
+  const days = daysUntilDeadline(j);
+  return `<article class="job-card" data-cat="jobs" data-sector="${isPrivate ? "private" : "govt"}" data-jobcat="${esc(j.jobCategory || j.category)}"${st ? ` data-state="${esc(st)}"` : ""} data-qual="${esc(jobQualGroup(j))}" data-jtype="${esc(jobTypeGroup(j))}" data-days="${days}" data-search="${searchText(j.title, j.company, j.location, j.category, j.jobCategory, j.qualification)}">
   <div class="job-top">
     <div>
       <span class="pill pill-jobs jc-${jobCatSlug(j.jobCategory || j.category)}">${esc(j.jobCategory || j.category)}</span>
+      ${isPrivate ? ` <span class="pill pill-private">Private AI/IT</span>` : ""}
       ${expired ? ` <span class="job-expired-pill">Closed</span>` : ""}
       <h3 class="job-title" style="margin-top:8px;"><a href="/jobs/${esc(j.slug)}/">${esc(j.title)}</a></h3>
       <div class="job-company">${esc(j.company)}</div>
@@ -1035,28 +1113,46 @@ function renderHubStrip(headingId = "hubs-heading", headingText = "Recruitment G
   </section>`;
 }
 
+const homeGovtJobs = homeJobs.filter((j) => j.sector !== "private").slice(0, 12);
+const homePrivateJobs = activeJobs.filter((j) => j.sector === "private").slice(0, 6);
 const homeBody = `
 <section class="home-pillar-hero" aria-labelledby="home-jobs-h1">
   <div class="container">
     <div class="home-pillar-head">
       <div>
-        <span class="pill pill-jobs">Updated Daily · Official Notification Links</span>
-        <h1 id="home-jobs-h1">Verified Indian Government Jobs &amp; AI Career Alerts</h1>
-        <p class="home-pillar-lead">Active UPSC, SSC, Banking, Railway, PSU Engineering, Teaching, Police/Defence, and AI/IT openings checked against official recruitment portals, alongside daily AI &amp; technology coverage.</p>
+        <span class="pill pill-jobs">Updated Every Day · Official Notification Links</span>
+        <h1 id="home-jobs-h1">Verified Indian Government Jobs &amp; Recruitment Alerts</h1>
+        <p class="home-pillar-lead">Active UPSC, SSC, Banking, Railway, PSU Engineering, Teaching, Police/Defence, and State Govt notifications checked against official portals — plus a separate Private AI/IT Jobs board and daily AI news.</p>
       </div>
-      <a class="btn btn-jobs" href="/jobs/">Browse All Open Roles &rarr;</a>
+      <a class="btn btn-jobs" href="/jobs/">Browse All Active Govt Jobs &rarr;</a>
     </div>
     ${renderChannelBar("home")}
-    ${renderJobFilterBar(0, true)}
-    <div class="job-grid" data-job-grid data-home-limit="24">
-      ${homeJobs.map((j, idx) => renderJobCard(j, 0).replace('<article class="job-card"', idx >= 24 ? '<article class="job-card job-hide"' : '<article class="job-card"')).join("")}
+    ${renderJobCategoryDirectory("", "home-cat-directory-heading")}
+    <div class="section-header section-jobs" style="margin-top:20px;">
+      <h2 id="latest-govt-jobs-heading" class="section-title">Latest Verified Government Jobs</h2>
+      <a class="section-more" href="/jobs/">View All ${activeJobs.filter((j) => j.sector !== "private").length} Govt Jobs &rarr;</a>
     </div>
-    ${homeJobs.length > 24 ? '<div class="home-jobs-more" style="text-align:center;margin-top:1.25rem;"><button type="button" class="btn btn-outline" data-show-all-jobs>Show all active jobs</button></div>' : ""}
+    <div class="job-grid">
+      ${homeGovtJobs.map((j) => renderJobCard(j, 0)).join("")}
+    </div>
+    <div class="home-jobs-more" style="text-align:center;margin-top:1.25rem;">
+      <a class="btn btn-jobs" href="/jobs/">Explore All Active Government Jobs &rarr;</a>
+    </div>
   </div>
 </section>
 
 <div class="container">
   ${renderAdSlot("below-lead")}
+
+  <section class="section" aria-labelledby="private-it-heading" data-section="private-it">
+    <div class="section-header section-jobs">
+      <h2 id="private-it-heading" class="section-title">Private AI &amp; IT Jobs (India)</h2>
+      <a class="section-more" href="/jobs/it-jobs/">All Private AI &amp; IT Roles &rarr;</a>
+    </div>
+    <div class="job-grid">
+      ${homePrivateJobs.map((j) => renderJobCard(j, 0)).join("")}
+    </div>
+  </section>
 
   <section class="section" aria-labelledby="ai-heading" data-section="ai">
     <div class="section-header section-ai">
@@ -1114,10 +1210,11 @@ const homeLd = [
 ];
 
 writeOut("index.html", renderLayout({
-  title: `${site.name} — Verified Indian Government Jobs & AI News, Careers`,
-  description: site.description,
+  title: `${site.name} — Verified Indian Government Jobs, PSU, Bank, Railway & AI Alerts`,
+  description: "Verified Indian government jobs across UPSC, SSC, Banking, Railways, PSU Engineering, Teaching, Police/Defence & State Govt — plus Private AI/IT jobs and daily AI news.",
   canonicalPath: "",
-  ogImage: featuredAi ? featuredAi.image : "assets/images/job-alerts.jpg",
+  ogImage: "assets/images/job-alerts.jpg",
+  ogImageAlt: "North Block of the Central Secretariat, seat of the Government of India, New Delhi",
   depth: 0,
   activeNav: "home",
   jsonLd: homeLd,
@@ -1161,45 +1258,175 @@ for (const cat of site.categories.filter((c) => c.id !== "jobs")) {
   }));
 }
 
-// 3. Jobs Category Page
+// 3. Jobs Board with Crawlable Pagination (/jobs/ + /jobs/page/2/..N/) + Full-Dataset Client Filter
 const jobsCat = site.categories.find((c) => c.id === "jobs");
-const jobsBody = `
+const JOBS_PER_PAGE = 24;
+const orderedJobs = [...activeJobs.filter((j) => j.sector !== "private"), ...activeJobs.filter((j) => j.sector === "private")];
+const totalJobPages = Math.max(1, Math.ceil(orderedJobs.length / JOBS_PER_PAGE));
+
+// Lightweight JSON index for instant client-side filtering & search across all active jobs
+const jobsSearchIndex = orderedJobs.map((j) => ({
+  slug: j.slug,
+  title: j.title,
+  company: j.company,
+  location: j.location,
+  category: j.jobCategory || j.category,
+  catSlug: jobCatSlug(j.jobCategory || j.category),
+  sector: j.sector === "private" || (j.jobCategory || j.category) === "IT Jobs" ? "private" : "govt",
+  state: jobStateOf(j),
+  qual: jobQualGroup(j),
+  jtype: jobTypeGroup(j),
+  days: daysUntilDeadline(j),
+  vacancies: formatVacancyLabel(j.vacancies),
+  lastDate: j.lastDate || "",
+  typeLabel: j.typeLabel || "",
+  summary: j.summary,
+  applyUrl: j.applyUrl,
+  search: searchText(j.title, j.company, j.location, j.category, j.jobCategory, j.qualification)
+}));
+writeOut("jobs/jobs-index.json", JSON.stringify(jobsSearchIndex));
+
+function renderAdvancedJobFilters() {
+  return `<div class="job-filter" data-adv-job-filter>
+    <div class="job-filter-head">
+      <span class="job-filter-label" id="adv-filter-label"><span class="job-filter-label-icon" aria-hidden="true">&#128188;</span> Filter &amp; Search Active Jobs</span>
+      <label class="job-search"><span class="sr-only">Search jobs</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="jobs-q" class="job-search-input" placeholder="Search exam, board, post, qualification…" autocomplete="off" /></label>
+    </div>
+    <div class="job-cat-pills" role="group" aria-labelledby="adv-filter-label">
+      <button type="button" class="job-cat-pill active" data-cat-pill="all" data-jc="all" aria-pressed="true">${jobCatIcon("all")}<span>All Categories</span></button>
+      ${JOB_CATEGORIES.map((c) => `<button type="button" class="job-cat-pill" data-cat-pill="${esc(c)}" data-jc="${jobCatSlug(c)}" aria-pressed="false">${jobCatIcon(jobCatSlug(c))}<span>${esc(c)}</span></button>`).join("\n      ")}
+    </div>
+    <div class="job-adv-filters">
+      <div class="job-adv-field">
+        <label for="f-sector">Sector</label>
+        <select id="f-sector">
+          <option value="all">All (Govt &amp; Private AI/IT)</option>
+          <option value="govt">Government Jobs Only</option>
+          <option value="private">Private AI &amp; IT Jobs Only</option>
+        </select>
+      </div>
+      <div class="job-adv-field">
+        <label for="f-state">State / UT</label>
+        <select id="f-state">
+          <option value="all">All States &amp; UTs</option>
+          ${INDIA_STATES_UTS.map((st) => `<option value="${esc(st)}">${esc(st)}</option>`).join("")}
+        </select>
+      </div>
+      <div class="job-adv-field">
+        <label for="f-qual">Qualification</label>
+        <select id="f-qual">
+          <option value="all">Any Qualification</option>
+          <option value="10th">10th Pass / Matric</option>
+          <option value="12th">12th Pass / Intermediate</option>
+          <option value="iti-diploma">ITI / Diploma</option>
+          <option value="graduate">Graduate / Any Degree</option>
+          <option value="btech">B.Tech / B.E. / Engineering</option>
+          <option value="pg">Post Graduate / MBA / M.Sc</option>
+          <option value="medical-phd">Medical / Nursing / PhD</option>
+        </select>
+      </div>
+      <div class="job-adv-field">
+        <label for="f-jtype">Job Type</label>
+        <select id="f-jtype">
+          <option value="all">All Job Types</option>
+          <option value="full-time">Full-Time / Regular</option>
+          <option value="contract">Contractual / Deputation</option>
+          <option value="apprentice">Apprentice / Intern</option>
+          <option value="walk-in">Walk-in Interview</option>
+        </select>
+      </div>
+      <div class="job-adv-field">
+        <label for="f-deadline">Deadline</label>
+        <select id="f-deadline">
+          <option value="all">Any Deadline</option>
+          <option value="7">Closing in 7 Days</option>
+          <option value="15">Closing in 15 Days</option>
+        </select>
+      </div>
+    </div>
+    <p class="job-filter-status" id="adv-filter-status" aria-live="polite"></p>
+  </div>`;
+}
+
+function renderPagination(currentPage, totalPages) {
+  if (totalPages <= 1) return "";
+  const pageUrl = (n) => (n === 1 ? "/jobs/" : `/jobs/page/${n}/`);
+  const parts = [];
+  if (currentPage > 1) parts.push(`<a class="pagination-link" href="${pageUrl(currentPage - 1)}" rel="prev">&larr; Previous</a>`);
+  else parts.push(`<span class="pagination-link disabled" aria-disabled="true">&larr; Previous</span>`);
+  for (let i = 1; i <= totalPages; i++) {
+    if (i === currentPage) parts.push(`<span class="pagination-link current" aria-current="page">${i}</span>`);
+    else parts.push(`<a class="pagination-link" href="${pageUrl(i)}">${i}</a>`);
+  }
+  if (currentPage < totalPages) parts.push(`<a class="pagination-link" href="${pageUrl(currentPage + 1)}" rel="next">Next &rarr;</a>`);
+  else parts.push(`<span class="pagination-link disabled" aria-disabled="true">Next &rarr;</span>`);
+  return `<nav class="pagination-nav" aria-label="Jobs pagination" data-jobs-pagination>${parts.join("")}</nav>`;
+}
+
+const advFilterScript = '<script src="/assets/jobs-filter.js" defer></script>';
+
+for (let pageNum = 1; pageNum <= totalJobPages; pageNum++) {
+  const slice = orderedJobs.slice((pageNum - 1) * JOBS_PER_PAGE, pageNum * JOBS_PER_PAGE);
+  const depth = pageNum === 1 ? 1 : 3;
+  const canonicalPath = pageNum === 1 ? "jobs/" : `jobs/page/${pageNum}/`;
+  const outPath = pageNum === 1 ? "jobs/index.html" : `jobs/page/${pageNum}/index.html`;
+  const prevLink = pageNum > 1 ? `<link rel="prev" href="${BASE}${pageNum === 2 ? "/jobs/" : `/jobs/page/${pageNum - 1}/`}" />` : "";
+  const nextLink = pageNum < totalJobPages ? `<link rel="next" href="${BASE}/jobs/page/${pageNum + 1}/" />` : "";
+  const pageTitle = pageNum === 1
+    ? `Verified Indian Government Jobs (UPSC, SSC, Bank, Railway, PSU) & Private AI/IT Alerts — ${site.name}`
+    : `Verified Indian Government Jobs — Page ${pageNum} of ${totalJobPages} | ${site.name}`;
+  const pageDesc = pageNum === 1
+    ? jobsCat.description
+    : `Browse page ${pageNum} of ${totalJobPages} active verified Indian government, bank, railway, PSU, teaching, defence and Private AI/IT job openings on ${site.name}.`;
+
+  const jobsBody = `
 <section class="cat-banner">
   <div class="container">
-    <span class="pill pill-jobs">Live Openings</span>
-    <h1>Verified Job Alerts: Govt, Bank, Railway, Defence, Teaching &amp; IT</h1>
-    <p>Latest government, bank, railway, defence, teaching and IT job openings, each with eligibility, vacancy details, important dates and direct links to the official notification and application portal.</p>
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>/</span>
+      ${pageNum === 1 ? `<span>Jobs</span>` : `<a href="/jobs/">Jobs</a> <span>/</span> <span>Page ${pageNum}</span>`}
+    </nav>
+    <span class="pill pill-jobs">Live Openings · Page ${pageNum} of ${totalJobPages}</span>
+    <h1>${pageNum === 1 ? "Verified Indian Government Jobs &amp; Private AI/IT Alerts" : `Verified Indian Government &amp; AI/IT Jobs — Page ${pageNum}`}</h1>
+    <p>Active Indian government, PSU, bank, railway, defence, teaching, and clearly labelled Private AI/IT openings with verified official notification links. Filter by sector, category, state, qualification, job type, or deadline.</p>
   </div>
 </section>
 <div class="container">
-  <div class="cat-hero-img jobs-hero-img">
-    <img src="../assets/images/job-alerts.jpg" alt="North Block of the Central Secretariat, seat of the Government of India, New Delhi" width="1280" height="720" fetchpriority="high" decoding="async" />
+  ${pageNum === 1 ? `<div class="cat-hero-img jobs-hero-img">
+    ${renderPicture("assets/images/job-alerts.jpg", { alt: "North Block of the Central Secretariat, seat of the Government of India, New Delhi", sizes: "(max-width: 960px) 100vw, 1140px", priority: true, width: 1280, height: 720 })}
     <p class="img-credit-line">Photo: BhuyanBhaskar · CC BY-SA 4.0, via Wikimedia Commons</p>
-  </div>
+  </div>` : ""}
   ${renderChannelBar("jobs")}
-  ${renderJobFilterBar(1, true)}
-  <div class="job-grid" data-job-grid>
-    ${jobs.map((j) => renderJobCard(j, 1)).join("")}
+  ${renderAdvancedJobFilters()}
+  <div class="job-grid" id="jobs-board-grid">
+    ${slice.map((j) => renderJobCard(j, depth)).join("")}
   </div>
+  ${renderPagination(pageNum, totalJobPages)}
   ${renderJobCategoryDirectory("", "jobs-cat-directory-heading")}
   ${renderHubStrip("jobs-hubs-heading", "Recruitment Guides &amp; Exam Hubs", "hubs")}
   ${renderAdSlot("jobs-bottom")}
   ${renderNewsletter()}
-</div>`;
+</div>
+${advFilterScript}`;
 
-writeOut("jobs/index.html", renderLayout({
-  title: `Verified Indian Government Jobs (UPSC, SSC, Bank, Railway, PSU) & AI/IT Alerts — ${site.name}`,
-  description: jobsCat.description,
-  canonicalPath: "jobs/",
-  ogImage: "assets/images/job-alerts.jpg",
-  depth: 1,
-  activeNav: "jobs",
-  jsonLd: [
-    collectionLd({ name: "Job Alerts", description: jobsCat.description, path: "jobs/", items: jobs.map((j) => ({ url: `${BASE}/jobs/${j.slug}/`, name: j.title })) }),
-    breadcrumbLd([{ name: "Home", url: BASE + "/" }, { name: "Job Alerts", url: BASE + "/jobs/" }])
-  ],
-  bodyHtml: jobsBody
-}));
+  writeOut(outPath, renderLayout({
+    title: pageTitle,
+    description: pageDesc,
+    canonicalPath,
+    ogImage: "assets/images/job-alerts.jpg",
+    ogImageAlt: "North Block of the Central Secretariat, seat of the Government of India, New Delhi",
+    depth,
+    activeNav: "jobs",
+    extraHead: [prevLink, nextLink].filter(Boolean).join("\n  "),
+    jsonLd: [
+      collectionLd({ name: pageNum === 1 ? "Verified Job Alerts" : `Verified Job Alerts — Page ${pageNum}`, description: pageDesc, path: canonicalPath, items: slice.map((j) => ({ url: `${BASE}/jobs/${j.slug}/`, name: j.title })) }),
+      breadcrumbLd(pageNum === 1
+        ? [{ name: "Home", url: BASE + "/" }, { name: "Jobs", url: BASE + "/jobs/" }]
+        : [{ name: "Home", url: BASE + "/" }, { name: "Jobs", url: BASE + "/jobs/" }, { name: `Page ${pageNum}`, url: `${BASE}/jobs/page/${pageNum}/` }])
+    ],
+    bodyHtml: jobsBody
+  }));
+}
 
 // 4. Individual Article Pages with NewsArticle JSON-LD
 for (const a of articles) {
@@ -1226,7 +1453,7 @@ for (const a of articles) {
     thumbnailUrl: `${BASE}/${a.image}`,
     datePublished: a.publishedIso,
     dateModified: modifiedIso,
-    author: { "@type": "Organization", name: "PulseBrief Daily Editorial Desk", url: `${BASE}/about/#editor` },
+    author: AUTHOR_LD,
     publisher: PUBLISHER_LD,
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
     articleSection: a.categoryLabel,
@@ -1263,9 +1490,15 @@ for (const a of articles) {
           <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg>
           WhatsApp
         </a>
+        <a class="share-btn share-tg" href="https://t.me/share/url?url=${shareUrl}&amp;text=${shareText}" target="_blank" rel="noopener noreferrer">
+          Telegram
+        </a>
         <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=${shareText}&amp;url=${shareUrl}" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-7.3 8.3L23 22h-6.6l-5.2-6.8L5.3 22H2.2l7.8-8.9L1.5 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.7L7 3.8H5.1L17.7 20z"/></svg>
-          X / Twitter
+          X
+        </a>
+        <a class="share-btn share-li" href="https://www.linkedin.com/sharing/share-offsite/?url=${shareUrl}" target="_blank" rel="noopener noreferrer">
+          LinkedIn
         </a>
       </div>`;
 
@@ -1298,12 +1531,13 @@ for (const a of articles) {
       <h1>${esc(a.title)}</h1>
       <p class="article-lead">${esc(a.summary)}</p>
       <div class="meta-row article-meta">
-        <span>By <a href="/about/#editor" class="byline-link">PulseBrief Daily Editorial Desk</a></span>
+        <span>By <a href="/authors/vicky/" class="byline-link">${esc(AUTHOR_NAME)}, ${esc(AUTHOR_ROLE)}</a></span>
         <span>&middot;</span>
         <span>Published <time datetime="${esc(a.publishedIso)}">${fmtDate(a.publishedIso)}</time></span>
         <span>&middot;</span>
+        <span>Updated <time datetime="${esc(modifiedIso)}">${fmtDate(modifiedIso)}</time></span>
+        <span>&middot;</span>
         <span>${esc(a.readTime)}</span>
-        ${a.verifiedLabel ? `<span>&middot;</span><span class="verified-chip">${esc(a.verifiedLabel)}</span>` : ""}
       </div>
 
       ${shareRow}
@@ -1365,6 +1599,7 @@ ${videoBlock}
     canonicalPath: `articles/${a.slug}/`,
     ogType: "article",
     ogImage: a.image,
+    ogImageAlt: a.imageAlt || a.title,
     depth: 2,
     activeNav: a.category,
     pageType: "article",
@@ -1478,22 +1713,110 @@ function faqLd(faqs) {
   };
 }
 
+const VALID_EMP_TYPES = new Set(["FULL_TIME", "PART_TIME", "CONTRACTOR", "TEMPORARY", "INTERN", "VOLUNTEER", "PER_DIEM", "OTHER"]);
+function cleanSchemaJobTitle(rawTitle) {
+  return String(rawTitle || "")
+    .replace(/\s*[—–-]\s*\d[\d,]*\+?\s*(Posts?|Vacancies|Seats)\b.*$/i, "")
+    .replace(/\s*\((Rs\.|₹|Last Date)[^)]*\)/gi, "")
+    .trim();
+}
+function shortLastDateLabel(raw) {
+  const s = String(raw || "").trim();
+  const m = s.match(/(\d{1,2})\s+([A-Za-z]{3})[a-z]*\s*(202\d)?/);
+  if (!m) return "";
+  return `${m[1]} ${m[2]}`;
+}
+function buildJobSeoTitle(j, isIT) {
+  const cleanTitle = cleanSchemaJobTitle(j.title);
+  if (isIT) {
+    const base = `${cleanTitle} at ${j.company} (${j.location})`;
+    return `${base.slice(0, 62)} | ${site.name}`;
+  }
+  const vac = formatVacancyLabel(j.vacancies);
+  const ld = shortLastDateLabel(j.lastDate);
+  const parts = [cleanTitle];
+  if (vac && !cleanTitle.toLowerCase().includes(vac.toLowerCase())) parts.push(vac);
+  if (ld) parts.push(`Last Date ${ld}`);
+  const full = parts.join(" — ") + " | " + site.name;
+  if (full.length <= 78) return full;
+  const compact = `${cleanTitle.slice(0, 48)}${ld ? ` (Last Date ${ld})` : ""} | ${site.name}`;
+  return compact;
+}
+function buildJobSeoDesc(j, isIT) {
+  if (isIT) {
+    const d = `${j.title} at ${j.company} (${j.location}). ${j.summary} Check role details, eligibility, and official apply link on ${site.name}.`;
+    return d.replace(/\s+/g, " ").trim().slice(0, 160);
+  }
+  const vac = formatVacancyLabel(j.vacancies);
+  const bits = [`${cleanSchemaJobTitle(j.title)}`];
+  if (vac) bits.push(`(${vac})`);
+  if (j.qualification) bits.push(`Eligibility: ${String(j.qualification).slice(0, 55)}`);
+  if (j.location) bits.push(`Location: ${j.location}`);
+  if (j.lastDate) bits.push(`Last date: ${j.lastDate}`);
+  return (bits.join(". ") + ". Apply via official notification.").replace(/\.\./g, ".").replace(/\s+/g, " ").trim().slice(0, 160);
+}
+function relatedJobsFor(j) {
+  const myState = jobStateOf(j);
+  const myQual = jobQualGroup(j);
+  const myOrg = String(j.company || "").toLowerCase();
+  const myCat = j.jobCategory || j.category;
+  return activeJobs
+    .filter((x) => x.slug !== j.slug)
+    .map((x) => {
+      let score = 0;
+      if (String(x.company || "").toLowerCase() === myOrg) score += 5;
+      if (myState && jobStateOf(x) === myState) score += 3;
+      if (myQual !== "other" && jobQualGroup(x) === myQual) score += 2;
+      if ((x.jobCategory || x.category) === myCat) score += 2;
+      if (x.sector === j.sector) score += 1;
+      return { x, score };
+    })
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 4)
+    .map((r) => r.x);
+}
+function relevantHubLinksFor(j) {
+  const links = [];
+  const cat = j.jobCategory || j.category;
+  const q = jobQualGroup(j);
+  const add = (label, href) => { if (!links.some((l) => l.href === href)) links.push({ label, href }); };
+  if (cat === "All India Govt Jobs") add("UPSC & SSC Central Govt Jobs", "/jobs/all-india-govt-jobs/");
+  if (cat === "Bank Jobs") { add("Banking Jobs", "/jobs/bank-jobs/"); add("Banking SO & Grade A Hub", "/hubs/banking-specialist-officer-jobs/"); }
+  if (cat === "Railway Jobs") { add("Railway Jobs", "/jobs/railway-jobs/"); add("Indian Railways Hub", "/hubs/railway-recruitment/"); }
+  if (cat === "Engineering Jobs") { add("PSU & Engineering Jobs", "/jobs/engineering-jobs/"); add("Engineering & PSU Hub", "/hubs/indian-engineering-recruitment/"); }
+  if (cat === "Teaching Jobs") { add("Teaching & Faculty Jobs", "/jobs/teaching-jobs/"); add("University & Teaching Hub", "/hubs/university-teaching-recruitment/"); }
+  if (cat === "Police/Defence Jobs") add("Police & Defence Jobs", "/jobs/police-defence-jobs/");
+  if (cat === "State Govt Jobs") add("State-wise Govt Jobs", "/jobs/state-govt-jobs/");
+  if (cat === "IT Jobs") { add("Private AI & IT Jobs", "/jobs/it-jobs/"); add("AI Jobs in India Hub", "/hubs/ai-jobs-india/"); }
+  if (q === "10th") add("10th Pass Govt Jobs", "/jobs/?q=10th");
+  if (q === "12th") add("12th Pass Govt Jobs", "/jobs/?q=12th");
+  if (q === "graduate") add("Graduate Govt Jobs", "/jobs/?q=Graduate");
+  add("All Active Govt Jobs", "/jobs/");
+  return links.slice(0, 6);
+}
+
+const usedJobTitles = new Set();
+const usedJobDescs = new Set();
+
 for (const j of jobs) {
-  const isIT = j.jobCategory === "IT Jobs";
-  const sameCat = jobs.filter((x) => x.slug !== j.slug && x.jobCategory === j.jobCategory);
-  const rest = jobs.filter((x) => x.slug !== j.slug && x.jobCategory !== j.jobCategory);
-  const otherJobs = sameCat.concat(rest).slice(0, 4);
+  const isIT = j.sector === "private" || j.jobCategory === "IT Jobs";
+  const otherJobs = relatedJobsFor(j);
   const officialSite = j.orgSite || (j.officialLinks && j.officialLinks.length ? j.officialLinks[j.officialLinks.length - 1].url : j.applyUrl);
   const validThrough = computeValidThrough(j);
   const expired = isJobExpired(j);
+  const empType = VALID_EMP_TYPES.has(j.type) ? j.type : (j.type === "CONTRACT" ? "CONTRACTOR" : "FULL_TIME");
+  const isOnlineApply = isIT || /online/i.test(String(j.applyMode || ""));
+  const jobUrl = BASE + "/jobs/" + j.slug + "/";
+  const jobOg = jobOgMetaForJob(j);
+
   const jobLd = expired ? null : {
     "@context": "https://schema.org",
     "@type": "JobPosting",
-    title: j.title,
+    title: cleanSchemaJobTitle(j.title),
     description: jobLdDescription(j),
     datePosted: j.postedDate,
     ...(validThrough ? { validThrough } : {}),
-    employmentType: j.type,
+    employmentType: empType,
     hiringOrganization: {
       "@type": "Organization",
       name: j.company,
@@ -1504,22 +1827,32 @@ for (const j of jobs) {
       : { jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", addressLocality: j.location, addressCountry: "IN" } } }),
     ...(j.salaryLd ? { baseSalary: j.salaryLd } : {}),
     ...(j.advtNo ? { identifier: { "@type": "PropertyValue", name: j.company, value: j.advtNo } } : {}),
-    directApply: true,
-    url: BASE + "/jobs/" + j.slug + "/"
+    ...(isOnlineApply ? { directApply: true } : {}),
+    url: jobUrl
   };
   const jobCatPage = jobCategoryPageFor(j);
   const jobBreadcrumbLd = breadcrumbLd([
     { name: "Home", url: BASE + "/" },
-    { name: "Govt & IT Jobs", url: BASE + "/jobs/" },
+    { name: "Jobs", url: BASE + "/jobs/" },
     ...(jobCatPage ? [{ name: jobCatPage.name, url: BASE + "/jobs/" + jobCatPage.slug + "/" }] : []),
-    { name: j.title, url: BASE + "/jobs/" + j.slug + "/" }
+    { name: j.title, url: jobUrl }
   ]);
 
-  const facts = [
+  const hasFee = Array.isArray(j.applicationFee) && j.applicationFee.length > 0;
+  const facts = isIT ? [
+    ["Role", j.title],
+    ["Company", j.company],
+    ["Sector", "Private AI / IT"],
+    ["Location", j.location || "Not disclosed in official listing"],
+    ["Experience", (j.experience && j.experience.length) ? j.experience[0] : "Not disclosed in official listing"],
+    ["Eligibility", j.qualification || "Not disclosed in official listing"],
+    ["Salary / Compensation", (j.payAndTenure && j.payAndTenure.length) ? j.payAndTenure[0] : "Not disclosed in official listing"],
+    ["Deadline / Status", j.lastDate || "Rolling / Open (check official careers page)"]
+  ] : [
     ["Organisation", j.company],
     ...(j.advtNo ? [["Advertisement No.", j.advtNo]] : []),
     ["Post Name", j.title],
-    ...(j.vacancies ? [["Total Vacancies", j.vacancies]] : []),
+    ...(j.vacancies ? [["Total Vacancies", formatVacancyLabel(j.vacancies)]] : []),
     ...(j.qualification ? [["Eligibility", j.qualification]] : []),
     ...(j.startDate ? [["Application Start", j.startDate]] : []),
     ...(j.lastDate ? [["Last Date", j.lastDate]] : []),
@@ -1533,12 +1866,14 @@ for (const j of jobs) {
     (j.experience ? "<h3>Experience</h3>" + listHtml(j.experience) : "") +
     (j.ageLimit ? "<h3>Age Limit and Relaxation</h3>" + listHtml(j.ageLimit) : "");
 
-  const applyInner = (j.applicationFee ? "<h3>Application Fee</h3>" + listHtml(j.applicationFee) : "") +
+  const applyHeading = hasFee ? "Application Fee &amp; How to Apply" : "How to Apply";
+  const applyTocLabel = hasFee ? "Fee & How to Apply" : "How to Apply";
+  const applyInner = (hasFee ? "<h3>Application Fee</h3>" + listHtml(j.applicationFee) : "") +
     (j.howToApply ? "<h3>How to Apply</h3>" + listHtml(j.howToApply, "ol") : "") +
     (j.documentsRequired ? "<h3>Documents Required</h3>" + listHtml(j.documentsRequired) : "");
 
   const linksInner = j.officialLinks && j.officialLinks.length
-    ? '<div class="job-table-wrap"><table class="job-table job-links-table"><thead><tr><th scope="col">Link</th><th scope="col">Details</th></tr></thead><tbody>' +
+    ? '<div class="job-table-wrap"><table class="job-table job-links-table"><thead><tr><th scope="col">Official Source / Link</th><th scope="col">Details</th></tr></thead><tbody>' +
       j.officialLinks.map((l) => '<tr><th scope="row"><a href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer" data-track="notification_pdf_click" data-track-label="' + esc(j.slug) + '">' + esc(l.label) + ' &rarr;</a></th><td>' + esc(l.detail || "") + "</td></tr>").join("") +
       "</tbody></table></div>"
     : "";
@@ -1550,73 +1885,114 @@ for (const j of jobs) {
     ["eligibility", isIT ? "Requirements" : "Eligibility"],
     ["pay", "Pay & Tenure"],
     ["selection", "Selection Process"],
-    ["apply", "Fee & How to Apply"],
+    ["apply", applyTocLabel],
     ["dates", "Important Dates"],
     ["instructions", "Important Instructions"],
     ["links", "Official Links"],
     ["faq", "Quick FAQ"]
   ];
-  const has = { about: !!j.about, vacancy: !!j.vacancyTable, eligibility: !!(j.eligibilityIntro || j.eligibilityTable || j.experience || j.ageLimit), pay: !!j.payAndTenure, selection: !!j.selectionProcess, apply: !!(j.applicationFee || j.howToApply || j.documentsRequired), dates: !!j.importantDatesTable, instructions: !!j.importantInstructions, links: !!(j.officialLinks && j.officialLinks.length), faq: faqs.length > 0 };
+  const has = { about: !!j.about, vacancy: !!j.vacancyTable, eligibility: !!(j.eligibilityIntro || j.eligibilityTable || j.experience || j.ageLimit), pay: !!j.payAndTenure, selection: !!j.selectionProcess, apply: !!(hasFee || j.howToApply || j.documentsRequired), dates: !!j.importantDatesTable, instructions: !!j.importantInstructions, links: !!(j.officialLinks && j.officialLinks.length), faq: faqs.length > 0 };
 
   const orgShort = j.company.replace(/\s*\(.*?\)\s*/g, " ").trim();
+  const shareText = encodeURIComponent(j.title + (j.lastDate ? " — Last Date: " + j.lastDate : ""));
+  const shareUrl = encodeURIComponent(jobUrl);
+  const jobShareRow = `<div class="share-row" aria-label="Share this job alert">
+        <span class="share-label">Share</span>
+        <button type="button" class="share-btn share-copy" data-copy-url="${esc(jobUrl)}">
+          <span class="share-copy-label">Copy Link</span>
+        </button>
+        <a class="share-btn share-wa" href="https://wa.me/?text=${shareText}%20${shareUrl}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="share-btn share-tg" href="https://t.me/share/url?url=${shareUrl}&amp;text=${shareText}" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=${shareText}&amp;url=${shareUrl}" target="_blank" rel="noopener noreferrer">X</a>
+        <a class="share-btn share-li" href="https://www.linkedin.com/sharing/share-offsite/?url=${shareUrl}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>`;
+
+  const updatedIso = j.verifiedAt || j.postedDate || site.editionDate;
+  const hubLinks = relevantHubLinksFor(j);
 
   const jobBody = `
   <div class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="/">Home</a> <span>/</span>
-      <a href="/jobs/">Govt &amp; IT Jobs</a> <span>/</span>
+      <a href="/jobs/">Jobs</a> <span>/</span>
       ${jobCatPage ? `<a href="/jobs/${esc(jobCatPage.slug)}/">${esc(jobCatPage.name)}</a> <span>/</span>` : ""}
       <span>${esc(j.title)}</span>
     </nav>
 
     <article class="article-shell job-detail">
-      <div class="job-detail-kicker"><span class="pill pill-jobs jc-${jobCatSlug(j.jobCategory || j.category)}">${esc(j.jobCategory || j.category)}</span>${isIT && j.category !== "IT Jobs" ? ` <span class="pill pill-jobs">${esc(j.category)}</span>` : ""}</div>
-      <h1>${esc(j.title)}${isIT ? " &mdash; " + esc(j.company) : ""}</h1>
+      <div class="job-detail-kicker"><span class="pill pill-jobs jc-${jobCatSlug(j.jobCategory || j.category)}">${esc(j.jobCategory || j.category)}</span>${isIT ? ` <span class="pill pill-private">Private AI/IT Job</span>` : ""}</div>
+      <h1>${esc(j.title)}${isIT && !j.title.toLowerCase().includes(j.company.toLowerCase()) ? " &mdash; " + esc(j.company) : ""}</h1>
+      <div class="job-dates-bar">
+        <span><strong>Published:</strong> <time datetime="${esc(j.postedDate)}">${esc(j.postedDate)}</time></span>
+        <span><strong>Last Updated:</strong> <time datetime="${esc(updatedIso)}">${esc(j.verifiedLabel ? j.verifiedLabel.replace(/^Verified on\s*/i, "") : updatedIso)}</time></span>
+        <span><strong>Verified by:</strong> <a href="/authors/vicky/" style="text-decoration:underline;">${esc(AUTHOR_NAME)}, ${esc(AUTHOR_ROLE)}</a></span>
+        <span><strong>Official Source:</strong> <a href="${esc(officialSite)}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">${esc(orgShort)}</a></span>
+      </div>
       <div class="job-meta" style="margin-bottom:10px;">
     ${jobMetaTags(j)}
-        <span class="job-tag">Updated ${esc(j.postedDate)}</span>
-        ${j.verifiedLabel ? `<span class="verified-chip">${esc(j.verifiedLabel)}</span>` : ""}
         ${expired ? `<span class="job-expired-pill">Applications Closed</span>` : ""}
       </div>
-      <p class="job-verified-by">Verified by <a href="/about/#editor">PulseBrief Daily</a> &middot; Official notification links checked</p>
       ${expired ? `<div class="job-expired-banner"><strong>Applications Closed:</strong> The application deadline for this notification (${esc(j.lastDate || j.lastDateIso)}) has passed. This page is preserved as a reference archive. <a href="/jobs/">Browse active openings &rarr;</a></div>` : ""}
       ${j.verificationNote ? `<div class="verification-callout">${esc(j.verificationNote)}</div>` : ""}
+
+      <figure class="job-featured-figure">
+        ${renderPicture(jobOg.image, { alt: jobOg.alt, sizes: "(max-width: 960px) 100vw, 820px", priority: true, width: 1280, height: 720 })}
+        <figcaption>${esc(jobOg.alt)}${jobOg.credit ? ` &middot; ${esc(jobOg.credit)}` : ""}</figcaption>
+      </figure>
+
+      <p class="article-lead">${esc(j.summary)}</p>
+
+      ${jobShareRow}
 
       <div class="job-hero-card">
         <dl class="job-facts">
           ${facts.map(([k, v]) => "<div><dt>" + esc(k) + "</dt><dd>" + esc(v) + "</dd></div>").join("")}
         </dl>
         <div class="job-hero-cta">
-          <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer" data-track="official_application_click" data-track-label="${esc(j.slug)}">${isIT ? "Apply on Official Careers Page" : "Apply Online (Official)"} &rarr;</a>
+          <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer" data-track="official_application_click" data-track-label="${esc(j.slug)}">${isIT ? "Apply on Official Careers Page" : (isOnlineApply ? "Apply Online (Official)" : "View Official Application Notice")} &rarr;</a>
           ${(() => { const pdf = (j.officialLinks || []).find((l) => /pdf/i.test(l.label)); return pdf ? `<a class="btn btn-outline" href="${esc(pdf.url)}" target="_blank" rel="noopener noreferrer">Official Notification PDF</a>` : ""; })()}
         </div>
       </div>
-
-      <p class="article-lead">${esc(j.summary)}</p>
 
       <nav class="job-toc" aria-label="On this page">
         ${toc.filter(([id]) => has[id]).map(([id, label]) => `<a href="#${id}">${label}</a>`).join("")}
       </nav>
 
-      ${jobSection("about", "About " + esc(orgShort) + (isIT ? " Job" : " Recruitment"), parasHtml(j.about))}
+      ${jobSection("about", "About " + esc(orgShort) + (isIT ? " Role" : " Recruitment"), parasHtml(j.about))}
       ${jobSection("vacancy", "Vacancy Details", jobTable(j.vacancyTable))}
       ${jobSection("eligibility", isIT ? "Key Requirements" : "Eligibility &mdash; Who Can Apply", eligibilityInner)}
       ${jobSection("pay", isIT ? "Role Details" : "Pay Scale / Salary &amp; Tenure", listHtml(j.payAndTenure))}
       ${jobSection("selection", "Selection Process", listHtml(j.selectionProcess, "ol"))}
-      ${jobSection("apply", "Application Fee &amp; How to Apply", applyInner)}
+      ${jobSection("apply", applyHeading, applyInner)}
       ${jobSection("dates", "Important Dates", jobTable(j.importantDatesTable))}
       ${jobSection("instructions", "Important Instructions", listHtml(j.importantInstructions))}
-      ${jobSection("links", isIT ? "Official Application Link" : "Important Official Links", linksInner)}
-      ${renderChannelBar("detail")}
+      ${jobSection("links", isIT ? "Official Application Link" : "Official Notification &amp; Apply Links", linksInner)}
+
+      <section class="job-reminder-cta" aria-labelledby="reminder-heading">
+        <h2 id="reminder-heading">Last Date Reminder &amp; Official Alerts</h2>
+        <p>${j.lastDate && !/rolling/i.test(j.lastDate) ? `Don&apos;t miss the <strong>${esc(j.lastDate)}</strong> deadline for ${esc(orgShort)}.` : `Stay updated on new verified Indian government &amp; AI/IT openings.`} Get instant deadline reminders, admit card notices, and result updates via our free channels:</p>
+        <div class="job-reminder-actions">
+          ${CHANNELS.telegram ? `<a class="channel-btn channel-btn-telegram" href="${esc(CHANNELS.telegram)}" target="_blank" rel="noopener">${TG_ICON}<span>Join Telegram Channel</span></a>` : ""}
+          ${CHANNELS.whatsapp ? `<a class="channel-btn channel-btn-whatsapp" href="${esc(CHANNELS.whatsapp)}" target="_blank" rel="noopener">${WA_ICON}<span>Join WhatsApp Channel</span></a>` : ""}
+          <a class="btn btn-outline" href="/newsletter/">Email Newsletter</a>
+        </div>
+      </section>
 
       ${faqHtml(faqs, isIT ? `Quick FAQ: ${j.title} at ${j.company}` : `Quick FAQ: ${j.title}`)}
 
+      <nav class="job-hub-links" aria-label="Related Recruitment Hubs">
+        <p class="job-hub-links-title">Explore Related Job Categories &amp; Hubs</p>
+        <div class="job-hub-links-list">
+          ${hubLinks.map((hl) => `<a href="${esc(hl.href)}">${esc(hl.label)}</a>`).join("")}
+        </div>
+      </nav>
+
       <div class="job-bottom-cta">
-        <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer" data-track="official_application_click" data-track-label="${esc(j.slug)}">${isIT ? "Apply on Official Careers Page" : "Apply Online on the Official Portal"} &rarr;</a>
+        <a class="btn btn-jobs" href="${esc(j.applyUrl)}" target="_blank" rel="noopener noreferrer" data-track="official_application_click" data-track-label="${esc(j.slug)}">${isIT ? "Apply on Official Careers Page" : "Open Official Portal"} &rarr;</a>
         <a class="btn btn-outline" href="/jobs/">Browse More Jobs</a>
         ${jobCatPage ? `<a class="btn btn-outline" href="/jobs/${esc(jobCatPage.slug)}/">More ${esc(jobCatPage.name)}</a>` : ""}
       </div>
-      ${isIT ? "" : '<p class="job-disclaimer-note">Details above are compiled from the official recruitment notification. Candidates should read the official notification carefully before applying, as dates and vacancies may be revised by the recruiting organisation.</p>'}
+      ${isIT ? '<p class="job-disclaimer-note">This is a private-sector technology opening linked directly to the employer&apos;s official careers page. Where salary, vacancies, or deadline are not published by the employer, they are marked as not disclosed.</p>' : '<p class="job-disclaimer-note">Details above are compiled from the official recruitment notification and verified by <a href="/authors/vicky/">' + esc(AUTHOR_NAME) + '</a>. Candidates should read the official notification carefully before applying, as dates and vacancies may be revised by the recruiting organisation.</p>'}
     </article>
 
     <section class="section">
@@ -1630,16 +2006,23 @@ for (const j of jobs) {
     </section>
   </div>`;
 
-  const seoTitle = j.seoTitle || (isIT ? j.title + " at " + j.company + " (" + j.location + ") | " + site.name : j.title + ": Vacancies, Eligibility, Apply Online & Last Date | " + site.name);
-  const seoDesc = j.seoDescription || (j.summary + (j.lastDate ? " Last date: " + j.lastDate + "." : "")).slice(0, 300);
+  let seoTitle = buildJobSeoTitle(j, isIT);
+  if (usedJobTitles.has(seoTitle)) seoTitle = `${cleanSchemaJobTitle(j.title).slice(0, 50)} (${j.company.slice(0, 18)}) | ${site.name}`;
+  if (usedJobTitles.has(seoTitle)) seoTitle = `${j.title} | ${site.name}`;
+  usedJobTitles.add(seoTitle);
+
+  let seoDesc = buildJobSeoDesc(j, isIT);
+  if (usedJobDescs.has(seoDesc)) seoDesc = `${seoDesc.slice(0, 130)} (${j.slug.slice(0, 24)})`;
+  usedJobDescs.add(seoDesc);
 
   writeOut("jobs/" + j.slug + "/index.html", renderLayout({
     title: seoTitle,
     description: seoDesc,
     canonicalPath: "jobs/" + j.slug + "/",
-    ogImage: jobOgImageForJob(j),
+    ogImage: jobOg.image,
+    ogImageAlt: jobOg.alt,
     depth: 2,
-    activeNav: "jobs",
+    activeNav: isIT ? "it-jobs" : "jobs",
     jsonLd: [...(jobLd ? [jobLd] : []), jobBreadcrumbLd, ...(faqs.length ? [faqLd(faqs)] : [])],
     bodyHtml: jobBody
   }));
@@ -1681,10 +2064,10 @@ const staticPages = [
     intro: "PulseBrief Daily is an independent Indian publication focused on verified government and AI/IT job alerts alongside clear daily coverage of artificial intelligence and technology.",
     content: (p) => `
         <section id="editor" class="editor-card" aria-labelledby="editor-heading">
-          <h2 id="editor-heading" class="editor-card-title">About the Founder</h2>
-          <span class="editor-card-role">Independent Tech Founder · India</span>
-          <p>PulseBrief Daily is founded and run independently by a tech guy in India who wants to help people achieve their goals and land verified government and tech jobs. Every official Indian government, PSU, banking, railway, teaching, defence, and AI/IT recruitment notification is checked before it is listed, and every AI &amp; technology briefing is published clearly with primary source attribution.</p>
-          <p>For corrections, official notification updates, or editorial inquiries, reach out at <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>.</p>
+          <h2 id="editor-heading" class="editor-card-title">Founder &amp; Editor: <a href="/authors/vicky/" style="text-decoration:underline;">${esc(AUTHOR_NAME)}</a></h2>
+          <span class="editor-card-role">${esc(AUTHOR_ROLE)}, PulseBrief Daily &middot; India</span>
+          <p>PulseBrief Daily is founded and edited by <a href="/authors/vicky/">${esc(AUTHOR_NAME)}</a> to help job seekers in India find verified government, PSU, banking, railway, teaching, defence, and clearly labelled Private AI/IT openings with direct official links, alongside clear daily AI &amp; technology coverage.</p>
+          <p>View full author profile and verified listings on <a href="/authors/vicky/">${esc(AUTHOR_NAME)}&apos;s Author Page &rarr;</a>, or email <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>.</p>
         </section>
         <h2>What We Cover</h2>
         <ul>
@@ -1717,7 +2100,7 @@ const staticPages = [
         <h2>Email Us</h2>
         <p><strong>Editorial &amp; business email:</strong> <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a></p>
         <div class="job-grid contact-grid">
-          <div class="job-card"><h3 class="job-title">News Tips</h3><p class="job-summary">Share breaking AI, sports, or entertainment news you think we should cover.</p><a class="btn btn-outline" href="${esc(mailto("News Tip - PulseBrief Daily"))}">Send a tip</a></div>
+          <div class="job-card"><h3 class="job-title">News Tips</h3><p class="job-summary">Share verified Indian government recruitment updates or breaking AI &amp; technology news we should cover.</p><a class="btn btn-outline" href="${esc(mailto("News Tip - PulseBrief Daily"))}">Send a tip</a></div>
           <div class="job-card"><h3 class="job-title">Corrections</h3><p class="job-summary">Spotted an error or outdated information? Tell us the page and the correction.</p><a class="btn btn-outline" href="${esc(mailto("Correction Request - PulseBrief Daily"))}">Request a correction</a></div>
           <div class="job-card"><h3 class="job-title">Job-Listing Submissions</h3><p class="job-summary">Employers and recruiters can send current openings along with the official application link.</p><a class="btn btn-outline" href="${esc(mailto("Job Listing Submission - PulseBrief Daily"))}">Submit a job</a></div>
           <div class="job-card"><h3 class="job-title">Sponsorship &amp; Advertising</h3><p class="job-summary">For advertising, sponsorship, or partnership inquiries, contact our business team.</p><a class="btn btn-outline" href="${esc(mailto("Sponsorship Inquiry - PulseBrief Daily"))}">Discuss sponsorship</a></div>
@@ -1834,33 +2217,29 @@ const staticPages = [
     label: "Editorial & Fact-Checking Policy",
     ldType: "WebPage",
     title: "Editorial & Fact-Checking Policy — PulseBrief Daily",
-    description: "How the PulseBrief Daily Editorial Desk researches, verifies, writes, and corrects Indian government job alerts and AI & technology news.",
+    description: "How Vicky, Founder & Editor of PulseBrief Daily, verifies Indian government job notifications, handles expired listings, and fact-checks AI & technology stories.",
     h1: "Editorial & Fact-Checking Policy",
-    intro: "This policy explains how PulseBrief Daily verifies Indian government and AI/IT job notifications and researches, writes, and corrects its daily AI & technology stories.",
+    intro: "This policy explains how PulseBrief Daily verifies Indian government and Private AI/IT job notifications, handles expired listings, and researches and corrects its daily AI & technology stories.",
     content: (p) => `
         <p><em>Last updated: ${esc(site.editionDate)}</em></p>
         <h2>Our Mission</h2>
-        <p>PulseBrief Daily helps readers in India find genuine, active government, PSU, banking, railway, teaching, defence, and AI/IT job openings with direct official links, and stay informed on key developments in artificial intelligence and technology.</p>
+        <p>PulseBrief Daily helps readers in India find genuine, active government, PSU, banking, railway, teaching, defence, and clearly labelled Private AI/IT job openings with direct official links, alongside clear daily coverage of artificial intelligence and technology.</p>
         <h2>Ownership &amp; Editorial Accountability</h2>
-        <p>PulseBrief Daily is independently owned and edited by <strong><a href="/about/#editor">its founder, a tech guy in India</a></strong> who wants to help people achieve their goals and land jobs, and is directly accountable for verifying recruitment links, checking facts, and issuing corrections. Reach the editor at <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>.</p>
+        <p>PulseBrief Daily is independently founded and edited by <strong><a href="/authors/vicky/">${esc(AUTHOR_NAME)}, ${esc(AUTHOR_ROLE)}</a></strong>, who is directly accountable for verifying recruitment links, checking facts, and issuing corrections. Reach the editor at <a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>.</p>
         <h2>Research and Sourcing</h2>
         <ul>
-          <li><strong>23 Dec 2026 (IST):</strong> Aligned structured-data <code>validThrough</code> timestamps with exact published closing times across BHEL (11:45 PM IST), NHPC (5:00 PM IST), RRC Eastern Railway (18:00 hrs IST), RBI Grade A (6:00 PM IST), and NLC India (5:00 PM IST).</li>
-          <li><strong>23 Dec 2026 (IST):</strong> Added an explicit verification callout and eligibility summary to the NABARD Grade A 2026 listing reminding candidates to confirm the live PDF notice directly on <code>nabard.org</code> before fee payment.</li>
-        </ul>
-        <ul>
-          <li>We base stories on reporting from established news organisations, official statements, company announcements, sports bodies, studios, and other primary material.</li>
-          <li>We check key facts such as names, figures, dates, scores, and results before publishing, and prefer information confirmed by more than one reliable report or by an official announcement.</li>
-          <li>We do not invent facts, quotes, statistics, or events.</li>
+          <li>We base every story on primary announcements, official government releases, research papers, regulatory filings, and established news organisations.</li>
+          <li>We verify names, figures, dates, and official URLs before publishing, and link directly to primary sources so readers can inspect them.</li>
+          <li>We never invent job vacancies, salaries, fees, eligibility rules, advertisement numbers, or dates. Where an official listing omits a detail, we clearly state that it is not disclosed.</li>
         </ul>
         <h2>Original Writing</h2>
-        <p>Every article is written from scratch in our own words. We do not copy or lightly reword other publishers' articles; we summarise, explain context, and highlight why a story matters to our readers.</p>
-        <h2>Job Alert Verification</h2>
+        <p>Every article and job summary is written from scratch in clear, plain language. We do not copy other publishers; we summarise key facts and highlight what matters to applicants and readers.</p>
+        <h2>Job Alert Verification &amp; Expired-Job Policy</h2>
         <ul>
-          <li>Government, bank, railway, defence, teaching, and engineering job alerts are checked against the official recruitment notification and the recruiting organisation's official website or application portal.</li>
-          <li>Vacancy numbers, eligibility, age limits, fees, and important dates are taken from the official notification. If a detail is not stated officially, we say so rather than guessing.</li>
-          <li>Only genuine, active openings are listed, and closed openings are removed during updates.</li>
-          <li>Every job page links directly to the official notification and application portal.</li>
+          <li>Government, PSU, bank, railway, defence, teaching, and engineering job alerts are checked against the official recruitment notification and the recruiting organisation&apos;s official portal.</li>
+          <li>Private AI &amp; IT roles are clearly labelled as Private AI/IT and kept separate from Government Jobs so readers always know the employer type.</li>
+          <li>Each official notification has one canonical page on PulseBrief Daily; duplicate notices are merged and redirected.</li>
+          <li><strong>Expired-Job Policy:</strong> Once a notification&apos;s application deadline passes, it is removed from active job boards and sitemaps, clearly marked with an &ldquo;Applications Closed&rdquo; banner, and stripped of active <code>JobPosting</code> structured data so expired jobs never appear as active in Google Jobs.</li>
         </ul>
         <h2>Images and Videos</h2>
         <p>We use real photographs and official videos, and we credit photographers, image libraries, and video publishers beneath the media. We do not use AI-generated images to illustrate news.</p>
@@ -1925,17 +2304,229 @@ for (const pg of staticPages) {
 }
 
 
-// 7a. sitemap.xml (with Topic Hubs & accurate per-URL lastmod)
+// 5d. Author Profile Page (/authors/vicky/) with Person + ProfilePage schema
 {
+  const recentAuthoredArticles = aiArticles.slice(0, 8);
+  const recentVerifiedJobs = activeJobs.slice(0, 8);
+  const authorBody = `
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>/</span>
+      <a href="/about/">About</a> <span>/</span>
+      <span>${esc(AUTHOR_NAME)}</span>
+    </nav>
+
+    <section class="author-card" aria-labelledby="author-h1">
+      <div class="author-avatar-placeholder" aria-label="Author photo placeholder">V</div>
+      <div class="author-meta-body">
+        <h1 id="author-h1">${esc(AUTHOR_NAME)}</h1>
+        <p class="author-role">${esc(AUTHOR_ROLE)}, ${esc(site.name)}</p>
+        <p>Founder and editor of PulseBrief Daily, responsible for verifying Indian government, PSU, banking, railway, teaching, defence, and Private AI/IT recruitment notifications against official sources, and publishing daily AI &amp; technology briefings.</p>
+        <p><strong>Editorial Contact:</strong> <a href="mailto:${esc(CONTACT)}" style="text-decoration:underline;">${esc(CONTACT)}</a> &middot; <a href="/editorial-policy/" style="text-decoration:underline;">Editorial &amp; Fact-Checking Policy</a></p>
+      </div>
+    </section>
+
+    <div class="author-placeholder-note">
+      <strong>Profile details to be completed by author:</strong> [PLACEHOLDER: Real author headshot photo] &middot; [PLACEHOLDER: Short personal bio] &middot; [PLACEHOLDER: Verified qualifications &amp; editorial experience] &middot; [PLACEHOLDER: Official social profile links (X / LinkedIn)].
+    </div>
+
+    <section class="section" aria-labelledby="author-jobs-heading">
+      <div class="section-header section-jobs">
+        <h2 id="author-jobs-heading" class="section-title">Recently Verified Job Notifications</h2>
+        <a class="section-more" href="/jobs/">All Verified Jobs &rarr;</a>
+      </div>
+      <div class="job-grid">
+        ${recentVerifiedJobs.map((j) => renderJobCard(j, 2)).join("")}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="author-articles-heading">
+      <div class="section-header section-ai">
+        <h2 id="author-articles-heading" class="section-title">Recent AI &amp; Tech Articles by ${esc(AUTHOR_NAME)}</h2>
+        <a class="section-more" href="/ai/">All AI &amp; Tech News &rarr;</a>
+      </div>
+      <div class="card-grid">
+        ${recentAuthoredArticles.map((a) => renderArticleCard(a, 2)).join("")}
+      </div>
+    </section>
+  </div>`;
+
+  writeOut("authors/vicky/index.html", renderLayout({
+    title: `${AUTHOR_NAME} — ${AUTHOR_ROLE}, ${site.name}`,
+    description: `Author profile for ${AUTHOR_NAME}, ${AUTHOR_ROLE} at ${site.name}. View verified Indian government job alerts and AI & technology briefings.`,
+    canonicalPath: "authors/vicky/",
+    ogImage: "assets/images/job-alerts.jpg",
+    ogImageAlt: `${AUTHOR_NAME}, ${AUTHOR_ROLE} at ${site.name}`,
+    depth: 2,
+    activeNav: "about",
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "@id": AUTHOR_URL,
+        url: AUTHOR_URL,
+        name: `${AUTHOR_NAME} — ${AUTHOR_ROLE}, ${site.name}`,
+        mainEntity: {
+          ...AUTHOR_LD,
+          email: `mailto:${CONTACT}`,
+          description: `Founder & Editor at ${site.name}, verifying Indian government job notifications and covering AI & technology news.`
+        }
+      },
+      breadcrumbLd([
+        { name: "Home", url: BASE + "/" },
+        { name: "About", url: BASE + "/about/" },
+        { name: AUTHOR_NAME, url: AUTHOR_URL }
+      ])
+    ],
+    bodyHtml: authorBody
+  }));
+}
+
+// 5e. Redirect pages for merged duplicate URLs (canonical + 0-second meta refresh; excluded from sitemap & RSS)
+for (const rd of REDIRECTS) {
+  const fromPath = rd.from.replace(/^\/+|\/+$/g, "");
+  const targetUrl = `${BASE}${rd.to}`;
+  const html = `<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Moved: ${esc(rd.title)} | ${esc(site.name)}</title>
+  <link rel="canonical" href="${esc(targetUrl)}" />
+  <meta http-equiv="refresh" content="0; url=${esc(targetUrl)}" />
+  <meta name="robots" content="follow" />
+</head>
+<body style="font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 20px;line-height:1.6;">
+  <h1>This job listing has moved</h1>
+  <p>We merged duplicate listings for this recruitment into one verified page:</p>
+  <p><a href="${esc(targetUrl)}">${esc(rd.title)} &rarr;</a></p>
+  <script>location.replace(${JSON.stringify(targetUrl)});</script>
+</body>
+</html>
+`;
+  writeOut(`${fromPath}/index.html`, html);
+}
+
+// 5f. Archived expired job pages (Applications Closed banner, NO JobPosting schema, noindex, excluded from sitemap & RSS)
+for (const ej of EXPIRED_JOBS) {
+  const jobCatPage = JOB_CATEGORY_PAGES.find((c) => c.name === ej.jobCategory) || JOB_CATEGORY_PAGES[0];
+  const ejBody = `
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>/</span>
+      <a href="/jobs/">Jobs</a> <span>/</span>
+      <a href="/jobs/${esc(jobCatPage.slug)}/">${esc(jobCatPage.name)}</a> <span>/</span>
+      <span>${esc(ej.title)}</span>
+    </nav>
+    <article class="article-shell job-detail">
+      <div class="job-detail-kicker"><span class="pill pill-jobs jc-${esc(jobCatPage.slug)}">${esc(jobCatPage.name)}</span> <span class="job-expired-pill">Applications Closed</span></div>
+      <h1>${esc(ej.title)}</h1>
+      <div class="job-dates-bar">
+        <span><strong>Published:</strong> <time datetime="${esc(ej.postedDate)}">${esc(ej.postedDate)}</time></span>
+        <span><strong>Status:</strong> Closed (Last date: ${esc(ej.lastDate)})</span>
+        <span><strong>Verified by:</strong> <a href="/authors/vicky/" style="text-decoration:underline;">${esc(AUTHOR_NAME)}, ${esc(AUTHOR_ROLE)}</a></span>
+      </div>
+      <div class="job-expired-banner"><strong>Applications Closed:</strong> The application deadline for this recruitment (${esc(ej.lastDate)}) has passed. This listing is preserved as a closed reference archive and is no longer accepting applications. <a href="/jobs/">Browse active verified openings &rarr;</a></div>
+      <p class="article-lead">${esc(ej.summary)}</p>
+      <div class="job-hero-card">
+        <dl class="job-facts">
+          <div><dt>Organisation</dt><dd>${esc(ej.company)}</dd></div>
+          ${ej.advtNo ? `<div><dt>Advertisement No.</dt><dd>${esc(ej.advtNo)}</dd></div>` : ""}
+          ${ej.vacancies ? `<div><dt>Vacancies</dt><dd>${esc(formatVacancyLabel(ej.vacancies))}</dd></div>` : ""}
+          <div><dt>Location</dt><dd>${esc(ej.location)}</dd></div>
+          <div><dt>Last Date (Closed)</dt><dd>${esc(ej.lastDate)}</dd></div>
+        </dl>
+      </div>
+      <div class="job-bottom-cta">
+        <a class="btn btn-jobs" href="/jobs/${esc(jobCatPage.slug)}/">Active ${esc(jobCatPage.name)} &rarr;</a>
+        <a class="btn btn-outline" href="/jobs/">Browse All Active Jobs</a>
+      </div>
+    </article>
+  </div>`;
+
+  writeOut(`jobs/${ej.slug}/index.html`, renderLayout({
+    title: `[Closed] ${ej.title} | ${site.name}`,
+    description: `Applications closed for ${ej.title} (${ej.company}). Browse current active verified Indian government jobs on ${site.name}.`,
+    canonicalPath: `jobs/${ej.slug}/`,
+    ogImage: jobOgImageForCategorySlug(jobCatPage.slug),
+    depth: 2,
+    activeNav: "jobs",
+    noindex: true,
+    jsonLd: [breadcrumbLd([
+      { name: "Home", url: BASE + "/" },
+      { name: "Jobs", url: BASE + "/jobs/" },
+      { name: jobCatPage.name, url: `${BASE}/jobs/${jobCatPage.slug}/` },
+      { name: ej.title, url: `${BASE}/jobs/${ej.slug}/` }
+    ])],
+    bodyHtml: ejBody
+  }));
+}
+
+// 5g. Custom Branded 404 Page (root 404.html served by GitHub Pages)
+{
+  const body404 = `
+  <div class="container">
+    <section class="error-404-shell" aria-labelledby="err-404-h1">
+      <p class="error-404-code" aria-hidden="true">404</p>
+      <h1 id="err-404-h1">Page Not Found</h1>
+      <p>The page or recruitment link you opened may have moved, expired, or been typed incorrectly. Search active jobs below or jump straight to a section:</p>
+      <form class="error-404-search" action="/jobs/" method="get" role="search">
+        <label class="sr-only" for="q-404">Search active government and AI/IT jobs</label>
+        <input id="q-404" type="search" name="q" placeholder="Search SSC, Railway, Bank, UPSC, AI jobs…" />
+        <button type="submit" class="btn btn-jobs">Search Jobs</button>
+      </form>
+      <div class="error-404-links">
+        <a class="btn btn-outline" href="/">Homepage</a>
+        <a class="btn btn-jobs" href="/jobs/">Latest Govt Jobs</a>
+        <a class="btn btn-outline" href="/jobs/bank-jobs/">Banking Jobs</a>
+        <a class="btn btn-outline" href="/jobs/railway-jobs/">Railway Jobs</a>
+        <a class="btn btn-outline" href="/jobs/all-india-govt-jobs/">SSC &amp; All India Govt</a>
+        <a class="btn btn-outline" href="/jobs/it-jobs/">Private AI &amp; IT Jobs</a>
+        <a class="btn btn-outline" href="/ai/">AI &amp; Tech News</a>
+      </div>
+    </section>
+  </div>`;
+
+  writeOut("404.html", renderLayout({
+    title: `Page Not Found (404) — ${site.name}`,
+    description: `The page you requested was not found on ${site.name}. Search active verified Indian government jobs, Banking, Railway, SSC, and AI news.`,
+    canonicalPath: "404.html",
+    ogImage: "assets/images/job-alerts.jpg",
+    depth: 0,
+    activeNav: "",
+    noindex: true,
+    bodyHtml: body404
+  }));
+}
+
+// 7a. sitemap.xml (consistent YYYY-MM-DD real lastmod dates; only canonical, indexable, HTTP 200 pages)
+{
+  const toYmd = (v) => {
+    const s = String(v || "").trim();
+    const m = s.match(/^(\d{4}-\d{2}-\d{2})/);
+    return m ? m[1] : site.editionDate;
+  };
+  const latestDateOf = (arr, getter) => {
+    const dates = arr.map((x) => toYmd(getter(x))).filter(Boolean).sort();
+    return dates.length ? dates[dates.length - 1] : site.editionDate;
+  };
   const urls = [
-    { loc: `${BASE}/`, lastmod: site.lastUpdated, changefreq: "daily", priority: "1.0" },
-    ...site.categories.filter((c) => c.id !== "sports" && c.id !== "entertainment").map((c) => ({ loc: `${BASE}/${c.path}`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.9" })),
-    ...JOB_CATEGORY_PAGES.map((c) => ({ loc: `${BASE}/jobs/${c.slug}/`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.85" })),
-    ...TOPIC_HUBS.map((h) => ({ loc: `${BASE}/hubs/${h.slug}/`, lastmod: site.lastUpdated, changefreq: "daily", priority: "0.85" })),
-    ...articles.filter((a) => a.category !== "sports" && a.category !== "entertainment").map((a) => ({ loc: `${BASE}/articles/${a.slug}/`, lastmod: a.verifiedAt || a.publishedIso || site.editionDate, changefreq: "weekly", priority: "0.8" })),
-    ...jobs.map((j) => ({ loc: `${BASE}/jobs/${j.slug}/`, lastmod: j.verifiedAt || j.postedDate || site.editionDate, changefreq: "daily", priority: isJobExpired(j) ? "0.4" : "0.8" })),
-    ...staticPages.map((pg) => ({ loc: `${BASE}/${pg.slug}/`, lastmod: site.editionDate, changefreq: "monthly", priority: "0.4" })),
-    { loc: `${BASE}/newsletter/`, lastmod: site.editionDate, changefreq: "weekly", priority: "0.5" }
+    { loc: `${BASE}/`, lastmod: toYmd(site.lastUpdated), changefreq: "daily", priority: "1.0" },
+    { loc: `${BASE}/jobs/`, lastmod: latestDateOf(activeJobs, (j) => j.verifiedAt || j.postedDate), changefreq: "daily", priority: "0.95" },
+    { loc: `${BASE}/ai/`, lastmod: latestDateOf(aiArticles, (a) => a.verifiedAt || a.publishedIso), changefreq: "daily", priority: "0.9" },
+    ...JOB_CATEGORY_PAGES.map((c) => {
+      const catJobs = activeJobs.filter((j) => jobCatSlug(j.jobCategory || j.category) === c.slug);
+      return { loc: `${BASE}/jobs/${c.slug}/`, lastmod: latestDateOf(catJobs, (j) => j.verifiedAt || j.postedDate), changefreq: "daily", priority: "0.85" };
+    }),
+    ...TOPIC_HUBS.map((h) => {
+      const hJobs = activeJobs.filter(h.filterJobs);
+      return { loc: `${BASE}/hubs/${h.slug}/`, lastmod: latestDateOf(hJobs, (j) => j.verifiedAt || j.postedDate), changefreq: "daily", priority: "0.85" };
+    }),
+    ...aiArticles.map((a) => ({ loc: `${BASE}/articles/${a.slug}/`, lastmod: toYmd(a.verifiedAt || a.publishedIso), changefreq: "weekly", priority: "0.8" })),
+    ...activeJobs.map((j) => ({ loc: `${BASE}/jobs/${j.slug}/`, lastmod: toYmd(j.verifiedAt || j.postedDate), changefreq: "daily", priority: "0.8" })),
+    { loc: `${BASE}/authors/vicky/`, lastmod: toYmd(site.editionDate), changefreq: "weekly", priority: "0.6" },
+    ...staticPages.map((pg) => ({ loc: `${BASE}/${pg.slug}/`, lastmod: toYmd(site.editionDate), changefreq: "monthly", priority: "0.4" })),
+    { loc: `${BASE}/newsletter/`, lastmod: toYmd(site.editionDate), changefreq: "weekly", priority: "0.5" }
   ];
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -1948,6 +2539,48 @@ ${urls.map((u) => `  <url>
 </urlset>
 `;
   writeOut("sitemap.xml", xml);
+}
+
+// 7d. Fresh RSS 2.0 feed (only active jobs + AI & Tech articles; zero legacy sports/entertainment or expired jobs)
+{
+  const rssItems = [
+    ...activeJobs.slice(0, 30).map((j) => ({
+      title: j.title,
+      link: `${BASE}/jobs/${j.slug}/`,
+      description: j.summary,
+      pubDate: new Date(j.verifiedAt || j.postedDate || site.lastUpdated).toUTCString(),
+      category: j.jobCategory || "Govt Jobs"
+    })),
+    ...aiArticles.slice(0, 30).map((a) => ({
+      title: a.title,
+      link: `${BASE}/articles/${a.slug}/`,
+      description: a.summary,
+      pubDate: new Date(a.publishedIso || site.lastUpdated).toUTCString(),
+      category: "AI & Tech"
+    }))
+  ].sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate)).slice(0, 45);
+
+  const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>${esc(site.name)}</title>
+    <link>${BASE}/</link>
+    <description>${esc(site.description)}</description>
+    <language>en-in</language>
+    <lastBuildDate>${new Date(site.lastUpdated).toUTCString()}</lastBuildDate>
+    <atom:link href="${BASE}/rss.xml" rel="self" type="application/rss+xml" />
+${rssItems.map((it) => `    <item>
+      <title>${esc(it.title)}</title>
+      <link>${esc(it.link)}</link>
+      <guid isPermaLink="true">${esc(it.link)}</guid>
+      <pubDate>${esc(it.pubDate)}</pubDate>
+      <category>${esc(it.category)}</category>
+      <description>${esc(it.description)}</description>
+    </item>`).join("\n")}
+  </channel>
+</rss>
+`;
+  writeOut("rss.xml", rssXml);
 }
 
 // 7b. news-sitemap.xml (strictly enforced Google News 48-hour window — zero stale entries)

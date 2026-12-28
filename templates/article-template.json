@@ -1,0 +1,30 @@
+{
+  "slug": "concise-descriptive-ai-story-slug-2027",
+  "title": "Clear, Specific Headline Without Clickbait",
+  "category": "ai",
+  "categoryLabel": "AI & Tech",
+  "date": "01 Jan 2027",
+  "publishedIso": "2027-01-01T09:00:00+05:30",
+  "readTime": "3 min read",
+  "image": "assets/images/concise-descriptive-ai-story-slug-2027.jpg",
+  "imageAlt": "Descriptive alt text for the real credited photograph",
+  "imageCredit": "Photo: Photographer / Source, License",
+  "summary": "Concise two-sentence summary of the verified story and why it matters.",
+  "keyTakeaways": [
+    "Key verified fact 1",
+    "Key verified fact 2"
+  ],
+  "body": [
+    "Original reporting paragraph 1.",
+    "Original reporting paragraph 2."
+  ],
+  "tags": [
+    "AI",
+    "India Tech"
+  ],
+  "sourceName": "Primary Source Name",
+  "sourceUrl": "https://primary-source.example.com/announcement",
+  "verifiedAt": "2027-01-01T09:00:00+05:30",
+  "verifiedLabel": "Verified on 01 Jan 2027 (IST)",
+  "featured": false
+}

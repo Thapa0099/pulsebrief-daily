@@ -13,9 +13,9 @@
   "categories": [
     {
       "id": "jobs",
-      "label": "Govt & IT Jobs",
+      "label": "Govt Jobs",
       "path": "jobs/",
-      "description": "Verified Indian government job alerts across UPSC, SSC, Banking, Railways, PSU Engineering, Teaching, Police/Defence, plus AI and IT career openings with official notification links."
+      "description": "Verified Indian government job alerts across UPSC, SSC, Banking, Railways, PSU Engineering, Teaching, and Police/Defence, plus a dedicated Private AI & IT Jobs board with official links."
     },
     {
       "id": "ai",
@@ -44,10 +44,10 @@
   "newsletterProvider": "",
   "showManualAdSlots": false,
   "editor": {
-    "name": "PulseBrief Daily Editorial Desk",
-    "role": "Independent Tech Founder",
+    "name": "Vicky",
+    "role": "Founder & Editor, PulseBrief Daily",
     "location": "India",
-    "url": "https://pulsebriefdaily.com/about/#editor",
+    "url": "https://pulsebriefdaily.com/authors/vicky/",
     "email": "pulsebriefdaily@gmail.com"
   },
   "channels": {
