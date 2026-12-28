@@ -1,5 +1,197 @@
 [
   {
+    "slug": "india-trillion-parameter-ai-model-indiaai-mission-sarvam-soket-2026",
+    "title": "India Sets Sights on First Trillion-Parameter AI Model as Centre Plans to Back at Least Two Domestic Firms",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T00:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/india-trillion-parameter-ai-model-indiaai-mission-sarvam-soket-2026.jpg",
+    "imageAlt": "High-performance computing server racks inside a large-scale research data centre",
+    "imageCredit": "Photo: Marián Hubinský · CC BY-SA 4.0, via Wikimedia Commons",
+    "summary": "Electronics and Information Technology Secretary S. Krishnan says the Union government is working to support at least two Indian companies in building one-trillion-parameter frontier AI models under the ₹10,371 crore IndiaAI Mission, as startups Sarvam AI and Soket AI pursue trillion-scale roadmaps.",
+    "keyTakeaways": [
+      "MeitY Secretary S. Krishnan confirmed the Centre plans to back at least two Indian players to build India's first one-trillion-parameter AI models.",
+      "Six to seven government-backed domestic firms have already released models, with additional teams advancing toward their milestones under the ₹10,371 crore IndiaAI Mission.",
+      "Bengaluru-based Sarvam AI and Soket AI have independently announced trillion-parameter model ambitions, with Soket raising $27 million in December including $21 million in government compute and storage support."
+    ],
+    "body": [
+      "India is moving into the next tier of sovereign artificial intelligence ambition. In an interview with BusinessLine reported by Moneycontrol, Electronics and Information Technology Secretary S. Krishnan said the Union government is actively working to support at least two domestic companies in building India's first one-trillion-parameter foundation models, signaling a decisive shift from small regional language models toward full frontier-scale systems.",
+      "According to Krishnan, six to seven companies supported under the government's ₹10,371 crore IndiaAI Mission have already released high-quality models, while several other selected teams are progressing toward their development milestones. Backing at least two teams to cross the one-trillion-parameter threshold is intended to ensure India builds genuinely frontier-class domestic capability rather than relying indefinitely on foreign proprietary APIs for advanced reasoning, scientific simulation, and enterprise software engineering.",
+      "While Krishnan did not name the specific companies or disclose the final funding envelope and timelines under discussion, two Indian AI startups have already publicly staked out trillion-parameter roadmaps. Bengaluru-based Sarvam AI announced plans in July 2026 to develop a model exceeding one trillion parameters aimed at high-stakes domains including software coding, cybersecurity, scientific research, and complex simulation. Sarvam had previously released its Sarvam 30B and Sarvam 105B models, meaning a trillion-parameter architecture would represent nearly a tenfold jump in scale over its largest public release.",
+      "Earlier in December 2026, Soket AI closed a $27 million seed round led by the IndiaAI Mission specifically to advance its trillion-parameter foundation model plans. Of that total, $21 million came from government support—primarily structured as compute and storage infrastructure—while private investors contributed the remaining $6 million. That hybrid structure illustrates how New Delhi is deploying public GPU capacity to lower the single largest barrier facing Indian model builders: the prohibitive capital cost of pre-training runs.",
+      "Parameters are the learned numerical weights that shape how a neural network processes language, code, and reasoning tasks. Although raw parameter count alone does not guarantee superior benchmark performance—architecture choices such as Mixture-of-Experts routing, training data quality, and post-training reinforcement learning matter just as much—crossing the trillion-parameter mark places a lab in the same engineering league as leading US and Chinese frontier developers.",
+      "For India's broader technology and enterprise ecosystem, the strategic implications are significant. Domestic banks, telecom operators, defence research agencies, and public digital infrastructure platforms increasingly face regulatory and data-sovereignty requirements that complicate sending sensitive workloads to offshore models. A locally trained, sovereign frontier model optimised for Indian languages, regulatory frameworks, and enterprise workflows could anchor a new wave of domestic AI applications while creating high-end research and systems-engineering careers inside India.",
+      "Execution, however, will test India's compute supply chain and engineering depth. Training trillion-parameter models reliably requires thousands of tightly networked GPUs, high-bandwidth interconnects, curated multilingual and scientific datasets, and resilient power infrastructure. With private sector players such as L&T's Vyoma.AI and Nvidia also announcing gigawatt-scale AI factory plans in India, the convergence of government compute subsidies and domestic data-centre expansion may give Indian labs their most realistic runway yet to compete at the global frontier."
+    ],
+    "tags": [
+      "IndiaAI Mission",
+      "Trillion-Parameter AI",
+      "Sarvam AI",
+      "Soket AI",
+      "MeitY",
+      "India Tech"
+    ],
+    "sourceName": "Moneycontrol",
+    "sourceUrl": "https://www.moneycontrol.com/artificial-intelligence/india-sets-sights-on-its-first-trillion-parameter-ai-model-centre-looks-to-back-at-least-two-firms-article-14112234.html",
+    "verifiedAt": "2026-12-29T00:25:00+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "featured": true
+  },
+  {
+    "slug": "google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon-2026",
+    "title": "Google DeepMind Rolls Out Dedicated Cryptanalysis Safeguards on Gemini Carbon and Neon Models",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T00:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon-2026.jpg",
+    "imageAlt": "Google UK headquarters building at 6 Pancras Square in King's Cross, London",
+    "imageCredit": "Photo: Acabashi · CC BY-SA 4.0, via Wikimedia Commons",
+    "summary": "Google DeepMind has begun deploying dedicated cryptanalysis guardrails on its latest Gemini Carbon and Neon models to block prompts aimed at breaking widely used encryption schemes, following a December 2 US cyber advisory urging faster migration to post-quantum cryptography.",
+    "keyTakeaways": [
+      "Google DeepMind is rolling out dedicated cryptanalysis safeguards on its latest Gemini models, currently identified as Carbon and Neon.",
+      "The company is updating its Generative AI Prohibited Use Policy to explicitly bar using Gemini to break widely used cryptographic schemes or weaken underlying hardness assumptions.",
+      "The move follows a December 2 joint advisory from the NSA, CISA, and the Office of the National Cyber Director urging accelerated transition to post-quantum encryption."
+    ],
+    "body": [
+      "Google DeepMind has announced a new class of frontier AI safety controls targeting one of the most sensitive foundations of modern digital security: cryptography. In a policy and engineering update published on December 27, 2026, the lab confirmed it has begun rolling out dedicated cryptanalysis safeguards on its latest Gemini models—presently Carbon and Neon—designed to stop users from leveraging the models to weaken or break widely deployed cryptographic schemes.",
+      "Modern encryption protects virtually every layer of the internet, from online banking and UPI-style digital payments to software updates, government communications, and enterprise cloud traffic. DeepMind warned that recent advances in cryptanalysis demonstrate that some widely used cryptographic algorithms may not remain as resilient as previously assumed against adversaries equipped with either quantum computers or increasingly capable AI systems. Crucially, the lab noted that AI-assisted cryptanalysis is accelerating the timeline of risk well ahead of large-scale fault-tolerant quantum machines.",
+      "The rollout follows a December 2, 2026 joint advisory from the US National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA), and the Office of the National Cyber Director (ONCD), which urged organisations to accelerate migration toward post-quantum cryptography. Google DeepMind joined seven other AI labs and major internet companies in pledging support for that transition.",
+      "Alongside the technical mitigations on Carbon and Neon, Google is updating its Generative AI Prohibited Use Policy to state explicitly that using its models to reduce the security of widely used cryptography is prohibited—placing cryptanalysis misuse alongside existing red lines covering cyberattacks and chemical, biological, radiological, or nuclear (CBRN) threats. Specifically, the new safeguards are engineered to prevent Gemini from assisting in breaking deployed cryptographic schemes, weakening mathematical hardness assumptions underlying encryption, or narrowing gaps between computational complexity classes in ways that compromise practical security.",
+      "DeepMind acknowledged the delicate balance between security and legitimate academic or developer work. Security engineers, mathematics researchers, and software developers regularly use AI assistants to implement standard encryption libraries, audit protocol configurations, or study theoretical computer science. The company said it has taken care to minimise unnecessary refusals so legitimate defensive work and routine development continue without disruption, though some prompts touching cryptanalysis may now trigger policy refusals.",
+      "For Indian fintechs, banks, SaaS builders, and cybersecurity teams, the announcement carries two clear takeaways. First, frontier AI models have crossed a capability threshold where major labs and national cyber agencies treat AI-driven mathematical and cryptographic research as a dual-use national security risk. Second, organisations managing long-lived sensitive data—especially financial records, healthcare databases, and public digital infrastructure—can no longer treat post-quantum migration as a distant decade-away project. Inventorying legacy cryptographic dependencies and planning staged upgrades to post-quantum standards is rapidly becoming an immediate 2027 engineering priority."
+    ],
+    "tags": [
+      "Google DeepMind",
+      "Gemini",
+      "AI Security",
+      "Cryptography",
+      "Post-Quantum"
+    ],
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "verifiedAt": "2026-12-29T00:25:00+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "us-ai-chip-export-controls-modernization-act-law-2026",
+    "title": "US AI Chip Export Control Bill Set to Become Law Without Presidential Signature as Congress Tightens China Restrictions",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T00:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/us-ai-chip-export-controls-modernization-act-law-2026.jpg",
+    "imageAlt": "Close-up of a multicrystalline silicon semiconductor wafer showing thin-film iridescence",
+    "imageCredit": "Photo: Radiotrefoil · CC BY-SA 4.0, via Wikimedia Commons",
+    "summary": "US President Donald Trump says he will refuse to sign the Export Controls Modernization Act of 2026 but will allow the unanimously passed bipartisan bill to become law, introducing mandatory chip security tracking mechanisms and stiffer penalties to curb diversion of advanced AI semiconductors to China.",
+    "keyTakeaways": [
+      "The Export Controls Modernization Act of 2026 passed the US Senate by unanimous consent on December 20 and the House by 331–0 on December 21.",
+      "President Donald Trump criticised the bill as 'misguided' in a December 27 post but said he would not block it from becoming law.",
+      "The legislation requires 'chip security mechanisms' on covered hardware to verify against illegal diversion to destinations of concern and raises enforcement penalties."
+    ],
+    "body": [
+      "The United States is poised to enact its strictest statutory tightening of advanced AI semiconductor export rules in years—even without the president's signature. On December 27, 2026, President Donald Trump announced he will refuse to sign the Export Controls Modernization Act of 2026, calling the measure 'misguided' and warning it could damage Washington's relationship with Beijing, while confirming he will allow the legislation to take effect rather than vetoing it.",
+      "The bill represents an extraordinary display of bipartisan alignment in the closing days of the 119th Congress. On December 20, the US Senate approved the legislation through unanimous consent, meaning not a single senator objected to fast-tracking the measure. One day later, on December 21, the House of Representatives passed the same bill by an overwhelming 331–0 margin—well above the two-thirds supermajority required to override any presidential veto.",
+      "At the heart of the Export Controls Modernization Act is an effort to close smuggling and grey-market diversion loopholes that lawmakers say have allowed restricted high-end AI accelerators to reach China through third-party countries and shell entities. One of its central provisions mandates that covered semiconductor products be equipped with a 'chip security mechanism' enabling US authorities to verify whether regulated hardware has been illegally diverted to destinations of concern.",
+      "In addition to hardware-level verification requirements, the legislation strengthens export-enforcement capacity by increasing penalties for violations and tightening oversight of how advanced US compute hardware is distributed internationally. For semiconductor designers, server OEMs, and hyperscale cloud operators, the new law shifts compliance from paperwork-based end-user attestations toward verifiable technical telemetry and stricter supply-chain auditing.",
+      "The law's arrival lands at a pivotal moment for global AI infrastructure. Demand for frontier training clusters continues to outstrip supply across the United States, Europe, the Middle East, and Asia, while server manufacturers in Taiwan and chipmakers across the Pacific face mounting compliance complexity when shipping next-generation GPU racks across borders.",
+      "For India's fast-growing AI data-centre and cloud sector, the tightening US export regime underscores both an opportunity and a compliance imperative. As global enterprises and chipmakers diversify sovereign AI buildouts away from China—illustrated by major recent India infrastructure partnerships—Indian data-centre operators, cloud providers, and system integrators importing top-tier US accelerators will need rock-solid end-use verification, physical security, and export-compliance controls to maintain seamless access to cutting-edge compute in 2027 and beyond."
+    ],
+    "tags": [
+      "AI Chips",
+      "Semiconductors",
+      "US Export Controls",
+      "Geopolitics",
+      "Hardware"
+    ],
+    "sourceName": "Al Jazeera",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+    "verifiedAt": "2026-12-29T00:25:00+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "databricks-4-billion-funding-236-billion-valuation-8-billion-run-rate-2026",
+    "title": "Databricks Crosses $8 Billion Revenue Run-Rate and Raises $4 Billion at $236 Billion Valuation for Enterprise AI Agents",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T00:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/databricks-4-billion-funding-236-billion-valuation-8-billion-run-rate-2026.jpg",
+    "imageAlt": "San Francisco waterfront and Financial District skyline with the Ferry Building",
+    "imageCredit": "Photo: King of Hearts · CC BY-SA 4.0, via Wikimedia Commons",
+    "summary": "Data and AI software giant Databricks has raised $4 billion in strategic funding at a $236 billion valuation after crossing an $8 billion annual revenue run-rate with over 70% year-over-year growth, directing fresh capital toward its Genie autonomous agent and Unity Ontology context layer.",
+    "keyTakeaways": [
+      "Databricks raised $4 billion in strategic funding at a $236 billion valuation, led by TPG and co-led by Clearlake, J.P. Morgan Asset Management, and T. Rowe Price.",
+      "The company surpassed an $8 billion annual revenue run-rate in Q3, posting more than 70% year-over-year growth.",
+      "Proceeds will fund Genie, Databricks' always-on autonomous enterprise agent, and Unity Ontology, an open governed context layer for connecting corporate data to AI agents."
+    ],
+    "body": [
+      "Enterprise data and AI platform Databricks has closed one of the largest private software financings on record, announcing $4 billion in strategic funding at a $236 billion valuation alongside a major commercial milestone: crossing an $8 billion annual revenue run-rate during Q3 with more than 70% year-over-year growth.",
+      "The round was led by TPG and co-led by Clearlake, J.P. Morgan Asset Management, and T. Rowe Price, with participation from a broad roster of global institutional and venture investors including Andreessen Horowitz, BlackRock, Coatue, Fidelity, GIC, Premji Invest, Temasek, Thrive Capital, and CPP Investments. Notably, the presence of India-linked Premji Invest alongside sovereign funds such as GIC and Temasek reflects deepening global conviction that enterprise data infrastructure is capturing durable, high-margin AI spending.",
+      "Databricks said the new capital will be concentrated on two core product pillars aimed at moving corporate AI beyond chat prototypes into production workflows: Genie, its always-on autonomous agent for enterprise work, and Unity Ontology, an open and governed context layer designed to connect an organisation's critical business data securely to AI agents built on any platform.",
+      "According to the company, Unity Ontology—evolving from its earlier Genie Ontology—now supports horizontal enterprise-wide deployment, mapping operational entities, metrics, permissions, and relationships so both human teams and software agents share a single, audited source of truth. That architecture addresses one of the biggest stumbling blocks in corporate AI adoption: autonomous agents frequently fail or hallucinate not because the underlying language model is weak, but because corporate data is fragmented across dozens of incompatible warehouses, ERP systems, and access rules.",
+      "Achieving over 70% annualised growth at an $8 billion revenue scale puts Databricks in rare territory among enterprise software companies and highlights where corporate IT budgets are actually consolidating. While standalone generative AI apps face fierce price compression and churn, platforms that own governed enterprise data pipelines, governance, and agent execution are commanding premium valuations.",
+      "For India's large data-engineering, analytics, and global capability centre (GCC) workforce, Databricks' expansion has direct career relevance. Thousands of Indian data engineers, Lakehouse architects, and ML platform specialists already build on Databricks across Bengaluru, Hyderabad, Pune, and NCR—both inside Indian IT services firms and in captive enterprise GCCs. As global clients roll out governed agent frameworks like Unity Ontology and Genie in 2027, demand for engineers who combine data governance, SQL/Spark pipelines, and agentic AI architecture is set to accelerate sharply."
+    ],
+    "tags": [
+      "Databricks",
+      "Enterprise AI",
+      "AI Agents",
+      "Funding",
+      "Data Engineering"
+    ],
+    "sourceName": "Databricks Newsroom",
+    "sourceUrl": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+    "verifiedAt": "2026-12-29T00:25:00+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "state-of-ai-hiring-india-2026-844-live-roles-bengaluru-genai-2026",
+    "title": "State of AI Hiring in India 2026: 844 Live Roles Across 234 Companies Show AI Reaches 6% of Tech Openings as Bengaluru Leads",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T00:25:00+05:30",
+    "readTime": "4 min read",
+    "image": "assets/images/state-of-ai-hiring-india-2026-844-live-roles-bengaluru-genai-2026.jpg",
+    "imageAlt": "Modern corporate technology office buildings at Bagmane Tech Park in Bengaluru, India",
+    "imageCredit": "Photo: Gpkp · CC BY-SA 4.0, via Wikimedia Commons",
+    "summary": "A December 2026 HireHire analysis of 14,045 live Indian tech job openings finds 844 active AI, ML, and data-science roles across 234 companies—roughly 1 in 17 tech jobs—with Bengaluru capturing 42% of on-site positions and global frontier labs actively recruiting in India.",
+    "keyTakeaways": [
+      "Of 14,045 live tech and IT job openings tracked in India, 844 (6.0%)—roughly 1 in 17—are dedicated AI, machine learning, or data-science roles across 234 companies.",
+      "Bengaluru holds 42% of all on-site AI jobs, while the top three hubs (Bengaluru, Hyderabad, and Pune) together account for about 71% of openings.",
+      "Generative AI roles (LLMs, RAG, prompt engineering) represent 6% of live AI hiring (50 roles), while remote-only AI openings make up just 5%; OpenAI, Anthropic, Cohere, and Scale AI all have live India roles."
+    ],
+    "body": [
+      "Fresh career-page data from December 2026 offers one of the clearest snapshots yet of how artificial intelligence is reshaping India's technology job market. According to the 'State of AI Hiring in India, 2026' data report published by HireHire, an analysis of 14,045 live tech and IT openings pulled directly from company career portals identified 844 active AI, machine-learning, and data-science positions across 234 employers—meaning AI now accounts for 6.0%, or roughly 1 in 17, of all live tech openings in the country.",
+      "Geographically, India's AI hiring remains heavily concentrated in established engineering corridors. Bengaluru alone commands 42% of on-site AI positions, cementing its lead as the country's primary hub for applied machine learning and enterprise AI research. Combined with Hyderabad and Pune, the top three cities account for approximately 71% of India's on-site AI roles, leaving smaller cities with a far thinner slice of specialised recruitment.",
+      "Work-mode trends point sharply back toward in-office collaboration. Only 5% of the 844 tracked AI positions are listed as fully remote, underscoring that most global capability centres (GCCs), product startups, and frontier engineering teams prefer co-located hubs for model development, data security, and cross-functional deployment.",
+      "Within the broader AI and data-science pool, generative AI has carved out the fastest-emerging sub-segment. Fifty live roles—roughly 6% of all AI openings, or about 1 in 17 AI jobs—explicitly call for experience with large language models (LLMs), retrieval-augmented generation (RAG), or prompt engineering. The remaining share spans classical machine learning engineering, MLOps, computer vision, applied data science, and AI platform infrastructure.",
+      "Perhaps the strongest signal of India's rising global standing is the roster of employers recruiting directly from the Indian talent pool. HireHire's career-page crawl shows that leading frontier AI labs—including OpenAI, Anthropic, Cohere, and Scale AI—all maintain live roles open to Indian candidates, competing directly alongside multinational tech giants, enterprise GCCs, and funded Indian AI startups.",
+      "For Indian software engineers, fresh graduates, and mid-career IT professionals planning their 2027 career moves, the data highlights a clear split in the job market: while traditional IT services hiring has remained subdued, specialised AI engineering demand is durable and concentrated around production skills. Candidates who pair strong software engineering fundamentals with hands-on experience in LLM evaluation, RAG architectures, data pipelines, and cloud MLOps—and who are willing to work from major hubs like Bengaluru, Hyderabad, or Pune—face the widest set of opportunities across both domestic and global employers."
+    ],
+    "tags": [
+      "AI Careers",
+      "India Tech Jobs",
+      "Bengaluru",
+      "GenAI Hiring",
+      "Machine Learning"
+    ],
+    "sourceName": "HireHire",
+    "sourceUrl": "https://hirehire.in/state-of-ai-hiring-india-2026.html",
+    "verifiedAt": "2026-12-29T00:25:00+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
     "slug": "india-first-trillion-parameter-ai-model-centre-indiaai-mission",
     "title": "India Targets Its First Trillion-Parameter AI Model as Centre Plans to Back at Least Two Domestic Firms",
     "category": "ai",
@@ -40,7 +232,7 @@
     "sourceUrl": "https://www.moneycontrol.com/artificial-intelligence/india-sets-sights-on-its-first-trillion-parameter-ai-model-centre-looks-to-back-at-least-two-firms-article-14112234.html",
     "verifiedAt": "2026-12-28T18:20:00+05:30",
     "verifiedLabel": "Verified on 28 Dec 2026 (IST)",
-    "featured": true
+    "featured": false
   },
   {
     "slug": "meity-mandatory-pre-launch-ai-safety-checks-dedicated-ai-law-india",

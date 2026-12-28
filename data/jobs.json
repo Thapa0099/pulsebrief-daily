@@ -1,5 +1,383 @@
 [
   {
+    "slug": "rrb-group-d-level-1-cen-10-2026-recruitment-2027",
+    "title": "RRB Group D (Level 1) Recruitment 2027 — 35,600 Posts",
+    "company": "Railway Recruitment Boards (RRBs), Ministry of Railways",
+    "sector": "govt",
+    "category": "Railway Jobs",
+    "jobCategory": "Railway Jobs",
+    "advtNo": "CEN No. 10/2026",
+    "location": "All India (Indian Railways Zones & Production Units)",
+    "state": "All India",
+    "vacancies": "35,600 (Tentative)",
+    "qualification": "10th Pass / ITI or equivalent (detailed post-wise eligibility to be confirmed in full CEN No. 10/2026 notification)",
+    "shortQualification": "10th pass or ITI depending on the post",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time (Central Govt)",
+    "applyMode": "Online",
+    "startDate": "05 January 2027",
+    "lastDate": "03 February 2027",
+    "lastDateIso": "2027-02-03",
+    "postedDate": "2026-12-29",
+    "verifiedAt": "2026-12-29T00:25:00+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "applyUrl": "https://www.rrbapply.gov.in/",
+    "summary": "The Railway Recruitment Boards (RRBs), Ministry of Railways, have released the indicative notice for CEN No. 10/2026 to fill approximately 35,600 Level-1 (Group D) posts across Indian Railways zones and production units. Online applications open on 05 January 2027 and close on 03 February 2027 at rrbapply.gov.in.",
+    "about": [
+      "The Railway Recruitment Boards (RRBs) under the Ministry of Railways have issued an indicative Centralised Employment Notification (CEN No. 10/2026) for approximately 35,600 Level-1 (Group D) vacancies across about 15 post categories in Indian Railways zones and production units.",
+      "Major vacancy clusters announced in the indicative notice include Track Maintainer (14,000 posts), Pointsman (12,000 posts), Assistant S&T (3,000 posts), Assistant C&W (1,300 posts), Assistant Workshop (1,300 posts), and 4,000 posts across other Level-1 categories.",
+      "Selected candidates will be appointed in Level 1 of the 7th Central Pay Commission (CPC) pay matrix with an initial basic pay of ₹18,000 per month plus admissible central government allowances. Eligible applicants can submit online forms through the official RRB application portal from 05 January 2027 to 03 February 2027 (11:59 PM)."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Category",
+        "Tentative Vacancies",
+        "Pay Level"
+      ],
+      "rows": [
+        [
+          "Track Maintainer",
+          "14,000",
+          "Level 1 (₹18,000 initial basic)"
+        ],
+        [
+          "Pointsman",
+          "12,000",
+          "Level 1 (₹18,000 initial basic)"
+        ],
+        [
+          "Assistant (S&T)",
+          "3,000",
+          "Level 1 (₹18,000 initial basic)"
+        ],
+        [
+          "Assistant (C&W)",
+          "1,300",
+          "Level 1 (₹18,000 initial basic)"
+        ],
+        [
+          "Assistant (Workshop)",
+          "1,300",
+          "Level 1 (₹18,000 initial basic)"
+        ],
+        [
+          "Other Level-1 Categories",
+          "4,000",
+          "Level 1 (₹18,000 initial basic)"
+        ],
+        [
+          "Total",
+          "35,600",
+          "7th CPC Level 1"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Candidates must meet the educational, medical, and age criteria published in the detailed CEN No. 10/2026 notification on regional RRB websites.",
+      "Level-1 railway posts typically require Class 10 (Matriculation) pass or ITI/NAC from NCVT/SCVT as specified per category in the detailed advertisement.",
+      "Applicants should verify zone-wise vacancy tables and medical fitness standards before locking their RRB zone choice."
+    ],
+    "ageLimit": [
+      "Detailed age limits and category-wise age relaxations will be notified in the full CEN No. 10/2026 PDF published on official RRB portals prior to 05 January 2027."
+    ],
+    "payAndTenure": [
+      "Pay Level 1 of the 7th CPC Pay Matrix with initial basic pay of ₹18,000 per month plus Dearness Allowance (DA), House Rent Allowance (HRA), Transport Allowance, and other Indian Railways benefits.",
+      "Regular Central Government appointment under Indian Railways."
+    ],
+    "selectionProcess": [
+      "Computer-Based Test (CBT)",
+      "Physical Efficiency Test (PET)",
+      "Document Verification (DV)",
+      "Medical Examination"
+    ],
+    "howToApply": [
+      "Visit the official Railway Recruitment Board application portal at https://www.rrbapply.gov.in/ from 05 January 2027 onwards.",
+      "Create an account or sign in using your registered mobile number and email address.",
+      "Select CEN No. 10/2026 (Level-1 Posts), choose your preferred RRB zone, and fill in personal and educational details accurately.",
+      "Upload required photograph, signature, and category certificates in the prescribed format.",
+      "Pay the prescribed online examination fee as notified in the detailed CEN PDF and submit the form before 03 February 2027 (11:59 PM)."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Indicative Notice Released",
+          "28 December 2026"
+        ],
+        [
+          "Online Application Start Date",
+          "05 January 2027"
+        ],
+        [
+          "Online Application Last Date",
+          "03 February 2027 (11:59 PM)"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Apply Online (Official RRB Portal)",
+        "detail": "Centralised RRB online application portal",
+        "url": "https://www.rrbapply.gov.in/"
+      },
+      {
+        "label": "Official RRB Website",
+        "detail": "Railway Recruitment Boards portal, Ministry of Railways",
+        "url": "https://rrb.indianrailways.gov.in/"
+      }
+    ]
+  },
+  {
+    "slug": "jkssb-constable-executive-police-advt-15-2026-recruitment",
+    "title": "JKSSB Constable (Executive Police) Recruitment 2026 — 1,346 Posts",
+    "company": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "sector": "govt",
+    "category": "Police/Defence Jobs",
+    "jobCategory": "Police/Defence Jobs",
+    "advtNo": "Advertisement Notification No. 15 of 2026",
+    "location": "Jammu & Kashmir (Jammu & Kashmir Divisions)",
+    "state": "Jammu and Kashmir",
+    "vacancies": "1,346",
+    "qualification": "Matriculation (10th Pass) from a recognised Board",
+    "shortQualification": "Matriculation (10th pass)",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time (UT Govt)",
+    "applyMode": "Online",
+    "startDate": "08 February 2027",
+    "lastDate": "09 March 2027",
+    "lastDateIso": "2027-03-09",
+    "postedDate": "2026-12-29",
+    "verifiedAt": "2026-12-29T00:25:00+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "applyUrl": "https://www.jkssb.nic.in/",
+    "summary": "The Jammu and Kashmir Services Selection Board (JKSSB) has invited online applications under Advertisement Notification No. 15 of 2026 for 1,346 Divisional Cadre posts of Constable (Executive Police) in the J&K Home Department. Applications run from 08 February 2027 to 09 March 2027.",
+    "about": [
+      "The Jammu and Kashmir Services Selection Board (JKSSB) has issued Advertisement Notification No. 15 of 2026 dated 28 December 2026 to fill 1,346 Divisional Cadre posts of Constable (Executive Police) in Jammu & Kashmir Police under the Home Department.",
+      "Out of the 1,346 vacancies, 1,204 posts are allocated to Division Jammu (Item No. 345) and 142 posts to Division Kashmir (Item No. 346), carrying Pay Level-2 (₹19,900 – ₹63,200).",
+      "Candidates must be Domiciles of the Union Territory of Jammu & Kashmir possessing a valid Domicile Certificate on or before the cut-off date of 09 March 2027."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post & Cadre",
+        "Item No.",
+        "Vacancies",
+        "Pay Scale"
+      ],
+      "rows": [
+        [
+          "Constable (Executive Police) — Division Jammu",
+          "345",
+          "1,204",
+          "Level-2 (₹19,900 – ₹63,200)"
+        ],
+        [
+          "Constable (Executive Police) — Division Kashmir",
+          "346",
+          "142",
+          "Level-2 (₹19,900 – ₹63,200)"
+        ],
+        [
+          "Total",
+          "—",
+          "1,346",
+          "Level-2 (₹19,900 – ₹63,200)"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Academic Qualification: Matriculation (Class 10 pass) from a recognised board on or before the cut-off date (09 March 2027).",
+      "Domicile: Applicants must be Domiciles of the Union Territory of Jammu & Kashmir with a valid Domicile Certificate issued by the Competent Authority.",
+      "Candidates must also satisfy the Physical Standard Test (PST) and Physical Endurance Test (PET) norms detailed in Annexure-B of the official notification."
+    ],
+    "ageLimit": [
+      "OM / SC / ST-1 / ST-2 / RBA / ALC-IB / EWS / OBC: 18 to 28 years as on 01 January 2026 (born between 01.01.1998 and 01.01.2008).",
+      "In-Service Police Personnel: 18 to 30 years as on 01 January 2026.",
+      "SPOs and Volunteer Home Guards (VHGs): 18 to 40 years as on 01 January 2026.",
+      "Ex-Servicemen: Age relaxation as per J&K UT rules stated in the notification."
+    ],
+    "payAndTenure": [
+      "Pay Level-2 (₹19,900 – ₹63,200) under Government of UT of Jammu & Kashmir service rules.",
+      "Direct recruitment permanent UT Police appointment."
+    ],
+    "selectionProcess": [
+      "Written Examination (Objective Multiple Choice)",
+      "Physical Standard Test (PST)",
+      "Physical Endurance Test (PET)",
+      "Document Verification & Medical Examination"
+    ],
+    "applicationFee": [
+      "General / OM / OBC / RBA / ALC-IB: ₹700",
+      "SC / ST-1 / ST-2 / EWS: ₹600",
+      "Payment Mode: Online only via Net Banking, Credit Card, or Debit Card."
+    ],
+    "howToApply": [
+      "Visit the official JKSSB website at https://www.jkssb.nic.in/ once the online application link activates on 08 February 2027.",
+      "Read Advertisement Notification No. 15 of 2026 carefully and register on the JKSSB online application portal.",
+      "Select the relevant Divisional Cadre item (Jammu or Kashmir), enter personal, domicile, and educational details, and upload required documents.",
+      "Pay the applicable online fee (₹700 or ₹600) and submit the form before 09 March 2027."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "28 December 2026"
+        ],
+        [
+          "Online Application Start Date",
+          "08 February 2027"
+        ],
+        [
+          "Last Date to Apply Online",
+          "09 March 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF (Advt No. 15 of 2026)",
+        "detail": "Full JKSSB advertisement with category breakup and PST/PET norms",
+        "url": "https://jkssb.nic.in/Pdf/Advertisement_15OF2026_28122026.pdf"
+      },
+      {
+        "label": "JKSSB Official Website",
+        "detail": "Online application portal & updates",
+        "url": "https://www.jkssb.nic.in/"
+      }
+    ]
+  },
+  {
+    "slug": "jkssb-constable-armed-sdrf-advt-16-2026-recruitment",
+    "title": "JKSSB Constable (Armed & SDRF) Recruitment 2026 — 1,111 Posts",
+    "company": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "sector": "govt",
+    "category": "Police/Defence Jobs",
+    "jobCategory": "Police/Defence Jobs",
+    "advtNo": "Advertisement Notification No. 16 of 2026",
+    "location": "Jammu & Kashmir (UT Cadre)",
+    "state": "Jammu and Kashmir",
+    "vacancies": "1,111",
+    "qualification": "Matriculation (10th Pass) from a recognised Board",
+    "shortQualification": "Matriculation (10th pass)",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time (UT Govt)",
+    "applyMode": "Online",
+    "startDate": "15 February 2027",
+    "lastDate": "16 March 2027",
+    "lastDateIso": "2027-03-16",
+    "postedDate": "2026-12-29",
+    "verifiedAt": "2026-12-29T00:25:00+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "applyUrl": "https://www.jkssb.nic.in/",
+    "summary": "JKSSB has released Advertisement Notification No. 16 of 2026 for 1,111 UT Cadre vacancies of Constable (Armed) and Constable (SDRF) in the J&K Home Department. Online applications open on 15 February 2027 and close on 16 March 2027.",
+    "about": [
+      "The Jammu and Kashmir Services Selection Board (JKSSB) has published Advertisement Notification No. 16 of 2026 dated 28 December 2026 inviting online applications for 1,111 UT Cadre Constable vacancies in Jammu & Kashmir Police (Home Department).",
+      "The recruitment covers 998 posts of Constable (Armed) under Item No. 347 and 113 posts of Constable (SDRF) under Item No. 348, both placed in Pay Level-2 (₹19,900 – ₹63,200).",
+      "Domiciles of the Union Territory of Jammu & Kashmir who have passed Matriculation (10th) and meet the prescribed physical standards can apply online between 15 February 2027 and 16 March 2027."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Item No.",
+        "Cadre",
+        "Vacancies",
+        "Pay Scale"
+      ],
+      "rows": [
+        [
+          "Constable (Armed)",
+          "347",
+          "UT Cadre",
+          "998",
+          "Level-2 (₹19,900 – ₹63,200)"
+        ],
+        [
+          "Constable (SDRF)",
+          "348",
+          "UT Cadre",
+          "113",
+          "Level-2 (₹19,900 – ₹63,200)"
+        ],
+        [
+          "Total",
+          "—",
+          "UT Cadre",
+          "1,111",
+          "Level-2 (₹19,900 – ₹63,200)"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Academic Qualification: Matriculation (Class 10 pass) acquired on or before the cut-off date of 16 March 2027.",
+      "Domicile: Must be a Domicile of the Union Territory of Jammu & Kashmir holding a valid Domicile Certificate.",
+      "Physical Standards: Candidates must clear the Physical Standard Test (PST) and Physical Endurance Test (PET) prescribed in Annexure-B of Notification No. 16 of 2026."
+    ],
+    "ageLimit": [
+      "OM / SC / ST-1 / ST-2 / RBA / ALC-IB / EWS / OBC: 18 to 28 years as on 01 January 2026 (not born before 01.01.1998 or after 01.01.2008).",
+      "In-Service Police Personnel: 18 to 30 years as on 01 January 2026.",
+      "SPOs and Volunteer Home Guards (VHGs): 18 to 40 years as on 01 January 2026."
+    ],
+    "payAndTenure": [
+      "Pay Level-2 (₹19,900 – ₹63,200) with allowances admissible under J&K UT Government rules.",
+      "Direct recruitment regular UT Cadre appointment."
+    ],
+    "selectionProcess": [
+      "Written Examination",
+      "Physical Standard Test (PST)",
+      "Physical Endurance Test (PET)",
+      "Document Verification & Medical Examination"
+    ],
+    "applicationFee": [
+      "General / OM / OBC / RBA / ALC-IB: ₹700",
+      "SC / ST-1 / ST-2 / EWS: ₹600",
+      "Payment Mode: Online via Net Banking, Credit Card, or Debit Card."
+    ],
+    "howToApply": [
+      "Open the official JKSSB website https://www.jkssb.nic.in/ from 15 February 2027.",
+      "Review Advertisement Notification No. 16 of 2026 and complete online registration.",
+      "Apply for Item No. 347 (Constable Armed) and/or Item No. 348 (Constable SDRF), upload documents, and pay the examination fee online.",
+      "Submit the completed application on or before 16 March 2027 and retain a printout of the confirmation."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "28 December 2026"
+        ],
+        [
+          "Online Application Start Date",
+          "15 February 2027"
+        ],
+        [
+          "Last Date to Apply Online",
+          "16 March 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF (Advt No. 16 of 2026)",
+        "detail": "Full JKSSB notification for 1,111 Constable Armed & SDRF posts",
+        "url": "https://jkssb.nic.in/Pdf/Advertisement_16OF2026_28122026.pdf"
+      },
+      {
+        "label": "JKSSB Official Website",
+        "detail": "Online application portal & announcements",
+        "url": "https://www.jkssb.nic.in/"
+      }
+    ]
+  },
+  {
     "slug": "iocl-gujarat-refinery-apprentice-recruitment-2027",
     "title": "IOCL Gujarat Refinery Apprentice Recruitment 2027 - 252 Posts",
     "company": "Indian Oil Corporation Limited (IOCL), Gujarat Refinery",
@@ -5941,137 +6319,6 @@
     ],
     "seoTitle": "KEA Karnataka PU Lecturer Recruitment 2026 — 778 Posts, Last Date 31 December 2026",
     "seoDescription": "KEA invites online applications for 778 Karnataka PU Lecturer (Residual Parent Cadre) posts across 13 subjects. Check subject-wise vacancies, eligibility, fee and extended last date 31 December 2026.",
-    "verifiedAt": "2026-12-27T06:40:00+05:30",
-    "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
-    "postedDate": "2026-12-27",
-    "official": true,
-    "country": "IN",
-    "sector": "govt"
-  },
-  {
-    "slug": "ksfes-fire-fighter-recruitment-2026-460-posts",
-    "title": "KSFES Fire Fighter Recruitment 2026 - 460 Posts",
-    "company": "Karnataka State Fire and Emergency Services (KSFES)",
-    "location": "Karnataka, India",
-    "state": "Karnataka",
-    "type": "FULL_TIME",
-    "typeLabel": "State Fire Services · Group C Direct Recruitment",
-    "category": "Police/Defence Jobs",
-    "jobCategory": "Police/Defence Jobs",
-    "vacancies": "460",
-    "qualification": "SSLC pass with Kannada language as a subject, or an equivalent examination",
-    "shortQualification": "SSLC with Kannada as a subject, or equivalent",
-    "startDate": "23 November 2026",
-    "lastDate": "28 December 2026",
-    "lastDateIso": "2026-12-28",
-    "applyMode": "Online",
-    "summary": "Karnataka State Fire and Emergency Services (KSFES) has invited online applications through KEA for 460 Fire Fighter (Agnishamaka) posts in the Group-C cadre, with pay scale ₹37,500–₹76,100. As per KEA's addendum dated 24 December 2026, the last date for online applications has been extended to 28 December 2026.",
-    "requirements": [
-      "460 Fire Fighter posts in the remaining parent cadre of the Karnataka State Fire and Emergency Services Department.",
-      "Only male candidates who are Indian citizens can apply.",
-      "SSLC pass with Kannada as a subject, or an equivalent examination.",
-      "Minimum age 18 years; maximum 31 years for General Merit and 33 years for SC/ST/Category-1, 2A, 2B, 3A and 3B, including the one-time 5-year relaxation."
-    ],
-    "applyUrl": "https://cetonline.karnataka.gov.in/kea/",
-    "advtNo": "KSFES Fire Fighter notification dated 19.11.2026",
-    "orgSite": "https://ksfes.karnataka.gov.in/",
-    "about": [
-      "KSFES, Bengaluru, under the Government of Karnataka, notified direct recruitment to 460 Fire Fighter posts on 19 November 2026, with online applications received through the Karnataka Examinations Authority (KEA).",
-      "KEA issued an addendum dated 24 December 2026 extending the last date for online applications to 28 December 2026.",
-      "There is no written recruitment test; selection is based on SSLC marks, Physical Standard Test, Physical Fitness Test and medical examination, along with a compulsory Kannada language test for candidates who are not exempt."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Pay Scale",
-        "Posts"
-      ],
-      "rows": [
-        [
-          "Fire Fighter (Agnishamaka), Group-C",
-          "₹37,500 – ₹76,100",
-          "460"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Only male candidates who have passed SSLC with Kannada as a subject, or an equivalent examination, and who meet the prescribed physical standards can apply.",
-    "experience": [
-      "No prior work experience is prescribed."
-    ],
-    "ageLimit": [
-      "Minimum 18 years on the last date for applications; maximum 31 years for General Merit and 33 years for SC/ST/Category-1, 2A, 2B, 3A and 3B (including one-time 5-year relaxation).",
-      "Ex-servicemen: relaxation equal to the period of service rendered plus 3 years."
-    ],
-    "payAndTenure": [
-      "Group-C pay scale ₹37,500 – ₹76,100; National Pension Scheme applies. Two-year probation and 6 months of basic training."
-    ],
-    "selectionProcess": [
-      "Shortlisting in the ratio of 1:5 based on SSLC marks.",
-      "Physical Standard Test: minimum height 168 cm, chest not less than 81 cm with minimum expansion of 5 cm, minimum weight 50 kg.",
-      "Physical Fitness Test and compulsory Kannada Language Test (08 January 2027) for candidates not exempted.",
-      "Merit list followed by medical examination."
-    ],
-    "applicationFee": [
-      "₹500 for General Merit and other categories; ₹300 for SC/ST/Category-1 candidates."
-    ],
-    "howToApply": [
-      "Visit the official KEA portal (https://cetonline.karnataka.gov.in/kea/).",
-      "Register for the KSFES Fire Fighter recruitment and complete the online application.",
-      "Upload the required documents and photograph.",
-      "Pay the fee and submit the application on or before 28 December 2026."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Notification Date",
-          "19 November 2026"
-        ],
-        [
-          "Online Application Start Date",
-          "23 November 2026"
-        ],
-        [
-          "Last Date for Online Application (Extended)",
-          "28 December 2026"
-        ],
-        [
-          "Last Date for Fee Payment",
-          "28 December 2026"
-        ],
-        [
-          "Compulsory Kannada Language Test",
-          "08 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "KEA Official Recruitment Portal",
-        "detail": "Online application for KSFES Fire Fighter posts",
-        "url": "https://cetonline.karnataka.gov.in/kea/"
-      },
-      {
-        "label": "KSFES Official Website",
-        "detail": "Karnataka State Fire and Emergency Services",
-        "url": "https://ksfes.karnataka.gov.in/"
-      },
-      {
-        "label": "Official Notification PDF",
-        "detail": "KSFES Fire Fighter recruitment notification",
-        "url": "https://cetonline.karnataka.gov.in/keawebentry456/ksfedrpc2026/FF_NHKkannada.pdf"
-      },
-      {
-        "label": "Official Addendum PDF (Last Date Extension)",
-        "detail": "KEA addendum dated 24.12.2026 extending the last date to 28.12.2026",
-        "url": "https://cetonline.karnataka.gov.in/keawebentry456/ksfedkk2026/agni24122026kannada.pdf"
-      }
-    ],
-    "seoTitle": "KSFES Fire Fighter Recruitment 2026 — 460 Posts, Last Date Extended to 28 December 2026",
-    "seoDescription": "KSFES invites online applications through KEA for 460 Fire Fighter posts in Karnataka. Check eligibility, physical standards, pay, fee and extended last date 28 December 2026.",
     "verifiedAt": "2026-12-27T06:40:00+05:30",
     "verifiedLabel": "Verified on 27 Dec 2026 (IST)",
     "postedDate": "2026-12-27",
@@ -13091,230 +13338,6 @@
     "sector": "private"
   },
   {
-    "slug": "bhel-engineer-executive-supervisor-trainee-2027",
-    "title": "BHEL Engineer/Executive Trainee & Supervisor Trainee Recruitment 2027 - 415 Posts",
-    "company": "Bharat Heavy Electricals Limited (BHEL)",
-    "location": "BHEL manufacturing units and power sector sites across India",
-    "type": "FULL_TIME",
-    "typeLabel": "PSU · Trainee (1-year training, then absorption)",
-    "category": "Engineering Jobs",
-    "jobCategory": "Engineering Jobs",
-    "vacancies": "415 (200 Engineer/Executive Trainees + 215 Supervisor Trainees)",
-    "qualification": "Engineer Trainee: full-time B.E./B.Tech in the relevant discipline; Executive Trainee (Finance): CA/CMA; Executive Trainee (HR): bachelor's degree plus 2-year PG in HR/PM&IR; Supervisor Trainee: engineering diploma (65% marks) or BBA/B.Com etc. for HR/Finance",
-    "shortQualification": "a B.E./B.Tech, CA/CMA or engineering diploma, depending on the post",
-    "startDate": "25 November 2026",
-    "lastDate": "28 December 2026 (11:45 PM)",
-    "lastDateIso": "2026-12-28",
-    "applyMode": "Online",
-    "summary": "BHEL has opened online applications for 415 trainee posts for the 2027 batch: 200 Engineer/Executive Trainees (Advt. 02/2026) and 215 Supervisor Trainees (Advt. 03/2026) in Mechanical, Electrical, Electronics, Civil, HR, Finance and IT/CS. Applications are accepted online from 25 November 2026 until 28 December 2026, 11:45 PM, and selection is through a computer-based examination.",
-    "requirements": [
-      "Engineer Trainee: full-time Bachelor's degree in Engineering/Technology (or 5-year integrated/dual degree) in Mechanical, Electrical, Electronics, Civil or IT/CS; upper age 27 years as on 01.11.2026 (29 years with a 2-year full-time PG in Engineering or Business Administration).",
-      "Executive Trainee (Finance): CA or CMA qualified; Executive Trainee (HR): full-time bachelor's degree with at least 60% plus a 2-year full-time PG/diploma in HR, Personnel Management, IR, Social Work or MBA; upper age 29 years.",
-      "Supervisor Trainee: full-time regular diploma in Mechanical, Electrical, Civil or Electronics, or BBA/B.Com type degree for HR/Finance, with minimum 65% marks (60% for SC/ST); upper age 27 years as on 01.11.2026.",
-      "Final-year/semester candidates may apply but must produce proof of passing by document verification.",
-      "Selection: computer-based examination; ET candidates are shortlisted for interview (final merit 75% CBE + 25% interview), ST candidates for document verification (merit on CBE score)."
-    ],
-    "applyUrl": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
-    "advtNo": "Advt. 02/2026 (Engineer/Executive Trainee) & Advt. 03/2026 (Supervisor Trainee)",
-    "orgSite": "https://careers.bhel.in/",
-    "about": [
-      "Bharat Heavy Electricals Limited is a Central Public Sector Enterprise in the capital goods and power equipment sector, with 15 manufacturing units and a network of service, regional and repair centres.",
-      "This recruitment fills Engineer/Executive Trainee and Supervisor Trainee positions in engineering, HR and finance disciplines, who are absorbed as Engineers/Executives or Supervisors after one year of training."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Discipline",
-        "Engineer/Executive Trainee (Advt. 02/2026)",
-        "Supervisor Trainee (Advt. 03/2026)"
-      ],
-      "rows": [
-        [
-          "Mechanical",
-          "80",
-          "103"
-        ],
-        [
-          "Electrical",
-          "30",
-          "30"
-        ],
-        [
-          "Electronics",
-          "25",
-          "11"
-        ],
-        [
-          "Civil",
-          "15",
-          "26"
-        ],
-        [
-          "HR",
-          "20",
-          "20"
-        ],
-        [
-          "Finance",
-          "20",
-          "25"
-        ],
-        [
-          "IT/CS",
-          "10",
-          "-"
-        ],
-        [
-          "Total",
-          "200",
-          "215"
-        ]
-      ],
-      "note": "Vacancies are tentative and may change after further assessment. PwD posts are included: 8 for ET and 12 for ST; 29 ST posts are earmarked for Ex-Servicemen. Some ST vacancies are partly earmarked for dependents of deceased BHEL employees on compassionate grounds."
-    },
-    "eligibilityIntro": "Engineering graduates, CA/CMA holders and HR postgraduates can apply for Engineer/Executive Trainee, while diploma holders and BBA/B.Com graduates can apply for Supervisor Trainee.",
-    "eligibilityTable": {
-      "headers": [
-        "Position",
-        "Essential Qualification",
-        "Upper Age (as on 01.11.2026)"
-      ],
-      "rows": [
-        [
-          "Engineer Trainee (Mechanical/Electrical/Electronics/Civil/IT-CS)",
-          "Full-time B.E./B.Tech or 5-year integrated/dual degree in the relevant discipline (listed equivalent branches accepted)",
-          "27 years; 29 years with 2-year full-time PG in Engineering or Business Administration"
-        ],
-        [
-          "Executive Trainee (Finance)",
-          "CA (ICAI) or CMA (ICMAI)",
-          "29 years"
-        ],
-        [
-          "Executive Trainee (HR)",
-          "Full-time bachelor's degree with at least 60% plus 2-year full-time PG/diploma in HR, Personnel Management, IR, Social Work or MBA with HR specialisation (55%)",
-          "29 years"
-        ],
-        [
-          "Supervisor Trainee (Mechanical/Electrical/Civil/Electronics)",
-          "Full-time regular engineering diploma, minimum 65% (60% for SC/ST)",
-          "27 years"
-        ],
-        [
-          "Supervisor Trainee (HR)",
-          "Full-time BBA, Social Work, Business Management, BBS or BMS, minimum 65% (60% for SC/ST)",
-          "27 years"
-        ],
-        [
-          "Supervisor Trainee (Finance)",
-          "Full-time B.Com, minimum 65% (60% for SC/ST)",
-          "27 years"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Degrees must be from universities established by Central/State Act, institutions of national importance, or deemed universities under UGC Act Section 3.",
-      "Candidates already selected/engaged as Engineer Trainee, Supervisor Trainee or Artisan, or serving probation in BHEL, are not eligible.",
-      "The exam for the same discipline in ET and ST is held on the same day, so candidates should choose the post matching their qualification."
-    ],
-    "experience": [
-      "No prior work experience is required for these trainee posts."
-    ],
-    "ageLimit": [
-      "Upper age as on 01.11.2026: 27 years for Engineer Trainee and Supervisor Trainee; 29 years for Executive Trainee (Finance/HR) and for Engineer Trainees with a 2-year full-time PG.",
-      "Relaxation: SC/ST 5 years, OBC (NCL) 3 years, PwD 10 years (13 for OBC, 15 for SC/ST); Ex-Servicemen as per Government rules."
-    ],
-    "payAndTenure": [
-      "Engineer/Executive Trainee: basic pay Rs 50,000 in the scale Rs 50,000-1,60,000 during one year of training; absorbed in Rs 60,000-1,80,000 with basic pay Rs 60,000. Approximate CTC Rs 12.0 lakh per annum.",
-      "Supervisor Trainee: basic pay Rs 32,000 in Rs 32,000-1,00,000 during training; absorbed in Rs 33,500-1,20,000 with basic pay Rs 33,500. Approximate CTC Rs 7.5 lakh per annum.",
-      "DA, perks, medical facilities, PF, gratuity and accommodation/HRA as per company rules.",
-      "Service bond of 3 years excluding training; liquidated damages Rs 5,00,000 (ET) or Rs 3,00,000 (ST). Selected trainees must serve at the allotted unit/region for at least 10 years."
-    ],
-    "selectionProcess": [
-      "Engineer/Executive Trainee: Computer Based Examination (minimum 40% UR/EWS, 30% OBC/SC/ST), shortlisting for interview in 1:5 ratio; final merit 75% CBE + 25% interview.",
-      "Supervisor Trainee: CBE followed by document verification/scrutiny (1:3 ratio); final merit on CBE score only.",
-      "The CBE is bilingual (Hindi/English) except the English section; candidates may choose up to 5 test centres."
-    ],
-    "applicationFee": [
-      "UR/EWS/OBC: Rs 600 examination fee + Rs 400 processing fee + GST = Rs 1,072.",
-      "SC/ST/PwD/Ex-Servicemen: Rs 400 processing fee + GST = Rs 472.",
-      "Bank charges, if any, are borne by the candidate; fees are non-refundable."
-    ],
-    "howToApply": [
-      "Apply online only through the BHEL careers website https://careers.bhel.in between 25 November 2026 (10:00 AM) and 28 December 2026 (11:45 PM).",
-      "Register on the application portal to receive a User ID and password on the registered email/mobile.",
-      "Fill in the application, upload photograph, signature and required documents, and pay the fee online.",
-      "If multiple applications are submitted, only the last submitted application is considered."
-    ],
-    "documentsRequired": [
-      "Photograph and signature.",
-      "Degree/diploma certificates and mark sheets of all semesters.",
-      "Category certificate (SC/ST/OBC-NCL/EWS) or PwD certificate, where applicable.",
-      "Experience certificate in the prescribed format, if claiming age relaxation on that basis."
-    ],
-    "importantInstructions": [
-      "Enter name exactly as in the Matriculation certificate; category and post chosen cannot be changed later.",
-      "OBC candidates outside the non-creamy layer should apply as General.",
-      "Government/PSU employees should apply through proper channel or produce an NOC at document verification.",
-      "Updates, call letters and results are published only on https://careers.bhel.in."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Online application start",
-          "25 November 2026 (10:00 AM)"
-        ],
-        [
-          "Last date for online application",
-          "28 December 2026 (11:45 PM)"
-        ],
-        [
-          "Cut-off date for age",
-          "1 November 2026"
-        ],
-        [
-          "Computer Based Examination (tentative)",
-          "27 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "Apply Online for BHEL ET & ST 2027",
-        "detail": "Open till 28.12.2026, 11:45 PM",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html"
-      },
-      {
-        "label": "BHEL Engineer/Executive Trainee Detailed Advertisement 02/2026 (PDF)",
-        "detail": "Official notification",
-        "url": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf"
-      },
-      {
-        "label": "BHEL Supervisor Trainee Detailed Advertisement 03/2026 (PDF)",
-        "detail": "Official notification",
-        "url": "https://careers.bhel.in/et_st_2027/ST%20Detailed%20AD%202026.pdf"
-      },
-      {
-        "label": "BHEL Careers Official Website",
-        "detail": "Updates, FAQs and syllabus",
-        "url": "https://careers.bhel.in/"
-      }
-    ],
-    "salaryLd": null,
-    "seoTitle": "BHEL ET & ST Recruitment 2027: Apply Online for 415 Trainee Posts, Eligibility, Salary & Last Date | PulseBrief Daily",
-    "seoDescription": "BHEL Engineer/Executive Trainee (200) and Supervisor Trainee (215) Recruitment 2027: eligibility, age limit, pay, selection process, fee and last date 28 December 2026.",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "validThroughIso": "2026-12-28T23:45:00+05:30",
-    "verifiedAt": "2026-12-23T10:45:00+05:30",
-    "verifiedLabel": "Verified on 23 Dec 2026 (IST)",
-    "sector": "govt"
-  },
-  {
     "slug": "bpsc-assistant-education-development-officer-2026",
     "title": "BPSC Assistant Education Development Officer (AEDO) Recruitment 2026 - 935 Posts",
     "company": "Bihar Public Service Commission (BPSC)",
@@ -15014,151 +15037,6 @@
     ],
     "seoTitle": "Bank of Maharashtra Generalist Officer Recruitment 2026: Apply Online for 500 Scale II Posts, Eligibility & Last Date | PulseBrief Daily",
     "seoDescription": "Bank of Maharashtra Generalist Officer Scale II Recruitment 2026-27: 500 vacancies, eligibility, experience, pay, selection process and last date 31 December 2026.",
-    "sector": "govt"
-  },
-  {
-    "slug": "bank-of-baroda-specialist-officers-2026",
-    "title": "Deputy Manager & Assistant Vice President (Specialist Posts)",
-    "company": "Bank of Baroda",
-    "location": "Any Bank office or branch in India",
-    "country": "IN",
-    "type": "CONTRACTOR",
-    "typeLabel": "Contract · Specialist",
-    "category": "Bank Jobs",
-    "jobCategory": "Bank Jobs",
-    "postedDate": "2026-12-22",
-    "vacancies": "138",
-    "qualification": "Graduation, or B.E./B.Tech/MCA/M.Sc in specified IT, computer science, electronics or cyber security disciplines depending on the post; 3 to 12 years of relevant experience",
-    "shortQualification": "graduation or a degree in a specified IT or engineering discipline",
-    "lastDate": "28 December 2026",
-    "lastDateIso": "2026-12-28",
-    "applyMode": "Online",
-    "summary": "Bank of Baroda is hiring 138 specialists on contract, including Assistant Vice President I (AI Engineer), Acquisition & Relationship Managers and Deputy Manager (PeopleSoft Technical Developer, HRMS). The online application window closes on 28 December 2026.",
-    "requirements": [
-      "Posts include AI Engineer, Acquisition & Relationship Manager, PeopleSoft Technical Developer (HRMS) and other specialist roles.",
-      "Qualification: graduation in any discipline or a technical degree in IT, computer science, electronics or cyber security, depending on the post.",
-      "Experience: 3 to 12 years of relevant experience; some security roles need certifications such as CRISC, OSCP, CISSP, CISA or CISM.",
-      "Employment type: contract.",
-      "Applications are accepted online through the Bank of Baroda careers page."
-    ],
-    "applyUrl": "https://www.bankofbaroda.in/Career.htm",
-    "official": true,
-    "advtNo": "BOB/HRM/REC/ADVT/2026/21",
-    "orgSite": "https://www.bankofbaroda.bank.in",
-    "about": [
-      "Bank of Baroda is recruiting professionals on fixed-term engagement (contractual basis) for various departments, including Information Technology, Information Security, Digital Banking, Human Resource Management and Baroda Cash Management Services.",
-      "Selected candidates may be placed at any of the Bank's offices or branches in India."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Department",
-        "Key Positions",
-        "Vacancies"
-      ],
-      "rows": [
-        [
-          "Information Technology",
-          "Assistant Vice President I - AI Engineer",
-          "15"
-        ],
-        [
-          "Baroda Cash Management Services",
-          "Assistant Vice President I - Acquisition & Relationship Manager",
-          "9"
-        ],
-        [
-          "Human Resource Management",
-          "Dy. Manager - PeopleSoft Technical Developer (HRMS)",
-          "3"
-        ],
-        [
-          "Information Security",
-          "AVP I - Cybersecurity Risk Analyst, AVP I - Threat Hunting Expert, Dy. Vice President - Deputy SOC Head",
-          "5"
-        ],
-        [
-          "Digital Banking",
-          "Dy. Manager / Dy. Vice President roles across digital support, payments, merchant acquiring, product and testing",
-          "106"
-        ],
-        [
-          "Total",
-          "27 positions",
-          "138"
-        ]
-      ],
-      "note": "Category-wise: SC 15, ST 5, OBC 31, EWS 13, UR 74."
-    },
-    "eligibilityIntro": "Eligibility depends on the position: graduation or a technical degree in IT, computer science, electronics or cyber security, with 3 to 12 years of relevant experience. Cut-off date for eligibility is 1 December 2026.",
-    "eligibilityTable": {
-      "headers": [
-        "Position",
-        "Qualification (summary)"
-      ],
-      "rows": [
-        [
-          "AVP I - AI Engineer",
-          "Degree in Computer Science/IT/AI/Data Science or MCA; minimum 5 years of technical/IT experience in IT/BFSI, including at least 2 years in AI/ML/Data Science."
-        ],
-        [
-          "Other specialist positions",
-          "Graduation or relevant technical qualification plus post-qualification experience as prescribed for each position in the detailed advertisement."
-        ]
-      ]
-    },
-    "ageLimit": [
-      "Age limits vary by position (for example, AVP I - AI Engineer: 25 to 35 years as on 1 December 2026)."
-    ],
-    "payAndTenure": [
-      "Remuneration is offered based on qualifications, experience, overall suitability, last drawn salary and market benchmark.",
-      "Deputy Manager and AVP I: contract of 5 years, renewable up to 5 more years. Deputy Vice President: contract of 3 years, extendable by 1 year at a time up to 5 years in total."
-    ],
-    "selectionProcess": [
-      "Shortlisting based on eligibility.",
-      "Online test / psychometric assessment and/or personal interview, as decided by the Bank."
-    ],
-    "applicationFee": [
-      "Rs. 850/- (inclusive of GST) plus payment gateway charges for UR, EWS and OBC candidates.",
-      "Rs. 175/- (inclusive of GST) plus payment gateway charges for SC, ST, PwD, ESM/DESM and women candidates."
-    ],
-    "howToApply": [
-      "Apply online through the Bank of Baroda careers page (Current Opportunities).",
-      "Register, complete the application, upload documents and pay the fee online on or before the last date."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Online registration starts",
-          "8 December 2026"
-        ],
-        [
-          "Last date for submission of application and payment of fees",
-          "28 December 2026"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "Apply Online on Bank of Baroda Careers",
-        "detail": "Open till 28.12.2026",
-        "url": "https://www.bankofbaroda.in/Career.htm"
-      },
-      {
-        "label": "Bank of Baroda Official Detailed Advertisement PDF",
-        "detail": "BOB/HRM/REC/ADVT/2026/21",
-        "url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf"
-      },
-      {
-        "label": "Bank of Baroda Official Website",
-        "detail": "Updates and results",
-        "url": "https://www.bankofbaroda.bank.in"
-      }
-    ],
-    "seoTitle": "Bank of Baroda Specialist Officer Recruitment 2026: Apply Online for 138 Contract Posts, Eligibility & Last Date | PulseBrief Daily",
     "sector": "govt"
   },
   {
@@ -19833,140 +19711,6 @@
     "sector": "govt"
   },
   {
-    "slug": "mcc-bank-junior-assistant-senior-manager-and-more-2026",
-    "title": "MCC Bank Junior Assistant, Senior Manager and More Recruitment 2026 - 29 Posts",
-    "company": "MCC Bank",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Banking · Official Notification",
-    "category": "Bank Jobs",
-    "jobCategory": "Bank Jobs",
-    "vacancies": "29",
-    "qualification": "Graduate",
-    "shortQualification": "graduation",
-    "startDate": "11 December 2026",
-    "lastDate": "28 December 2026",
-    "lastDateIso": "2026-12-28",
-    "applyMode": "Offline",
-    "summary": "The Mangalore Catholic Co-operative Bank Ltd (MCC Bank) has released the notification for 29 vacancies across various posts. The recruitment drive includes Junior Assistant, Senior Manager, Manager, Assistant Manager, and other positions.",
-    "requirements": [
-      "Educational Qualification: Graduate from a recognised board, university, or institute.",
-      "Age Limit: 18 to 40 years (as on.",
-      "Application Mode: Offline via the official MCC Bank recruitment portal.",
-      "Last Date to Apply: 28 December 2026."
-    ],
-    "applyUrl": "https://www.mcc.bank.in/career",
-    "advtNo": "Official Notification 2026",
-    "orgSite": "https://www.mcc.bank.in/career",
-    "about": [
-      "MCC Bank has released an official recruitment notification for Junior Assistant, Senior Manager and More under the Bank Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 28 December 2026."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Junior Assistant, Senior Manager and More",
-          "29",
-          "Graduate"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official MCC Bank notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Junior Assistant, Senior Manager and More",
-          "Graduate",
-          "18 to 40 years (as on"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "18 to 40 years (as on"
-    ],
-    "payAndTenure": [
-      "As per applicable government / organisation pay matrix and allowances in the official notification."
-    ],
-    "selectionProcess": [
-      "selection process are given below."
-    ],
-    "applicationFee": [
-      "application fee is Rs. 500 for SC/ST/Category-1."
-    ],
-    "howToApply": [
-      "Visit the official MCC Bank website (https://www.mcc.bank.in/career) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Junior Assistant, Senior Manager and More carefully.",
-      "Complete registration and fill out the offline application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 28 December 2026."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (Graduate)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "11 December 2026"
-        ],
-        [
-          "Last Date to Apply",
-          "28 December 2026"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "Download MCC Bank notification PDF",
-        "url": "https://www.mcc.bank.in/forms/recruitment-rules.pdf"
-      },
-      {
-        "label": "Application form for MCC Bank Recruitment 2026",
-        "url": "https://www.mcc.bank.in/career"
-      },
-      {
-        "label": "Visit MCC Bank official website",
-        "url": "https://www.mcc.bank.in"
-      }
-    ],
-    "seoTitle": "MCC Bank Junior Assistant, Senior Manager and More Recruitment 2026 - 29 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for MCC Bank Junior Assistant, Senior Manager and More (29 posts). Eligibility: Graduate. Last date: 28 December 2026. Official portal link and full det",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
     "slug": "bihar-scb-chief-technology-officer-risk-management-2026-27",
     "title": "Bihar SCB Chief Technology Officer, Risk Management Officer and More Recruitment 2026-27 - 5 Posts",
     "company": "Bihar SCB",
@@ -21421,136 +21165,6 @@
     ],
     "seoTitle": "MiRB RSETI Kolasib Office Assistant Recruitment 2026 - 1 Post | PulseBrief Daily",
     "seoDescription": "Apply for MiRB RSETI Kolasib Office Assistant (1 Post). Eligibility: B.Com, B.A, BSW. Last date: 31 December 2026. Official portal link and full details.",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
-    "slug": "dccb-appraiser-2026",
-    "title": "DCCB Appraiser Recruitment 2026 - 1 Post",
-    "company": "DCCB",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Banking · Official Notification",
-    "category": "Bank Jobs",
-    "jobCategory": "Bank Jobs",
-    "vacancies": "1",
-    "qualification": "10TH",
-    "shortQualification": "10th pass",
-    "startDate": "18/12/2026",
-    "lastDate": "28 December 2026",
-    "lastDateIso": "2026-12-28",
-    "applyMode": "Offline",
-    "summary": "The District Co-operative Central Bank Limited, Visakhapatnam (DCCB) has released Notification No. DCCB/L&A/Appraiser/2026-27/1 for the post of Appraiser.",
-    "requirements": [
-      "Educational Qualification: 10TH from a recognised board, university, or institute.",
-      "Age Limit: As per official notification norms (with age relaxation for reserved categories).",
-      "Application Mode: Offline via the official DCCB recruitment portal.",
-      "Last Date to Apply: 28 December 2026."
-    ],
-    "applyUrl": "https://visakhapatnamdccb.bank.in",
-    "advtNo": "DCCB/L&A/Appraiser/2026-27/1",
-    "orgSite": "https://visakhapatnamdccb.bank.in",
-    "about": [
-      "DCCB has released an official recruitment notification for Appraiser under the Bank Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 28 December 2026."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Appraiser",
-          "1",
-          "10TH"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official DCCB notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Appraiser",
-          "10TH",
-          "As per official notification norms (with age relaxation for reserved categories)"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "As per official notification norms (with age relaxation for reserved categories)"
-    ],
-    "payAndTenure": [
-      "As per applicable government / organisation pay matrix and allowances in the official notification."
-    ],
-    "selectionProcess": [
-      "selection process are given below."
-    ],
-    "applicationFee": [
-      "Refer to the official notification for category-wise application fee and exemptions."
-    ],
-    "howToApply": [
-      "Visit the official DCCB website (https://visakhapatnamdccb.bank.in) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Appraiser carefully.",
-      "Complete registration and fill out the offline application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 28 December 2026."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (10TH)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "18/12/2026"
-        ],
-        [
-          "Last Date to Apply",
-          "28 December 2026"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "DCCB Visakhapatnam Appraiser Notification PDF",
-        "url": "https://visakhapatnamdccb.bank.in/api/uploads/notifications/20261218084501_6fe56810_Post_of_Appraisers_in_the_DCCB.pdf"
-      },
-      {
-        "label": "Official Website",
-        "url": "https://visakhapatnamdccb.bank.in"
-      }
-    ],
-    "seoTitle": "DCCB Appraiser Recruitment 2026 - 1 Post | PulseBrief Daily",
-    "seoDescription": "Apply for DCCB Appraiser (1 Post). Eligibility: 10TH. Last date: 28 December 2026. Official portal link and full details.",
     "country": "IN",
     "postedDate": "2026-12-23",
     "official": true,
@@ -26762,144 +26376,6 @@
     "sector": "govt"
   },
   {
-    "slug": "sjvn-apprentice-2026",
-    "title": "SJVN Apprentice Recruitment 2026 - 100 Posts",
-    "company": "Satluj Jal Vidyut Nigam",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Engineering & PSU · Official Notification",
-    "category": "Engineering Jobs",
-    "jobCategory": "Engineering Jobs",
-    "vacancies": "100",
-    "qualification": "B.Tech/B.E, Diploma, ITI, 10TH",
-    "shortQualification": "a B.Tech/B.E., diploma, ITI or 10th pass",
-    "startDate": "18 November 2026",
-    "lastDate": "28 December 2026",
-    "lastDateIso": "2026-12-28",
-    "applyMode": "Online",
-    "summary": "SJVN Limited announced recruitment for 100 Apprentice posts across Graduate, Technician (Diploma) and Technician (ITI) categories. Eligible Himachal Pradesh domicile candidates can apply online through the official SJVN website.",
-    "requirements": [
-      "Educational Qualification: B.Tech/B.E, Diploma, ITI, 10TH from a recognised board, university, or institute.",
-      "Age Limit: 18 - 30 Years.",
-      "Application Mode: Online via the official SJVN recruitment portal.",
-      "Last Date to Apply: 28 December 2026."
-    ],
-    "applyUrl": "https://www.sjvn.nic.in/",
-    "advtNo": "Advt. No. 128/2026",
-    "orgSite": "https://www.sjvn.nic.in/",
-    "about": [
-      "Satluj Jal Vidyut Nigam has released an official recruitment notification for Apprentice under the Engineering Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 28 December 2026."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Apprentice",
-          "100",
-          "B.Tech/B.E, Diploma, ITI, 10TH"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official SJVN notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Apprentice",
-          "B.Tech/B.E, Diploma, ITI, 10TH",
-          "18 - 30 Years"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "18 - 30 Years"
-    ],
-    "payAndTenure": [
-      "Stipend Rs. 12,500 to Rs."
-    ],
-    "selectionProcess": [
-      "selection process and application procedure below."
-    ],
-    "applicationFee": [
-      "Application Fee 2026 Category Application Fee Other applicable candidates Rs. 100 SC / ST / EWS / PwBD Exempted The application fee of Rs."
-    ],
-    "howToApply": [
-      "Visit the official SJVN website (https://www.sjvn.nic.in/) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Apprentice carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 28 December 2026."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (B.Tech/B.E, Diploma, ITI, 10TH)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "18 November 2026"
-        ],
-        [
-          "Last Date to Apply",
-          "28 December 2026"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "www.sjvn.nic.in",
-        "url": "https://www.sjvn.nic.in/"
-      },
-      {
-        "label": "Last Date Extension Notice PDF (28 Dec 2026)",
-        "url": "https://sjvn.nic.in/sites/default/files/2026-12/Notice-Extension_0.pdf"
-      },
-      {
-        "label": "Apply Online",
-        "url": "https://recruitment.sjvn.co.in/ErecruitLogin/Login.jsp"
-      },
-      {
-        "label": "Download Advertisement No. 128/2026 PDF",
-        "url": "https://www.sjvn.nic.in/sites/default/files/2026-11/Detailed%20english%20advertisement-Apprenticeship_0.pdf"
-      }
-    ],
-    "seoTitle": "SJVN Apprentice Recruitment 2026 - 100 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for SJVN Apprentice (100 posts). Eligibility: B.Tech/B.E, Diploma, ITI, 10TH. Last date: 28 December 2026. Official portal link and full details.",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
     "slug": "bel-graduate-apprentice-technician-diploma-2026-27",
     "title": "BEL Graduate Apprentice, Technician (Diploma) Apprentice and More Recruitment 2026-27 - 84 Posts",
     "company": "BEL",
@@ -30477,137 +29953,6 @@
     ],
     "seoTitle": "Naval Dockyard Apprentice Recruitment 2026-27 - 320 Posts | PulseBrief Daily",
     "seoDescription": "Apply for Naval Dockyard Apprentice (320 posts). Eligibility: ITI. Last date: 25 January 2027. Official portal link and full details.",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "state": "Andhra Pradesh",
-    "sector": "govt"
-  },
-  {
-    "slug": "apsrtc-electrician-fitter-and-more-2026",
-    "title": "APSRTC Electrician, Fitter and More Recruitment 2026 - 301 Posts",
-    "company": "Andhra Pradesh State Road Transport Corporation",
-    "location": "Andhra Pradesh, India",
-    "type": "FULL_TIME",
-    "typeLabel": "State Govt · Official Notification",
-    "category": "State Govt Jobs",
-    "jobCategory": "State Govt Jobs",
-    "vacancies": "301",
-    "qualification": "ITI",
-    "shortQualification": "an ITI qualification",
-    "startDate": "4 December 2026",
-    "lastDate": "28 December 2026",
-    "lastDateIso": "2026-12-28",
-    "applyMode": "Online",
-    "summary": "Andhra Pradesh State Road Transport Corporation (APSRTC) has announced 301 vacancies across various posts. The recruitment drive includes Electrician, Fitter, Diesel Mechanic, Motor Mechanic, and other positions.",
-    "requirements": [
-      "Educational Qualification: ITI from a recognised board, university, or institute.",
-      "Age Limit: As per official notification norms (with age relaxation for reserved categories).",
-      "Application Mode: Online via the official APSRTC recruitment portal.",
-      "Last Date to Apply: 28 December 2026."
-    ],
-    "applyUrl": "https://www.apsrtc.ap.gov.in",
-    "advtNo": "E1/20(1)/2026-ZSTC-NLR",
-    "orgSite": "https://www.apsrtc.ap.gov.in",
-    "about": [
-      "Andhra Pradesh State Road Transport Corporation has released an official recruitment notification for Electrician, Fitter and More under the State Govt Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 28 December 2026."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Electrician, Fitter and More",
-          "301",
-          "ITI"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official APSRTC notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Electrician, Fitter and More",
-          "ITI",
-          "As per official notification norms (with age relaxation for reserved categories)"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "As per official notification norms (with age relaxation for reserved categories)"
-    ],
-    "payAndTenure": [
-      "As per applicable government / organisation pay matrix and allowances in the official notification."
-    ],
-    "selectionProcess": [
-      "Shortlisting, Written Examination / Computer-Based Test (CBT) / Interview, and Document Verification as specified in the official notification."
-    ],
-    "applicationFee": [
-      "application fee is Rs. 100 fee and GST Rs."
-    ],
-    "howToApply": [
-      "Visit the official APSRTC website (https://www.apsrtc.ap.gov.in) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Electrician, Fitter and More carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 28 December 2026."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (ITI)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "4 December 2026"
-        ],
-        [
-          "Last Date to Apply",
-          "28 December 2026"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "Download APSRTC notification PDF",
-        "url": "https://apsrtc.ap.gov.in/Tenders/ITI%20Apprenti-NLR281226.pdf"
-      },
-      {
-        "label": "Apply online for APSRTC Recruitment 2026",
-        "url": "https://www.apsrtc.ap.gov.in"
-      }
-    ],
-    "seoTitle": "APSRTC Electrician, Fitter and More Recruitment 2026 - 301 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for APSRTC Electrician, Fitter and More (301 posts). Eligibility: ITI. Last date: 28 December 2026. Official portal link and full details.",
     "country": "IN",
     "postedDate": "2026-12-23",
     "official": true,

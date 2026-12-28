@@ -671,6 +671,27 @@
       }
     ]
   },
+  "assets/images/databricks-4-billion-funding-236-billion-valuation-8-billion-run-rate-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/databricks-4-billion-funding-236-billion-valuation-8-billion-run-rate-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/databricks-4-billion-funding-236-billion-valuation-8-billion-run-rate-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/databricks-4-billion-funding-236-billion-valuation-8-billion-run-rate-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/david-fincher-cliff-booth-leads-holiday-streaming-releases-dec-2026.jpg": {
     "width": 1280,
     "height": 720,
@@ -899,6 +920,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/google-antigravity-remote-agents-opened-to-free-users-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon-2026-1200w.webp"
       }
     ]
   },
@@ -1487,6 +1529,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/india-tech-funding-holds-11-9-billion-2026-deal-count-falls-38-percent-tracxn-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-trillion-parameter-ai-model-indiaai-mission-sarvam-soket-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-trillion-parameter-ai-model-indiaai-mission-sarvam-soket-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-trillion-parameter-ai-model-indiaai-mission-sarvam-soket-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-trillion-parameter-ai-model-indiaai-mission-sarvam-soket-2026-1200w.webp"
       }
     ]
   },
@@ -3254,6 +3317,27 @@
       }
     ]
   },
+  "assets/images/state-of-ai-hiring-india-2026-844-live-roles-bengaluru-genai-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/state-of-ai-hiring-india-2026-844-live-roles-bengaluru-genai-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/state-of-ai-hiring-india-2026-844-live-roles-bengaluru-genai-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/state-of-ai-hiring-india-2026-844-live-roles-bengaluru-genai-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/taapsee-pannu-sakshi-tanwar-baawri-trailer-prime-video-january-8.jpg": {
     "width": 1280,
     "height": 720,
@@ -3398,6 +3482,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/unacademy-founders-700-crore-longshot-capital-ai-deeptech-fund-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/us-ai-chip-export-controls-modernization-act-law-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/us-ai-chip-export-controls-modernization-act-law-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/us-ai-chip-export-controls-modernization-act-law-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/us-ai-chip-export-controls-modernization-act-law-2026-1200w.webp"
       }
     ]
   },
