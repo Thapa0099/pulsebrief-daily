@@ -1322,6 +1322,27 @@
       }
     ]
   },
+  "assets/images/india-first-trillion-parameter-ai-model-centre-indiaai-mission.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-first-trillion-parameter-ai-model-centre-indiaai-mission-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-first-trillion-parameter-ai-model-centre-indiaai-mission-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-first-trillion-parameter-ai-model-centre-indiaai-mission-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-it-sector-2027-inflection-ai-disruption-h1b-costs-low-single-digit-growth.jpg": {
     "width": 1280,
     "height": 720,
@@ -1634,6 +1655,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/ipswich-town-sack-gary-oneil-after-brighton-defeat-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/irregular-ai-security-lab-200-million-series-b-1-5-billion-valuation.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/irregular-ai-security-lab-200-million-series-b-1-5-billion-valuation-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/irregular-ai-security-lab-200-million-series-b-1-5-billion-valuation-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/irregular-ai-security-lab-200-million-series-b-1-5-billion-valuation-1200w.webp"
       }
     ]
   },
@@ -1973,6 +2015,27 @@
       }
     ]
   },
+  "assets/images/meity-mandatory-pre-launch-ai-safety-checks-dedicated-ai-law-india.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/meity-mandatory-pre-launch-ai-safety-checks-dedicated-ai-law-india-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/meity-mandatory-pre-launch-ai-safety-checks-dedicated-ai-law-india-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/meity-mandatory-pre-launch-ai-safety-checks-dedicated-ai-law-india-1200w.webp"
+      }
+    ]
+  },
   "assets/images/meity-support-two-players-india-first-one-trillion-parameter-ai-model.jpg": {
     "width": 1280,
     "height": 720,
@@ -2138,6 +2201,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/minimax-m4-ai-designed-55nm-accelerator-china-eda-fpga-efficiency-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/mistral-ai-discloses-vibe-sandbox-security-breach-contained-within-hours.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/mistral-ai-discloses-vibe-sandbox-security-breach-contained-within-hours-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/mistral-ai-discloses-vibe-sandbox-security-breach-contained-within-hours-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/mistral-ai-discloses-vibe-sandbox-security-breach-contained-within-hours-1200w.webp"
       }
     ]
   },
@@ -3272,6 +3356,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/tiiny-openfrognano-4b-open-source-coding-agent-apache-2-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/trump-allows-us-export-controls-modernization-act-2026-ai-chip-law.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/trump-allows-us-export-controls-modernization-act-2026-ai-chip-law-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/trump-allows-us-export-controls-modernization-act-2026-ai-chip-law-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/trump-allows-us-export-controls-modernization-act-2026-ai-chip-law-1200w.webp"
       }
     ]
   },
