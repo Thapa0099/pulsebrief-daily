@@ -818,6 +818,27 @@
       }
     ]
   },
+  "assets/images/deepseek-moonshot-huawei-ascend-950dt-chips-cut-nvidia-reliance.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/deepseek-moonshot-huawei-ascend-950dt-chips-cut-nvidia-reliance-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/deepseek-moonshot-huawei-ascend-950dt-chips-cut-nvidia-reliance-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/deepseek-moonshot-huawei-ascend-950dt-chips-cut-nvidia-reliance-1200w.webp"
+      }
+    ]
+  },
   "assets/images/dimitrov-draper-stephens-kenin-australian-open-2027-qualifying-entry-list.jpg": {
     "width": 1280,
     "height": 720,
@@ -920,6 +941,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/fc-goa-beat-mohun-bagan-2-1-isl-fatorda-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/former-openai-anthropic-meta-researchers-sworn-declarations-four-states-ai-safety-lawsuit.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/former-openai-anthropic-meta-researchers-sworn-declarations-four-states-ai-safety-lawsuit-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/former-openai-anthropic-meta-researchers-sworn-declarations-four-states-ai-safety-lawsuit-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/former-openai-anthropic-meta-researchers-sworn-declarations-four-states-ai-safety-lawsuit-1200w.webp"
       }
     ]
   },
@@ -1784,6 +1826,27 @@
       }
     ]
   },
+  "assets/images/indian-it-firms-government-contracts-growth-engine-ai-modernisation.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/indian-it-firms-government-contracts-growth-engine-ai-modernisation-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/indian-it-firms-government-contracts-growth-engine-ai-modernisation-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/indian-it-firms-government-contracts-growth-engine-ai-modernisation-1200w.webp"
+      }
+    ]
+  },
   "assets/images/ipswich-town-sack-gary-oneil-after-brighton-defeat.jpg": {
     "width": 1280,
     "height": 720,
@@ -2180,6 +2243,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/meity-mandatory-pre-launch-ai-safety-checks-dedicated-ai-law-india-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/meity-online-safety-paper-algorithm-feed-opt-out-source-code-audits.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/meity-online-safety-paper-algorithm-feed-opt-out-source-code-audits-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/meity-online-safety-paper-algorithm-feed-opt-out-source-code-audits-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/meity-online-safety-paper-algorithm-feed-opt-out-source-code-audits-1200w.webp"
       }
     ]
   },
@@ -3503,6 +3587,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/smriti-mandhana-returns-no-1-icc-womens-odi-batting-rankings-hayley-matthews-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/south-korea-ai-for-all-government-ai-service-errors-fix.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/south-korea-ai-for-all-government-ai-service-errors-fix-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/south-korea-ai-for-all-government-ai-service-errors-fix-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/south-korea-ai-for-all-government-ai-service-errors-fix-1200w.webp"
       }
     ]
   },

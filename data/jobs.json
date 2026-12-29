@@ -1,5 +1,660 @@
 [
   {
+    "slug": "esic-medical-college-hyderabad-faculty-senior-resident-walk-in-2027",
+    "title": "ESIC Medical College Hospital Sanathnagar, Hyderabad Faculty and Senior Resident Walk-in Recruitment 2027 - 68 Posts",
+    "company": "ESIC Medical College Hospital, Sanathnagar, Hyderabad",
+    "category": "Teaching Jobs",
+    "jobCategory": "Teaching Jobs",
+    "advtNo": "Advertisement No. 03/2026 dated 23.12.2026",
+    "location": "Sanathnagar, Hyderabad, Telangana",
+    "state": "Telangana",
+    "vacancies": "68",
+    "qualification": "MBBS with MD/MS/DNB (and DM/M.Ch/DrNB for super-specialty posts) as per the Medical Institutions (Qualifications of Faculty) Regulations 2025 of the NMC",
+    "shortQualification": "medical postgraduate qualifications as per the NMC's Medical Institutions (Qualifications of Faculty) Regulations 2025",
+    "type": "CONTRACTOR",
+    "typeLabel": "Contract · Walk-in Interview",
+    "applyMode": "Walk-in",
+    "startDate": "04 January 2027",
+    "lastDate": "08 January 2027",
+    "lastDateIso": "2027-01-08",
+    "postedDate": "2026-12-23",
+    "applyUrl": "https://esic.gov.in/attachments/recruitmentfile/RECRUITMENT_OF_FACULTY_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1798091002.pdf",
+    "orgSite": "https://www.esic.gov.in/recruitments",
+    "summary": "ESIC Medical College Hospital, Sanathnagar, Hyderabad will hold walk-in interviews from 4 to 8 January 2027 to fill 68 contractual Professor, Associate Professor, Assistant Professor and Senior Resident posts across 19 departments. Candidates report between 9:00 and 10:30 AM on the date fixed for their department.",
+    "about": [
+      "ESIC Medical College Hospital, Sanathnagar, Hyderabad issued Advertisement No. 03/2026 on 23 December 2026 to fill teaching faculty and Senior Resident posts on a contractual basis through walk-in interviews.",
+      "Each department has its own interview date between 4 and 8 January 2027. The vacancies are provisional and may increase or decrease with patient-care and NMC requirements, and reservation follows Government of India guidelines.",
+      "The super-specialty departments (marked * in the table) are Hematology, Cardiology, Gastroenterology (Medical) and Surgical Oncology. If super-specialty Senior Residents (M.Ch/DM/DrNB) are not available, Senior Residents from the parent broad specialties will be considered."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Interview Date",
+        "Department",
+        "Posts",
+        "Total"
+      ],
+      "rows": [
+        [
+          "04 Jan 2027 (Monday)",
+          "General Medicine",
+          "Senior Resident 10, Assistant Professor 2, Associate Professor 2",
+          "14"
+        ],
+        [
+          "04 Jan 2027 (Monday)",
+          "Hematology*",
+          "Senior Resident 2, Associate Professor 1, Professor 1",
+          "4"
+        ],
+        [
+          "04 Jan 2027 (Monday)",
+          "Cardiology*",
+          "Associate Professor 1, Professor 1",
+          "2"
+        ],
+        [
+          "05 Jan 2027 (Tuesday)",
+          "General Surgery",
+          "Senior Resident 3, Associate Professor 1",
+          "4"
+        ],
+        [
+          "05 Jan 2027 (Tuesday)",
+          "PMR",
+          "Associate Professor 1",
+          "1"
+        ],
+        [
+          "05 Jan 2027 (Tuesday)",
+          "Pharmacology",
+          "Professor 1",
+          "1"
+        ],
+        [
+          "05 Jan 2027 (Tuesday)",
+          "Pathology",
+          "Associate Professor 1",
+          "1"
+        ],
+        [
+          "05 Jan 2027 (Tuesday)",
+          "Blood Bank / Transfusion Medicine",
+          "Assistant Professor 1",
+          "1"
+        ],
+        [
+          "05 Jan 2027 (Tuesday)",
+          "Anatomy",
+          "Professor 1, Assistant Professor 2",
+          "3"
+        ],
+        [
+          "06 Jan 2027 (Wednesday)",
+          "Gastroenterology (Medical)*",
+          "Senior Resident 3, Professor 1",
+          "4"
+        ],
+        [
+          "06 Jan 2027 (Wednesday)",
+          "Radiology",
+          "Associate Professor 1",
+          "1"
+        ],
+        [
+          "06 Jan 2027 (Wednesday)",
+          "Anaesthesia",
+          "Senior Resident 7",
+          "7"
+        ],
+        [
+          "06 Jan 2027 (Wednesday)",
+          "Forensic Medicine",
+          "Senior Resident 2, Associate Professor 1",
+          "3"
+        ],
+        [
+          "07 Jan 2027 (Thursday)",
+          "ICU",
+          "Senior Resident 4, Assistant Professor 1, Associate Professor 1, Professor 1",
+          "7"
+        ],
+        [
+          "07 Jan 2027 (Thursday)",
+          "ENT",
+          "Senior Resident 1, Associate Professor 1",
+          "2"
+        ],
+        [
+          "08 Jan 2027 (Friday)",
+          "OBGY",
+          "Senior Resident 4, Senior Resident (1 Yr) 3, Assistant Professor 1",
+          "8"
+        ],
+        [
+          "08 Jan 2027 (Friday)",
+          "Ophthalmology",
+          "Associate Professor 1, Assistant Professor 1",
+          "2"
+        ],
+        [
+          "08 Jan 2027 (Friday)",
+          "Orthopedics",
+          "Senior Resident (1 Yr) 2",
+          "2"
+        ],
+        [
+          "08 Jan 2027 (Friday)",
+          "Surgical Oncology*",
+          "Professor 1",
+          "1"
+        ],
+        [
+          "—",
+          "Total (* Super Specialty)",
+          "—",
+          "68"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Educational qualifications and experience for faculty and Senior Residents are as per the Medical Institutions (Qualifications of Faculty) Regulations 2025 (NMC Gazette notification dated 30.06.2025), including the transition-period provisions in Tables A and C.",
+      "DNB qualifications are treated as equivalent to MD/MS or DM/M.Ch under NMC rules dated 14.02.2022, subject to the conditions on hospital bed strength or an additional year of senior residency.",
+      "Candidates with Associate Professor or Assistant Professor experience may also apply for the next-higher post; they will be considered only if no eligible higher-level candidate is available and, if selected, are appointed at the lower pay.",
+      "Eligibility (age, qualification and experience) is determined with reference to the date of the walk-in interview. EWS and OBC-NCL certificates must be issued on or after 01.04.2026."
+    ],
+    "ageLimit": [
+      "Faculty: not exceeding 69 years on the date of the walk-in interview.",
+      "Senior Resident: not exceeding 45 years on the date of the walk-in interview."
+    ],
+    "payAndTenure": [
+      "Consolidated monthly remuneration: Professor ₹2,63,781; Associate Professor ₹1,75,409; Assistant Professor and Senior Resident (1 Yr) ₹1,50,700.",
+      "Senior Resident: 7th CPC Level-11 (basic pay ₹67,700) plus DA, NPA, HRA and other allowances as per rules.",
+      "Approximate total monthly earnings as stated: Professor ₹2,75,517; Associate Professor ₹1,87,145; Assistant Professor/Senior Resident ₹1,62,436.",
+      "Faculty contract: one year initially, extendable yearly up to three years or 70 years of age, whichever is earlier. Senior Resident: one year, extendable up to three years. Senior Resident (1 Yr): one year only.",
+      "Selected faculty and Senior Residents deposit ₹1,00,000 as security at joining; private practice is not allowed."
+    ],
+    "selectionProcess": [
+      "Registration and document verification at the venue on the interview date for the department.",
+      "Interview before the Selection Board; the procedure may be altered if a large number of candidates appear.",
+      "Results are displayed on the ESIC website, and selected candidates must join immediately after receiving the offer."
+    ],
+    "applicationFee": [
+      "SC / ST / Female / Ex-servicemen / PH candidates: Nil",
+      "All other categories: ₹500, paid online through SB Collect at the venue during registration/document verification",
+      "Fee once paid is not refundable."
+    ],
+    "howToApply": [
+      "Download the prescribed application form from the ESIC recruitment page (esic.gov.in/recruitments).",
+      "Fill in the form completely; submit a separate application for each cadre if applying for more than one post in the same department.",
+      "Report to the Academic Block, ESIC Medical College, Sanathnagar, Hyderabad between 9:00 AM and 10:30 AM on your department's interview date with originals and one set of photocopies of all documents (10th certificate, MBBS and PG mark sheets and degrees, registration certificate, category certificate, experience certificates, Aadhaar and PAN, NOC, photograph).",
+      "Queries can be sent to recruitmentcell-mcsnr@esic.gov.in."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Date",
+          "23 December 2026"
+        ],
+        [
+          "Walk-in Interviews (department-wise)",
+          "04 to 08 January 2027"
+        ],
+        [
+          "Reporting Time",
+          "9:00 AM to 10:30 AM on the interview day"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Advertisement No. 03/2026 – Faculty and Senior Residents (contract), ESIC MCH Sanathnagar",
+        "url": "https://esic.gov.in/attachments/recruitmentfile/RECRUITMENT_OF_FACULTY_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1798091002.pdf"
+      },
+      {
+        "label": "ESIC Recruitment Page (Application Form)",
+        "detail": "Download the prescribed application form",
+        "url": "https://www.esic.gov.in/recruitments"
+      }
+    ],
+    "verifiedAt": "2026-12-30T00:27:41+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "country": "IN",
+    "sector": "govt"
+  },
+  {
+    "slug": "cgpsc-state-service-examination-2026-143-posts",
+    "title": "CGPSC State Service Examination 2026 (Deputy Collector, DSP and Other Posts) - 143 Posts",
+    "company": "Chhattisgarh Public Service Commission (CGPSC)",
+    "category": "State Govt Jobs",
+    "jobCategory": "State Govt Jobs",
+    "advtNo": "Advertisement No. 06/2026/Exam dated 29/12/2026",
+    "location": "Chhattisgarh",
+    "state": "Chhattisgarh",
+    "vacancies": "143",
+    "qualification": "Graduate degree from a recognised university",
+    "shortQualification": "a graduate degree from a recognised university",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time · Regular",
+    "applyMode": "Online",
+    "startDate": "04 January 2027",
+    "lastDate": "02 February 2027",
+    "lastDateIso": "2027-02-02",
+    "postedDate": "2026-12-29",
+    "applyUrl": "https://psc.cg.gov.in/",
+    "orgSite": "https://psc.cg.gov.in/",
+    "summary": "Chhattisgarh Public Service Commission has notified the State Service Examination 2026 for 143 posts in 15 services, including Deputy Collector, Deputy Superintendent of Police and Naib Tahsildar. Graduates can apply online from 4 January to 2 February 2027, and the preliminary examination is scheduled for 25 April 2027.",
+    "about": [
+      "CGPSC Advertisement No. 06/2026 (dated 29 December 2026) announces the State Service Examination 2026, a combined competitive examination for Class II and Class III posts across Chhattisgarh government departments.",
+      "The examination has three stages: a State Services Preliminary Examination used only for screening, the State Services Main Examination (written), and an interview. Final merit is based on Main Examination and interview marks.",
+      "According to the official schedule, the preliminary examination will be held on 25 April 2027, and the Main Examination is tentatively scheduled for 3, 4, 5 and 6 August 2027."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post / Service",
+        "Department",
+        "Pay Level (Minimum Pay)",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Deputy Collector (Chhattisgarh State Administrative Service)",
+          "General Administration",
+          "Level-12 (₹56,100)",
+          "10"
+        ],
+        [
+          "Deputy Superintendent of Police (State Police Service)",
+          "Home (Police)",
+          "Level-12 (₹56,100)",
+          "16"
+        ],
+        [
+          "Chhattisgarh State Finance Service Officer (incl. 1 backlog)",
+          "Finance",
+          "Level-12 (₹56,100)",
+          "4"
+        ],
+        [
+          "Assistant Commissioner of State Tax",
+          "Commercial Tax",
+          "Level-12 (₹56,100)",
+          "2"
+        ],
+        [
+          "District Excise Officer",
+          "Commercial Tax (Excise)",
+          "Level-12 (₹56,100)",
+          "1"
+        ],
+        [
+          "Assistant Director",
+          "Urban Administration & Development",
+          "Level-12 (₹56,100)",
+          "2"
+        ],
+        [
+          "Assistant Director / District Women & Child Development Officer",
+          "Women & Child Development",
+          "Level-12 (₹56,100)",
+          "10"
+        ],
+        [
+          "Chhattisgarh Subordinate Accounts Service Officer (incl. 1 backlog)",
+          "Finance",
+          "Level-10 (₹43,200)",
+          "21"
+        ],
+        [
+          "Chief Municipal Officer Grade 'C'",
+          "Urban Administration & Development",
+          "Level-9 (₹38,100)",
+          "9"
+        ],
+        [
+          "Child Development Project Officer",
+          "Women & Child Development",
+          "Level-9 (₹38,100)",
+          "4"
+        ],
+        [
+          "Naib Tahsildar",
+          "Revenue & Disaster Management",
+          "Level-8 (₹35,400)",
+          "25"
+        ],
+        [
+          "Assistant Superintendent, Land Records",
+          "Revenue & Disaster Management",
+          "Level-8 (₹35,400)",
+          "18"
+        ],
+        [
+          "Sub Registrar (incl. 1 backlog)",
+          "Commercial Tax (Registration)",
+          "Level-7 (₹28,700)",
+          "10"
+        ],
+        [
+          "State Tax Inspector",
+          "Commercial Tax",
+          "Level-7 (₹28,700)",
+          "7"
+        ],
+        [
+          "Assistant Jail Superintendent (carry-forward/backlog)",
+          "Jail",
+          "Level-6 (₹25,300)",
+          "4"
+        ],
+        [
+          "Total",
+          "—",
+          "—",
+          "143"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Candidates must be citizens of India.",
+      "A degree from a university incorporated by an Act of the Central or State Legislature, an institution established by an Act of Parliament, or a deemed university under Section 3 of the UGC Act, 1956, or an equivalent qualification.",
+      "Candidates who have appeared or will appear in the qualifying degree examination may take the preliminary examination, but must produce proof of passing when applying for the Main Examination.",
+      "Post-wise reservation for Chhattisgarh local residents, women, ex-servicemen and persons with disabilities is given in the official advertisement."
+    ],
+    "ageLimit": [
+      "Minimum 21 years and maximum 30 years as on 1 January 2026; the maximum is extended to 35 years for domicile/permanent residents of Chhattisgarh.",
+      "Up to 5 years' additional relaxation for Chhattisgarh-domiciled SC, ST and OBC candidates, with other relaxations as listed in the rules.",
+      "Under GAD circular dated 16.09.2026, the upper age limit for state government servants, employees of corporations/boards, contractual employees and Nagar Sainiks is 45 years (not applicable to services under the Home (Police) Department)."
+    ],
+    "payAndTenure": [
+      "Pay varies by post, from Level-6 (minimum ₹25,300) to Level-12 (minimum ₹56,100) of the state pay matrix, as shown in the vacancy table."
+    ],
+    "selectionProcess": [
+      "State Services Preliminary Examination (objective type, two compulsory papers of two hours each) on 25 April 2027 – screening only.",
+      "State Services Main Examination (written), tentatively on 3–6 August 2027.",
+      "Interview, with final merit based on the aggregate of Main Examination and interview marks."
+    ],
+    "applicationFee": [
+      "Chhattisgarh local residents of SC / ST / OBC (non-creamy layer) and Chhattisgarh local candidates with disabilities: ₹300",
+      "All other categories and candidates from outside Chhattisgarh: ₹400",
+      "Portal fee plus GST is payable by all candidates; Chhattisgarh local residents who appear in the examination/interview get the examination fee refunded."
+    ],
+    "howToApply": [
+      "Visit the official CGPSC website (psc.cg.gov.in) and open the State Service Examination 2026 online application link.",
+      "Apply online between 4 January 2027 and 2 February 2027 (11:59 PM), and pay the fee online; bank drafts and cheques are not accepted.",
+      "Free error correction is allowed once from 3 to 5 February 2027; paid correction (₹500) for limited fields is allowed from 6 to 8 February 2027."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Date",
+          "29 December 2026"
+        ],
+        [
+          "Online Application Start",
+          "04 January 2027 (12:00 noon)"
+        ],
+        [
+          "Last Date to Apply Online",
+          "02 February 2027 (11:59 PM)"
+        ],
+        [
+          "Free Error Correction",
+          "03 – 05 February 2027"
+        ],
+        [
+          "Paid Error Correction (₹500)",
+          "06 – 08 February 2027"
+        ],
+        [
+          "Preliminary Examination",
+          "25 April 2027"
+        ],
+        [
+          "Main Examination (tentative)",
+          "03 – 06 August 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "CGPSC State Service Examination 2026 – Advertisement No. 06/2026",
+        "url": "https://psc.cg.gov.in/PDFs/advertisement/STATE_SERVICE_EXAMINATION-2026_ADVERTISEMENT%20(29-12-2026).pdf"
+      },
+      {
+        "label": "Apply Online (Official CGPSC Portal)",
+        "detail": "Online applications open from 4 January 2027",
+        "url": "https://psc.cg.gov.in/"
+      }
+    ],
+    "verifiedAt": "2026-12-30T00:27:41+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "country": "IN",
+    "sector": "govt"
+  },
+  {
+    "slug": "nclt-judicial-member-technical-member-recruitment-2027",
+    "title": "NCLT Judicial Member and Technical Member Recruitment 2027 - 18 Posts",
+    "company": "Ministry of Corporate Affairs, Government of India (National Company Law Tribunal)",
+    "category": "All India Govt Jobs",
+    "jobCategory": "All India Govt Jobs",
+    "advtNo": "No. A-12023/3/2024-Ad.IV dated 09.12.2026",
+    "location": "NCLT benches across India",
+    "vacancies": "18",
+    "qualification": "Judicial Member: High Court Judge, District Judge for 5 years or advocate for 10 years. Technical Member: 15 years in ICLS/ILS at Secretary/Additional Secretary rank, or 15 years' practice as CA, Cost Accountant or Company Secretary, or 15 years' relevant professional experience, or 5 years as presiding officer of a Labour Court/Tribunal",
+    "shortQualification": "judicial experience as a High Court or District Judge or 10 years as an advocate for Judicial Member, or 15 years of senior professional experience for Technical Member, depending on the post",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time · Five-Year Term",
+    "applyMode": "Online",
+    "startDate": "11 December 2026",
+    "lastDate": "21 January 2027",
+    "lastDateIso": "2027-01-21",
+    "postedDate": "2026-12-29",
+    "applyUrl": "https://apptrbmembermca.gov.in/",
+    "orgSite": "https://apptrbmembermca.gov.in/",
+    "summary": "The Ministry of Corporate Affairs is inviting online applications for 18 posts in the National Company Law Tribunal (NCLT): 8 Judicial Members and 10 Technical Members. Applications close on 21 January 2027, and signed printouts must reach the Ministry by 31 January 2027.",
+    "about": [
+      "The Ministry of Corporate Affairs (MCA) has issued a vacancy circular dated 9 December 2026 inviting online applications for 8 Judicial Member and 10 Technical Member posts in the National Company Law Tribunal, constituted under Section 408 of the Companies Act, 2013.",
+      "The number of vacancies is tentative and may change without notice. Selected members may be posted to any existing or future NCLT bench with all-India transfer liability."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Judicial Member, NCLT",
+          "8"
+        ],
+        [
+          "Technical Member, NCLT",
+          "10"
+        ],
+        [
+          "Total",
+          "18"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Judicial Member (Section 409(2), Companies Act 2013): is or has been a Judge of a High Court; or a District Judge for at least five years; or an advocate of a court for at least ten years.",
+      "Technical Member (Section 409(3)): at least 15 years as a member of the Indian Corporate Law Service or Indian Legal Service holding the rank of Secretary or Additional Secretary; or at least 15 years in practice as a Chartered Accountant, Cost Accountant or Company Secretary; or a person of proven ability with at least 15 years of professional experience in industrial finance, management, reconstruction, investment and accountancy; or at least five years as a presiding officer of a Labour Court, Tribunal or National Tribunal under the Industrial Disputes Act, 1947.",
+      "Applicants in court, government, PSU or other service must forward applications through proper channel within 10 days of the closing date, with the employer's certificate and five years' ACR/APAR dossiers."
+    ],
+    "ageLimit": [
+      "Minimum age: 50 years as on the last date for receipt of online applications (Section 413(2) of the Companies Act, 2013).",
+      "The term of appointment is subject to a maximum age limit of 65 years."
+    ],
+    "payAndTenure": [
+      "Pay Level 15 of the 7th Central Pay Commission plus admissible allowances; pay protection is available to eligible serving or retired officers in higher scales.",
+      "Term of five years from the date of joining, with eligibility for re-appointment for another five years, subject to the age limit of 65 years.",
+      "Service conditions are governed by the NCLT (Salary, Allowances and other Terms and Conditions of Service of President and other Members) Rules, 2015, as amended."
+    ],
+    "selectionProcess": [
+      "Selection as per the provisions of the Companies Act, 2013 and applicable rules, based on applications received through the official portal.",
+      "Selected candidates must produce a medical fitness certificate before joining."
+    ],
+    "howToApply": [
+      "Visit the official portal apptrbmembermca.gov.in and read the 'Instruction for applying online'.",
+      "Submit the online application with all required documents uploaded by 21 January 2027 (5:30 PM).",
+      "Send a signed printout of the submitted application, copies of uploaded documents and, where applicable, the employer's certificate (through proper channel) to Shri Aditya Lohia, Under Secretary, Ministry of Corporate Affairs, WH No. 13049, A Wing, 3rd Floor, Kartavya Bhawan-1, New Delhi-110001, to reach by 31 January 2027 (5:30 PM)."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Vacancy Circular Date",
+          "09 December 2026"
+        ],
+        [
+          "Online Application Start",
+          "11 December 2026 (10:00 AM)"
+        ],
+        [
+          "Last Date for Online Application",
+          "21 January 2027 (5:30 PM)"
+        ],
+        [
+          "Last Date for Receipt of Hard Copy",
+          "31 January 2027 (5:30 PM)"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "MCA vacancy circular for 8 Judicial Members and 10 Technical Members, NCLT (DoPT vacancy portal)",
+        "url": "https://vacancy.dopt.gov.in/Uploads/CORPORATEF15DU.pdf"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "MCA tribunal member application portal",
+        "url": "https://apptrbmembermca.gov.in/"
+      }
+    ],
+    "verifiedAt": "2026-12-30T00:27:41+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "country": "IN",
+    "sector": "govt"
+  },
+  {
+    "slug": "gmc-jagtial-professor-associate-assistant-professor-tutor-walk-in-2027",
+    "title": "Government Medical College Jagtial Professor, Associate Professor, Assistant Professor and Tutor Walk-in Recruitment 2027 - 98 Posts",
+    "company": "Government Medical College, Jagtial (Government of Telangana)",
+    "category": "Teaching Jobs",
+    "jobCategory": "Teaching Jobs",
+    "advtNo": "Press Note under G.O.Rt.No.1276, Finance (HRM.VII) Dept., dated 16.07.2026",
+    "location": "Jagtial, Telangana",
+    "state": "Telangana",
+    "vacancies": "98",
+    "qualification": "As per the official notification",
+    "type": "CONTRACTOR",
+    "typeLabel": "Contract · Walk-in Interview",
+    "applyMode": "Walk-in",
+    "startDate": "04 January 2027",
+    "lastDate": "04 January 2027",
+    "lastDateIso": "2027-01-04",
+    "postedDate": "2026-12-28",
+    "applyUrl": "https://cdn.s3waas.gov.in/s33988c7f88ebcb58c6ce932b957b6f332/uploads/2026/12/17984412077439.pdf",
+    "orgSite": "https://www.gmcjagtial.com/",
+    "summary": "Government Medical College, Jagtial will hold a walk-in interview on 4 January 2027 to fill 98 contractual faculty posts: 12 Professors, 30 Associate Professors, 42 Assistant Professors and 14 Tutors. The appointments are temporary, for a period up to 31 March 2027.",
+    "about": [
+      "The Government of Telangana has permitted Government Medical College, Jagtial to fill vacancies in various cadres and departments on a purely temporary contractual basis for a period up to 31 March 2027, as per G.O.Rt.No.1276, Finance (HRM.VII) Department, dated 16 July 2026.",
+      "A walk-in interview will be held on 4 January 2027 from 10 AM to 5 PM at the office of the Principal, Government Medical College, Jagtial. Department-wise details are published on the college and district websites."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Professor",
+          "12"
+        ],
+        [
+          "Associate Professor",
+          "30"
+        ],
+        [
+          "Assistant Professor",
+          "42"
+        ],
+        [
+          "Tutor",
+          "14"
+        ],
+        [
+          "Total",
+          "98"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "The press note does not list department-wise qualifications. Candidates should check the detailed eligibility on the college website (gmcjagtial.com) or the Jagtial district website before attending."
+    ],
+    "payAndTenure": [
+      "Contractual engagement on a purely temporary basis for a period up to 31 March 2027."
+    ],
+    "selectionProcess": [
+      "Walk-in interview at the office of the Principal, Government Medical College, Jagtial on 4 January 2027."
+    ],
+    "howToApply": [
+      "Check the department-wise details on www.gmcjagtial.com or jagtial.telangana.gov.in.",
+      "Attend the walk-in interview at the office of the Principal, Government Medical College, Jagtial on 4 January 2027 between 10 AM and 5 PM with original certificates and copies."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Walk-in Interview",
+          "04 January 2027, 10 AM to 5 PM"
+        ],
+        [
+          "Contract Period",
+          "Up to 31 March 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "GMC Jagtial walk-in interview press note (Jagtial district website)",
+        "url": "https://cdn.s3waas.gov.in/s33988c7f88ebcb58c6ce932b957b6f332/uploads/2026/12/17984412077439.pdf"
+      },
+      {
+        "label": "GMC Jagtial Official Website",
+        "detail": "Department-wise walk-in details",
+        "url": "https://www.gmcjagtial.com/"
+      },
+      {
+        "label": "Jagtial District Official Website",
+        "detail": "Government of Telangana district portal",
+        "url": "https://jagtial.telangana.gov.in/"
+      }
+    ],
+    "verifiedAt": "2026-12-30T00:27:41+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "country": "IN",
+    "sector": "govt"
+  },
+  {
     "slug": "becil-delhi-ncr-hospital-contract-posts-recruitment-2026",
     "title": "BECIL Delhi NCR Central Government Hospital Contract Recruitment 2026 - 24 Posts",
     "company": "Broadcast Engineering Consultants India Limited (BECIL)",
@@ -15160,195 +15815,6 @@
     "sector": "govt"
   },
   {
-    "slug": "pspcl-lineman-apprentice-2026-27",
-    "title": "PSPCL Apprentice Lineman Recruitment 2026-27 - 2500 Seats (Punjab Domicile)",
-    "company": "Punjab State Power Corporation Limited (PSPCL)",
-    "location": "Punjab (PSPCL and PSTCL)",
-    "type": "OTHER",
-    "typeLabel": "State PSU · Apprenticeship",
-    "category": "State Govt Jobs",
-    "jobCategory": "State Govt Jobs",
-    "vacancies": "2500 (2400 PSPCL + 100 PSTCL)",
-    "qualification": "ITI in Wireman or Electrician trade (NCVT/SCVT) and Punjabi at least at Matric level; only Punjab domicile candidates; minimum age 18 years as on 01.01.2026",
-    "shortQualification": "ITI in Wireman or Electrician trade",
-    "startDate": "1 December 2026",
-    "lastDate": "29 December 2026 (fee deposit by 31 December 2026)",
-    "lastDateIso": "2026-12-29",
-    "applyMode": "Online",
-    "summary": "Punjab State Power Corporation Limited invites online applications from Punjab domicile candidates for 2,500 apprenticeship seats in the Lineman trade for session 2026-27 (Notification No. 01/Apprenticelineman/2026-27): 2,400 for PSPCL and 100 on behalf of PSTCL. Online registration closes on 29 December 2026 and fee payment on 31 December 2026. Selection is through a 100-question online test.",
-    "requirements": [
-      "ITI in Wireman or Electrician trade from NCVT/SCVT.",
-      "Punjabi passed at least at Matriculation or equivalent level.",
-      "Punjab domicile certificate issued on or after 01.01.2026.",
-      "Minimum age 18 years as on 01.01.2026.",
-      "Stipend: Rs 10,560 per month (consolidated)."
-    ],
-    "applyUrl": "https://recruitment.pspcl.in/",
-    "advtNo": "01/Apprenticelineman/2026-27",
-    "orgSite": "https://www.pspcl.in/",
-    "about": [
-      "Punjab State Power Corporation Limited is the Punjab Government-owned power generation and distribution company.",
-      "PSPCL is engaging Lineman apprentices for itself and on behalf of Punjab State Transmission Corporation Limited (PSTCL)."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Category",
-        "PSPCL",
-        "PSTCL"
-      ],
-      "rows": [
-        [
-          "General",
-          "1416",
-          "59"
-        ],
-        [
-          "Scheduled Caste",
-          "600",
-          "25"
-        ],
-        [
-          "Backward Class",
-          "288",
-          "12"
-        ],
-        [
-          "PwD",
-          "96",
-          "4"
-        ],
-        [
-          "Total",
-          "2400",
-          "100"
-        ]
-      ],
-      "note": "All genders are eligible. Only Punjab domicile candidates can apply."
-    },
-    "eligibilityIntro": "Punjab domicile ITI (Wireman/Electrician) holders with Punjabi at Matric level can apply.",
-    "eligibilityTable": {
-      "headers": [
-        "Requirement",
-        "Details"
-      ],
-      "rows": [
-        [
-          "Essential qualification",
-          "ITI in Wireman or Electrician trade (NCVT/SCVT)"
-        ],
-        [
-          "Punjabi",
-          "Passed Punjabi at least at Matriculation level"
-        ],
-        [
-          "Domicile",
-          "Punjab domicile certificate issued on or after 01.01.2026"
-        ],
-        [
-          "Age",
-          "Minimum 18 years as on 01.01.2026"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Candidates whose result is awaited can apply only if they acquire the qualification by the last date of online application.",
-      "Reservation certificates must follow Government of Punjab instructions."
-    ],
-    "experience": [
-      "No experience is required."
-    ],
-    "ageLimit": [
-      "Minimum age 18 years as on 01.01.2026, as per the Apprentices Act, 1961 and Apprenticeship Rules, 1992."
-    ],
-    "payAndTenure": [
-      "Consolidated monthly stipend of Rs 10,560 as per the Apprentices Act, 1961."
-    ],
-    "selectionProcess": [
-      "Online test of 100 objective questions in 2 hours: 70 trade questions, 10 Punjabi grammar, 10 general knowledge and 10 reasoning & arithmetic.",
-      "Minimum qualifying marks: 20%.",
-      "The paper is bilingual (English/Punjabi) except Punjabi grammar questions."
-    ],
-    "applicationFee": [
-      "General/BC: Rs 1,200 + 18% GST = Rs 1,416.",
-      "SC/PwD: Rs 600 + 18% GST = Rs 708.",
-      "Fee is non-refundable and accepted online only."
-    ],
-    "howToApply": [
-      "Apply online at https://recruitment.pspcl.in/ by selecting CRA/Notification No. 01_AppLM_2026_27.",
-      "Submit the application by 29 December 2026 and deposit the fee by 31 December 2026.",
-      "An application without successful fee payment is rejected."
-    ],
-    "documentsRequired": [
-      "ITI certificate.",
-      "Matriculation certificate showing Punjabi.",
-      "Punjab domicile certificate.",
-      "Category/PwD certificate, if applicable.",
-      "Photograph and signature."
-    ],
-    "importantInstructions": [
-      "Category once selected cannot be changed.",
-      "PSPCL advises candidates not to wait for the last date.",
-      "Test schedule and admit cards are announced on www.pspcl.in."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Notification date",
-          "30 November 2026"
-        ],
-        [
-          "Online registration and fee start",
-          "1 December 2026"
-        ],
-        [
-          "Last date of online application",
-          "29 December 2026"
-        ],
-        [
-          "Last date of fee deposit",
-          "31 December 2026"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "PSPCL Recruitment Portal - Apply Online",
-        "detail": "Select Notification 01_AppLM_2026_27",
-        "url": "https://recruitment.pspcl.in/"
-      },
-      {
-        "label": "PSPCL Lineman Apprentice Notification (PDF)",
-        "detail": "Official notification",
-        "url": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL(1)-30_11_2026_04_33_05.pdf"
-      },
-      {
-        "label": "PSPCL Official Website",
-        "detail": "Updates and admit cards",
-        "url": "https://www.pspcl.in/"
-      }
-    ],
-    "salaryLd": {
-      "@type": "MonetaryAmount",
-      "currency": "INR",
-      "value": {
-        "@type": "QuantitativeValue",
-        "value": 10560,
-        "unitText": "MONTH"
-      }
-    },
-    "seoTitle": "PSPCL Apprentice Lineman Recruitment 2026-27: 2500 Seats, Eligibility, Stipend & Last Date | PulseBrief Daily",
-    "seoDescription": "PSPCL Lineman Apprentice 2026-27: 2500 seats for Punjab domicile ITI Wireman/Electrician candidates. Eligibility, stipend Rs 10,560, fee, online test and last date 29 December 2026.",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "state": "Punjab",
-    "sector": "govt"
-  },
-  {
     "slug": "gndu-teaching-non-teaching-posts-2026",
     "title": "GNDU Teaching & Non-Teaching Posts Recruitment 2026 (Advt. 15/2026) - 66 Posts",
     "company": "Guru Nanak Dev University, Amritsar",
@@ -17869,130 +18335,6 @@
       }
     ],
     "seoTitle": "DNH & DD Teacher Recruitment 2026: 221 Primary & Upper Primary Teacher Posts, Eligibility & Last Date | PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
-    "slug": "bel-senior-assistant-engineer-2026",
-    "title": "Senior Assistant Engineer (Fixed Tenure, E-I Grade)",
-    "company": "Bharat Electronics Limited (BEL)",
-    "location": "Various locations in India, including Port Blair and Lakshadweep",
-    "country": "IN",
-    "type": "TEMPORARY",
-    "typeLabel": "PSU · Fixed Tenure (5 years)",
-    "category": "Engineering Jobs",
-    "jobCategory": "Engineering Jobs",
-    "postedDate": "2026-12-22",
-    "vacancies": "33",
-    "qualification": "BE/B.Tech in Electronics, Telecommunication, Electronics & Communication or Communication engineering; upper age limit 28 years for UR",
-    "shortQualification": "a BE/B.Tech in electronics or telecommunication engineering",
-    "lastDate": "29 December 2026",
-    "lastDateIso": "2026-12-29",
-    "applyMode": "Online",
-    "summary": "BEL is hiring 33 Senior Assistant Engineers on a fixed tenure of five years (extendable by up to two years) for its Military Communication unit. Online applications close on 29 December 2026.",
-    "requirements": [
-      "Qualification: BE/B.Tech in Electronics, Telecommunication, Electronics & Communication/Telecommunication or Communication.",
-      "Age: upper limit 28 years for UR candidates as on 1 December 2026.",
-      "Pay: Rs. 30,000-3%-1,20,000; CTC about Rs. 10 lakh.",
-      "Posts: 27 for locations across India, 4 for Port Blair and 2 for Lakshadweep.",
-      "Selection: written test and interview."
-    ],
-    "applyUrl": "https://bel-india.in",
-    "official": true,
-    "advtNo": "383/HR/MIL.COM.&NWCS dated 09.12.2026",
-    "orgSite": "https://bel-india.in",
-    "about": [
-      "Bharat Electronics Limited (BEL), a Navratna Government of India enterprise under the Ministry of Defence, requires Senior Assistant Engineers on a fixed tenure of 5 years for its Military Communication & Network Centric Systems work.",
-      "Posts are at various locations in India, including Port Blair and Lakshadweep."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post",
-        "Location",
-        "Vacancies"
-      ],
-      "rows": [
-        [
-          "Senior Assistant Engineer (Fixed Tenure, E-I Grade)",
-          "Various locations in India",
-          "27"
-        ],
-        [
-          "Senior Assistant Engineer (Fixed Tenure, E-I Grade)",
-          "Port Blair",
-          "4"
-        ],
-        [
-          "Senior Assistant Engineer (Fixed Tenure, E-I Grade)",
-          "Lakshadweep",
-          "2"
-        ],
-        [
-          "Total",
-          "",
-          "33"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates need a BE/B.Tech in Electronics, Telecommunication, Electronics & Communication or Communication engineering.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Senior Assistant Engineer",
-          "BE/B.Tech in Electronics, Telecommunication, Electronics & Communication/Telecommunication or Communication engineering."
-        ]
-      ]
-    },
-    "ageLimit": [
-      "Upper age limit 28 years for UR candidates as on 1 December 2026, with relaxation for reserved categories."
-    ],
-    "payAndTenure": [
-      "Pay scale Rs. 30,000-3%-1,20,000; CTC about Rs. 10 lakh per year. Fixed tenure of 5 years, extendable by up to 2 years."
-    ],
-    "selectionProcess": [
-      "Written test.",
-      "Interview."
-    ],
-    "howToApply": [
-      "Apply online through the link given on the BEL careers page before the last date."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Advertisement date",
-          "9 December 2026"
-        ],
-        [
-          "Last date for online application",
-          "29 December 2026"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "Apply Online - BEL Application Portal",
-        "detail": "Open till 29.12.2026",
-        "url": "https://jobapply.in/bel2026milcomsae/"
-      },
-      {
-        "label": "BEL Official Advertisement PDF",
-        "detail": "Advt No. 383/HR/MIL.COM.&NWCS",
-        "url": "https://bel-india.in/wp-content/uploads/2026/12/CS-FTE-Web-Advt-Final.pdf"
-      },
-      {
-        "label": "BEL Official Website - Careers",
-        "detail": "Updates and results",
-        "url": "https://bel-india.in"
-      }
-    ],
-    "seoTitle": "BEL Senior Assistant Engineer Recruitment 2026: Apply Online for 33 Posts, Eligibility & Last Date | PulseBrief Daily",
     "sector": "govt"
   },
   {
@@ -24514,136 +24856,6 @@
     "sector": "govt"
   },
   {
-    "slug": "echs-clerk-deo-and-more-2026",
-    "title": "ECHS Clerk, DEO and More Recruitment 2026 - 25 Posts",
-    "company": "ECHS",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Police & Defence · Official Notification",
-    "category": "Police/Defence Jobs",
-    "jobCategory": "Police/Defence Jobs",
-    "vacancies": "25",
-    "qualification": "MBBS, Diploma, 12TH, 10TH, MS/MD, BDS, DNB, B.Sc, D.Pharm, GNM, DMLT, MLT",
-    "shortQualification": "MBBS, a diploma, 12th or 10th pass, or a nursing or pharmacy qualification, by post",
-    "startDate": "14/12/2026",
-    "lastDate": "29 December 2026",
-    "lastDateIso": "2026-12-29",
-    "applyMode": "Offline",
-    "summary": "Ex-Servicemen Contributory Health Scheme (ECHS), Ministry of Defence has invited offline applications for 25 vacancies across various posts. Applications can be submitted till 29 December 2026.",
-    "requirements": [
-      "Educational Qualification: MBBS, Diploma, 12TH, 10TH, MS/MD, BDS, DNB, B.Sc, D.Pharm, GNM, DMLT, MLT from a recognised board, university, or institute.",
-      "Age Limit: As per official notification norms (with age relaxation for reserved categories).",
-      "Application Mode: Offline via the official ECHS recruitment portal.",
-      "Last Date to Apply: 29 December 2026."
-    ],
-    "applyUrl": "https://www.echs.gov.in",
-    "advtNo": "Official Notification 2026",
-    "orgSite": "https://www.echs.gov.in",
-    "about": [
-      "ECHS has released an official recruitment notification for Clerk, DEO and More under the Police/Defence Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 29 December 2026."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Clerk, DEO and More",
-          "25",
-          "MBBS, Diploma, 12TH, 10TH, MS/MD, BDS, DNB, B.Sc, D.Pharm, GNM, DMLT, MLT"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official ECHS notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Clerk, DEO and More",
-          "MBBS, Diploma, 12TH, 10TH, MS/MD, BDS, DNB, B.Sc, D.Pharm, GNM, DMLT, MLT",
-          "As per official notification norms (with age relaxation for reserved categories)"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "As per official notification norms (with age relaxation for reserved categories)"
-    ],
-    "payAndTenure": [
-      "As per applicable government / organisation pay matrix and allowances in the official notification."
-    ],
-    "selectionProcess": [
-      "selection process are given below."
-    ],
-    "applicationFee": [
-      "Refer to the official notification for category-wise application fee and exemptions."
-    ],
-    "howToApply": [
-      "Visit the official ECHS website (https://www.echs.gov.in) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Clerk, DEO and More carefully.",
-      "Complete registration and fill out the offline application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 29 December 2026."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (MBBS, Diploma, 12TH, 10TH, MS/MD, BDS, DNB, B.Sc, D.Pharm, GNM, DMLT, MLT)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "14/12/2026"
-        ],
-        [
-          "Last Date to Apply",
-          "29 December 2026"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "Download ECHS notification PDF",
-        "url": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20bhuvneswar.pdf"
-      },
-      {
-        "label": "Application form for ECHS Recruitment 2026",
-        "url": "https://www.echs.gov.in"
-      }
-    ],
-    "seoTitle": "ECHS Clerk, DEO and More Recruitment 2026 - 25 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for ECHS Clerk, DEO and More (25 posts). Eligibility: MBBS, Diploma, 12TH, 10TH, MS/MD, BDS, DNB, B.Sc, D.Pharm, G. Last date: 29 December 2026. Officia",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
     "slug": "sub-divisional-magistrate-office-police-patil-2026-27-3",
     "title": "SDM Jalgaon Police Patil Recruitment 2026-27 - 24 Posts",
     "company": "Sub-Divisional Magistrate Office, Jalgaon",
@@ -27055,140 +27267,6 @@
     ],
     "seoTitle": "TNPSC Assistant Engineer (Mechanical/Civil/Electrical), Chemist (Chemistry) Recruitment 2026-27 - 1166 Posts | PulseBrief Daily",
     "seoDescription": "Apply for TNPSC Assistant Engineer (Mechanical/Civil/Electrical), Chemist (Chemistry) (1166 posts). Eligibility: B.Sc, B.Tech/B.E, BFSc, CA, MBA/PGDM, MSW. La",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
-    "slug": "jkssb-junior-engineer-civil-2026",
-    "title": "JKSSB Junior Engineer (Civil) Recruitment 2026 - 458 Posts",
-    "company": "Jammu and Kashmir Services Selection Board",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Engineering & PSU · Official Notification",
-    "category": "Engineering Jobs",
-    "jobCategory": "Engineering Jobs",
-    "vacancies": "458",
-    "qualification": "B.Tech/B.E, Diploma",
-    "shortQualification": "a B.Tech/B.E. or diploma",
-    "startDate": "30 November 2026",
-    "lastDate": "29 December 2026",
-    "lastDateIso": "2026-12-29",
-    "applyMode": "Online",
-    "summary": "Jammu and Kashmir Services Selection Board (JKSSB) has released the notification for 458 Junior Engineer (Civil) posts. Eligible candidates can apply online at jkssb.nic.in from 30 November 2026 to 29 December 2026.",
-    "requirements": [
-      "Educational Qualification: B.Tech/B.E, Diploma from a recognised board, university, or institute.",
-      "Age Limit: 40 Years (Max).",
-      "Application Mode: Online via the official JKSSB recruitment portal.",
-      "Last Date to Apply: 29 December 2026."
-    ],
-    "applyUrl": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
-    "advtNo": "11 of 2026",
-    "orgSite": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
-    "about": [
-      "Jammu and Kashmir Services Selection Board has released an official recruitment notification for Junior Engineer (Civil) under the Engineering Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 29 December 2026."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Junior Engineer (Civil)",
-          "458",
-          "B.Tech/B.E, Diploma"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official JKSSB notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Junior Engineer (Civil)",
-          "B.Tech/B.E, Diploma",
-          "40 Years (Max)"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "40 Years (Max)"
-    ],
-    "payAndTenure": [
-      "salary for this recruitment? Level-6 (35400-112400)."
-    ],
-    "selectionProcess": [
-      "Shortlisting, Written Examination / Computer-Based Test (CBT) / Interview, and Document Verification as specified in the official notification."
-    ],
-    "applicationFee": [
-      "application fee is Rs. 500 for SC, ST-1, ST-2, EWS and PwBD."
-    ],
-    "howToApply": [
-      "Visit the official JKSSB website (https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Junior Engineer (Civil) carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 29 December 2026."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (B.Tech/B.E, Diploma)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "30 November 2026"
-        ],
-        [
-          "Last Date to Apply",
-          "29 December 2026"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "Download JKSSB notification PDF",
-        "url": "https://jkssb.nic.in/Pdf/Advertisement_11OF2026_27102026.pdf"
-      },
-      {
-        "label": "Apply online for JKSSB Recruitment 2026",
-        "url": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx"
-      },
-      {
-        "label": "Visit JKSSB official website",
-        "url": "https://www.jkssb.nic.in"
-      }
-    ],
-    "seoTitle": "JKSSB Junior Engineer (Civil) Recruitment 2026 - 458 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for JKSSB Junior Engineer (Civil) (458 posts). Eligibility: B.Tech/B.E, Diploma. Last date: 29 December 2026. Official portal link and full details.",
     "country": "IN",
     "postedDate": "2026-12-23",
     "official": true,
@@ -30693,45 +30771,59 @@
   },
   {
     "slug": "aiims-bibinagar-professor-associate-professor-and-more-2026-27",
-    "title": "AIIMS Bibinagar Professor, Associate Professor and More Recruitment 2026-27 - 51 Posts",
-    "company": "AIIMS Bibinagar",
-    "location": "All India",
+    "title": "AIIMS Bibinagar Professor, Additional Professor, Associate Professor and Assistant Professor Recruitment 2026-27 - 51 Posts",
+    "company": "All India Institute of Medical Sciences (AIIMS), Bibinagar",
+    "location": "Bibinagar, Hyderabad Metropolitan Region, Telangana",
     "type": "FULL_TIME",
-    "typeLabel": "Teaching & Faculty · Official Notification",
     "category": "Teaching Jobs",
     "jobCategory": "Teaching Jobs",
     "vacancies": "51",
     "qualification": "DM, M.Ch, MS/MD",
     "shortQualification": "DM, M.Ch or MD/MS",
-    "startDate": "10/12/2026",
-    "lastDate": "08 January 2027",
-    "lastDateIso": "2027-01-08",
+    "startDate": "10 December 2026",
+    "lastDate": "24 January 2027",
+    "lastDateIso": "2027-01-24",
     "applyMode": "Online",
-    "summary": "All India Institute of Medical Sciences, Bibinagar, Hyderabad (AIIMS Bibinagar) has invited online applications for 51 vacancies, including Professor, Additional Professor, Associate Professor, and Assistant Professor posts. Applications can be submitted at aiimsbibinagar.edu.in till 08 January 2027.",
+    "summary": "AIIMS Bibinagar has invited online applications for 51 Group A faculty posts: 17 Professors, 7 Additional Professors, 6 Associate Professors and 21 Assistant Professors. Under a notice dated 28 December 2026, the last date for online applications is 24 January 2027, and hard copies must reach the institute by 8 February 2027.",
     "requirements": [
-      "Educational Qualification: DM, M.Ch, MS/MD from a recognised board, university, or institute.",
-      "Age Limit: As per official notification norms (with age relaxation for reserved categories).",
-      "Application Mode: Online via the official AIIMS Bibinagar recruitment portal.",
-      "Last Date to Apply: 08 January 2027."
+      "Educational Qualification: DM, M.Ch or MD/MS, with post-wise qualifications and experience as per the official advertisement.",
+      "Age Limit: Professor/Additional Professor not exceeding 58 years; Associate Professor/Assistant Professor not exceeding 50 years.",
+      "Application Mode: Online via the official AIIMS Bibinagar recruitment portal, followed by hard copy.",
+      "Last Date to Apply Online: 24 January 2027."
     ],
     "applyUrl": "https://aiimsbibinagar.edu.in",
     "advtNo": "AIIMS/BBN/RECT/FACULTY/2026/1442",
     "orgSite": "https://aiimsbibinagar.edu.in",
     "about": [
-      "AIIMS Bibinagar has released an official recruitment notification for Professor, Associate Professor and More under the Teaching Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 08 January 2027."
+      "AIIMS Bibinagar, an Institute of National Importance under the Ministry of Health & Family Welfare, published Advertisement No. AIIMS/BBN/RECT/FACULTY/2026/1442 dated 09 December 2026 for 51 faculty posts across departments.",
+      "Update (28 December 2026): Notice No. AIIMS/BBN/RECT/FACULTY/2026/1476 states that the advertisement appeared in Employment News/Rozgar Samachar dated 26 December 2026 – 1 January 2027. The last date for online applications is 24 January 2027 and the last date for receipt of hard copies is 8 February 2027.",
+      "The cut-off date for determining the maximum age limit, essential qualifications and experience is 24 January 2027."
     ],
     "vacancyTable": {
       "headers": [
         "Post Name",
-        "Vacancies",
-        "Qualification"
+        "Vacancies"
       ],
       "rows": [
         [
-          "Professor, Associate Professor and More",
-          "51",
-          "DM, M.Ch, MS/MD"
+          "Professor",
+          "17"
+        ],
+        [
+          "Additional Professor",
+          "7"
+        ],
+        [
+          "Associate Professor",
+          "6"
+        ],
+        [
+          "Assistant Professor",
+          "21"
+        ],
+        [
+          "Total",
+          "51"
         ]
       ]
     },
@@ -30744,9 +30836,14 @@
       ],
       "rows": [
         [
-          "Professor, Associate Professor and More",
-          "DM, M.Ch, MS/MD",
-          "As per official notification norms (with age relaxation for reserved categories)"
+          "Professor / Additional Professor",
+          "DM, M.Ch or MD/MS with experience as per advertisement",
+          "Not exceeding 58 years"
+        ],
+        [
+          "Associate Professor / Assistant Professor",
+          "DM, M.Ch or MD/MS with experience as per advertisement",
+          "Not exceeding 50 years"
         ]
       ]
     },
@@ -30758,22 +30855,31 @@
       "Check the official notification for post-specific experience requirements, if applicable."
     ],
     "ageLimit": [
-      "As per official notification norms (with age relaxation for reserved categories)"
+      "Professor / Additional Professor: not exceeding 58 years.",
+      "Associate Professor / Assistant Professor: not exceeding 50 years.",
+      "Cut-off date for the age limit: 24 January 2027 (as per the notice dated 28.12.2026); relaxation for reserved categories as per rules."
     ],
     "payAndTenure": [
-      "salary of AIIMS Bibinagar Professor and Assistant Professor? Professor gets Level 14-A (Minimum Pay of Rs.1,68,900/-) and Assistant Professor gets Level 12 (Minimum Pay of Rs."
+      "Professor: Level 14-A (minimum pay ₹1,68,900) plus usual allowances including NPA (if applicable).",
+      "Additional Professor: Level 13-A2+ (minimum pay ₹1,48,200) plus usual allowances including NPA (if applicable).",
+      "Associate Professor: Level 13-A1+ (minimum pay ₹1,38,300) plus usual allowances including NPA (if applicable).",
+      "Assistant Professor: Level 12 (minimum pay ₹1,01,500) plus NPA for medically qualified candidates; moves to Level 13 (minimum ₹1,23,100) after three years."
     ],
     "selectionProcess": [
-      "selection process are given below."
+      "Screening of applications by a Screening Committee, which may short-list candidates based on biodata.",
+      "Screening test if a large number of candidates apply for a post.",
+      "Interview at AIIMS Bibinagar or another place decided by the Executive Director; no TA/DA is paid."
     ],
     "applicationFee": [
-      "Application Fee General and OBC candidates pay ₹ 3,540 including 18% GST online, while SC, ST, PwBD, EWS, Ex-Servicemen, women and retired faculty applicants pay nothing."
+      "General / OBC: ₹3,540 (inclusive of 18% GST), paid online",
+      "SC / ST / PwBD / EWS / Ex-Servicemen / Women: Nil",
+      "Fee once paid is not refundable."
     ],
     "howToApply": [
-      "Visit the official AIIMS Bibinagar website (https://aiimsbibinagar.edu.in) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Professor, Associate Professor and More carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 08 January 2027."
+      "Visit the official AIIMS Bibinagar website (aiimsbibinagar.edu.in) and open the recruitment section.",
+      "Read the faculty advertisement and the 28 December 2026 notice on revised dates.",
+      "Submit a separate online application and fee for each post by 24 January 2027.",
+      "Send the hard copy of the online application with the required documents so that it reaches AIIMS Bibinagar by 8 February 2027."
     ],
     "documentsRequired": [
       "Recent passport-size photograph and signature",
@@ -30793,33 +30899,49 @@
       ],
       "rows": [
         [
-          "Application Start / Notification Date",
-          "10/12/2026"
+          "Advertisement Date",
+          "09 December 2026"
         ],
         [
-          "Last Date to Apply",
-          "08 January 2027"
+          "Published in Employment News",
+          "26 December 2026 – 1 January 2027 edition"
+        ],
+        [
+          "Last Date for Online Application",
+          "24 January 2027"
+        ],
+        [
+          "Last Date for Receipt of Hard Copy",
+          "08 February 2027"
         ]
       ]
     },
     "officialLinks": [
       {
-        "label": "https://aiimsbibinagar.edu.in",
-        "url": "https://aiimsbibinagar.edu.in"
+        "label": "Official Notification PDF",
+        "detail": "Faculty advertisement No. AIIMS/BBN/RECT/FACULTY/2026/1442",
+        "url": "https://aiimsbibinagar.edu.in/pdf/recruitment/Group%20A%20Advt%20latest_10122026.pdf"
       },
       {
-        "label": "AIIMS Bibinagar Faculty Advertisement PDF",
-        "url": "https://aiimsbibinagar.edu.in/pdf/recruitment/Group%20A%20Advt%20latest_10122026.pdf"
+        "label": "Last Date Notice (28 Dec 2026)",
+        "detail": "Revised last dates for online applications and hard copies",
+        "url": "https://aiimsbibinagar.edu.in/pdf/recruitment/Last%20Date%20for%20receipt%20of%20Applications%20for%20various%20Faculty%20posts_28122026.pdf"
+      },
+      {
+        "label": "AIIMS Bibinagar Official Website",
+        "detail": "Online application and recruitment updates",
+        "url": "https://aiimsbibinagar.edu.in/"
       }
     ],
-    "seoTitle": "AIIMS Bibinagar Professor, Associate Professor and More Recruitment 2026-27 - 51 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for AIIMS Bibinagar Professor, Associate Professor and More (51 posts). Eligibility: DM, M.Ch, MS/MD. Last date: 08 January 2027. Official portal link a",
+    "seoTitle": "AIIMS Bibinagar Faculty Recruitment 2026-27 - 51 Posts | PulseBrief Daily",
     "country": "IN",
     "postedDate": "2026-12-23",
     "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
+    "verifiedAt": "2026-12-30T00:27:41+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "sector": "govt",
+    "state": "Telangana",
+    "typeLabel": "Full-Time · Group A Faculty"
   },
   {
     "slug": "nit-kolhapur-assistant-professor-associate-professor-a-2026-27",
@@ -30944,132 +31066,6 @@
     ],
     "seoTitle": "NIT Kolhapur Assistant Professor, Associate Professor and More Recruitment 2026-27 - 50 Posts | PulseBrief Daily",
     "seoDescription": "Apply for NIT Kolhapur Assistant Professor, Associate Professor and More (50 posts). Eligibility: Post Graduate. Last date: 12 January 2027. Official portal l",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
-    "slug": "gmc-baramati-professor-associate-professor-and-more-2026",
-    "title": "GMC Baramati Professor, Associate Professor and More Recruitment 2026 - 48 Posts",
-    "company": "GMC Baramati",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Teaching & Faculty · Official Notification",
-    "category": "Teaching Jobs",
-    "jobCategory": "Teaching Jobs",
-    "vacancies": "48",
-    "qualification": "MBBS",
-    "shortQualification": "MBBS",
-    "startDate": "21 December 2026",
-    "lastDate": "29 December 2026",
-    "lastDateIso": "2026-12-29",
-    "applyMode": "Offline",
-    "summary": "Punyashlok Ahilyadevi Holkar Government Medical College, Baramati (GMC Baramati) has published the Recruitment 2026 notification for 48 vacancies, including Professor, Associate Professor, and Assistant Professor posts. The offline application process will be conducted from 21 December 2026 to 29 December 2026.",
-    "requirements": [
-      "Educational Qualification: MBBS from a recognised board, university, or institute.",
-      "Age Limit: Maximum 69 years (at the time of appointment) Apply Mode Offline.",
-      "Application Mode: Offline via the official GMC Baramati recruitment portal.",
-      "Last Date to Apply: 29 December 2026."
-    ],
-    "applyUrl": "https://www.gmcbaramati.org",
-    "advtNo": "PuAHoShaVaiMaBa/Astha-Rajap/Pra./Saha.Pra/Jahirat/Karar/4745/2026",
-    "orgSite": "https://www.gmcbaramati.org",
-    "about": [
-      "GMC Baramati has released an official recruitment notification for Professor, Associate Professor and More under the Teaching Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 29 December 2026."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Professor, Associate Professor and More",
-          "48",
-          "MBBS"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official GMC Baramati notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Professor, Associate Professor and More",
-          "MBBS",
-          "Maximum 69 years (at the time of appointment) Apply Mode Offline"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "Maximum 69 years (at the time of appointment) Apply Mode Offline"
-    ],
-    "payAndTenure": [
-      "salary for this recruitment? It depends on the post: Rs.2,00,000 per month (non-retired candidates) for Professor, Rs."
-    ],
-    "selectionProcess": [
-      "Shortlisting, Written Examination / Computer-Based Test (CBT) / Interview, and Document Verification as specified in the official notification."
-    ],
-    "applicationFee": [
-      "application fee is Rs.200."
-    ],
-    "howToApply": [
-      "Visit the official GMC Baramati website (https://www.gmcbaramati.org) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Professor, Associate Professor and More carefully.",
-      "Complete registration and fill out the offline application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 29 December 2026."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (MBBS)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "21 December 2026"
-        ],
-        [
-          "Last Date to Apply",
-          "29 December 2026"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "Application form for GMC Baramati Recruitment 2026",
-        "url": "https://www.gmcbaramati.org"
-      }
-    ],
-    "seoTitle": "GMC Baramati Professor, Associate Professor and More Recruitment 2026 - 48 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for GMC Baramati Professor, Associate Professor and More (48 posts). Eligibility: MBBS. Last date: 29 December 2026. Official portal link and full detai",
     "country": "IN",
     "postedDate": "2026-12-23",
     "official": true,

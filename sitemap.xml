@@ -2,31 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://pulsebriefdaily.com/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/ai/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/all-india-govt-jobs/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/state-govt-jobs/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/teaching-jobs/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -86,21 +86,51 @@
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/hubs/university-teaching-recruitment/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/hubs/ai-jobs-india/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/hubs/ai-adoption-india/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/meity-online-safety-paper-algorithm-feed-opt-out-source-code-audits/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/former-openai-anthropic-meta-researchers-sworn-declarations-four-states-ai-safety-lawsuit/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/deepseek-moonshot-huawei-ascend-950dt-chips-cut-nvidia-reliance/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/indian-it-firms-government-contracts-growth-engine-ai-modernisation/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/south-korea-ai-for-all-government-ai-service-errors-fix/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/articles/minus-zero-bengaluru-self-driving-startup-shuts-down-2026/</loc>
@@ -832,6 +862,30 @@
     <loc>https://pulsebriefdaily.com/articles/lava-shark-3-5g-launched-india-13999-vayu-ai/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/esic-medical-college-hyderabad-faculty-senior-resident-walk-in-2027/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/cgpsc-state-service-examination-2026-143-posts/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/nclt-judicial-member-technical-member-recruitment-2027/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/gmc-jagtial-professor-associate-assistant-professor-tutor-walk-in-2027/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1615,12 +1669,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pulsebriefdaily.com/jobs/pspcl-lineman-apprentice-2026-27/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pulsebriefdaily.com/jobs/gndu-teaching-non-teaching-posts-2026/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
@@ -1724,12 +1772,6 @@
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/dnhdd-samagra-shiksha-teachers-2026/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/jobs/bel-senior-assistant-engineer-2026/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -2059,12 +2101,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pulsebriefdaily.com/jobs/echs-clerk-deo-and-more-2026/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pulsebriefdaily.com/jobs/sub-divisional-magistrate-office-police-patil-2026-27-3/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
@@ -2168,12 +2204,6 @@
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/tnpsc-assistant-engineer-mechanical-civil-elect-2026-27/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/jobs/jkssb-junior-engineer-civil-2026/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -2336,18 +2366,12 @@
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/aiims-bibinagar-professor-associate-professor-and-more-2026-27/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/nit-kolhapur-assistant-professor-associate-professor-a-2026-27/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/jobs/gmc-baramati-professor-associate-professor-and-more-2026/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -2540,49 +2564,49 @@
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/authors/vicky/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/about/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/contact/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/privacy-policy/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/disclaimer/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/terms/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/editorial-policy/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/newsletter/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>

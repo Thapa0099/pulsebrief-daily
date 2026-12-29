@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/meity-online-safety-paper-algorithm-feed-opt-out-source-code-audits/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T00:27:41+05:30</news:publication_date>
+      <news:title>MeitY Proposes Letting Indian Users Switch Off Algorithmic Feeds, Wants Platforms to Publish Recommendation Code and Face Independent Audits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/former-openai-anthropic-meta-researchers-sworn-declarations-four-states-ai-safety-lawsuit/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T00:27:41+05:30</news:publication_date>
+      <news:title>Seven Current and Former OpenAI, Anthropic and Meta Researchers Tell a US Court That Safety Standards Were Lowered</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/deepseek-moonshot-huawei-ascend-950dt-chips-cut-nvidia-reliance/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T00:27:41+05:30</news:publication_date>
+      <news:title>DeepSeek and Moonshot AI Turn to Huawei Ascend Chips as China&#39;s AI Labs Cut Reliance on Nvidia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/indian-it-firms-government-contracts-growth-engine-ai-modernisation/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T00:27:41+05:30</news:publication_date>
+      <news:title>Government Contracts Emerge as a Growth Engine for Indian IT Firms as AI Raises the Urgency to Modernise Public Systems</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/south-korea-ai-for-all-government-ai-service-errors-fix/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T00:27:41+05:30</news:publication_date>
+      <news:title>South Korea Launches &#39;All-Out Efforts&#39; to Fix Errors in Its Free Government-Backed AI Service &#39;AI for All&#39;</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/minus-zero-bengaluru-self-driving-startup-shuts-down-2026/</loc>
     <news:news>
       <news:publication>
@@ -417,39 +472,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T00:30:00+05:30</news:publication_date>
       <news:title>India&#39;s $315 Billion IT Industry Heads Into 2027 at an Inflection Point as AI Disrupts the Headcount Model and US Visa Costs Rise</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/openai-eight-manuscripts-full-birch-swinnerton-dyer-abelian-varieties-claim/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T18:27:00+05:30</news:publication_date>
-      <news:title>OpenAI Posts Eight Manuscripts Claiming the Full Birch and Swinnerton-Dyer Formula, but Independent Verification Is Still Pending</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-ai-data-centre-boom-crossroads-states-power-water-jobs-costs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T18:24:00+05:30</news:publication_date>
-      <news:title>India&#39;s AI Data Centre Boom Hits a Crossroads as Officials Urge States to Weigh Power, Water and Job Trade-Offs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/sk-hynix-begins-mass-production-8-high-32gb-hbm4e-ai-memory/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T18:21:00+05:30</news:publication_date>
-      <news:title>SK hynix Begins Early Mass Production of 8-High 32GB HBM4E AI Memory, Claiming Over 16Gbps Per Pin and 20% Better Power Efficiency</news:title>
     </news:news>
   </url>
 </urlset>
