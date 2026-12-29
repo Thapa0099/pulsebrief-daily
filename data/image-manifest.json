@@ -1511,6 +1511,27 @@
       }
     ]
   },
+  "assets/images/india-rbi-regulated-entities-cyber-incidents-losses-419-crore-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-rbi-regulated-entities-cyber-incidents-losses-419-crore-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-rbi-regulated-entities-cyber-incidents-losses-419-crore-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-rbi-regulated-entities-cyber-incidents-losses-419-crore-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-semicon-2-design-pillar-ten-indigenous-chips-edge-ai.jpg": {
     "width": 1280,
     "height": 720,
@@ -2372,6 +2393,27 @@
       }
     ]
   },
+  "assets/images/minus-zero-bengaluru-self-driving-startup-shuts-down-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/minus-zero-bengaluru-self-driving-startup-shuts-down-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/minus-zero-bengaluru-self-driving-startup-shuts-down-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/minus-zero-bengaluru-self-driving-startup-shuts-down-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/mistral-ai-discloses-vibe-sandbox-security-breach-contained-within-hours.jpg": {
     "width": 1280,
     "height": 720,
@@ -2873,6 +2915,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/og-jobs-teaching-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/ojanvu-quantum-labs-planck-2-336-qubit-public-cloud-hyderabad-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/ojanvu-quantum-labs-planck-2-336-qubit-public-cloud-hyderabad-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/ojanvu-quantum-labs-planck-2-336-qubit-public-cloud-hyderabad-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/ojanvu-quantum-labs-planck-2-336-qubit-public-cloud-hyderabad-2026-1200w.webp"
       }
     ]
   },
@@ -3650,6 +3713,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/tiiny-openfrognano-4b-open-source-coding-agent-apache-2-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/tripura-google-iit-madras-ai-government-schools-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/tripura-google-iit-madras-ai-government-schools-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/tripura-google-iit-madras-ai-government-schools-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/tripura-google-iit-madras-ai-government-schools-2026-1200w.webp"
       }
     ]
   },

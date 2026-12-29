@@ -1,5 +1,174 @@
 [
   {
+    "slug": "minus-zero-bengaluru-self-driving-startup-shuts-down-2026",
+    "title": "Bengaluru Self-Driving Startup Minus Zero to Shut Down After Five Years and Open-Source Some of Its Technology",
+    "summary": "Minus Zero, a Bengaluru startup that developed autonomous driving systems for Indian roads, is winding down after raising $3 million. Its chief executive says the company did not find a sustainable commercial path for the technology it built.",
+    "keyTakeaways": [
+      "Minus Zero raised $3 million and worked with a team of 20 to build its own models, data infrastructure, autonomy software and test vehicles.",
+      "Its CEO identified the gap between technical feasibility, commercial viability and readiness of the wider ecosystem as the central problem.",
+      "The startup plans to release some of its technology as open source for other autonomous driving teams."
+    ],
+    "body": [
+      "Bengaluru-based autonomous driving startup Minus Zero is shutting down after five years of developing self-driving technology in India. Co-founder and chief executive Gagandeep Reehal announced the decision on X, and Analytics India Magazine reported the details on December 29, 2026.",
+      "The company raised $3 million over its lifetime. With a team of 20, it chose to build a full-stack system rather than focus on a single component. That work included foundation models trained end to end on data collected from Indian roads, its own data infrastructure, evaluation systems and test vehicles.",
+      "Minus Zero did reach several technical milestones. It demonstrated an autonomous shuttle called zPod on a campus in 2023, and by 2025 it had begun supervised autonomous driving tests on public roads in India. It also signed co-engineering partnerships with two major automakers. Those partnerships and demonstrations, however, did not become a business that could sustain the company.",
+      "Reehal described three separate hurdles: proving that the technology works, showing that customers will pay enough to make it commercially viable, and operating in an ecosystem ready to support it. Success on the first, he wrote, does not guarantee success on the other two. He said the startup underestimated the distance between them.",
+      "The founders also concluded that they waited too long to test demand. Reehal said the company would, with hindsight, have established much earlier which customers would pay, how much they would pay and when they would do so. He contrasted Minus Zero’s resources with those of companies working on similar problems, which had raised hundreds of millions or even billions of dollars.",
+      "A further difficulty was the system’s close connection to Indian road conditions. When Minus Zero needed to consider a change in strategy, that specialisation made it harder to reposition the business for international markets. Reehal said the team should have designed its technology with greater global flexibility from the start. He took responsibility for recognising these problems late.",
+      "His announcement also raised questions about the support available to deep technology companies in India. In his view, hardware and AI ventures can need eight to ten years to find a product that fits the market. Patient capital helps, but he argued that it is not sufficient on its own. Such companies also need early customers prepared to pay a premium, domestic suppliers that reduce reliance on imported components, and corporate partners willing to collaborate, invest or acquire startups.",
+      "As it closes, Minus Zero plans to open-source part of its technology so that other teams can build on its research and infrastructure. The report did not specify which components will be released or when. Reehal said he remains committed to working on autonomous driving and physical AI, although he intends to approach the problem differently.",
+      "The closure matters to India’s AI sector because it shows a less visible side of the investment flowing into advanced technology. Building a working model or prototype can attract attention and pilot projects, while deploying it at scale requires a clear buyer and a supply chain. For Indian founders, particularly those combining software with vehicles, robots or other hardware, the experience underlines the value of securing paying early customers alongside technical development.",
+      "For engineers and researchers, the promised open-source release could preserve some of the work done on Indian road data. Researchers and smaller teams in India often have limited access to such datasets and infrastructure, so the extent and licensing of that release will determine how useful it becomes."
+    ],
+    "tags": [
+      "AI",
+      "India Tech",
+      "Autonomous Driving",
+      "Startups",
+      "Deep Tech"
+    ],
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india",
+    "featured": true,
+    "imageAlt": "Blue full-LiDAR autonomous shuttle parked beside a modern building, illustrating self-driving vehicle technology",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T18:18:31+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/minus-zero-bengaluru-self-driving-startup-shuts-down-2026.jpg",
+    "imageCredit": "Photo: Velodyne Lidar Inc. · CC BY-SA 4.0, via Wikimedia Commons (File:Velodyne Lidar Autonomous Shuttle.jpg)",
+    "verifiedAt": "2026-12-29T18:18:31+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)"
+  },
+  {
+    "slug": "ojanvu-quantum-labs-planck-2-336-qubit-public-cloud-hyderabad-2026",
+    "title": "Hyderabad’s Ojanvu Quantum Labs Puts 336-Qubit Planck 2 Quantum Computer on Public Cloud",
+    "summary": "Ojanvu Quantum Labs has made its second-generation Planck 2 photonic quantum computer available through a public cloud platform. The Hyderabad company says the room-temperature system can run in standard data centre racks and supports familiar programming tools.",
+    "keyTakeaways": [
+      "Planck 2 combines 336 programmable qubits built from 1,008 optical qumodes, according to Ojanvu.",
+      "Developers can access it using OpenQASM and Qiskit, and each completed run produces a verifiable execution receipt.",
+      "Ojanvu is developing Planck 3, which it aims to launch in the fourth quarter of 2027."
+    ],
+    "body": [
+      "Hyderabad-based Ojanvu Quantum Labs has launched Planck 2, a 336-qubit quantum computer, on its public cloud platform. Analytics India Magazine reported the launch on December 29, 2026. The service is intended to let developers, researchers and businesses experiment with quantum computing without buying or maintaining specialised equipment.",
+      "Planck 2 is a second-generation photonic hybrid system. Ojanvu says it contains 336 programmable qubits constructed from 1,008 optical qumodes, which are modes of light used to encode information. The machine supports all-to-all connectivity between qubits, meaning that operations are not restricted to neighbouring qubits in the way they are in some other hardware designs.",
+      "Its supported operations include Clifford entanglement and bounded non-Clifford circuits. The latter are specialised quantum operations, and Planck 2 supports them within defined limits. That distinction is useful for readers comparing machines, because a qubit count alone does not describe every kind of calculation a system can perform.",
+      "One of the practical features the company highlights is operating temperature. Planck 2 works at room temperature and does not require liquid helium, dilution refrigerators or vacuum chambers. According to Ojanvu, this allows it to be installed in standard data centre racks, whereas several other types of quantum computer depend on complex cooling or vacuum infrastructure.",
+      "Users can connect through the company’s cloud platform and software development kits. Planck 2 supports OpenQASM and Qiskit, two widely used tools for writing and running quantum programs. Compatibility with these tools can reduce the effort for developers and university researchers who already write experiments in them.",
+      "Ojanvu says the system can address optimisation problems with 512 fully connected variables and more than 130,000 couplings in a single run. It also claims to process up to 8,192 sparse optical Ising spins in under two seconds and to solve 64-by-64 linear systems. These are the company’s performance figures; the report does not present an independent comparison showing that the machine outperforms conventional computers on commercial workloads.",
+      "Alongside the hardware, Ojanvu introduced a free preflight analyser that explains how a task will be processed before it runs. Every completed run generates a publicly verifiable receipt based on the SHA-256 hashing algorithm, allowing users to check details of the execution. Such a record can help research teams document which experiment produced a given result.",
+      "The company is targeting pharmaceuticals, finance, telecommunications, logistics, chemistry and artificial intelligence. It also lists research on 5G and 6G communications among the supported areas. Optimisation is a common theme across many of these fields, where organisations need to choose among large numbers of possible combinations.",
+      "Planck 2 has been included in version 2.1.1 of the QED-C Application-Oriented Benchmark Suite, and Ojanvu has published results on QOBLIB, QPLIB and TNO-Quantum. Benchmark participation gives outside researchers a way to examine the system, although inclusion does not by itself establish how it ranks against competitors.",
+      "The launch follows four years of research and an earlier test system, Planck 1. Ojanvu is now working on Planck 3, targeted for the fourth quarter of 2027. The report did not disclose pricing for access to the new platform.",
+      "For India, a domestically developed quantum computer offered over the cloud could give students, startups and research groups easier access to this type of computing. It also creates demand for skills that combine physics, mathematics and software, especially among developers familiar with Python-based quantum frameworks. How widely Planck 2 is adopted will depend on pricing, reliability and results that users can reproduce on their own problems."
+    ],
+    "tags": [
+      "Quantum Computing",
+      "India Tech",
+      "Deep Tech",
+      "Cloud Computing"
+    ],
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/hyderabads-ojanvu-quantum-labs-puts-336-qubit-quantum-computer-on-public-cloud",
+    "featured": false,
+    "imageAlt": "Scientist working at an optical laboratory table with precision instruments and illuminated equipment",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T18:18:31+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/ojanvu-quantum-labs-planck-2-336-qubit-public-cloud-hyderabad-2026.jpg",
+    "imageCredit": "Photo: ESO/M. Zamani · CC BY 4.0, via Wikimedia Commons (File:A Taste of ESPRESSO.jpg)",
+    "verifiedAt": "2026-12-29T18:18:31+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)"
+  },
+  {
+    "slug": "tripura-google-iit-madras-ai-government-schools-2026",
+    "title": "Tripura Partners With Google and IIT Madras to Bring AI Teacher Training and Online Classes to Government Schools",
+    "summary": "Tripura has signed separate agreements with Google and IIT Madras to train teachers in using AI and to offer free supplementary lessons to students in rural areas. The initial rollout in selected schools will be reviewed after 90 days.",
+    "keyTakeaways": [
+      "Google’s AI Educator Series will train teachers to prepare lesson plans, teaching materials and assessments with AI tools.",
+      "IIT Madras’ Project Vidya Shakti will provide free supplementary education in mathematics, science and English.",
+      "The programmes will start in PM-SHRI and Vidyajyoti schools, with expansion depending on a review after 90 days."
+    ],
+    "body": [
+      "The Tripura government has signed separate agreements with Google and the Indian Institute of Technology Madras to introduce artificial intelligence training for teachers and expand supplementary education in government schools. Analytics India Magazine reported the partnerships on December 29, 2026.",
+      "The two agreements address different parts of the classroom. Google’s programme focuses on teachers, while IIT Madras will work directly on additional learning opportunities for students in rural and remote areas. Chief Minister Manik Saha said the aim is to narrow the educational gap between urban centres and remote districts by improving access to modern learning resources.",
+      "Under Google’s AI Educator Series, teachers will learn to use AI for lesson planning, creating teaching materials and developing assessments. Saha said the training would cover free tools such as Gemini for Education and NotebookLM. Teachers could use them to prepare lesson plans, worksheets and question banks, with the stated goals of reducing workload and improving instruction.",
+      "The Google programme was developed with ISTE+ASCD and also includes responsible use of AI and data privacy. Teachers can take short training modules on mobile devices and earn digital badges and Google certifications. Mobile delivery may be useful for teachers who do not regularly work on a desktop computer.",
+      "IIT Madras will implement Project Vidya Shakti, offering free supplementary education in mathematics, science and English. The project combines live interactive online classes with three-dimensional visualisation, animation, virtual reality and AI-based assessments. Students will be able to learn in familiar languages and interact directly with teachers.",
+      "Both initiatives will begin in PM-SHRI and Vidyajyoti schools. The state government plans to review implementation after 90 days before deciding whether to extend the programmes to other institutions. It also intends to set up a dedicated call centre to monitor teacher and student attendance, learning outcomes and the progress of training.",
+      "The government said the initiatives would not require financial investment from the state. Reports on the agreements did not give the number of participating schools, teachers or students, nor did they detail the connectivity and devices available in each location.",
+      "The pilot is relevant beyond Tripura because other Indian states face similar differences in access between city schools and remote settlements. Training teachers can influence many classrooms at once, but the quality of AI-assisted materials still depends on teachers checking their accuracy and suitability for the syllabus and the language students use.",
+      "Privacy is another practical consideration. School lessons and assessments can involve information about children, so the inclusion of data privacy and responsible AI in teacher training gives schools a starting point for deciding what information teachers should enter into these tools.",
+      "The 90-day review will be an early test of whether the approach works in practice. Attendance figures alone would show participation; measures of learning in mathematics, science and English, as well as feedback from teachers, would provide a clearer basis for deciding on expansion. For teachers elsewhere in India, the project also illustrates how AI literacy is becoming part of professional development in public education.",
+      "Parents and students can also look to the planned call centre, which the government says will track attendance, learning outcomes and training progress during implementation."
+    ],
+    "tags": [
+      "AI",
+      "India Tech",
+      "Education",
+      "Google",
+      "IIT Madras"
+    ],
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
+    "featured": false,
+    "imageAlt": "School building at the Ramakrishna Mission campus in Kailashahar, Tripura",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T18:18:31+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/tripura-google-iit-madras-ai-government-schools-2026.jpg",
+    "imageCredit": "Photo: Tojoroy20 · CC BY-SA 4.0, via Wikimedia Commons (File:RKMkailashaharscience.jpg)",
+    "verifiedAt": "2026-12-29T18:18:31+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)"
+  },
+  {
+    "slug": "india-rbi-regulated-entities-cyber-incidents-losses-419-crore-2026",
+    "title": "Cybersecurity Incidents at RBI-Regulated Entities More Than Double to 384 in 2026, With Losses at ₹419.23 Crore",
+    "summary": "Entities regulated by the Reserve Bank of India reported 384 cybersecurity incidents through December 21, 2026, compared with 181 in all of 2025. Reported financial losses rose to ₹419.23 crore, according to government data presented in Parliament.",
+    "keyTakeaways": [
+      "Reported incidents increased from 181 in 2025 to 384 by December 21, 2026.",
+      "Reported losses reached ₹419.23 crore; the government said the final amount could fall after recoveries.",
+      "The Finance Ministry cited digital financial services and the use of AI and automation among the factors behind evolving cyber threats."
+    ],
+    "body": [
+      "Cybersecurity incidents reported by organisations regulated by the Reserve Bank of India more than doubled in 2026. The government told the Rajya Sabha that these entities had reported 384 incidents as of December 21, compared with 181 during the whole of 2025, Analytics India Magazine reported on December 29.",
+      "Financial losses associated with the incidents rose even faster, reaching ₹419.23 crore in 2026 from ₹76.08 crore in 2025. That is an increase of roughly five and a half times. Minister of State for Finance Pankaj Chaudhary said in a written response that actual losses could be lower once recoveries are completed.",
+      "The figures cover banks and other financial institutions under the central bank’s regulation. They show a steady rise in the number of reported incidents over four years: 91 in 2023, 125 in 2024 and 181 in 2025. The 2026 count is more than four times the figure for 2023, even though the year was not yet over.",
+      "Losses did not rise in a straight line over the same period. They were ₹16.33 crore in 2023, increased to ₹124.08 crore in 2024, and then fell to ₹76.08 crore in 2025 before the sharp rise this year. The variation suggests that the number of incidents and the money involved can move independently, depending on the scale of individual cases.",
+      "The Ministry of Finance linked the changing threat environment to the wider adoption of digital technology and online financial services. It specifically mentioned the use of artificial intelligence and automation. The government’s statement describes a general change in threats; it does not say that AI was involved in every reported incident.",
+      "Several Indian lenders have disclosed security problems in recent weeks. Axis Bank and Bandhan Bank reported detecting cybersecurity incidents, with preliminary assessments indicating no impact on banking operations, and they did not immediately attribute those incidents to AI. Bank of India said the credentials of some customers were suspected to have been compromised, and Saraswat Bank, an urban cooperative lender, suspended its digital banking channels.",
+      "Another case involved Bank of Maharashtra, which reportedly suffered a fraud of ₹92.5 crore earlier in December after criminals breached its MahaPay payment portal. These disclosures differ in nature and impact, and the report does not establish that they are connected.",
+      "The data matters because millions of Indian customers now rely on digital payments, mobile banking and online lending. When a financial institution is affected, the consequences can include financial loss, interrupted access to services and a loss of confidence among customers. Financial firms also depend on technology vendors, which means security reviews need to cover outside systems as well as internal ones.",
+      "AI has a dual role in this setting. The government acknowledges that attackers are using increasingly automated methods, while financial institutions also use automated systems to detect unusual transactions and respond to incidents. Neither use removes the need for basic controls such as protecting account credentials, monitoring access and testing recovery procedures.",
+      "For customers, the reported figures are a reminder to check bank notifications, use strong authentication where available and report suspicious transactions to the bank promptly. For employers and job seekers in India, the rising pressure on financial institutions points to continued importance for cybersecurity, fraud monitoring, risk management and secure software development roles. The final assessment of 2026 losses will depend on how much money institutions recover."
+    ],
+    "tags": [
+      "Cybersecurity",
+      "AI",
+      "India Tech",
+      "Banking",
+      "RBI"
+    ],
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/cyberattacks-on-rbi-regulated-entities-more-than-double-in-2026-losses-surge-to-rs-419-crore",
+    "featured": false,
+    "imageAlt": "Historic bank building on D.N. Road in Mumbai, seen behind trees along the street",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "29 Dec 2026",
+    "publishedIso": "2026-12-29T18:18:31+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/india-rbi-regulated-entities-cyber-incidents-losses-419-crore-2026.jpg",
+    "imageCredit": "Photo: Udaykumar PR · CC BY 3.0, via Wikimedia Commons (File:D.N.Road Mumbai - panoramio (18).jpg)",
+    "verifiedAt": "2026-12-29T18:18:31+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)"
+  },
+  {
     "slug": "microsoft-india-2027-voice-first-multilingual-ai-agents-puneet-chandok",
     "title": "Microsoft India's Puneet Chandok Says 2027 AI Adoption Will Depend on Voice-First, Multilingual and Affordable Tools",
     "category": "ai",
@@ -39,7 +208,7 @@
     "sourceUrl": "https://www.hindustantimes.com/business/voicefirst-multilingual-and-affordable-puneet-chandok-on-building-ai-for-india-101798525664250.html",
     "verifiedAt": "2026-12-29T12:19:17+05:30",
     "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
-    "featured": true
+    "featured": false
   },
   {
     "slug": "china-draft-artificial-intelligence-law-81-articles-npc-first-review-2026",

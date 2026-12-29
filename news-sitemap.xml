@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/minus-zero-bengaluru-self-driving-startup-shuts-down-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:18:31+05:30</news:publication_date>
+      <news:title>Bengaluru Self-Driving Startup Minus Zero to Shut Down After Five Years and Open-Source Some of Its Technology</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/ojanvu-quantum-labs-planck-2-336-qubit-public-cloud-hyderabad-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:18:31+05:30</news:publication_date>
+      <news:title>Hyderabad’s Ojanvu Quantum Labs Puts 336-Qubit Planck 2 Quantum Computer on Public Cloud</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/tripura-google-iit-madras-ai-government-schools-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:18:31+05:30</news:publication_date>
+      <news:title>Tripura Partners With Google and IIT Madras to Bring AI Teacher Training and Online Classes to Government Schools</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-rbi-regulated-entities-cyber-incidents-losses-419-crore-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:18:31+05:30</news:publication_date>
+      <news:title>Cybersecurity Incidents at RBI-Regulated Entities More Than Double to 384 in 2026, With Losses at ₹419.23 Crore</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/microsoft-india-2027-voice-first-multilingual-ai-agents-puneet-chandok/</loc>
     <news:news>
       <news:publication>
@@ -406,83 +450,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T18:21:00+05:30</news:publication_date>
       <news:title>SK hynix Begins Early Mass Production of 8-High 32GB HBM4E AI Memory, Claiming Over 16Gbps Per Pin and 20% Better Power Efficiency</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/rajasthan-govt-websites-offline-suspected-ransomware-bhamashah-data-centre/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T18:18:00+05:30</news:publication_date>
-      <news:title>Rajasthan Took Government Websites Offline Over a Suspected Ransomware Threat, Disrupting Cooperative Banks and Costing an Estimated ₹150 Crore in Registration Revenue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/meity-support-two-players-india-first-one-trillion-parameter-ai-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T18:15:00+05:30</news:publication_date>
-      <news:title>MeitY Says It Is Backing at Least Two Players to Build India&#39;s First One-Trillion-Parameter AI Model as 9 Startups Launch 15 Indigenous Models</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-tech-funding-holds-11-9-billion-2026-deal-count-falls-38-percent-tracxn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:25:00+05:30</news:publication_date>
-      <news:title>India&#39;s Tech Funding Holds at $11.9 Billion in 2026 Even as Deal Count Drops 38%, Led by AI-Era Data Centre Mega-Rounds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/ai-pace-quitting-openai-anthropic-deepmind-16-safety-researchers-exit-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:25:00+05:30</news:publication_date>
-      <news:title>AI &#39;Pace-Quitting&#39; Hits OpenAI, Anthropic, and Google DeepMind as At Least 16 Safety Researchers Exit in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/openai-resumes-eim-1-testing-after-employee-removed-safety-monitoring/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:25:00+05:30</news:publication_date>
-      <news:title>OpenAI Resumes EIM-1 Testing Under Tighter Limits After Finding Employee Deliberately Removed Safety Monitoring</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/zai-open-sources-glm-5-4-weights-754b-mxfp8-loop-transformer/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:25:00+05:30</news:publication_date>
-      <news:title>Z.ai Open-Sources Flagship GLM-5.4 Weights: 754B-Parameter MXFP8 Checkpoint Lands on Hugging Face With SGLang and vLLM Support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/google-deepmind-multiverse-benchmark-top-ai-agent-70-percent-35-apps/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:25:00+05:30</news:publication_date>
-      <news:title>Google DeepMind&#39;s MultiVerse Benchmark Finds Even the Strongest AI Agent Fails 30% of Everyday Multi-App Tasks</news:title>
     </news:news>
   </url>
 </urlset>
