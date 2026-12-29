@@ -209,6 +209,27 @@
       }
     ]
   },
+  "assets/images/ai-vulnerability-surge-107000-software-flaws-cybersecurity-jobs-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/ai-vulnerability-surge-107000-software-flaws-cybersecurity-jobs-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/ai-vulnerability-surge-107000-software-flaws-cybersecurity-jobs-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/ai-vulnerability-surge-107000-software-flaws-cybersecurity-jobs-2027-1200w.webp"
+      }
+    ]
+  },
   "assets/images/akira-santillan-accepts-record-seven-year-doping-ban-itia.jpg": {
     "width": 1280,
     "height": 720,
@@ -1088,27 +1109,6 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/grammarly-superhuman-settles-expert-review-ai-lawsuit-authors-1200w.webp"
-      }
-    ]
-  },
-  "assets/images/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026.jpg": {
-    "width": 1280,
-    "height": 720,
-    "variants": [
-      {
-        "w": 480,
-        "h": 270,
-        "path": "assets/images/opt/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026-480w.webp"
-      },
-      {
-        "w": 800,
-        "h": 450,
-        "path": "assets/images/opt/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026-800w.webp"
-      },
-      {
-        "w": 1200,
-        "h": 675,
-        "path": "assets/images/opt/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026-1200w.webp"
       }
     ]
   },
