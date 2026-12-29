@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/microsoft-india-2027-voice-first-multilingual-ai-agents-puneet-chandok/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:19:17+05:30</news:publication_date>
+      <news:title>Microsoft India&#39;s Puneet Chandok Says 2027 AI Adoption Will Depend on Voice-First, Multilingual and Affordable Tools</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/china-draft-artificial-intelligence-law-81-articles-npc-first-review-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:19:17+05:30</news:publication_date>
+      <news:title>China Submits 81-Article Draft Artificial Intelligence Law to Its Top Legislature for First Review</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/openai-codex-cloud-iphone-ipad-live-app-previews-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:19:17+05:30</news:publication_date>
+      <news:title>OpenAI Codex Cloud Lets Users Build and Preview iPhone and iPad Apps Without Setting Up Xcode</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/robbyant-ant-group-6-billion-yuan-first-funding-round-robotics-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:19:17+05:30</news:publication_date>
+      <news:title>Ant Group&#39;s Robotics Spin-off Robbyant Raises 6 Billion Yuan in Its First Funding Round</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/tencent-hunyuan-hypa-coding-agents-robot-control-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:19:17+05:30</news:publication_date>
+      <news:title>Tencent Hunyuan&#39;s Hypa Connects Coding Agents to Robots, Raising Simulated Task Success to 64.7%</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/sand-ai-magi-2-482b-open-weights-video-audio-model-2026/</loc>
     <news:news>
       <news:publication>
@@ -428,61 +483,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T12:25:00+05:30</news:publication_date>
       <news:title>Google DeepMind&#39;s MultiVerse Benchmark Finds Even the Strongest AI Agent Fails 30% of Everyday Multi-App Tasks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/ai-chatbots-abandon-safe-medical-advice-patient-pushback-science-study/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T06:35:10+05:30</news:publication_date>
-      <news:title>AI Chatbots Abandon Safe Medical Advice in 83% of Conversations When Patients Push Back, Science Study Finds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-data-scientists-best-firms-learning-career-path-gap-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T06:35:10+05:30</news:publication_date>
-      <news:title>Learning Was the Weak Spot at India&#39;s Best Firms for Data Scientists in 2026: Growth Scored Lowest in 17 of 24 Surveys</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/amazon-talks-meta-openai-ai-shopping-agents-store-access/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T06:35:10+05:30</news:publication_date>
-      <news:title>Amazon in Talks to Let Meta and OpenAI AI Agents Shop Its Store, FT Reports, as Agent Commerce Tests Its Ad Business</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/dutch-court-orders-meta-stop-selling-smart-glasses-netherlands-privacy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T06:35:10+05:30</news:publication_date>
-      <news:title>Dutch Court Orders Meta to Stop Selling Its Smart Glasses in the Netherlands, Citing Privacy and GDPR Violations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/south-korea-customs-suspected-ai-cyberattack-860000-travellers-data/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T06:35:10+05:30</news:publication_date>
-      <news:title>South Korea Says Suspected AI-Powered Cyberattack on Customs Travel Declaration Site May Have Exposed 860,000 Users&#39; Data</news:title>
     </news:news>
   </url>
 </urlset>

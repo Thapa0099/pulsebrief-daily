@@ -608,6 +608,27 @@
       }
     ]
   },
+  "assets/images/china-draft-artificial-intelligence-law-81-articles-npc-first-review-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/china-draft-artificial-intelligence-law-81-articles-npc-first-review-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/china-draft-artificial-intelligence-law-81-articles-npc-first-review-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/china-draft-artificial-intelligence-law-81-articles-npc-first-review-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/clint-eastwood-dies-aged-96-dirty-harry-unforgiven.jpg": {
     "width": 1280,
     "height": 720,
@@ -2288,6 +2309,27 @@
       }
     ]
   },
+  "assets/images/microsoft-india-2027-voice-first-multilingual-ai-agents-puneet-chandok.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/microsoft-india-2027-voice-first-multilingual-ai-agents-puneet-chandok-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/microsoft-india-2027-voice-first-multilingual-ai-agents-puneet-chandok-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/microsoft-india-2027-voice-first-multilingual-ai-agents-puneet-chandok-1200w.webp"
+      }
+    ]
+  },
   "assets/images/milwaukee-bucks-fire-general-manager-jon-horst-salary-cap-punishment.jpg": {
     "width": 1280,
     "height": 720,
@@ -2876,6 +2918,27 @@
       }
     ]
   },
+  "assets/images/openai-codex-cloud-iphone-ipad-live-app-previews-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/openai-codex-cloud-iphone-ipad-live-app-previews-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/openai-codex-cloud-iphone-ipad-live-app-previews-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/openai-codex-cloud-iphone-ipad-live-app-previews-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/openai-eight-manuscripts-full-birch-swinnerton-dyer-abelian-varieties-claim.jpg": {
     "width": 1280,
     "height": 720,
@@ -3125,6 +3188,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/reflection-ai-beam-1-0-inference-four-nvidia-b300-gpus-2026-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/robbyant-ant-group-6-billion-yuan-first-funding-round-robotics-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/robbyant-ant-group-6-billion-yuan-first-funding-round-robotics-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/robbyant-ant-group-6-billion-yuan-first-funding-round-robotics-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/robbyant-ant-group-6-billion-yuan-first-funding-round-robotics-2026-1200w.webp"
       }
     ]
   },
@@ -3503,6 +3587,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/taylor-swift-noah-kahan-lady-gaga-oscar-shortlist-best-original-song-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/tencent-hunyuan-hypa-coding-agents-robot-control-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/tencent-hunyuan-hypa-coding-agents-robot-control-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/tencent-hunyuan-hypa-coding-agents-robot-control-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/tencent-hunyuan-hypa-coding-agents-robot-control-2026-1200w.webp"
       }
     ]
   },

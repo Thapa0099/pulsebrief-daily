@@ -1,5 +1,663 @@
 [
   {
+    "slug": "neepco-graduate-diploma-trade-apprentice-recruitment-2026-27",
+    "title": "NEEPCO Graduate, Technician and Trade Apprentice Recruitment 2026-27 - 140 Posts",
+    "company": "North Eastern Electric Power Corporation Limited (NEEPCO)",
+    "jobCategory": "Engineering Jobs",
+    "advtNo": "NEEPCO/TM/02",
+    "location": "North East India",
+    "vacancies": "140",
+    "qualification": "Engineering degree, engineering diploma, non-engineering bachelor's degree, or ITI in the relevant trade; applicants must be residents of North East India.",
+    "shortQualification": "an engineering degree or diploma, a non-engineering degree, or a relevant ITI, depending on the post",
+    "type": "OTHER",
+    "typeLabel": "Apprenticeship · One Year",
+    "applyMode": "Online",
+    "lastDate": "02 January 2027",
+    "lastDateIso": "2027-01-02",
+    "applyUrl": "https://nats.education.gov.in/",
+    "orgSite": "https://www.neepco.co.in/",
+    "summary": "North Eastern Electric Power Corporation Limited (NEEPCO) is accepting online applications for 140 one-year apprenticeship seats at its power stations and offices in North East India. Residents of the region can apply through the NATS or NAPS portal until 02 January 2027.",
+    "about": [
+      "NEEPCO, a Miniratna Category-I central public sector enterprise under the Ministry of Power and a wholly owned subsidiary of NTPC, plans, designs and executes hydro, thermal and solar power projects.",
+      "Under Advertisement No. NEEPCO/TM/02 dated 24 December 2026, the corporation proposes to engage 140 apprentices for FY 2026-27 under the Apprentices Act, 1961. Training lasts one year and takes place at plants and projects in Assam, Tripura, Nagaland, Arunachal Pradesh and Mizoram, as well as the Corporate Office in Shillong, Meghalaya.",
+      "Each location and stream has its own Advertisement ID or Opportunity Code. Applicants should check the official advertisement for the codes available at their preferred training location."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Apprentice Category",
+        "Stream / Trade",
+        "Seats",
+        "Monthly Stipend"
+      ],
+      "rows": [
+        [
+          "Graduate Apprentice (Engineering or Technology)",
+          "Electrical/Mechanical, Civil, IT",
+          "62",
+          "₹18,000"
+        ],
+        [
+          "Technician Apprentice (Diploma in Engineering or Technology)",
+          "Electrical/Mechanical, Civil, IT",
+          "25",
+          "₹15,000"
+        ],
+        [
+          "Graduate Apprentice (General Streams)",
+          "B.A., B.Sc., B.Com. or equivalent",
+          "21",
+          "₹15,000"
+        ],
+        [
+          "Trade Apprentice",
+          "Electrician, Fitter, Lineman, Plumber",
+          "32",
+          "₹14,877"
+        ],
+        [
+          "Total",
+          "All categories",
+          "140",
+          "—"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Candidates must be residents of North East India. The notification states that online registration requires an Aadhaar card (compulsory) / PAN card / Voter ID card / passport.",
+      "Graduate engineering apprentices need a degree in Engineering or Technology from a statutory university or an institution empowered by an Act of Parliament.",
+      "Technician apprentices need an engineering or technology diploma granted by a State Council or Board of Technical Education or a university, or a diploma recognised as equivalent by the State or Central Government.",
+      "Engineering graduates and diploma holders must have completed their course not before 31 March 2025, with at least 40% marks.",
+      "Non-engineering graduate apprentices need a bachelor's degree of at least three years in a subject other than engineering or technology, or an equivalent graduate examination of a professional body recognised by the Central Government. The course must have been completed not before 31 March 2025, with at least 35% marks.",
+      "ITI trade apprentices must have completed the relevant ITI course. The advertised entry qualifications are 10th pass with ITI for Electrician and Plumber trades and 8th pass with ITI for Lineman.",
+      "Candidates who have already undergone apprenticeship training for one year or more are not eligible. Candidates still studying or waiting for their final result should not apply."
+    ],
+    "ageLimit": [
+      "Minimum 18 years; maximum 28 years as on 01 September 2025.",
+      "Age relaxation for SC, ST, OBC, persons with disabilities and ex-servicemen applies as per Government of India rules."
+    ],
+    "payAndTenure": [
+      "Graduate engineering apprentices: ₹18,000 per month.",
+      "Technician and non-engineering graduate apprentices: ₹15,000 per month.",
+      "Trade apprentices: ₹14,877 per month.",
+      "Training period is one year. No TA/DA is paid for reporting for training, and bank account details must be Aadhaar-seeded."
+    ],
+    "salaryLd": {
+      "@type": "MonetaryAmount",
+      "currency": "INR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 14877,
+        "maxValue": 18000,
+        "unitText": "MONTH"
+      }
+    },
+    "selectionProcess": [
+      "Eligible candidates are drawn from the apprenticeship portal databases.",
+      "Selection is based on merit according to marks secured in the relevant course.",
+      "First preference goes to candidates from the state where the power station is located. Remaining seats are filled on merit from candidates domiciled in other North Eastern states.",
+      "The selected list will be published on the NEEPCO website, and call letters will be sent only to registered email addresses."
+    ],
+    "applicationFee": [
+      "No application fee."
+    ],
+    "howToApply": [
+      "Graduate and diploma candidates: register on the NATS 2.0 portal, obtain an enrolment ID, log in, search for NEEPCO and apply against the specific Advertisement ID and stream.",
+      "Candidates holding both a B.Tech and a diploma who apply for a technician seat must register on NATS as diploma holders only.",
+      "ITI candidates: register as a candidate on the NAPS portal at www.apprenticeshipindia.gov.in, log in, search for the NEEPCO Opportunity Code and apply for the chosen trade.",
+      "Upload clear academic documents showing percentage, CGPA or marks, along with age proof and category certificates. ITI candidates must also upload the ITI pass certificate and all semester marksheets.",
+      "Applications that do not refer to a specific Advertisement ID or Opportunity Code will not be considered."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Date",
+          "24 December 2026"
+        ],
+        [
+          "Last Date to Apply (NATS / NAPS)",
+          "02 January 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "NEEPCO Advertisement No. NEEPCO/TM/02",
+        "url": "https://neepco.co.in/neepco/sites/default/files/2026-12/appadvtneepcotm02_241226_0.pdf"
+      },
+      {
+        "label": "Apply Online – NATS 2.0",
+        "detail": "For graduate and diploma apprentices",
+        "url": "https://nats.education.gov.in/"
+      },
+      {
+        "label": "Apply Online – NAPS",
+        "detail": "For ITI trade apprentices",
+        "url": "https://www.apprenticeshipindia.gov.in/"
+      },
+      {
+        "label": "NEEPCO Official Website",
+        "detail": "Updates and list of selected candidates",
+        "url": "https://www.neepco.co.in/"
+      }
+    ],
+    "sector": "govt",
+    "category": "Engineering Jobs",
+    "postedDate": "2026-12-29",
+    "verifiedAt": "2026-12-29T12:19:17+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "official": true,
+    "country": "IN",
+    "requirements": [
+      "Candidates must be residents of North East India. The notification states that online registration requires an Aadhaar card (compulsory) / PAN card / Voter ID card / passport.",
+      "Graduate engineering apprentices need a degree in Engineering or Technology from a statutory university or an institution empowered by an Act of Parliament.",
+      "Technician apprentices need an engineering or technology diploma granted by a State Council or Board of Technical Education or a university, or a diploma recognised as equivalent by the State or Central Government.",
+      "Engineering graduates and diploma holders must have completed their course not before 31 March 2025, with at least 40% marks.",
+      "Non-engineering graduate apprentices need a bachelor's degree of at least three years in a subject other than engineering or technology, or an equivalent graduate examination of a professional body recognised by the Central Government. The course must have been completed not before 31 March 2025, with at least 35% marks.",
+      "ITI trade apprentices must have completed the relevant ITI course. The advertised entry qualifications are 10th pass with ITI for Electrician and Plumber trades and 8th pass with ITI for Lineman.",
+      "Candidates who have already undergone apprenticeship training for one year or more are not eligible. Candidates still studying or waiting for their final result should not apply."
+    ]
+  },
+  {
+    "slug": "rims-imphal-associate-professor-orthopaedics-recruitment-2027",
+    "title": "RIMS Imphal Associate Professor Orthopaedics Recruitment 2027 - 1 Post",
+    "company": "Regional Institute of Medical Sciences (RIMS), Imphal",
+    "jobCategory": "Teaching Jobs",
+    "advtNo": "GEN/APPT/REG(GrpA)/5/2026-EST Sec I/12006/2026",
+    "location": "Imphal, Manipur",
+    "state": "Manipur",
+    "vacancies": "1",
+    "qualification": "M.S. (Orthopaedics) with five years of teaching or research experience as Assistant Professor or Lecturer in Orthopaedics in a recognised medical college.",
+    "shortQualification": "an M.S. in Orthopaedics with five years of relevant teaching or research experience",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time",
+    "applyMode": "Online",
+    "startDate": "01 January 2027",
+    "lastDate": "20 January 2027",
+    "lastDateIso": "2027-01-20",
+    "applyUrl": "https://www.rims.edu.in/",
+    "orgSite": "https://www.rims.edu.in/",
+    "summary": "Regional Institute of Medical Sciences (RIMS), Imphal invites online applications for 1 unreserved Associate Professor post in its Department of Orthopaedics. Applications open on 01 January 2027 and close at 4:30 PM on 20 January 2027.",
+    "about": [
+      "The Regional Institute of Medical Sciences, Imphal, has advertised an appointment to the post of Associate Professor in the Department of Orthopaedics.",
+      "Only online applications will be accepted. The application link will be available on the RIMS website during the application window, and any amendment will also be published there."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Reservation",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Associate Professor, Department of Orthopaedics",
+          "1",
+          "Unreserved (UR)",
+          "RIMS, Imphal"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Essential qualification: M.S. (Orthopaedics).",
+      "Experience: five years as Assistant Professor or Lecturer in Orthopaedics in a recognised medical college.",
+      "Desirable: a minimum of four research publications, as described in the notification's reference to index, Index Medicus or national journals.",
+      "Essential qualifications and experience will be assessed as on the closing date for applications."
+    ],
+    "ageLimit": [
+      "Not more than 45 years as on 20 January 2027.",
+      "Relaxation: 5 years for government employees and 10 years for PwD candidates.",
+      "No age relaxation is available to OBC, SC or ST candidates because the post is unreserved.",
+      "Only the date of birth recorded in the matriculation or secondary examination certificate will be accepted."
+    ],
+    "payAndTenure": [
+      "Pay Level 13, Cell 1 of the 7th CPC."
+    ],
+    "selectionProcess": [
+      "Scrutiny of applications and shortlisting by RIMS.",
+      "Interview; the date, time and venue will be announced on the RIMS website.",
+      "Document verification and final selection by the Institute."
+    ],
+    "applicationFee": [
+      "₹1,000, payable online and non-refundable unless the recruitment is cancelled.",
+      "PwD candidates are exempt from the application fee."
+    ],
+    "howToApply": [
+      "Use the online application link that RIMS provides on its official website, www.rims.edu.in, between 01 January 2027 and 20 January 2027.",
+      "Upload self-attested copies of the date of birth certificate, educational qualification certificates, and experience and research publication records.",
+      "Candidates working in government or semi-government departments, PSUs or autonomous institutions should submit a No Objection Certificate where possible, or proof of having applied for one. The NOC is mandatory at the time of interview.",
+      "Pay the prescribed fee before submitting. Incomplete applications and applications without the fee will be rejected."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Online Application Starts",
+          "01 January 2027"
+        ],
+        [
+          "Last Date to Apply",
+          "20 January 2027, 4:30 PM"
+        ],
+        [
+          "Interview",
+          "To be announced on the RIMS website"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "RIMS Imphal advertisement for Associate Professor in Orthopaedics",
+        "url": "https://www.rims.edu.in/wp-content/uploads/Advt-Assoc-Prof-24-12-2026.pdf"
+      },
+      {
+        "label": "RIMS Official Website",
+        "detail": "Online application link will be available here from 01 January 2027",
+        "url": "https://www.rims.edu.in/"
+      }
+    ],
+    "sector": "govt",
+    "category": "Teaching Jobs",
+    "postedDate": "2026-12-29",
+    "verifiedAt": "2026-12-29T12:19:17+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "official": true,
+    "country": "IN",
+    "requirements": [
+      "Essential qualification: M.S. (Orthopaedics).",
+      "Experience: five years as Assistant Professor or Lecturer in Orthopaedics in a recognised medical college.",
+      "Desirable: a minimum of four research publications, as described in the notification's reference to index, Index Medicus or national journals.",
+      "Essential qualifications and experience will be assessed as on the closing date for applications."
+    ]
+  },
+  {
+    "slug": "apmdc-assistant-manager-mining-mangampet-recruitment-2026",
+    "title": "APMDC Assistant Manager (Mining) Contract Recruitment 2026 - 1 Post",
+    "company": "The Andhra Pradesh Mineral Development Corporation Limited (APMDC)",
+    "jobCategory": "State Govt Jobs",
+    "advtNo": "APMDC-13/13/2026-DWTRL-APMDC I/5291120/2026",
+    "location": "Mangampet, Annamayya District, Andhra Pradesh",
+    "state": "Andhra Pradesh",
+    "vacancies": "1",
+    "qualification": "Degree in Mining Engineering, a Second Class Mine Manager's (Restricted) Certificate from DGMS, and five years of experience in metalliferous mines.",
+    "shortQualification": "a degree in Mining Engineering, a Second Class Mine Manager's certificate, and five years of mining experience",
+    "type": "CONTRACTOR",
+    "typeLabel": "Contractual · Three Years",
+    "applyMode": "Offline",
+    "lastDate": "11 January 2027",
+    "lastDateIso": "2027-01-11",
+    "applyUrl": "https://apmdc.ap.gov.in/index.php/careers",
+    "orgSite": "https://apmdc.ap.gov.in/index.php/careers",
+    "summary": "Andhra Pradesh Mineral Development Corporation Limited (APMDC) invites applications for 1 contractual Assistant Manager (Mining) post at its Barytes Project in Mangampet. Applications must reach the corporation by post or email by 11 January 2027.",
+    "about": [
+      "APMDC, a Government of Andhra Pradesh undertaking, issued this employment notification on 24 December 2026 for the Barytes Project at Mangampet in Annamayya District.",
+      "The selected candidate will be responsible for production and operational safety in shifts, statutory duties under the Metalliferous Mines Regulations, 1961, and monitoring of mining operations. The candidate may be transferred to any APMDC project or office."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location",
+        "Nature of Appointment"
+      ],
+      "rows": [
+        [
+          "Assistant Manager (Mining)",
+          "1",
+          "Barytes Project, Mangampet, Annamayya District",
+          "Contract"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Degree in Mining Engineering from a recognised university.",
+      "Second Class Mine Manager's (Restricted) Certificate issued by the Directorate General of Mines Safety (DGMS) under the Metalliferous Mines Regulations, 1961.",
+      "Five years of experience in metalliferous mines.",
+      "Good knowledge of Microsoft Suite and MS Projects, along with knowledge of land acquisition and the process of obtaining mining-related approvals."
+    ],
+    "ageLimit": [
+      "Not more than 40 years as on 25 December 2026.",
+      "Age may be relaxed by up to two years for exceptionally suitable candidates."
+    ],
+    "payAndTenure": [
+      "Consolidated remuneration of ₹65,000 per month.",
+      "Contract for an initial period of three years, which may be extended based on the corporation's requirements."
+    ],
+    "salaryLd": {
+      "@type": "MonetaryAmount",
+      "currency": "INR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 65000,
+        "maxValue": 65000,
+        "unitText": "MONTH"
+      }
+    },
+    "selectionProcess": [
+      "Shortlisting of applications.",
+      "Interview; selection is based on marks awarded by the interview panel.",
+      "No TA/DA is provided for attending the interview."
+    ],
+    "howToApply": [
+      "Download the prescribed application format from the APMDC careers page and fill in every column, writing \"NA\" where a column does not apply.",
+      "Enclose a copy of your resume and self-attested copies of all certificates.",
+      "Send the signed application by post or email to hrd.recruitments@apmdc.in.",
+      "The application must reach APMDC by 5:00 PM on 11 January 2027. Applications received later will not be accepted even if they were posted before the last date."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "24 December 2026"
+        ],
+        [
+          "Age Cut-off Date",
+          "25 December 2026"
+        ],
+        [
+          "Last Date for Receipt of Applications",
+          "11 January 2027, 5:00 PM"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "APMDC employment notification dated 24 December 2026",
+        "url": "https://apmdc.ap.gov.in/wp-content/uploads/2026/12/6b2cedf323df1c5bc74fefa7.pdf"
+      },
+      {
+        "label": "APMDC Official Careers Page",
+        "detail": "Prescribed application format and recruitment updates",
+        "url": "https://apmdc.ap.gov.in/index.php/careers"
+      }
+    ],
+    "sector": "govt",
+    "category": "State Govt Jobs",
+    "postedDate": "2026-12-29",
+    "verifiedAt": "2026-12-29T12:19:17+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "official": true,
+    "country": "IN",
+    "requirements": [
+      "Degree in Mining Engineering from a recognised university.",
+      "Second Class Mine Manager's (Restricted) Certificate issued by the Directorate General of Mines Safety (DGMS) under the Metalliferous Mines Regulations, 1961.",
+      "Five years of experience in metalliferous mines.",
+      "Good knowledge of Microsoft Suite and MS Projects, along with knowledge of land acquisition and the process of obtaining mining-related approvals."
+    ]
+  },
+  {
+    "slug": "aiims-nagpur-bio-medical-engineer-contract-recruitment-2026",
+    "title": "AIIMS Nagpur Bio Medical Engineer Contract Recruitment 2026 - 1 Post",
+    "company": "All India Institute of Medical Sciences (AIIMS), Nagpur",
+    "jobCategory": "Engineering Jobs",
+    "advtNo": "AIIMS/NGP/Admin/Contract/2026/15/3892",
+    "location": "Nagpur, Maharashtra",
+    "state": "Maharashtra",
+    "vacancies": "1",
+    "qualification": "B.E./B.Tech in Biomedical Engineering or equivalent, with at least 2 years of experience in biomedical equipment maintenance and management.",
+    "shortQualification": "a B.E. or B.Tech in Biomedical Engineering or an equivalent qualification, with two years of relevant experience",
+    "type": "CONTRACTOR",
+    "typeLabel": "Contractual · 11 Months",
+    "applyMode": "Online",
+    "lastDate": "27 January 2027",
+    "lastDateIso": "2027-01-27",
+    "applyUrl": "https://aiimsnagpur.edu.in/recruitment",
+    "orgSite": "https://aiimsnagpur.edu.in/recruitment",
+    "summary": "AIIMS Nagpur invites applications for 1 contractual Bio Medical Engineer post for an 11-month term. Eligible engineers must submit the Google Form specified in the official notification by 27 January 2027 at 5:30 PM.",
+    "about": [
+      "The All India Institute of Medical Sciences, Nagpur, an autonomous institute under the Pradhan Mantri Swasthya Suraksha Yojana, Government of India, issued this notice on 28 December 2026.",
+      "The post involves maintaining and repairing biomedical equipment. It is a purely contractual engagement that does not lead to regular employment."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Category",
+        "Contract Period"
+      ],
+      "rows": [
+        [
+          "Bio Medical Engineer",
+          "1",
+          "UR",
+          "11 months"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Bachelor's degree (B.E./B.Tech) in Biomedical Engineering or an equivalent qualification from a recognised university or institute.",
+      "At least two years of experience in maintenance and repair of biomedical equipment, preventive maintenance, equipment management, calibration and coordination with service vendors.",
+      "Hands-on experience with equipment such as ventilators, ECG machines, monitors, MRI and CT scanners, and the ability to train healthcare staff in operating medical equipment.",
+      "Qualifications will be counted as on the last date of submission."
+    ],
+    "ageLimit": [
+      "Age between 21 and 35 years, counted as completed age in years on the last date of submission."
+    ],
+    "payAndTenure": [
+      "Remuneration listed in the notification: ₹55,000, on a consolidated basis as determined by the competent authority.",
+      "The contract runs for 11 months or until regular appointments are made, whichever is earlier, and may be extended depending on requirements and performance.",
+      "The appointment is whole-time, and private practice is not permitted."
+    ],
+    "selectionProcess": [
+      "Shortlisting based on educational qualification and relevant experience; a screening test may be held if many applications are received.",
+      "Scrutiny of applications and verification of documents.",
+      "Interview at AIIMS Nagpur or another venue or mode decided by the Executive Director. Candidates must secure the minimum qualifying marks set by the Selection Committee.",
+      "Appointment is subject to medical fitness."
+    ],
+    "applicationFee": [
+      "General / OBC / EWS: ₹1,000, non-refundable, payable through NEFT to the account given in the official notification.",
+      "PwD / SC / ST: exempted."
+    ],
+    "howToApply": [
+      "Read the official notification available on the AIIMS Nagpur recruitment page.",
+      "Unless exempted, pay the application fee through NEFT using the bank details in the notification and keep the payment receipt.",
+      "Submit the application, payment receipt and copies of relevant certificates through the Google Form named in the official notification.",
+      "The form must reach AIIMS Nagpur by 5:30 PM on 27 January 2027. Government and autonomous-body employees must produce a No Objection Certificate at the interview."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "28 December 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "27 January 2027, 5:30 PM"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "AIIMS Nagpur notice dated 28 December 2026",
+        "url": "https://aiimsnagpur.edu.in/upload/recruitment/Advt_Biomedical_Engineer_28122026.pdf"
+      },
+      {
+        "label": "AIIMS Nagpur Official Recruitment Portal",
+        "detail": "Advertisement and recruitment updates; apply through the form named in the notice",
+        "url": "https://aiimsnagpur.edu.in/recruitment"
+      }
+    ],
+    "sector": "govt",
+    "category": "Engineering Jobs",
+    "postedDate": "2026-12-29",
+    "verifiedAt": "2026-12-29T12:19:17+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "official": true,
+    "country": "IN",
+    "requirements": [
+      "Bachelor's degree (B.E./B.Tech) in Biomedical Engineering or an equivalent qualification from a recognised university or institute.",
+      "At least two years of experience in maintenance and repair of biomedical equipment, preventive maintenance, equipment management, calibration and coordination with service vendors.",
+      "Hands-on experience with equipment such as ventilators, ECG machines, monitors, MRI and CT scanners, and the ability to train healthcare staff in operating medical equipment.",
+      "Qualifications will be counted as on the last date of submission."
+    ]
+  },
+  {
+    "slug": "sainik-school-kapurthala-tgt-ldc-pem-cum-matron-recruitment-2027",
+    "title": "Sainik School Kapurthala TGT, LDC and PEM Cum Matron Recruitment 2027 - 6 Posts",
+    "company": "Sainik School Kapurthala",
+    "jobCategory": "Teaching Jobs",
+    "location": "Kapurthala, Punjab",
+    "state": "Punjab",
+    "vacancies": "6",
+    "qualification": "Graduate or postgraduate degree with B.Ed. and TET/CTET for TGT; matriculation with typing for LDC; physical education qualification for PEM Cum Matron.",
+    "shortQualification": "a degree with B.Ed. and a teacher eligibility test, matriculation, or a physical education qualification, depending on the post",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time · Regular and Contractual",
+    "applyMode": "Offline",
+    "lastDate": "11 January 2027",
+    "lastDateIso": "2027-01-11",
+    "applyUrl": "https://www.sskapurthala.com/",
+    "orgSite": "https://www.sskapurthala.com/",
+    "summary": "Sainik School Kapurthala, Punjab invites offline applications for 6 posts: four Trained Graduate Teachers, one Lower Division Clerk and one Physical Education Master Cum Matron. Applications must reach the school by 11 January 2027.",
+    "about": [
+      "Sainik School Kapurthala is a CBSE-affiliated school under the Sainik Schools Society, Ministry of Defence. Its Principal issued this recruitment notice on 03 December 2026.",
+      "The teaching TGT posts and the LDC post are regular appointments made on an all-India transferable basis. The PEM Cum Matron post is contractual for 11 months."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Reservation",
+        "Nature of Appointment"
+      ],
+      "rows": [
+        [
+          "TGT (Mathematics)",
+          "1",
+          "OBC",
+          "Regular"
+        ],
+        [
+          "TGT (Hindi)",
+          "1",
+          "SC",
+          "Regular"
+        ],
+        [
+          "TGT (English)",
+          "2",
+          "1 OBC, 1 SC",
+          "Regular"
+        ],
+        [
+          "Lower Division Clerk (LDC)",
+          "1",
+          "UR",
+          "Regular"
+        ],
+        [
+          "PEM Cum Matron",
+          "1",
+          "UR",
+          "Contractual"
+        ],
+        [
+          "Total",
+          "6",
+          "—",
+          "—"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Only Indian nationals can apply.",
+      "TGT: graduate or postgraduate degree from a recognised university with at least 50% marks in either graduation or postgraduation in the relevant subject (Mathematics, Hindi or English), a B.Ed. from an NCTE-recognised institution, and a pass in TET/CTET.",
+      "LDC: matriculation and a typing speed of at least 40 words per minute. Shorthand and the ability to correspond in English are additional qualifications; graduates and computer-qualified candidates are preferred.",
+      "PEM Cum Matron: a four-year Bachelor of Physical Education (B.P.Ed), or a three-year graduation plus a one-year B.P.Ed diploma, or a B.Sc. in Physical Education, Health Education and Sports plus a one-year B.P.Ed diploma."
+    ],
+    "ageLimit": [
+      "TGT and PEM Cum Matron: 21 to 35 years.",
+      "LDC: 18 to 50 years.",
+      "Age relaxation as per government rules."
+    ],
+    "payAndTenure": [
+      "TGT: Pay Level 7, Cell 1, starting at ₹44,900, plus applicable DA, transport allowance, rent-free accommodation and medical allowance as applicable.",
+      "LDC: Pay Level 2, Cell 1, starting at ₹19,900, plus applicable DA, transport allowance, rent-free accommodation and medical allowance as applicable.",
+      "PEM Cum Matron: ₹40,000 per month consolidated, initially for 11 months, extendable up to three years subject to periodic review.",
+      "Salary during summer and winter vacations is restricted for contractual teaching staff and during the first six months of regular appointment. One month's salary of contractual staff is retained as a security deposit."
+    ],
+    "selectionProcess": [
+      "Shortlisting of eligible candidates; the shortlist and written test date will be posted on the school website and communicated by email.",
+      "Written test.",
+      "Skill or practical test for candidates shortlisted on the basis of the written test.",
+      "Document verification; candidates must produce original certificates during the selection process."
+    ],
+    "applicationFee": [
+      "General / OBC: ₹500.",
+      "SC / ST: ₹250.",
+      "Fee is to be paid by non-refundable demand draft in favour of \"Sainik School Fund Account\"."
+    ],
+    "howToApply": [
+      "Download the prescribed application form from the Sainik School Kapurthala website.",
+      "Clearly state the post applied for and provide a valid email address in capital letters, a mobile number and an alternate mobile number.",
+      "Attach attested copies of testimonials and the demand draft.",
+      "Ensure the application reaches the Principal, Sainik School, Kapurthala, Punjab - 144 601 by 11 January 2027. Late applications will not be accepted."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "03 December 2026"
+        ],
+        [
+          "Last Date for Receipt of Applications",
+          "11 January 2027"
+        ],
+        [
+          "Written Test",
+          "To be announced on the school website"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Sainik School Kapurthala recruitment notice dated 03 December 2026",
+        "url": "https://sskapurthala.com/assets/Docu/news-event/GCP1.pdf"
+      },
+      {
+        "label": "Sainik School Kapurthala Official Website",
+        "detail": "Download the prescribed application form",
+        "url": "https://www.sskapurthala.com/"
+      }
+    ],
+    "sector": "govt",
+    "category": "Teaching Jobs",
+    "postedDate": "2026-12-29",
+    "verifiedAt": "2026-12-29T12:19:17+05:30",
+    "verifiedLabel": "Verified on 29 Dec 2026 (IST)",
+    "official": true,
+    "country": "IN",
+    "requirements": [
+      "Only Indian nationals can apply.",
+      "TGT: graduate or postgraduate degree from a recognised university with at least 50% marks in either graduation or postgraduation in the relevant subject (Mathematics, Hindi or English), a B.Ed. from an NCTE-recognised institution, and a pass in TET/CTET.",
+      "LDC: matriculation and a typing speed of at least 40 words per minute. Shorthand and the ability to correspond in English are additional qualifications; graduates and computer-qualified candidates are preferred.",
+      "PEM Cum Matron: a four-year Bachelor of Physical Education (B.P.Ed), or a three-year graduation plus a one-year B.P.Ed diploma, or a B.Sc. in Physical Education, Health Education and Sports plus a one-year B.P.Ed diploma."
+    ]
+  },
+  {
     "slug": "jkssb-constable-telecommunication-photographer-advt-17-2026-recruitment",
     "title": "JKSSB Constable (Telecommunication & Photographer) Recruitment 2026 — 187 Posts",
     "company": "Jammu and Kashmir Services Selection Board (JKSSB)",
