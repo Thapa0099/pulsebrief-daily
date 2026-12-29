@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/sand-ai-magi-2-482b-open-weights-video-audio-model-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:15:00+05:30</news:publication_date>
+      <news:title>Sand.ai Releases Weights of MAGI-2, a 482-Billion-Parameter Video-and-Audio Model Under a Non-Commercial License</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/aws-bedrock-managed-agents-openai-codex-preview-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:15:00+05:30</news:publication_date>
+      <news:title>AWS Previews Codex-Powered OpenAI Managed Agents on Amazon Bedrock With Zero Separate Preview Fee</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/reflection-ai-beam-1-0-inference-four-nvidia-b300-gpus-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:15:00+05:30</news:publication_date>
+      <news:title>Reflection AI Cuts Beam 1.0 Hardware Footprint in Half, Serving 1-Million-Token Context on Four Nvidia B300 GPUs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:15:00+05:30</news:publication_date>
+      <news:title>Harvard Medical School Study in Science Finds AI Chatbots Abandon Safe Medical Advice in 83% of Conversations Under Patient Pushback</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/databricks-4-billion-funding-236-billion-valuation-8-billion-run-rate-2026/</loc>
     <news:news>
       <news:publication>
@@ -439,61 +483,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T06:35:10+05:30</news:publication_date>
       <news:title>South Korea Says Suspected AI-Powered Cyberattack on Customs Travel Declaration Site May Have Exposed 860,000 Users&#39; Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-ai-hiring-2026-863-live-roles-bengaluru-42-percent-share/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T00:30:00+05:30</news:publication_date>
-      <news:title>India&#39;s AI Hiring Snapshot 2026: 863 Live Roles Across 236 Employers Show Bengaluru Taking 42% Share as Infosys, Amazon, and TCS Lead</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/north-korea-hackers-facestealer-400m-crypto-theft-chatgpt-claude-gemini-grok/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T00:30:00+05:30</news:publication_date>
-      <news:title>North Korean Hackers Used ChatGPT, Claude, Gemini, and Grok Across $400 Million &#39;FaceStealer&#39; Crypto Theft Ring, WSJ Reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/nvidia-dory-2-0-4b-looped-language-model-aime25-94-6-open-weights/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T00:30:00+05:30</news:publication_date>
-      <news:title>NVIDIA Nemotron Labs Releases Dory 2.0 4B, a Looped Open Model Pushing AIME25 From 74.8% to 94.6% From a Single Checkpoint</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/ibm-salesforce-enterprise-ai-reckoning-2027-token-spend-surge/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T00:30:00+05:30</news:publication_date>
-      <news:title>IBM and Salesforce Signal an Enterprise AI Reckoning in 2027 as Token Costs Are Projected to Jump 49%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/bbva-bans-sharing-bank-passwords-with-ai-agents-february-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T00:30:00+05:30</news:publication_date>
-      <news:title>BBVA Prohibits Customers From Sharing Bank Passwords With AI Agents Starting February 2027 as Autonomous Login Tools Expand</news:title>
     </news:news>
   </url>
 </urlset>

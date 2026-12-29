@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/engineering-jobs/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/hubs/indian-engineering-recruitment/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -101,6 +101,30 @@
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/sand-ai-magi-2-482b-open-weights-video-audio-model-2026/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/aws-bedrock-managed-agents-openai-codex-preview-2026/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/reflection-ai-beam-1-0-inference-four-nvidia-b300-gpus-2026/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/articles/databricks-4-billion-funding-236-billion-valuation-8-billion-run-rate-2026/</loc>
@@ -754,6 +778,18 @@
     <loc>https://pulsebriefdaily.com/articles/lava-shark-3-5g-launched-india-13999-vayu-ai/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/jkssb-constable-telecommunication-photographer-advt-17-2026-recruitment/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/bpbcc-junior-engineer-civil-12-posts-amended-recruitment-2026/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>

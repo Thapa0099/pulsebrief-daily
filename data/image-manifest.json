@@ -482,6 +482,27 @@
       }
     ]
   },
+  "assets/images/aws-bedrock-managed-agents-openai-codex-preview-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/aws-bedrock-managed-agents-openai-codex-preview-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/aws-bedrock-managed-agents-openai-codex-preview-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/aws-bedrock-managed-agents-openai-codex-preview-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/bbva-bans-sharing-bank-passwords-with-ai-agents-february-2027.jpg": {
     "width": 1280,
     "height": 720,
@@ -1067,6 +1088,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/grammarly-superhuman-settles-expert-review-ai-lawsuit-authors-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026-1200w.webp"
       }
     ]
   },
@@ -3065,6 +3107,27 @@
       }
     ]
   },
+  "assets/images/reflection-ai-beam-1-0-inference-four-nvidia-b300-gpus-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/reflection-ai-beam-1-0-inference-four-nvidia-b300-gpus-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/reflection-ai-beam-1-0-inference-four-nvidia-b300-gpus-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/reflection-ai-beam-1-0-inference-four-nvidia-b300-gpus-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/roberto-martinez-named-usmnt-head-coach-through-2030-world-cup.jpg": {
     "width": 1280,
     "height": 720,
@@ -3083,6 +3146,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/roberto-martinez-named-usmnt-head-coach-through-2030-world-cup-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/sand-ai-magi-2-482b-open-weights-video-audio-model-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/sand-ai-magi-2-482b-open-weights-video-audio-model-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/sand-ai-magi-2-482b-open-weights-video-audio-model-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/sand-ai-magi-2-482b-open-weights-video-audio-model-2026-1200w.webp"
       }
     ]
   },

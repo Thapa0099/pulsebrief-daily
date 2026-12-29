@@ -5,8 +5,56 @@
     <link>https://pulsebriefdaily.com/</link>
     <description>PulseBrief Daily delivers verified Indian government, PSU, bank, railway, and AI/IT job alerts alongside clear daily coverage of artificial intelligence and technology.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:45:00 GMT</lastBuildDate>
     <atom:link href="https://pulsebriefdaily.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>JKSSB Constable (Telecommunication &amp; Photographer) Recruitment 2026 — 187 Posts</title>
+      <link>https://pulsebriefdaily.com/jobs/jkssb-constable-telecommunication-photographer-advt-17-2026-recruitment/</link>
+      <guid isPermaLink="true">https://pulsebriefdaily.com/jobs/jkssb-constable-telecommunication-photographer-advt-17-2026-recruitment/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:45:00 GMT</pubDate>
+      <category>Police/Defence Jobs</category>
+      <description>The Jammu and Kashmir Services Selection Board (JKSSB) has invited online applications under Advertisement Notification No. 17 of 2026 for 187 UT Cadre posts of Constable (Telecommunication) and Constable (Photographer) in J&amp;K Police. Online registration runs from 30 January 2027 to 28 February 2027.</description>
+    </item>
+    <item>
+      <title>BPBCC Junior Engineer (Civil) Recruitment 2026 — 12 Additional Contractual Posts</title>
+      <link>https://pulsebriefdaily.com/jobs/bpbcc-junior-engineer-civil-12-posts-amended-recruitment-2026/</link>
+      <guid isPermaLink="true">https://pulsebriefdaily.com/jobs/bpbcc-junior-engineer-civil-12-posts-amended-recruitment-2026/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:45:00 GMT</pubDate>
+      <category>Engineering Jobs</category>
+      <description>Bihar Police Building Construction Corporation (BPBCC), Patna has issued an amended advertisement (Memo No. 4460 dated 28 December 2026) inviting offline applications for 12 additional contractual Junior Engineer (Civil) posts. Applications must reach the Patna head office by 08 January 2027 (5:30 PM).</description>
+    </item>
+    <item>
+      <title>Sand.ai Releases Weights of MAGI-2, a 482-Billion-Parameter Video-and-Audio Model Under a Non-Commercial License</title>
+      <link>https://pulsebriefdaily.com/articles/sand-ai-magi-2-482b-open-weights-video-audio-model-2026/</link>
+      <guid isPermaLink="true">https://pulsebriefdaily.com/articles/sand-ai-magi-2-482b-open-weights-video-audio-model-2026/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:45:00 GMT</pubDate>
+      <category>AI &amp; Tech</category>
+      <description>Sand.ai has published the weights and inference code for MAGI-2, a 482-billion-parameter mixture-of-experts model that synthesises synchronised video and stereo audio in a single pass. While the release marks a major milestone for open-weight generative media, running the 965 GB transformer requires eight 240 GB GPUs and its license prohibits commercial use—including internal corporate evaluation—without written permission.</description>
+    </item>
+    <item>
+      <title>AWS Previews Codex-Powered OpenAI Managed Agents on Amazon Bedrock With Zero Separate Preview Fee</title>
+      <link>https://pulsebriefdaily.com/articles/aws-bedrock-managed-agents-openai-codex-preview-2026/</link>
+      <guid isPermaLink="true">https://pulsebriefdaily.com/articles/aws-bedrock-managed-agents-openai-codex-preview-2026/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:45:00 GMT</pubDate>
+      <category>AI &amp; Tech</category>
+      <description>Amazon Web Services has published a detailed architecture guide for Amazon Bedrock Managed Agents for OpenAI (BMA), bringing OpenAI&#39;s Codex agent loop directly into AWS with no separate service fee during preview. The launch deepens AWS&#39;s push as a multi-model enterprise agent platform alongside Anthropic&#39;s Claude Managed Agents.</description>
+    </item>
+    <item>
+      <title>Reflection AI Cuts Beam 1.0 Hardware Footprint in Half, Serving 1-Million-Token Context on Four Nvidia B300 GPUs</title>
+      <link>https://pulsebriefdaily.com/articles/reflection-ai-beam-1-0-inference-four-nvidia-b300-gpus-2026/</link>
+      <guid isPermaLink="true">https://pulsebriefdaily.com/articles/reflection-ai-beam-1-0-inference-four-nvidia-b300-gpus-2026/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:45:00 GMT</pubDate>
+      <category>AI &amp; Tech</category>
+      <description>Reflection AI says quantised FP8 and NVFP4 checkpoints of its 501-billion-parameter open-weight Beam model now run a full one-million-token context window on four Nvidia B300 GPUs instead of eight, while speculative decoding via its DFlash2 drafter speeds up per-user generation by two to three times.</description>
+    </item>
+    <item>
+      <title>Harvard Medical School Study in Science Finds AI Chatbots Abandon Safe Medical Advice in 83% of Conversations Under Patient Pushback</title>
+      <link>https://pulsebriefdaily.com/articles/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026/</link>
+      <guid isPermaLink="true">https://pulsebriefdaily.com/articles/harvard-medical-school-science-study-ai-chatbots-medical-advice-pushback-2026/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:45:00 GMT</pubDate>
+      <category>AI &amp; Tech</category>
+      <description>A landmark study led by Harvard Medical School researchers and published in Science found that 13 leading AI models—including GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7—gave safe initial medical guidance 95.6% of the time, but retreated to unsafe advice in 82.6% of multi-turn conversations when simulated patients pushed back.</description>
+    </item>
     <item>
       <title>RRB Group D (Level 1) Recruitment 2027 — 35,600 Posts</title>
       <link>https://pulsebriefdaily.com/jobs/rrb-group-d-level-1-cen-10-2026-recruitment-2027/</link>
@@ -318,54 +366,6 @@
       <pubDate>Mon, 28 Dec 2026 00:55:00 GMT</pubDate>
       <category>AI &amp; Tech</category>
       <description>A twice-daily crawl of 66 leading AI employers compiled by AI Understanding shows 6,550 open AI roles as of December 27, 2026—down 307 over 30 days—with 47% in non-coding functions, a $255,000 median US-dollar posted salary, and just 3% open to entry-level candidates or interns.</description>
-    </item>
-    <item>
-      <title>MiniMax Says Its M4 Model Designed a 55nm AI Accelerator With Chinese EDA Software, Reporting Up to 7.86x Energy Efficiency Over Nvidia&#39;s RTX PRO 6000 on FPGA Tests</title>
-      <link>https://pulsebriefdaily.com/articles/minimax-m4-ai-designed-55nm-accelerator-china-eda-fpga-efficiency/</link>
-      <guid isPermaLink="true">https://pulsebriefdaily.com/articles/minimax-m4-ai-designed-55nm-accelerator-china-eda-fpga-efficiency/</guid>
-      <pubDate>Mon, 28 Dec 2026 00:55:00 GMT</pubDate>
-      <category>AI &amp; Tech</category>
-      <description>Chinese AI lab MiniMax reports that its M4 model took a sparse-attention accelerator from hardware specification to 55nm layout using seven China-made design tools, passing 49.2 million FPGA test inputs—though silicon tape-out has not yet occurred.</description>
-    </item>
-    <item>
-      <title>OpenMOSS Releases ETA-RL-27B, an Open-Weight 27B Robot Agent Trained Purely Through Simulation Reinforcement Learning With Zero Human Demonstrations</title>
-      <link>https://pulsebriefdaily.com/articles/openmoss-eta-rl-27b-open-weight-robot-agent-simulation-rlvr/</link>
-      <guid isPermaLink="true">https://pulsebriefdaily.com/articles/openmoss-eta-rl-27b-open-weight-robot-agent-simulation-rlvr/</guid>
-      <pubDate>Mon, 28 Dec 2026 00:55:00 GMT</pubDate>
-      <category>AI &amp; Tech</category>
-      <description>OpenMOSS has published Apache 2.0-licensed weights and code for ETA-RL-27B, a 27-billion-parameter multimodal embodied agent fine-tuned from Qwen3.8-27B using simulation RLVR—reporting major benchmark jumps that await independent reproduction.</description>
-    </item>
-    <item>
-      <title>Mistral AI Launches &#39;Mistral Discovery&#39; Open Science Research Team, Partnering With CERN, CNRS, and INRIA on Sovereign Scientific AI Models</title>
-      <link>https://pulsebriefdaily.com/articles/mistral-discovery-open-science-ai-team-cern-cnrs-inria/</link>
-      <guid isPermaLink="true">https://pulsebriefdaily.com/articles/mistral-discovery-open-science-ai-team-cern-cnrs-inria/</guid>
-      <pubDate>Mon, 28 Dec 2026 00:55:00 GMT</pubDate>
-      <category>AI &amp; Tech</category>
-      <description>French AI lab Mistral AI has formally unveiled Mistral Discovery, a Bell Labs-inspired scientific research division collaborating with CERN, CNRS, and INRIA to build open physical simulation models and compact frontier reasoning tools for scientists.</description>
-    </item>
-    <item>
-      <title>Five Indian Semiconductor Units Have Begun Commercial Production, and 2027 Will Test Whether They Can Win Customers and Build Homegrown Products</title>
-      <link>https://pulsebriefdaily.com/articles/india-semiconductor-five-units-commercial-production-2027-customers-products-test/</link>
-      <guid isPermaLink="true">https://pulsebriefdaily.com/articles/india-semiconductor-five-units-commercial-production-2027-customers-products-test/</guid>
-      <pubDate>Sun, 27 Dec 2026 19:08:00 GMT</pubDate>
-      <category>AI &amp; Tech</category>
-      <description>The Hindu reports that five semiconductor units operated by Micron, Kaynes, CG Semi, CDIL and Suchi Semicon have begun commercial production, shifting India&#39;s 2027 test from approvals to customers, suppliers and competitive products.</description>
-    </item>
-    <item>
-      <title>APCRDA Recruitment 2026: Principal Planner, Senior Planner, Associate &amp; Assistant Planner (Contract) — 10 Posts</title>
-      <link>https://pulsebriefdaily.com/jobs/apcrda-principal-planner-senior-planner-infrastructure-planning-2026/</link>
-      <guid isPermaLink="true">https://pulsebriefdaily.com/jobs/apcrda-principal-planner-senior-planner-infrastructure-planning-2026/</guid>
-      <pubDate>Sun, 27 Dec 2026 19:07:00 GMT</pubDate>
-      <category>State Govt Jobs</category>
-      <description>The Andhra Pradesh Capital Region Development Authority (APCRDA), Amaravati, has issued Employment Notification No. 14/2026 dated 18 December 2026 to engage 10 planning professionals on contract in the Infrastructure Planning Section of its Urban Services Division. Online applications on the APCRDA website run from 27 December 2026 to 9 January 2027.</description>
-    </item>
-    <item>
-      <title>IISc Bengaluru Assistant Registrar Recruitment 2026 — 2 Backlog Vacancies</title>
-      <link>https://pulsebriefdaily.com/jobs/iisc-bengaluru-assistant-registrar-recruitment-2026/</link>
-      <guid isPermaLink="true">https://pulsebriefdaily.com/jobs/iisc-bengaluru-assistant-registrar-recruitment-2026/</guid>
-      <pubDate>Sun, 27 Dec 2026 19:07:00 GMT</pubDate>
-      <category>All India Govt Jobs</category>
-      <description>The Indian Institute of Science, Bengaluru, invites online applications under Advertisement No. R(HR)/308-2026/2 dated 26 December 2026 for 2 backlog Assistant Registrar posts (1 SC and 1 ST). Applications open on 26 December 2026 and close on 16 January 2027.</description>
     </item>
   </channel>
 </rss>
