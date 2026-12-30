@@ -1,4 +1,25 @@
 {
+  "assets/images/1x-neo-humanoid-robot-first-home-deliveries-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/1x-neo-humanoid-robot-first-home-deliveries-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/1x-neo-humanoid-robot-first-home-deliveries-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/1x-neo-humanoid-robot-first-home-deliveries-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/50-cent-pardoned-new-york-governor-hochul-drug-convictions.jpg": {
     "width": 1280,
     "height": 720,
@@ -668,6 +689,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/clint-eastwood-dies-aged-96-dirty-harry-unforgiven-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/coforge-cxnova-20-ai-agents-digital-experience-design-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/coforge-cxnova-20-ai-agents-digital-experience-design-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/coforge-cxnova-20-ai-agents-digital-experience-design-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/coforge-cxnova-20-ai-agents-digital-experience-design-2026-1200w.webp"
       }
     ]
   },
@@ -2351,6 +2393,27 @@
       }
     ]
   },
+  "assets/images/meity-indigenous-ai-models-secure-government-networks-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/meity-indigenous-ai-models-secure-government-networks-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/meity-indigenous-ai-models-secure-government-networks-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/meity-indigenous-ai-models-secure-government-networks-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/meity-mandatory-pre-launch-ai-safety-checks-dedicated-ai-law-india.jpg": {
     "width": 1280,
     "height": 720,
@@ -3422,6 +3485,27 @@
       }
     ]
   },
+  "assets/images/quess-india-tech-hiring-2026-gccs-ai-careers.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/quess-india-tech-hiring-2026-gccs-ai-careers-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/quess-india-tech-hiring-2026-gccs-ai-careers-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/quess-india-tech-hiring-2026-gccs-ai-careers-1200w.webp"
+      }
+    ]
+  },
   "assets/images/rajasthan-govt-websites-offline-suspected-ransomware-bhamashah-data-centre.jpg": {
     "width": 1280,
     "height": 720,
@@ -3503,6 +3587,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/reflection-ai-beam-1-0-inference-four-nvidia-b300-gpus-2026-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/rigetti-108-qubit-quantum-computer-cdac-bengaluru-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/rigetti-108-qubit-quantum-computer-cdac-bengaluru-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/rigetti-108-qubit-quantum-computer-cdac-bengaluru-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/rigetti-108-qubit-quantum-computer-cdac-bengaluru-2026-1200w.webp"
       }
     ]
   },

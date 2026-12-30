@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/meity-indigenous-ai-models-secure-government-networks-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:22:59+05:30</news:publication_date>
+      <news:title>MeitY Allows Indian AI Models on Secure Government Networks, Bars Sensitive Data From Unapproved Platforms</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/quess-india-tech-hiring-2026-gccs-ai-careers/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:22:59+05:30</news:publication_date>
+      <news:title>India’s Tech Net Hiring Fell 13.5% in 2026 as Global Capability Centres Bucked the Trend, Quess Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/rigetti-108-qubit-quantum-computer-cdac-bengaluru-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:22:59+05:30</news:publication_date>
+      <news:title>C-DAC Bengaluru Accepts Rigetti’s 108-Qubit Quantum Computer Under National Quantum Mission</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/coforge-cxnova-20-ai-agents-digital-experience-design-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:22:59+05:30</news:publication_date>
+      <news:title>Coforge Adds More Than 20 AI Agents to CXNova for Website Audits and Design Prototyping</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/1x-neo-humanoid-robot-first-home-deliveries-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:22:59+05:30</news:publication_date>
+      <news:title>1X Starts Delivering NEO Humanoid Robots to Early Users, With Developer Rollout Set for 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/icra-india-data-centre-capacity-3-9-gw-march-2029-hyderabad/</loc>
     <news:news>
       <news:publication>
@@ -362,83 +417,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T00:25:00+05:30</news:publication_date>
       <news:title>State of AI Hiring in India 2026: 844 Live Roles Across 234 Companies Show AI Reaches 6% of Tech Openings as Bengaluru Leads</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-first-trillion-parameter-ai-model-centre-indiaai-mission/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:20:00+05:30</news:publication_date>
-      <news:title>India Targets Its First Trillion-Parameter AI Model as Centre Plans to Back at Least Two Domestic Firms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/meity-mandatory-pre-launch-ai-safety-checks-dedicated-ai-law-india/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:20:00+05:30</news:publication_date>
-      <news:title>Centre Weighs Mandatory Pre-Launch Safety Checks, Real-Time Oversight, and a Dedicated AI Law in MeitY Consultation Paper</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/trump-allows-us-export-controls-modernization-act-2026-ai-chip-law/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:20:00+05:30</news:publication_date>
-      <news:title>Trump Declines to Sign US AI Chip Export Control Bill but Allows Blackwell China Restrictions and Chip-Tracking Rules to Become Law</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/irregular-ai-security-lab-200-million-series-b-1-5-billion-valuation/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:20:00+05:30</news:publication_date>
-      <news:title>Frontier AI Security Lab Irregular Raises $200 Million at $1.5 Billion Valuation to Keep Autonomous AI Under Human Control</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/mistral-ai-discloses-vibe-sandbox-security-breach-contained-within-hours/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:20:00+05:30</news:publication_date>
-      <news:title>Mistral AI Discloses Security Breach Affecting Vibe Coding Sandboxes, Contained Within Hours</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-ai-factory-india/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:25:00+05:30</news:publication_date>
-      <news:title>L&amp;T&#39;s Vyoma.AI Unveils Nvidia-Backed LTN Compute Platform to Build a Gigawatt-Scale AI Factory in India</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-startup-funding-10-32-billion-2026-early-stage-ai-surge/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:20:00+05:30</news:publication_date>
-      <news:title>India Startup Funding Dips 7.4% to $10.32 Billion in 2026 as Early-Stage AI Investments Jump 34%</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,5 +1,216 @@
 [
   {
+    "slug": "meity-indigenous-ai-models-secure-government-networks-2026",
+    "title": "MeitY Allows Indian AI Models on Secure Government Networks, Bars Sensitive Data From Unapproved Platforms",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "30 Dec 2026",
+    "publishedIso": "2026-12-30T18:22:59+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/meity-indigenous-ai-models-secure-government-networks-2026.jpg",
+    "imageAlt": "Lok Sabha chamber inside the new Parliament building in New Delhi",
+    "imageCredit": "Photo: Ministry of Parliamentary Affairs / Wikimedia Commons, GODL-India",
+    "summary": "Government departments can host six groups of Indian-developed AI models on their own infrastructure to draft, summarise and translate official documents. MeitY told the Lok Sabha that confidential information must not be uploaded to unapproved external platforms.",
+    "keyTakeaways": [
+      "Departments can download open-weight IndiaAI Mission models from AIKosh and run them on government-owned infrastructure.",
+      "MeitY named models from Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ and Gnani AI.",
+      "Sansad Bhashini, an AI translation and transcription project for Parliament, is in testing and validation."
+    ],
+    "body": [
+      "Indian government departments can use artificial intelligence models developed under the IndiaAI Mission to draft, summarise and translate official documents, provided the models run within secure government networks. The Ministry of Electronics and Information Technology (MeitY) set out this position in a written reply to the Lok Sabha on 30 December 2026, and repeated that confidential or sensitive government information must not be uploaded to unapproved external platforms.",
+      "Minister of State for Electronics and Information Technology Jitin Prasada said the indigenous models are open-weight systems available through the AIKosh platform. Departments can download them and host them on government-owned infrastructure, keeping official data within secure networks.",
+      "The ministry identified models from Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ and Gnani AI as relevant for processing official documents. The reply did not announce a deadline for departments to adopt these tools or say how many offices are already using them.",
+      "Running a model on one’s own infrastructure differs from sending a document to an outside AI service. Open-weight models give users access to the trained parameters, allowing an organisation to operate the system itself. For an office handling internal files, that arrangement can reduce the need to transfer material to a third party. Departments would still need suitable computing capacity and staff to maintain the systems.",
+      "Prasada acknowledged the risks associated with foreign-hosted AI models and external platforms. He said these include risks relating to the storage, processing and possible exposure of sensitive information beyond government control. The ministry also said officials who use AI tools remain bound by the Official Secrets Act, 1923, which prohibits unauthorised communication of official information.",
+      "The statement adds a practical administrative detail to the Centre’s wider discussion of AI regulation. It describes an approved route for everyday document work rather than introducing a new law. For public employees, the distinction is between approved tools deployed inside government networks and external platforms that have not been approved for confidential material.",
+      "The government is also testing AI for parliamentary content. Under Sansad Bhashini, a collaboration between MeitY and the Lok Sabha Secretariat, AI is being used in trials to translate and transcribe parliamentary proceedings. The initiative aims to improve access to that content in Indian languages.",
+      "Sansad Bhashini is currently in the testing and validation phase. Its capabilities include real-time conversion of speech into text and conversion of speech into speech. The ministry did not give a date for making the system fully operational.",
+      "These deployments draw on the IndiaAI Mission, which the government approved in March 2024 with an outlay of ₹10,371 crore over five years. The mission supports indigenous AI models, applications, datasets, workforce skills and affordable computing infrastructure.",
+      "Government use could give Indian model developers a substantial public-sector setting in which their systems are tested against routine administrative work. Drafting, summarising and translating documents also require accuracy, particularly when the resulting text becomes an official record. The reply did not specify review procedures for AI-generated drafts or release performance comparisons between the six developers’ models.",
+      "The immediate effect is therefore a clarification of what departments may use and what employees must avoid. Further details on adoption, oversight and the parliamentary trials would show how widely these indigenous systems enter day-to-day government work."
+    ],
+    "tags": [
+      "IndiaAI",
+      "MeitY",
+      "AI Policy",
+      "Government"
+    ],
+    "sourceName": "The Hindu BusinessLine",
+    "sourceUrl": "https://www.thehindubusinessline.com/info-tech/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/article71872245.ece",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "featured": true
+  },
+  {
+    "slug": "quess-india-tech-hiring-2026-gccs-ai-careers",
+    "title": "India’s Tech Net Hiring Fell 13.5% in 2026 as Global Capability Centres Bucked the Trend, Quess Says",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "30 Dec 2026",
+    "publishedIso": "2026-12-30T18:22:59+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/quess-india-tech-hiring-2026-gccs-ai-careers.jpg",
+    "imageAlt": "Office buildings at Bagmane Tech Park in Bengaluru illuminated at night",
+    "imageCredit": "Photo: Ajith Kumar from Bangalore, India / Wikimedia Commons, CC BY 2.0",
+    "summary": "India’s technology sector added a net 2.57 lakh workers in 2026, according to Quess Corp. Global capability centres increased their additions, while IT services companies and other employers added fewer people.",
+    "keyTakeaways": [
+      "Net additions fell to 2.57 lakh, although the overall technology workforce grew 4.3% to 63 lakh.",
+      "Global capability centres added 87,000 people; data and AI was the fastest-growing job family.",
+      "Only about 4% of technology demand was for candidates with less than two years of experience."
+    ],
+    "body": [
+      "Net additions to India’s technology workforce dropped 13.5% to 2.57 lakh in 2026, with global capability centres the only segment to add more employees than in the previous year. The figures come from the “India’s IT Workforce Trends 2026” report by staffing company Quess Corp, reported by PTI on 30 December.",
+      "The slowdown did not shrink the industry’s workforce. Quess said India’s overall technology workforce grew 4.3% to 63 lakh during the year. Net additions measure the increase after departures, so they differ from the total number of people hired.",
+      "IT services firms added 1.2 lakh people, down 14.3% from 2025. Additions by other employers, including startups and the technology teams of Indian companies, fell by a third to 50,000. Global capability centres, or GCCs, which are the India-based centres of multinational companies, added 87,000 people, an increase of 6.1%.",
+      "Kapil Joshi, CEO of IT Solutions at Quess Corp, said employers had become more focused on specific skills and on how quickly those skills could be obtained. He said hiring followed confirmed projects, and companies made fuller use of existing employees.",
+      "According to Joshi, legacy work at IT services companies is shrinking. Those firms are likely to concentrate on reskilling their teams and building capabilities in artificial intelligence, cloud computing and cybersecurity rather than recruiting large numbers of additional workers. Startups and Indian companies, meanwhile, are opening fewer and more specialised roles.",
+      "Quess also pointed to a changing relationship between funding and employment. Joshi cited Tracxn data showing that deeptech funding reached a record $3.1 billion in 2026, up 38%, while the number of deals fell 42%. He said early-stage deeptech and AI companies often need small, highly skilled teams, with larger hiring rounds coming when products scale.",
+      "The expansion of GCCs included 124 centres opened in the year to November 2026. Of these, 91 belonged to companies entering India for the first time. Another 150 to 175 centres are expected in 2027. Quess estimates that GCCs accounted for 29% of technology demand in 2026, compared with 12% in 2022.",
+      "Software engineering remained the job family with the largest additions, at about 96,600 people. Data and AI grew the fastest, at 6.4%. Among established roles, job postings for AI product managers rose 92.6% from a year earlier, while postings for PHP developers declined 64.9%.",
+      "Bengaluru led all cities with about 74,000 net additions, or 28.8% of the national total. The technology workforce in six smaller markets—Kolkata, Ahmedabad, Coimbatore, Vadodara, Kochi and Thiruvananthapuram—grew 5.1%.",
+      "Entry-level opportunities remain limited. Joshi said nearly half of technology demand was for people with four to eight years of experience, and only about 4% was for those with less than two years. He urged companies to continue hiring freshers because they would become the team leaders of the coming years.",
+      "For 2027, Quess forecasts net additions of 3 lakh to 3.6 lakh, which would take the technology workforce above 66 lakh. It expects every segment to add more people than in 2026. GCCs are projected to add between 1.29 lakh and 1.45 lakh, approaching the 1.23 lakh to 1.59 lakh forecast for IT services."
+    ],
+    "tags": [
+      "AI Careers",
+      "Hiring",
+      "India IT",
+      "GCC"
+    ],
+    "sourceName": "Mint",
+    "sourceUrl": "https://www.livemint.com/technology/indias-tech-net-additions-fall-13-5-pc-to-2-57-lakh-in-2026-gccs-buck-trend-quess-corp-11798611214988.html",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "rigetti-108-qubit-quantum-computer-cdac-bengaluru-2026",
+    "title": "C-DAC Bengaluru Accepts Rigetti’s 108-Qubit Quantum Computer Under National Quantum Mission",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "30 Dec 2026",
+    "publishedIso": "2026-12-30T18:22:59+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/rigetti-108-qubit-quantum-computer-cdac-bengaluru-2026.jpg",
+    "imageAlt": "Close-up of a D-Wave quantum processor chip and its mounting hardware",
+    "imageCredit": "Photo: Mwjohnson0 / Wikimedia Commons, CC BY-SA 4.0",
+    "summary": "Rigetti Computing has completed installation and customer acceptance of a 108-qubit superconducting quantum computer at C-DAC in Bengaluru. The deployment follows an $8.4 million order placed by the Indian research organisation in January 2026.",
+    "keyTakeaways": [
+      "The Cepheus-class system is installed at C-DAC’s supercomputing data centre in Bengaluru.",
+      "Rigetti’s 108-qubit design combines twelve smaller nine-qubit chips.",
+      "C-DAC’s work with the system contributes to India’s National Quantum Mission."
+    ],
+    "body": [
+      "The Centre for Development of Advanced Computing (C-DAC) has accepted a 108-qubit quantum computer installed by Rigetti Computing at its Bengaluru facility. The US-based company announced on 29 December 2026 that installation and customer acceptance were complete and that the system was deployed at C-DAC’s supercomputing data centre.",
+      "C-DAC awarded Rigetti an $8.4 million purchase order in January 2026. Analytics India Magazine reported that Rigetti Computing India, a wholly owned subsidiary of the American company, developed the system. With acceptance completed, Rigetti expects to recognise the associated revenue in the fourth quarter of 2026.",
+      "The machine belongs to Rigetti’s Cepheus-class of systems. These use superconducting qubits and a chiplet-based architecture, in which several smaller chips are combined to create a larger processor. Rigetti said its 108-qubit Cepheus design is based on twelve nine-qubit chiplets. The systems also include the company’s own control electronics.",
+      "Rigetti chief executive Subodh Kulkarni described the completion of customer acceptance as an important operational milestone. He said the project demonstrated the company’s ability to manufacture, deliver and qualify a modular system with more than 100 qubits in an environment controlled by the customer.",
+      "Rigetti called the installation India’s largest operational quantum computer. That description is the company’s own characterisation; comparisons between quantum systems also depend on the type of hardware, how the machines are operated and the tasks used to measure performance.",
+      "C-DAC Bengaluru Executive Director S D Sudarsan had told Analytics India Magazine in August that the organisation was establishing the system under India’s National Quantum Mission. At that time, he said civil works and computing infrastructure for the facility were ready.",
+      "C-DAC Bengaluru’s activities under the mission extend beyond operating quantum hardware. They include developing quantum software and quantum sensing, training researchers and building quantum communication infrastructure. Access to a locally installed machine gives researchers and trainees a facility on which to develop and test software without relying entirely on remote commercial services.",
+      "Kulkarni said Rigetti believes it is the only company to have delivered quantum processing units to national laboratories in the United States, the United Kingdom and India. Rigetti also reaffirmed its outlook for full-year 2026 revenue of approximately $20 million.",
+      "The Bengaluru installation is part of a broader set of quantum computing efforts in India. Bengaluru-based QpiAI launched its 25-qubit superconducting Indus system in April 2025 and introduced its 64-qubit Kaveri processor in November 2025. It demonstrated quantum error correction on Kaveri in March 2026.",
+      "Other research groups have worked on different approaches. IISc Bengaluru developed a six-qubit photonic quantum computer in 2026, while TIFR, DRDO and TCS completed testing of a six-qubit superconducting processor in 2024.",
+      "Another system is being prepared at Quantum Valley in Amaravati, where IBM, TCS and the Andhra Pradesh government are setting up an IBM Quantum System Two. Its inauguration is scheduled for 3 February 2027.",
+      "Rigetti’s announcement did not specify which research projects would run first on the C-DAC system or whether researchers outside the organisation would receive access. Those details will help determine how the new facility contributes to India’s quantum research and training programmes."
+    ],
+    "tags": [
+      "Quantum Computing",
+      "C-DAC",
+      "Rigetti",
+      "India Tech"
+    ],
+    "sourceName": "Rigetti Computing (SEC filing)",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926141165/tm2632842d1_ex99-1.htm",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "coforge-cxnova-20-ai-agents-digital-experience-design-2026",
+    "title": "Coforge Adds More Than 20 AI Agents to CXNova for Website Audits and Design Prototyping",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "30 Dec 2026",
+    "publishedIso": "2026-12-30T18:22:59+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/coforge-cxnova-20-ai-agents-digital-experience-design-2026.jpg",
+    "imageAlt": "Participants working on laptops during a user experience design workshop",
+    "imageCredit": "Photo: Jan Dittrich (WMDE) / Wikimedia Commons, CC BY 4.0",
+    "summary": "Coforge has expanded its CXNova platform with specialised AI agents that audit digital products, create design systems and generate interactive prototypes. The company says designers must approve the work at every stage.",
+    "keyTakeaways": [
+      "The agents cover research, experience design, prototyping and validation.",
+      "Coforge claims prototyping can be up to 50% faster and that teams can explore three times as many concepts.",
+      "The platform targets enterprises in travel, banking, insurance, healthcare and retail."
+    ],
+    "body": [
+      "Indian IT services company Coforge has added more than 20 artificial intelligence agents to CXNova, its platform for designing digital experiences. Reported on 30 December 2026, the expansion uses specialised agents to review existing websites and digital products, create design systems and produce interactive prototypes.",
+      "The agents are divided into three groups. Discovery and research agents assess existing digital platforms, carry out accessibility and usability audits, and identify areas that need improvement. Experience design and prototyping agents use a client’s brand guidelines to develop design systems and design concepts.",
+      "The prototypes produced by the second group can be exported to design tools such as Figma. A third group handles validation, checking designs for usability, accessibility, visual attention and compliance with brand requirements before development begins.",
+      "CXNova relies on what Coforge calls a design brain. This knowledge graph combines the company’s own design expertise with each client’s research, documentation, brand guidelines and design standards. The system also learns from decisions and feedback provided by designers.",
+      "Coforge said the platform includes human approval gates at every stage of the workflow. Kapil Tyagi, Senior Vice President and Head of Experience at Coforge, said the specialised agents bring agentic intelligence into every stage of design while keeping designers in control.",
+      "The company claims the platform can accelerate prototyping by up to 50% and allow teams to explore three times as many design concepts. It also says that connecting approved designs with its AI-assisted engineering capabilities could reduce development effort by up to 45%. These are company estimates, and the reports did not include independent measurements or results from named customers.",
+      "Coforge is targeting enterprises in travel, banking and financial services, insurance, healthcare, and retail. The platform supports integration with existing design and engineering systems. The company said research, design audits and prototyping can take several weeks in enterprise projects, and that information can be lost when work passes between design and engineering teams.",
+      "The release comes as design software companies, including Figma, introduce their own AI agents and tools that connect design more closely with code. For IT service providers, packaging such tools into client projects is one way to extend AI services beyond software coding into the earlier planning of digital products.",
+      "CXNova is one of several AI initiatives Coforge has announced this month. Earlier in December, the company introduced a seven-stage Agent Development Lifecycle framework under its Nuuron enterprise AI suite. It also combined its NEXA insurance platform with Nuuron to develop agents for rolling out insurance products.",
+      "For designers and front-end developers, the change points to tools that handle parts of repetitive auditing and initial prototyping. If human approval remains necessary at each stage, designers would still be responsible for deciding which generated concepts meet user needs and for judging accessibility issues that automated checks may miss.",
+      "Coforge has not disclosed pricing for the expanded platform or listed the clients currently using the new agents. Adoption across its target industries will depend on whether customers can fit the workflow into their existing design tools and reproduce the time savings the company describes."
+    ],
+    "tags": [
+      "Coforge",
+      "AI Agents",
+      "India IT",
+      "Design"
+    ],
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/coforge-adds-more-than-20-ai-agents-to-cxnova-platform",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "1x-neo-humanoid-robot-first-home-deliveries-2026",
+    "title": "1X Starts Delivering NEO Humanoid Robots to Early Users, With Developer Rollout Set for 2027",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "30 Dec 2026",
+    "publishedIso": "2026-12-30T18:22:59+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/1x-neo-humanoid-robot-first-home-deliveries-2026.jpg",
+    "imageAlt": "Honda ASIMO humanoid robot performing with its arms extended",
+    "imageCredit": "Photo: Kzaral / Wikimedia Commons, CC BY 2.0",
+    "summary": "1X has begun delivering its NEO home humanoid robot to friends and family of its team in the San Francisco Bay Area. Developers are due to receive units from 2027, while general household deliveries have no announced date.",
+    "keyTakeaways": [
+      "The first delivery phase is limited to pre-order holders who are friends and family of the 1X team.",
+      "1X says NEO now runs autonomously, with its World Model and navigation system operating on the robot.",
+      "Broader household deliveries will begin only after the company establishes a service network."
+    ],
+    "body": [
+      "Robotics company 1X has started delivering its NEO humanoid robot to a first, limited group of users. In an update published on 29 December 2026, the company said deliveries began in the San Francisco Bay Area with friends and family of its team who hold pre-orders.",
+      "The rollout is divided into three phases. Early recipients receive an early version of the full NEO experience and access to a software development kit. Their feedback will help the company refine the robot and the ownership experience. 1X plans to expand to Los Angeles with the planned opening of its next service centre in 2027.",
+      "The second phase, starting in 2027, will serve developers building applications for NEO and researchers working on humanoid robotics. Developers must hold a pre-order and receive approval through an application process. Deliveries in this phase will also start in the Bay Area before reaching Los Angeles. 1X plans to hold an annual developer conference beginning in 2027.",
+      "The company has not yet disclosed pricing or final specifications for developer units. It said those details will be released when that phase begins.",
+      "The third phase will cover general household deliveries. 1X has not given a timeline for this stage and said it wants to establish a service network before expanding access. Within each phase, the company prioritises customers by proximity to an active service centre, then by pre-order priority, early-access status and eligibility.",
+      "1X said that, as of December 2026, the full product experience runs autonomously. Critical functions, including its World Model and navigation system, run on each robot. The company has moved away from remote operation as a core part of the product.",
+      "According to 1X, NEO takes a command, builds an understanding of the surrounding space, identifies objects, navigates and attempts the requested task using its onboard computing. The company also acknowledged that success still varies depending on the complexity of the task and the environment. It said improving reliability and expanding the robot’s capabilities through real-world learning remain priorities.",
+      "Operating a humanoid robot inside a home presents different challenges from operating automation in a controlled industrial setting. Household layouts, objects and occupants vary, and users may give instructions in ordinary conversation. A limited initial rollout allows 1X to collect feedback from real homes while keeping customers close to its service teams.",
+      "The company has also expanded its manufacturing operations. It opened a humanoid manufacturing facility in Hayward, California, where it produces components including motors, batteries, transmissions, tendons and robotic hands. It moved its global headquarters from Palo Alto to San Carlos, California.",
+      "1X reported that the new facility increased its manufacturing capacity tenfold. During 2026, it built eight versions of NEO’s body and head. It also reported a tenfold improvement in tendon reliability after more than 230 million test cycles, and said its latest robotic hands have improved force control and tactile sensing.",
+      "The update did not announce plans or timing for deliveries outside the United States, including India. For most prospective customers, the near-term significance is that 1X has moved from accepting pre-orders to delivering a small number of robots, with wider availability still dependent on further testing and service capacity."
+    ],
+    "tags": [
+      "Robotics",
+      "Humanoid Robots",
+      "1X",
+      "AI Hardware"
+    ],
+    "sourceName": "1X",
+    "sourceUrl": "https://www.1x.tech/discover/1x-delivery-update",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
     "slug": "icra-india-data-centre-capacity-3-9-gw-march-2029-hyderabad",
     "title": "India's Data Centre Capacity to Reach 3.9 GW by March 2029 as Hyderabad Rises, ICRA Says",
     "category": "ai",
@@ -39,7 +250,7 @@
     "sourceUrl": "https://analyticsindiamag.com/ai-news/indias-data-centre-industry-eyes-17-lakh-crore-investment-as-capacity-doubles-by-2029",
     "verifiedAt": "2026-12-30T12:15:43+05:30",
     "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
-    "featured": true
+    "featured": false
   },
   {
     "slug": "india-forward-deployed-engineers-hiring-ai-integration-2026",

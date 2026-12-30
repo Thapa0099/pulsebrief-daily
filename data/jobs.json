@@ -1,5 +1,1227 @@
 [
   {
+    "sector": "govt",
+    "jobCategory": "All India Govt Jobs",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "slug": "icfre-rfri-jorhat-junior-project-fellow-project-assistant-walk-in-2026",
+    "title": "ICFRE-RFRI Jorhat Junior Project Fellow and Project Assistant Walk-in Recruitment 2026 - 3 Posts",
+    "company": "ICFRE – Rain Forest Research Institute, Jorhat",
+    "category": "All India Govt Jobs",
+    "advtNo": "GCR/2024/2-184/Vol.XIII",
+    "location": "Jorhat, Assam",
+    "state": "Assam",
+    "vacancies": "3",
+    "qualification": "Project Assistant: first class bachelor’s degree in Agriculture, Forestry, Botany, Zoology, Geography or Anthropology. Junior Project Fellow: first class master’s degree in Forestry, Botany, Zoology, Agriculture or Geography.",
+    "shortQualification": "a first class bachelor’s or master’s degree in specified subjects, depending on the post",
+    "type": "CONTRACTOR",
+    "typeLabel": "Contract · Initially 3 Months",
+    "applyMode": "Walk-in",
+    "lastDate": "05 January 2027",
+    "lastDateIso": "2027-01-05",
+    "summary": "ICFRE – Rain Forest Research Institute, Jorhat, will hold a walk-in interview on 05 January 2027 for 2 Project Assistant posts and 1 Junior Project Fellow post. All three positions are contractual and initially for 3 months.",
+    "about": [
+      "The Rain Forest Research Institute (RFRI) in Jorhat functions under the Indian Council of Forestry Research and Education, Ministry of Environment, Forest and Climate Change.",
+      "The two Project Assistants will work on the UNEP-funded TEEBAgriFood Initiative in Assam, which is part of a project on the true value of food systems in India and Kenya. The Junior Project Fellow will work on monitoring and evaluation of CAMPA activities in Arunachal Pradesh, funded by the State Forest Department, Arunachal Pradesh."
+    ],
+    "eligibilityNotes": [
+      "Project Assistant: first class bachelor’s degree in Agriculture, Forestry, Botany, Zoology, Geography or Anthropology.",
+      "Junior Project Fellow: first class master’s degree in Forestry, Botany, Zoology, Agriculture or Geography.",
+      "The notice lists familiarity with MS Office, report preparation and field work as desirable.",
+      "Candidates under contractual obligations to a government or autonomous organisation should attach a no-objection certificate, where applicable."
+    ],
+    "ageLimit": [
+      "As on 01 January 2027: 28 years for Junior Project Fellow and 25 years for Project Assistant.",
+      "Relaxation of up to 5 years for SC, ST and women candidates, and 3 years for OBC candidates."
+    ],
+    "payAndTenure": [
+      "Project Assistant: ₹22,000 per month (fixed).",
+      "Junior Project Fellow: ₹24,000 per month plus HRA as admissible.",
+      "Contractual engagement, initially for 3 months."
+    ],
+    "selectionProcess": [
+      "Walk-in interview at ICFRE – Rain Forest Research Institute, Jorhat, on 05 January 2027, starting at 9:30 AM."
+    ],
+    "howToApply": [
+      "Download the application form included with the official recruitment notice and complete it.",
+      "Bring the completed form, testimonials and one passport-size photograph to the institute on the day of the interview. Applications will be accepted on that day.",
+      "No travelling or daily allowance will be paid for attending the interview."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Project Assistant (PA) — TEEBAgriFood Initiative in Assam",
+          "2"
+        ],
+        [
+          "Junior Project Fellow (JPF) — Monitoring and evaluation of CAMPA activities in Arunachal Pradesh",
+          "1"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Age Reckoning Date",
+          "01 January 2027"
+        ],
+        [
+          "Application Submission and Walk-in Interview",
+          "05 January 2027, from 9:30 AM"
+        ]
+      ]
+    },
+    "applyUrl": "https://rfri.icfre.gov.in/jobs/vacancy234.01.27.pdf",
+    "orgSite": "https://rfri.icfre.gov.in",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "ICFRE – Rain Forest Research Institute, Jorhat",
+        "url": "https://rfri.icfre.gov.in/jobs/vacancy234.01.27.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "ICFRE – Rain Forest Research Institute, Jorhat",
+        "url": "https://rfri.icfre.gov.in"
+      }
+    ]
+  },
+  {
+    "sector": "govt",
+    "jobCategory": "State Govt Jobs",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "slug": "dsssb-nursing-officer-teacher-and-other-posts-recruitment-2026-07",
+    "title": "DSSSB Nursing Officer, Teacher, Statistical Assistant and Other Posts Recruitment 2026 - 1,994 Posts",
+    "company": "Delhi Subordinate Services Selection Board (DSSSB)",
+    "category": "State Govt Jobs",
+    "advtNo": "07/2026",
+    "location": "Delhi",
+    "state": "Delhi",
+    "vacancies": "1994",
+    "qualification": "Varies by post; Nursing Officer requires a B.Sc. in Nursing or a General Nursing and Midwifery diploma with the prescribed registration and experience",
+    "shortQualification": "a prescribed qualification that varies by post",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time · Delhi Government",
+    "applyMode": "Online",
+    "startDate": "07 January 2027",
+    "lastDate": "05 February 2027",
+    "lastDateIso": "2027-02-05",
+    "summary": "DSSSB has notified a tentative 1,994 vacancies under Advertisement No. 07/2026 for Delhi government departments, autonomous bodies and local bodies, including 1,355 Nursing Officer posts. Online applications open on 07 January 2027 and close on 05 February 2027.",
+    "about": [
+      "The Delhi Subordinate Services Selection Board issued Advertisement No. 07/2026 on 30 December 2026. It covers 25 post codes, numbered 48/26 to 72/26, across health, education, municipal and other departments.",
+      "The advertised vacancies comprise 883 UR, 479 OBC, 285 SC, 136 ST and 211 EWS posts. The notice includes 89 posts for persons with benchmark disabilities, as well as ex-servicemen and sportsperson provisions, within the overall total. The vacancies are tentative."
+    ],
+    "eligibilityNotes": [
+      "Applicants must be citizens of India. The posts are gender neutral, and transgender persons are also eligible.",
+      "Age, educational qualifications and experience for each post will be assessed as on 05 February 2027. Candidates should check the post-specific recruitment rules in the official advertisement.",
+      "Nursing Officer: B.Sc. in Nursing or Post Basic B.Sc. Nursing, or a diploma in General Nursing and Midwifery plus one year of experience in a hospital with at least 50 beds. Registration as a nurse or nurse-midwife is required, including registration with the Delhi Nursing Council at the time of appointment.",
+      "Assistant Teacher (Nursery): Senior Secondary (Class 12) or equivalent with at least 45% marks, along with the prescribed teacher-training qualification."
+    ],
+    "ageLimit": [
+      "Age limits differ by post and will be determined as on 05 February 2027.",
+      "Nursing Officer: not exceeding 30 years.",
+      "Age relaxation is available to eligible categories as set out in the advertisement."
+    ],
+    "payAndTenure": [
+      "Pay depends on the post.",
+      "Nursing Officer: Pay Level 7, ₹44,900 – ₹1,42,400."
+    ],
+    "selectionProcess": [
+      "Selection through the examination scheme prescribed for each post.",
+      "Computer-based test scores may be normalised. DSSSB will display draft answer keys after the examination and allow online objections within the notified period.",
+      "Minimum qualifying marks, wherever applicable: 40% for General/EWS."
+    ],
+    "applicationFee": [
+      "₹100, payable only through SBI e-pay; non-refundable.",
+      "Women and candidates belonging to SC, ST, PwBD and Ex-Servicemen categories are exempt. The exemption does not apply to ex-servicemen who obtained regular civil employment after using ex-servicemen reservation benefits."
+    ],
+    "howToApply": [
+      "Complete one-time registration on https://dsssbonline.nic.in or log in with existing credentials.",
+      "Fill in the application for the chosen post between 07 January 2027 (12:00 noon) and 05 February 2027 (11:59 PM).",
+      "Check every detail before final submission, because DSSSB does not allow corrections after submission. Pay the fee if applicable.",
+      "Only online applications are accepted."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Assistant Teacher (Nursery), Directorate of Education (Post Code 48/26)",
+          "93"
+        ],
+        [
+          "Post Graduate Teacher (Computer Science), Directorate of Education (Post Code 49/26)",
+          "7"
+        ],
+        [
+          "Music Teacher, Directorate of Education (Post Code 50/26)",
+          "23"
+        ],
+        [
+          "Librarian, Directorate of Education (Post Code 51/26)",
+          "96"
+        ],
+        [
+          "Drawing Teacher, Directorate of Education (Post Code 52/26)",
+          "63"
+        ],
+        [
+          "Labour Welfare Superintendent, Municipal Corporations of Delhi (Post Code 53/26)",
+          "10"
+        ],
+        [
+          "Junior Engineer (Horticulture), Netaji Subhas University of Technology (Post Code 54/26)",
+          "1"
+        ],
+        [
+          "Food Safety Officer (Post Code 55/26)",
+          "13"
+        ],
+        [
+          "Chemist, Department of Food Safety (Post Code 56/26)",
+          "2"
+        ],
+        [
+          "Forest Ranger (Post Code 57/26)",
+          "3"
+        ],
+        [
+          "Assistant Fitter, Delhi Transco Limited (Post Code 58/26)",
+          "47"
+        ],
+        [
+          "Assistant Grade III, Delhi Transco Limited (Post Code 59/26)",
+          "33"
+        ],
+        [
+          "Scientific Assistant, Delhi Pollution Control Committee (Post Code 60/26)",
+          "1"
+        ],
+        [
+          "Senior Laboratory Assistant, Delhi Pollution Control Committee (Post Code 61/26)",
+          "3"
+        ],
+        [
+          "Section Officer, Sahitya Kala Parishad (Post Code 62/26)",
+          "1"
+        ],
+        [
+          "Public Relation Officer, Sahitya Kala Parishad (Post Code 63/26)",
+          "1"
+        ],
+        [
+          "Assistant Section Officer (Accounts), Sahitya Kala Parishad (Post Code 64/26)",
+          "1"
+        ],
+        [
+          "Programme Assistant (Dance), Sahitya Kala Parishad (Post Code 65/26)",
+          "1"
+        ],
+        [
+          "Programme Assistant (Fine Arts), Sahitya Kala Parishad (Post Code 66/26)",
+          "1"
+        ],
+        [
+          "Programme Assistant (Music), Sahitya Kala Parishad (Post Code 67/26)",
+          "1"
+        ],
+        [
+          "Patwari, Delhi Jal Board (Post Code 68/26)",
+          "4"
+        ],
+        [
+          "Statistical Assistant, Planning Department (Post Code 69/26)",
+          "140"
+        ],
+        [
+          "Nursing Officer, Department of Health & Family Welfare (Post Code 70/26)",
+          "1355"
+        ],
+        [
+          "Junior Personal Assistant (E), Delhi Transco Limited (Post Code 71/26)",
+          "7"
+        ],
+        [
+          "Sub Station Attendant Grade II, Delhi Transco Limited (Post Code 72/26)",
+          "87"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "30 December 2026"
+        ],
+        [
+          "Online Applications Start",
+          "07 January 2027, 12:00 noon"
+        ],
+        [
+          "Last Date to Apply",
+          "05 February 2027, 11:59 PM"
+        ],
+        [
+          "Examination",
+          "To be announced on the DSSSB website"
+        ]
+      ]
+    },
+    "applyUrl": "https://dsssbonline.nic.in/",
+    "orgSite": "https://dsssb.delhi.gov.in/",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Delhi Subordinate Services Selection Board (DSSSB)",
+        "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_07-2026_1.pdf"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "DSSSB online application portal",
+        "url": "https://dsssbonline.nic.in/"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Delhi Subordinate Services Selection Board (DSSSB)",
+        "url": "https://dsssb.delhi.gov.in/"
+      }
+    ]
+  },
+  {
+    "sector": "govt",
+    "jobCategory": "Bank Jobs",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "slug": "ap-mahesh-bank-branch-manager-karimnagar-rajahmundry-recruitment-2026",
+    "title": "AP Mahesh Co-operative Urban Bank Branch Manager Recruitment 2026 - 3 Posts",
+    "company": "Andhra Pradesh Mahesh Co-operative Urban Bank Ltd.",
+    "category": "Bank Jobs",
+    "location": "Karimnagar, Rajahmundry and other branches",
+    "state": "Telangana, Andhra Pradesh",
+    "vacancies": "3",
+    "qualification": "Graduate or postgraduate in any discipline, with at least 5 years of experience in banks or financial institutions, including branch management or supervisory experience",
+    "shortQualification": "graduation and at least 5 years of banking or financial institution experience",
+    "type": "OTHER",
+    "typeLabel": "Bank Appointment",
+    "applyMode": "Offline",
+    "lastDate": "11 January 2027",
+    "lastDateIso": "2027-01-11",
+    "summary": "Andhra Pradesh Mahesh Co-operative Urban Bank Ltd. invites applications for 3 Branch Manager posts in Karimnagar, Rajahmundry and a local or outstation branch. Applications by email or post are due on 11 January 2027.",
+    "about": [
+      "Andhra Pradesh Mahesh Co-operative Urban Bank Ltd. is a multi-state scheduled co-operative bank headquartered in Hyderabad. The bank published this notice on 28 December 2026.",
+      "The selected managers will handle branch administration, business development, credit monitoring and recovery, customer service and grievance redressal, and regulatory and internal policy compliance."
+    ],
+    "eligibilityNotes": [
+      "Graduate or postgraduate in any discipline from a recognised university. The bank will give preference to candidates possessing the banking certification specified in the notice.",
+      "Minimum 5 years of experience in banking or financial institutions.",
+      "2–3 years of experience in branch management or in a supervisory managerial capacity in branch banking."
+    ],
+    "ageLimit": [
+      "Not exceeding 45 years as on 30 November 2026."
+    ],
+    "selectionProcess": [
+      "Shortlisting of candidates",
+      "Interview"
+    ],
+    "howToApply": [
+      "Prepare a résumé and complete the personal information form in Annexure-1 of the official notice.",
+      "Specify the branch for which you are applying.",
+      "Email the application to recruitbm@apmahesh.bank.in, or send it by post marked “Application for the post of Branch Manager” to the Deputy General Manager (HR), Andhra Pradesh Mahesh Co-operative Urban Bank Ltd., Head Office, 8-2-680/1&2, Road No. 12, Banjara Hills, Hyderabad – 500 034.",
+      "Submit on or before 11 January 2027."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Branch Manager — Karimnagar",
+          "1"
+        ],
+        [
+          "Branch Manager — Rajahmundry",
+          "1"
+        ],
+        [
+          "Branch Manager — Local / Outstation Branch",
+          "1"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "28 December 2026"
+        ],
+        [
+          "Age Reckoning Date",
+          "30 November 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "11 January 2027"
+        ]
+      ]
+    },
+    "applyUrl": "https://apmahesh.bank.in/pdf/branch%20manger.pdf",
+    "orgSite": "https://www.apmahesh.bank.in/",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Andhra Pradesh Mahesh Co-operative Urban Bank Ltd.",
+        "url": "https://apmahesh.bank.in/pdf/branch%20manger.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Andhra Pradesh Mahesh Co-operative Urban Bank Ltd.",
+        "url": "https://www.apmahesh.bank.in/"
+      }
+    ]
+  },
+  {
+    "sector": "govt",
+    "jobCategory": "Teaching Jobs",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "slug": "aiims-rishikesh-tutor-demonstrator-recruitment-2026",
+    "title": "AIIMS Rishikesh Tutor/Demonstrator Recruitment 2026 - 30 Posts",
+    "company": "All India Institute of Medical Sciences, Rishikesh",
+    "category": "Teaching Jobs",
+    "advtNo": "2026/39",
+    "location": "Rishikesh, Uttarakhand",
+    "state": "Uttarakhand",
+    "vacancies": "30",
+    "qualification": "Recognised medical qualification with one year of compulsory internship, or a postgraduate degree in the relevant or an allied subject for non-medical candidates",
+    "shortQualification": "a recognised medical degree with internship or a relevant postgraduate degree",
+    "type": "TEMPORARY",
+    "typeLabel": "Temporary · Initially 1 Year",
+    "applyMode": "Online",
+    "startDate": "09 January 2027",
+    "lastDate": "08 February 2027",
+    "lastDateIso": "2027-02-08",
+    "summary": "AIIMS Rishikesh invites online applications for 30 tenure-based Tutor/Demonstrator posts across ten departments. Applications will be accepted from 09 January 2027 to 08 February 2027.",
+    "about": [
+      "AIIMS Rishikesh, an Institute of National Importance under the Ministry of Health and Family Welfare, issued Advertisement No. 2026/39 on 29 December 2026. Both medical and non-medical candidates can apply.",
+      "The 30 posts include 14 UR, 3 EWS, 8 OBC, 3 SC and 2 ST vacancies. The Director may change the number of vacancies."
+    ],
+    "eligibilityNotes": [
+      "Medical candidates: a recognised medical qualification as specified under the Indian Medical Council Act, 1956, and completion of one year of compulsory internship. Selected candidates must have the required medical council registration before joining.",
+      "Non-medical candidates: a postgraduate qualification, such as a master’s degree, in the discipline or an allied subject.",
+      "The required qualification must be completed and the result declared on or before the application deadline.",
+      "Government, autonomous body and PSU employees must produce a no-objection certificate from their employer."
+    ],
+    "ageLimit": [
+      "Upper age limit: 30 years as on the last date for applications.",
+      "Relaxation: 5 years for SC/ST and 3 years for OBC; other categories as per DoPT instructions.",
+      "SC/ST/OBC candidates applying against unreserved vacancies do not receive category age relaxation."
+    ],
+    "payAndTenure": [
+      "Pay Level 10 of the 7th Central Pay Commission, plus admissible allowances.",
+      "Non-Practising Allowance is admissible only to medical candidates, as per rules.",
+      "Temporary appointment initially for one year; it gives no right to regular appointment or permanent absorption."
+    ],
+    "selectionProcess": [
+      "Written examination, if AIIMS Rishikesh receives a large number of applications for a post",
+      "Document verification",
+      "Interview at AIIMS Rishikesh",
+      "Final merit and waiting lists based on the applicable examination and interview"
+    ],
+    "applicationFee": [
+      "General/OBC: ₹1,200 plus applicable transaction charges",
+      "SC/ST/EWS: ₹500 plus applicable transaction charges",
+      "PwBD: Exempt",
+      "The fee is paid online and is non-refundable. A separate application and fee are required for each post."
+    ],
+    "howToApply": [
+      "Visit https://aiimsrishikesh.edu.in and open Recruitment > New Job.",
+      "Submit the online application between 09 January 2027 and 08 February 2027 and pay the applicable fee.",
+      "Retain a copy of the application and payment receipt. The institute does not require a hard copy to be sent.",
+      "Details cannot normally be changed after fee payment, so review the form carefully."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Tutor/Demonstrator — Anatomy",
+          "4"
+        ],
+        [
+          "Tutor/Demonstrator — Biochemistry",
+          "5"
+        ],
+        [
+          "Tutor/Demonstrator — CTVS",
+          "3"
+        ],
+        [
+          "Tutor/Demonstrator — Community Medicine",
+          "2"
+        ],
+        [
+          "Tutor/Demonstrator — Forensic Medicine",
+          "1"
+        ],
+        [
+          "Tutor/Demonstrator — Microbiology",
+          "4"
+        ],
+        [
+          "Tutor/Demonstrator — Ophthalmology",
+          "2"
+        ],
+        [
+          "Tutor/Demonstrator — Pathology",
+          "2"
+        ],
+        [
+          "Tutor/Demonstrator — Pharmacology",
+          "2"
+        ],
+        [
+          "Tutor/Demonstrator — Physiology",
+          "5"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "29 December 2026"
+        ],
+        [
+          "Online Applications Start",
+          "09 January 2027, 10:00 AM"
+        ],
+        [
+          "Last Date to Apply",
+          "08 February 2027, 5:00 PM"
+        ],
+        [
+          "Exam/Interview",
+          "To be notified later"
+        ]
+      ]
+    },
+    "applyUrl": "https://aiimsrishikesh.edu.in/",
+    "orgSite": "https://aiimsrishikesh.edu.in/",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "All India Institute of Medical Sciences, Rishikesh",
+        "url": "https://aiimsrishikesh.edu.in/images/upload_documents/Final%20Advt%20Tutor-Demonstrator%20of%20AIIMS%20Rishikesh-upldate%2030122026.pdf"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "Open Recruitment, then New Job, on the AIIMS Rishikesh website",
+        "url": "https://aiimsrishikesh.edu.in/"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "All India Institute of Medical Sciences, Rishikesh",
+        "url": "https://aiimsrishikesh.edu.in/"
+      }
+    ]
+  },
+  {
+    "sector": "govt",
+    "jobCategory": "Engineering Jobs",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "slug": "svnit-surat-research-associate-junior-research-fellow-ai-accelerator-2026",
+    "title": "SVNIT Surat Research Associate and Junior Research Fellow Recruitment 2026 - 2 Posts",
+    "company": "Sardar Vallabhbhai National Institute of Technology, Surat",
+    "category": "Engineering Jobs",
+    "location": "Surat, Gujarat",
+    "state": "Gujarat",
+    "vacancies": "2",
+    "qualification": "Research Associate: Ph.D. in Engineering or equivalent, or 3 years of relevant experience after M.E./M.Tech. Junior Research Fellow: B.E./B.Tech./M.E./M.Tech. in Electronics and CSIR-UGC NET or GATE qualification.",
+    "shortQualification": "an engineering degree or Ph.D., depending on the post",
+    "type": "CONTRACTOR",
+    "typeLabel": "Contract · Initially 1 Year",
+    "applyMode": "Online",
+    "lastDate": "17 January 2027",
+    "lastDateIso": "2027-01-17",
+    "summary": "SVNIT Surat is recruiting a maximum of 2 contractual research personnel for a MeitY-sponsored project on an AI accelerator chip. Online applications close on 17 January 2027.",
+    "about": [
+      "The Department of Electronics Engineering at SVNIT Surat published this advertisement on 29 December 2026. The project aims to develop a secure and energy-efficient mixed-domain compute-in-memory AI accelerator chip for edge applications.",
+      "The institute will fill one Research Associate-I post and one Junior Research Fellow post. If suitable candidates are unavailable, it may consider Project Associate-II or Project Associate-I candidates. The total remains a maximum of 2 posts."
+    ],
+    "eligibilityNotes": [
+      "Research Associate: Ph.D. in Engineering or equivalent; or 3 years of research, teaching, and design and development experience after M.E./M.Tech. in Electronics or Electronics & Communication, or equivalent, with at least one research paper in an SCI journal.",
+      "Junior Research Fellow: B.E./B.Tech./M.E./M.Tech. in Electronics or Electronics & Communication, or equivalent, and qualification in CSIR-UGC NET or GATE.",
+      "Alternative Project Associate-I post: B.E./B.Tech. in Electronics or Electronics & Communication, or equivalent. Project Associate-II additionally requires 2 years of relevant R&D experience.",
+      "Minimum aggregate First Class or CGPA of 6.5 is required. Relevant experience will be preferred.",
+      "Desired skills include circuit design, HDL coding, in-memory computing, AI/ML, processor architecture, Python/MATLAB and electronic design automation tools."
+    ],
+    "ageLimit": [
+      "Project Associate-I and Project Associate-II: upper age limit of 35 years.",
+      "The advertisement does not separately state an upper age limit for Research Associate or Junior Research Fellow."
+    ],
+    "payAndTenure": [
+      "Research Associate-I: ₹58,000; Research Associate-II: ₹61,000; Research Associate-III: ₹67,000 per month, plus 20% HRA.",
+      "Junior Research Fellow: ₹37,000 per month plus 20% HRA.",
+      "Project Associate-II: ₹35,000 with GATE/NET or ₹28,000 without, plus 20% HRA.",
+      "Project Associate-I: ₹31,000 with GATE/NET or ₹25,000 without, plus 20% HRA.",
+      "Contract initially for 12 months, extendable after yearly review for the 5-year project duration."
+    ],
+    "selectionProcess": [
+      "Screening of applications; eligible candidates are expected to be listed on the institute website around 18 January 2027",
+      "Online interview for shortlisted candidates, expected around 22 January 2027"
+    ],
+    "howToApply": [
+      "Download the prescribed application form from the official advertisement or the SVNIT jobs page.",
+      "Complete and sign the form, and combine it with self-attested scanned mark sheets, experience certificates and other required documents into a single PDF.",
+      "Submit the PDF through the online submission link provided in the official advertisement on or before 17 January 2027.",
+      "Bring original documents and copies to the interview. Employed candidates need a no-objection certificate. No TA/DA will be paid."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Research Associate-I / II / III",
+          "1"
+        ],
+        [
+          "Junior Research Fellow (JRF)",
+          "1"
+        ],
+        [
+          "Project Associate-II / Project Associate-I",
+          "Considered only if suitable RA-I/JRF candidates are unavailable; within the maximum of 2 posts"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "29 December 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "17 January 2027"
+        ],
+        [
+          "Eligible Candidates List",
+          "Around 18 January 2027"
+        ],
+        [
+          "Online Interview",
+          "Around 22 January 2027"
+        ]
+      ]
+    },
+    "applyUrl": "https://www.svnit.ac.in/web/jobs.php",
+    "orgSite": "https://www.svnit.ac.in/web/jobs.php",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Sardar Vallabhbhai National Institute of Technology, Surat",
+        "url": "https://www.svnit.ac.in/Data/jobs/2026/December/001-Advertisement_SVNIT_C2S_December-2026.pdf"
+      },
+      {
+        "label": "Official Application Information",
+        "detail": "SVNIT jobs page; use the submission link provided in the official notification",
+        "url": "https://www.svnit.ac.in/web/jobs.php"
+      }
+    ]
+  },
+  {
+    "sector": "govt",
+    "jobCategory": "Engineering Jobs",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "slug": "iit-guwahati-project-technician-electronics-electrical-engineering-2026",
+    "title": "IIT Guwahati Project Technician (Electronics and Electrical Engineering) Recruitment 2026 - 1 Post",
+    "company": "Indian Institute of Technology Guwahati",
+    "category": "Engineering Jobs",
+    "advtNo": "IITG/II&SI/Project Staff Rectt-2026/174",
+    "location": "Guwahati, Assam",
+    "state": "Assam",
+    "vacancies": "1",
+    "qualification": "ITI pass in electrician or a closely related trade, with some experience with drones/IoT",
+    "shortQualification": "an ITI in electrician or a related trade and some experience with drones or IoT",
+    "type": "CONTRACTOR",
+    "typeLabel": "Contract · 6 Months",
+    "applyMode": "Online",
+    "lastDate": "17 January 2027",
+    "lastDateIso": "2027-01-17",
+    "summary": "IIT Guwahati invites online applications for 1 Project Technician vacancy in its Electronics and Electrical Engineering department. The six-month project position closes for applications on 17 January 2027.",
+    "about": [
+      "IIT Guwahati’s Research and Development Section is recruiting for the project “An Unmanned Reliable Water Quality Monitoring System for Indian Rivers” (Project No. 2627R-0481-EEEN1366PRAB).",
+      "The selected technician will work in the Department of Electronics and Electrical Engineering. Campus accommodation will not be available."
+    ],
+    "eligibilityNotes": [
+      "ITI pass with electrician or a closely related trade.",
+      "Some experience with drones or the Internet of Things (IoT)."
+    ],
+    "ageLimit": [
+      "Not disclosed in official listing."
+    ],
+    "payAndTenure": [
+      "Pay: ₹16,600 per month plus 18% HRA.",
+      "Total amount listed: ₹18,880 per month.",
+      "Appointment duration: 6 months."
+    ],
+    "selectionProcess": [
+      "Email notification to shortlisted candidates",
+      "Offline interview at 10:00 AM on 20 January 2027 in the EEE Conference Room, IIT Guwahati",
+      "Selection based on interview performance"
+    ],
+    "howToApply": [
+      "Open the IIT Guwahati R&D recruitment portal and search for the project title.",
+      "Follow the portal instructions and submit the application on or before 17 January 2027 at 5:00 PM.",
+      "Track application status on the portal. For technical help, contact 0361-258-2759 or proman@iitg.ac.in.",
+      "No TA/DA will be paid for attending the selection process."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Project Technician — Electronics and Electrical Engineering",
+          "1"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Last Date to Apply",
+          "17 January 2027, 5:00 PM"
+        ],
+        [
+          "Offline Interview",
+          "20 January 2027, 10:00 AM"
+        ]
+      ]
+    },
+    "applyUrl": "https://iitg.ac.in/rndproj/recruitment",
+    "orgSite": "https://iitg.ac.in/",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Indian Institute of Technology Guwahati",
+        "url": "https://www.iitg.ac.in/pdf/3e7ca36392d004a8ab5cf40b09e6933e.pdf"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "IIT Guwahati Research and Development recruitment portal",
+        "url": "https://iitg.ac.in/rndproj/recruitment"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Indian Institute of Technology Guwahati",
+        "url": "https://iitg.ac.in/"
+      }
+    ]
+  },
+  {
+    "sector": "govt",
+    "jobCategory": "Railway Jobs",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "slug": "rrc-south-eastern-railway-act-apprentice-recruitment-2026-27",
+    "title": "RRC South Eastern Railway Act Apprentice Recruitment 2026-27 - 3,565 Posts",
+    "company": "Railway Recruitment Cell, South Eastern Railway",
+    "category": "Railway Jobs",
+    "advtNo": "SER/P-HQ/RRC/PERS/ACT APPRENTICES/2026-27",
+    "location": "West Bengal, Odisha and Jharkhand",
+    "vacancies": "3565",
+    "qualification": "10th pass with at least 50% aggregate marks and an ITI pass certificate from NCVT/SCVT in the relevant trade",
+    "shortQualification": "10th pass and an ITI certificate in the relevant trade",
+    "type": "OTHER",
+    "typeLabel": "Railway · Apprenticeship Training",
+    "applyMode": "Online",
+    "startDate": "30 December 2026",
+    "lastDate": "29 January 2027",
+    "lastDateIso": "2027-01-29",
+    "summary": "South Eastern Railway invites online applications for 3,565 Act Apprentice training slots across 34 establishments for 2026-27. Applications are open from 30 December 2026 to 29 January 2027.",
+    "about": [
+      "The Railway Recruitment Cell of South Eastern Railway issued this centralised notification on 30 December 2026. Training will be provided under the Apprentices Act, 1961, and the Apprenticeship Rules, 1992.",
+      "Training establishments are located in areas including Kharagpur, Sini, Adra, Chakradharpur, Tatanagar, Bondamunda, Rourkela, Santragachi and Ranchi. The apprenticeship does not by itself give a right to appointment in railway service."
+    ],
+    "eligibilityNotes": [
+      "Applicant must be an Indian national.",
+      "Matriculation or 10th class from a recognised board with at least 50% aggregate marks, excluding additional subjects.",
+      "ITI pass certificate granted by NCVT/SCVT in the trade in which the apprenticeship is to be done.",
+      "Must meet the prescribed physical fitness standards, certified by an authorised railway or government doctor."
+    ],
+    "ageLimit": [
+      "Candidates must have completed 15 years and must not have completed 24 years as on 01 January 2027.",
+      "Upper age relaxation: 5 years for SC/ST, 3 years for OBC and 10 years for physically handicapped candidates.",
+      "Ex-servicemen receive additional relaxation under the conditions stated in the notification."
+    ],
+    "payAndTenure": [
+      "Engaged apprentices will receive a stipend at the prescribed rate. The notification does not state a numerical stipend amount."
+    ],
+    "selectionProcess": [
+      "Trade-wise merit list based on the percentage of marks obtained in matriculation",
+      "Ties are resolved in favour of the older candidate; if dates of birth are the same, the candidate who passed matriculation earlier is preferred",
+      "Document verification, with candidates called up to 1.5 times the number of vacancies",
+      "Final merit list, original document verification and medical examination"
+    ],
+    "applicationFee": [
+      "₹100, non-refundable, plus any online transaction charges",
+      "SC / ST / PWD / Women: No fee"
+    ],
+    "howToApply": [
+      "Visit the official RRC South Eastern Railway website, https://www.rrcser.co.in/, and read the instructions.",
+      "Enter personal details exactly as recorded in the matriculation certificate and upload reservation certificates where applicable.",
+      "Choose up to three preferences for training establishments offering apprenticeship in your ITI trade.",
+      "Upload a colour photograph and signature in JPG/JPEG format, pay the fee if applicable, and submit by 29 January 2027.",
+      "Save and print the confirmed application for document verification."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Act Apprentice — KHARAGPUR WORKSHOP",
+          "360"
+        ],
+        [
+          "Act Apprentice — ENGINEERING WORKSHOP/SINI",
+          "100"
+        ],
+        [
+          "Act Apprentice — TRACK MACHINE WORKSHOP/SINI",
+          "7"
+        ],
+        [
+          "Act Apprentice — ELECT(G)/Sr.DEE(G)/ADRA",
+          "30"
+        ],
+        [
+          "Act Apprentice — CARRIAGE & WAGON DEPOT/ADRA",
+          "65"
+        ],
+        [
+          "Act Apprentice — DIESEL LOCO SHED/BKSC",
+          "33"
+        ],
+        [
+          "Act Apprentice — TRD DEPOT/ELECTRICAL/ADRA",
+          "30"
+        ],
+        [
+          "Act Apprentice — ELECTRIC LOCO SHED/BKSC",
+          "31"
+        ],
+        [
+          "Act Apprentice — SSE(WORKS)/ENGG/ADRA",
+          "24"
+        ],
+        [
+          "Act Apprentice — (P.WAY)/ENGG/ADRA",
+          "462"
+        ],
+        [
+          "Act Apprentice — ELECT(G)/Sr.DEE(G)/CHAKRADHARPUR",
+          "93"
+        ],
+        [
+          "Act Apprentice — ELECTRIC TRACTION DEPOT/CHAKRADHARPUR",
+          "30"
+        ],
+        [
+          "Act Apprentice — CARRIAGE & WAGON DEPOT/CHAKRADHARPUR",
+          "65"
+        ],
+        [
+          "Act Apprentice — ELECTRIC LOCO SHED/TATA",
+          "72"
+        ],
+        [
+          "Act Apprentice — SSE(WORKS)/ENGG/CHAKRADHARPUR",
+          "40"
+        ],
+        [
+          "Act Apprentice — ELECTRIC LOCO SHED/BONDAMUNDA",
+          "50"
+        ],
+        [
+          "Act Apprentice — Diesel Loco Shed/BONDAMUNDA",
+          "51"
+        ],
+        [
+          "Act Apprentice — ELECTRIC LOCO SHED/ROU",
+          "35"
+        ],
+        [
+          "Act Apprentice — (P.WAY)/ENGG/CHAKRADHARPUR",
+          "522"
+        ],
+        [
+          "Act Apprentice — Signal & Telecom(Workshop)/KHARAGPUR",
+          "90"
+        ],
+        [
+          "Act Apprentice — Track Machine Workshop/KHARAGPUR",
+          "120"
+        ],
+        [
+          "Act Apprentice — SSE(Works)/Engg/KHARAGPUR",
+          "28"
+        ],
+        [
+          "Act Apprentice — Carriage & Wagon Depot/KHARAGPUR",
+          "121"
+        ],
+        [
+          "Act Apprentice — Diesel Loco Shed/KHARAGPUR",
+          "50"
+        ],
+        [
+          "Act Apprentice — ELECT(G)/Sr.DEE(G)/KHARAGPUR",
+          "90"
+        ],
+        [
+          "Act Apprentice — TRD Depot/Electrical/KHARAGPUR",
+          "40"
+        ],
+        [
+          "Act Apprentice — EMU Shed/Electrical/TPKR",
+          "30"
+        ],
+        [
+          "Act Apprentice — Electric Loco Shed/SANTRAGACHI",
+          "36"
+        ],
+        [
+          "Act Apprentice — (P.WAY)/ENGG/KHARAGPUR",
+          "551"
+        ],
+        [
+          "Act Apprentice — CARRIAGE & WAGON DEPOT/RANCHI",
+          "50"
+        ],
+        [
+          "Act Apprentice — ELECT(G)/SR.DEE(G)/RANCHI",
+          "15"
+        ],
+        [
+          "Act Apprentice — TRD DEPOT/ELECTRICAL/RANCHI",
+          "10"
+        ],
+        [
+          "Act Apprentice — SSE(WORKS)/ENGG/RANCHI",
+          "24"
+        ],
+        [
+          "Act Apprentice — (P.WAY)/ENGG/RANCHI",
+          "210"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Online Applications Start",
+          "30 December 2026"
+        ],
+        [
+          "Age Reckoning Date",
+          "01 January 2027"
+        ],
+        [
+          "Last Date to Apply",
+          "29 January 2027, 11:59 PM"
+        ]
+      ]
+    },
+    "applyUrl": "https://www.rrcser.co.in/",
+    "orgSite": "https://www.rrcser.co.in/",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Railway Recruitment Cell, South Eastern Railway",
+        "url": "https://rrcser.co.in/pdf/Notification%20for%20Act%20Apprentices%202026-27%20SER.pdf"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "Official website of RRC South Eastern Railway",
+        "url": "https://www.rrcser.co.in/"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Railway Recruitment Cell, South Eastern Railway",
+        "url": "https://www.rrcser.co.in/"
+      }
+    ]
+  },
+  {
+    "sector": "govt",
+    "jobCategory": "Police/Defence Jobs",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "slug": "echs-panaji-sindhudurg-medical-paramedical-nonmedical-recruitment-2026",
+    "title": "ECHS Panaji and Sindhudurg Medical, Paramedical and Non-Medical Staff Recruitment 2026 - 10 Posts",
+    "company": "Ex-Servicemen Contributory Health Scheme (ECHS), Station HQ Panaji",
+    "category": "Police/Defence Jobs",
+    "location": "Panaji, Goa and Sindhudurg, Maharashtra",
+    "state": "Goa and Maharashtra",
+    "vacancies": "10",
+    "qualification": "Varies by post, from 8th class with work experience for Peon to MBBS with 3 years of post-internship experience for Medical Officer",
+    "shortQualification": "8th class to MBBS, depending on the post",
+    "type": "CONTRACTOR",
+    "typeLabel": "Contract · Initially 1 Year",
+    "applyMode": "Offline",
+    "lastDate": "15 January 2027",
+    "lastDateIso": "2027-01-15",
+    "summary": "The ECHS Cell at Station Headquarters Panaji invites applications for 10 contractual medical, paramedical and non-medical posts at its Panaji and Sindhudurg polyclinics. Applications must reach the office by 15 January 2027.",
+    "about": [
+      "The Ex-Servicemen Contributory Health Scheme operates under the Ministry of Defence. This notice covers two ECHS polyclinics, at Panaji and Sindhudurg.",
+      "Preference will be given to ex-servicemen. Engagement is for one year and may be renewed for another year or until the person reaches the maximum age, subject to performance and other conditions."
+    ],
+    "eligibilityNotes": [
+      "Medical Officer: MBBS and at least 3 years of experience after internship; additional medical or surgical qualifications are preferred.",
+      "Laboratory Technician: B.Sc. in Medical Laboratory Technology, or 12th with science and a diploma in medical laboratory technology, or the specified Armed Forces qualification; at least 3 years as a medical laboratory assistant and basic computer knowledge.",
+      "Nursing Assistant: GNM diploma or the specified Armed Forces nursing assistant course, with at least 5 years of work experience.",
+      "Dental post: diploma in dental hygiene or the specified Armed Forces dental qualification, with at least 5 years of work experience.",
+      "Clerk/DEO: graduation or the specified Armed Forces clerical trade, computer qualification, and at least 5 years of work experience.",
+      "Peon: 8th class or Armed Forces general duty trade, with 5 years of work experience. Chowkidar: 8th class or Armed Forces general duty trade."
+    ],
+    "ageLimit": [
+      "Medical Officer: 66 years.",
+      "Laboratory Technician, Nursing Assistant and dental posts: 56 years.",
+      "Clerk/DEO, Peon and Chowkidar: 53 years."
+    ],
+    "payAndTenure": [
+      "Medical Officer: ₹95,000 fixed remuneration.",
+      "Laboratory Technician, Nursing Assistant and dental posts: ₹36,500.",
+      "Clerk/DEO and Peon: ₹21,800.",
+      "Chowkidar: ₹29,200.",
+      "Further remuneration terms are available on the ECHS website as indicated in the notice."
+    ],
+    "selectionProcess": [
+      "Interview",
+      "Verification of original educational certificates, experience records and other documents"
+    ],
+    "howToApply": [
+      "Complete the application in the format available on the ECHS website.",
+      "Attach self-attested photocopies of educational and work experience testimonials.",
+      "Send the application in duplicate to ECHS Cell, Station HQ Panaji, Near Geeta Bakery, SV Road, Panaji, Goa – 403001, by 15 January 2027. Applications received after 2:00 PM on that date will not be accepted.",
+      "Bring original certificates, work experience records, discharge book, PPO and service records as applicable, and two passport-size colour photographs to the interview. No TA/DA is admissible."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Medical Officer — Panaji",
+          "2"
+        ],
+        [
+          "Laboratory Technician — Sindhudurg",
+          "1"
+        ],
+        [
+          "Nursing Assistant — Sindhudurg",
+          "1"
+        ],
+        [
+          "Dental Assistant/Technician/Hygienist — Sindhudurg",
+          "1"
+        ],
+        [
+          "Dental Assistant/Technician/Hygienist — Panaji",
+          "1"
+        ],
+        [
+          "Clerk/DEO — Sindhudurg",
+          "1"
+        ],
+        [
+          "Peon — Sindhudurg",
+          "1"
+        ],
+        [
+          "Peon — Panaji",
+          "1"
+        ],
+        [
+          "Chowkidar — Panaji",
+          "1"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Last Date to Apply",
+          "15 January 2027, 2:00 PM"
+        ],
+        [
+          "Interview — Sindhudurg Polyclinic Posts",
+          "24 January 2027; report at 9:00 AM, interviews 10:00 AM to 2:00 PM, ECHS Cell, Station HQ Panaji"
+        ],
+        [
+          "Posts Effective From",
+          "February to May 2027, depending on the post"
+        ]
+      ]
+    },
+    "applyUrl": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20panaji.pdf",
+    "orgSite": "https://www.echs.gov.in/",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Ex-Servicemen Contributory Health Scheme (ECHS), Station HQ Panaji",
+        "url": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20panaji.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Ex-Servicemen Contributory Health Scheme (ECHS), Station HQ Panaji",
+        "url": "https://www.echs.gov.in/"
+      }
+    ]
+  },
+  {
+    "sector": "private",
+    "jobCategory": "IT Jobs",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T18:22:59+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "slug": "zscaler-implementation-engineer-secops-exposure-management-bengaluru",
+    "title": "Zscaler Implementation Engineer, SecOps (Exposure Management) - Bengaluru",
+    "company": "Zscaler",
+    "category": "IT Jobs",
+    "location": "Bengaluru, Karnataka",
+    "state": "Karnataka",
+    "vacancies": "Not disclosed in official listing",
+    "qualification": "3–5 years of practical experience in technical implementation, data integration, ETL engineering, professional services or a related field",
+    "shortQualification": "3–5 years of technical implementation or data integration experience",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time",
+    "applyMode": "Online",
+    "lastDate": "Rolling (Apply Early)",
+    "summary": "Zscaler is hiring a full-time Implementation Engineer for its SecOps Exposure Management solution in Bengaluru. The listing, published on 30 December 2026, does not state a closing date.",
+    "about": [
+      "Zscaler is a cloud security company. The role sits in its Professional Services Implementation Hub and is described as an on-site position at Bagmane Tech Park in Bengaluru.",
+      "The engineer will build and validate data ingestion, normalisation and customisation for security and business tools, using Python, SQL and AI-assisted tools. The job posting carries Requisition ID 261121_B99516."
+    ],
+    "eligibilityNotes": [
+      "3–5 years of practical experience in technical implementation, data integration, ETL engineering, professional services or a related technical field.",
+      "Strong hands-on proficiency in Python or JavaScript, data modelling, ETL pipelines, REST APIs and advanced SQL.",
+      "Foundational understanding of AI/ML and interest in using AI tools for data transformation, scripting and troubleshooting.",
+      "Practical experience with enterprise ITSM/CMDB schemas or security and vulnerability data ingestion.",
+      "Excellent English communication and flexibility to work in one of the listed shifts: 08:00–17:00 IST or 13:00–22:00 IST.",
+      "Preferred: experience with platforms such as Qualys, Wiz, CrowdStrike or Tenable, and a bachelor’s degree in computer science, IT or a related field."
+    ],
+    "selectionProcess": [
+      "Zscaler does not disclose the selection process in its official listing."
+    ],
+    "howToApply": [
+      "Open the official Zscaler listing for Implementation Engineer, SecOps (Exposure Management).",
+      "Review the requirements and submit your application through that listing."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Implementation Engineer, SecOps (Exposure Management)",
+          "Not disclosed"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Official Listing First Published",
+          "30 December 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "Rolling (Apply Early); no closing date disclosed"
+        ]
+      ]
+    },
+    "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5321995007",
+    "orgSite": "https://www.zscaler.com/",
+    "officialLinks": [
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "Zscaler official job listing",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321995007"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Zscaler",
+        "url": "https://www.zscaler.com/"
+      }
+    ]
+  },
+  {
     "slug": "pstcl-assa-junior-engineer-ldc-recruitment-2026-27",
     "title": "PSTCL Assistant Sub Station Attendant, Junior Engineer and LDC Recruitment 2026–27 - 637 Posts",
     "company": "Punjab State Transmission Corporation Limited (PSTCL)",
