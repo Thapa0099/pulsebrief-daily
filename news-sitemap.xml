@@ -2,6 +2,116 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/icra-india-data-centre-capacity-3-9-gw-march-2029-hyderabad/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:15:43+05:30</news:publication_date>
+      <news:title>India&#39;s Data Centre Capacity to Reach 3.9 GW by March 2029 as Hyderabad Rises, ICRA Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-forward-deployed-engineers-hiring-ai-integration-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:15:43+05:30</news:publication_date>
+      <news:title>India&#39;s AI Hiring Push for Forward Deployed Engineers Runs Into a Shortage of Experienced Candidates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/telegram-tinyasr-apache-2-offline-multilingual-speech-recognition-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:15:43+05:30</news:publication_date>
+      <news:title>Telegram Moves TinyASR Offline Speech Recognition to Apache 2.0, With Uneven Accuracy Across Indian Languages</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-defence-ai-startups-integration-adoption-challenge-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:15:43+05:30</news:publication_date>
+      <news:title>India&#39;s Defence AI Startups Face a 2027 Test in Connecting Systems and Scaling Adoption</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/moore-threads-mtt-s180-96gb-gpu-local-ai-mtt-x500-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:15:43+05:30</news:publication_date>
+      <news:title>Moore Threads Unveils 96 GB MTT S180 GPU for Local AI, but Pricing and Sales Are Still Pending</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/google-gemini-4-testing-environment-breach-code-theft-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:20:00+05:30</news:publication_date>
+      <news:title>Google Discloses Cyberattack on Standalone Cloud Testing Environment That Stole Code From Two Gemini 4 Models</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/us-congress-february-2027-ai-hearing-musk-altman-amodei-zuckerberg-pichai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:20:00+05:30</news:publication_date>
+      <news:title>Elon Musk, Sam Altman, Dario Amodei, Mark Zuckerberg and Sundar Pichai to Testify Before US Congress on AI Guardrails</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/anthropic-removes-claude-desktop-umber-finch-device-scanner-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:20:00+05:30</news:publication_date>
+      <news:title>Anthropic Pulls Hidden &#39;Umber Finch&#39; Device-Scanning Module From Claude Desktop and Deletes Collected Data</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/meta-chief-ai-officer-alexandr-wang-private-remarks-ai-economy-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:20:00+05:30</news:publication_date>
+      <news:title>Meta Chief AI Officer Alexandr Wang&#39;s Private Remarks to Founders Contrast Sharply With Mark Zuckerberg&#39;s Public AI Pitch</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/indiaai-mission-40000-gpus-indigenous-ai-models-meity-s-krishnan-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:20:00+05:30</news:publication_date>
+      <news:title>Over 40,000 GPUs and Indigenous AI Models Set to Drive India&#39;s Next Leap in Global AI Leadership, Says MeitY Secretary S. Krishnan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/meity-online-safety-paper-algorithm-feed-opt-out-source-code-audits/</loc>
     <news:news>
       <news:publication>
@@ -329,149 +439,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T12:20:00+05:30</news:publication_date>
       <news:title>India Startup Funding Dips 7.4% to $10.32 Billion in 2026 as Early-Stage AI Investments Jump 34%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/unacademy-founders-700-crore-longshot-capital-ai-deeptech-fund/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:15:00+05:30</news:publication_date>
-      <news:title>Unacademy Co-Founders Launch ₹700 Crore Longshot Capital Fund Targeting Early-Stage Indian AI and Deeptech Startups</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/global-ai-mega-rounds-record-410-billion-2026-sp-global/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:10:00+05:30</news:publication_date>
-      <news:title>Global AI Mega-Rounds Hit Record $410 Billion Through November 2026 as Model and Software Firms Capture 67%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/nvidia-vera-rubin-custom-ai-asics-taiwan-server-makers-foxconn-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:05:00+05:30</news:publication_date>
-      <news:title>Nvidia Vera Rubin Volume Ramp and Custom AI Chips Push Foxconn Past NT$10 Trillion as Taiwan Server Makers Eye 2027 Surge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/vaishnaw-ai-firms-not-intermediaries-india-new-tech-rules-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:25:00+05:30</news:publication_date>
-      <news:title>Generative AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw Signals Tighter Tech Accountability as India Weighs New AI and Privacy Rules</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/ai-jobs-report-december-2026-6550-open-roles-no-coding-median-pay/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:25:00+05:30</news:publication_date>
-      <news:title>December 2026 AI Jobs Report Tracks 6,550 Open Roles Across 66 Companies — Nearly Half Require No Coding, Median Pay Hits $255,000, and Entry-Level Share Sits at 3%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/minimax-m4-ai-designed-55nm-accelerator-china-eda-fpga-efficiency/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:25:00+05:30</news:publication_date>
-      <news:title>MiniMax Says Its M4 Model Designed a 55nm AI Accelerator With Chinese EDA Software, Reporting Up to 7.86x Energy Efficiency Over Nvidia&#39;s RTX PRO 6000 on FPGA Tests</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/openmoss-eta-rl-27b-open-weight-robot-agent-simulation-rlvr/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:25:00+05:30</news:publication_date>
-      <news:title>OpenMOSS Releases ETA-RL-27B, an Open-Weight 27B Robot Agent Trained Purely Through Simulation Reinforcement Learning With Zero Human Demonstrations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/mistral-discovery-open-science-ai-team-cern-cnrs-inria/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:25:00+05:30</news:publication_date>
-      <news:title>Mistral AI Launches &#39;Mistral Discovery&#39; Open Science Research Team, Partnering With CERN, CNRS, and INRIA on Sovereign Scientific AI Models</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-semiconductor-five-units-commercial-production-2027-customers-products-test/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:38:00+05:30</news:publication_date>
-      <news:title>Five Indian Semiconductor Units Have Begun Commercial Production, and 2027 Will Test Whether They Can Win Customers and Build Homegrown Products</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/meta-news-licensing-north-of-100-million-annual-run-rate-court-filing/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:36:00+05:30</news:publication_date>
-      <news:title>Meta Is Spending &#39;Somewhere North of $100 Million&#39; a Year to License News for AI, Court Filing Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/google-deepmind-gemini-cryptanalysis-safeguards-post-quantum-migration/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:34:00+05:30</news:publication_date>
-      <news:title>Google DeepMind Adds Cryptanalysis Safeguards to Gemini to Stop AI Being Used to Break Widely Used Encryption</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-ai-driven-cyber-threats-2026-cert-in-1-075-million-incidents-first-half/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:32:00+05:30</news:publication_date>
-      <news:title>CERT-In Handled 1.075 Million Cybersecurity Incidents in the First Half of 2026 as AI-Driven Attacks Spread Across Indian Banks and Government Services</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-it-sector-2027-inflection-ai-disruption-h1b-costs-low-single-digit-growth/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:30:00+05:30</news:publication_date>
-      <news:title>India&#39;s $315 Billion IT Industry Heads Into 2027 at an Inflection Point as AI Disrupts the Headcount Model and US Visa Costs Rise</news:title>
     </news:news>
   </url>
 </urlset>

@@ -44,13 +44,13 @@
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/engineering-jobs/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/railway-jobs/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -62,13 +62,13 @@
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/jobs/it-jobs/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/hubs/indian-engineering-recruitment/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/hubs/railway-recruitment/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -101,6 +101,36 @@
     <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/icra-india-data-centre-capacity-3-9-gw-march-2029-hyderabad/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-forward-deployed-engineers-hiring-ai-integration-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/telegram-tinyasr-apache-2-offline-multilingual-speech-recognition-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-defence-ai-startups-integration-adoption-challenge-2027/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/moore-threads-mtt-s180-96gb-gpu-local-ai-mtt-x500-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsebriefdaily.com/articles/google-gemini-4-testing-environment-breach-code-theft-2026/</loc>
@@ -892,6 +922,60 @@
     <loc>https://pulsebriefdaily.com/articles/lava-shark-3-5g-launched-india-13999-vayu-ai/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/pstcl-assa-junior-engineer-ldc-recruitment-2026-27/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/cgssb-group-4-constable-jail-prahari-recruitment-2026-27/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/southern-railway-perambur-senior-resident-cardiac-unit-recruitment-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/iit-delhi-assistant-professor-special-drive-recruitment-2027/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/gem-manager-architect-contract-recruitment-2026-27/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/cement-corporation-india-consultant-hr-pps-recruitment-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/csir-cftri-mysuru-project-associate-i-recruitment-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/goa-university-business-school-research-assistant-recruitment-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/jobs/mongodb-staff-forward-deployed-ai-engineer-bengaluru/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>

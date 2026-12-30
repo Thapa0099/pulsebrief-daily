@@ -1,5 +1,218 @@
 [
   {
+    "slug": "icra-india-data-centre-capacity-3-9-gw-march-2029-hyderabad",
+    "title": "India's Data Centre Capacity to Reach 3.9 GW by March 2029 as Hyderabad Rises, ICRA Says",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "30 Dec 2026",
+    "publishedIso": "2026-12-30T12:15:43+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/icra-india-data-centre-capacity-3-9-gw-march-2029-hyderabad.jpg",
+    "imageAlt": "Server cabinets with network cables inside a computer server room",
+    "imageCredit": "Photo: Indrajit Das / Wikimedia Commons, CC BY-SA 3.0",
+    "summary": "Rating agency ICRA expects India's operational data centre capacity to more than double by March 2029, requiring ₹1.6–1.7 lakh crore in investment. Hyderabad is projected to become the country's second-largest hub, behind Mumbai.",
+    "keyTakeaways": [
+      "ICRA projects operational data centre capacity of 3.9 GW by March 2029, up from 1.9 GW in September 2026.",
+      "Hyderabad's share is forecast to rise from 4% to 24%, while Mumbai remains the largest market at 49%.",
+      "Power supply, timely grid connections and water availability are the main constraints identified by ICRA."
+    ],
+    "body": [
+      "India's operational data centre capacity is expected to more than double to 3.9 gigawatts (GW) by March 2029, driven by demand for artificial intelligence computing and cloud services, according to rating agency ICRA. The expansion will require investment of ₹1.6–1.7 lakh crore, ICRA said in an assessment reported by Analytics India Magazine on 29 December 2026.",
+      "ICRA puts current operational capacity at 1.9 GW as of September 2026. The Ministry of Electronics and Information Technology (MeitY) has a slightly different estimate of around 1.8 GW. Other forecasts extend further: several industry reports expect 5–8 GW by 2030, and the Parliamentary Standing Committee on External Affairs has cited industry estimates of 8–10 GW by the end of the decade.",
+      "Mumbai is expected to remain India's largest data centre market, with its share easing from 51% in September 2026 to 49% in March 2029. The most significant change is in Hyderabad, which ICRA expects to climb from sixth place to second. Its share is projected to rise from 4% to 24%, supported by large additions from existing operators and by upcoming capacity that has already been pre-leased to hyperscale cloud companies.",
+      "Several other cities are expected to lose relative share even as the national total grows. ICRA forecasts Chennai falling from 17% to 10%, Pune from 10% to 5%, Bengaluru from 8% to 6%, and the National Capital Region from 9% to 4%. A smaller share does not necessarily mean that a city's own capacity will shrink, because the overall market is expanding.",
+      "Anupama Reddy, Vice President and Group Head of Corporate Ratings at ICRA, said hyperscalers account for 55–60% of the revenue of the top data centre operators and remain the main growth driver. Colocation, in which customers rent space and power for their equipment in an operator's facility, generates 85–90% of industry revenue. Long-term leases and the high cost of moving systems give operators predictable income, ICRA said. Reddy also cited lower capital expenditure per megawatt and the availability of skilled workers as reasons India appeals to global operators.",
+      "The top five companies hold 60–65% of operational capacity. ICRA expects their operating income to grow 25–30% in 2027–28, with operating margins remaining between 40% and 45%.",
+      "India's share of Asia-Pacific's operational capacity is forecast to increase from 12% to around 20% by March 2029. As of June 2026, the world had about 80 GW of operational data centre capacity: roughly 65% in the United States, 20% in Asia-Pacific and 15% in Europe, the Middle East and Africa.",
+      "ICRA warned that electricity and water availability could limit expansion. Grid connections, transmission infrastructure and adequate water supplies are particularly important in Mumbai, Chennai, Hyderabad and Bengaluru, where data centres compete with households and other industries for the same resources.",
+      "The forecast comes shortly after MeitY Secretary S. Krishnan urged states to weigh the costs of attracting data centres and avoid electricity subsidies. Those concerns make state policies on land, power tariffs and water use central to where the next wave of facilities is built.",
+      "For Indian AI developers and businesses, more domestic capacity could make it easier to run computing workloads and store data within the country. For jobs, the shift toward Hyderabad points to construction, electrical, cooling and facility-operations work alongside the established market in Mumbai. The figures remain projections, however, and delivering them depends on infrastructure that takes years to plan. One measure of progress will be whether states approve grid connections and water arrangements as quickly as operators sign leases."
+    ],
+    "tags": [
+      "India AI",
+      "Data Centres",
+      "ICRA",
+      "Hyderabad",
+      "Cloud Computing"
+    ],
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/indias-data-centre-industry-eyes-17-lakh-crore-investment-as-capacity-doubles-by-2029",
+    "verifiedAt": "2026-12-30T12:15:43+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "featured": true
+  },
+  {
+    "slug": "india-forward-deployed-engineers-hiring-ai-integration-2026",
+    "title": "India's AI Hiring Push for Forward Deployed Engineers Runs Into a Shortage of Experienced Candidates",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "30 Dec 2026",
+    "publishedIso": "2026-12-30T12:15:43+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/india-forward-deployed-engineers-hiring-ai-integration-2026.jpg",
+    "imageAlt": "Sunset clouds over technology office buildings at Manyata Embassy Business Park in Bengaluru",
+    "imageCredit": "Photo: KshitizBathwal / Skyscape Photography / Wikimedia Commons, CC BY-SA 4.0",
+    "summary": "Job postings for forward deployed engineers in India rose nearly 19-fold between June 2025 and June 2026, according to Indeed data reported by Analytics India Magazine. Employers are struggling to find people who combine software engineering with knowledge of customers' businesses.",
+    "keyTakeaways": [
+      "TCS, Infosys, Cognizant, Tech Mahindra and other firms have set targets for large teams that deploy AI with clients.",
+      "Han Digital Group's founder estimates that India has about 1,200 professionals ready for forward deployed engineering roles.",
+      "Training existing delivery and solutions engineers is seen as one way to narrow the gap."
+    ],
+    "body": [
+      "Indian technology companies are racing to hire forward deployed engineers, the staff who work closely with customers to turn artificial intelligence demonstrations into systems that run in daily operations. Analytics India Magazine reported on 29 December 2026 that job postings for these roles in India increased nearly 19 times between June 2025 and June 2026, based on data from the job site Indeed.",
+      "The change marks a shift for an IT services industry that grew by managing clients' technology from distant delivery centres. An AI tool may perform well in a demonstration but fail when it has to connect to an old billing system, use incomplete records or follow a company's approval process. Forward deployed engineers, often called FDEs, work inside those customer environments to solve such problems.",
+      "In July 2026, Tata Consultancy Services said it wanted 1–1.5% of its workforce to work as FDEs, or about 5,900 to 8,900 people at the time. The same month, Infosys set a goal of 6,000 \"frontier engineers\" over the next few years. Cognizant has planned for 5,000 Frontier Certified Engineers, and Tech Mahindra is building an FDE unit of more than 2,000 engineers and specialists. HCLTech is filling the roles through both internal AI training and external hiring.",
+      "Global capability centres run by multinational companies are also hiring. Services firm ANSR found that postings for FDE and AI engineering roles, counted together, rose roughly 1,000% over 12 months. Startups are competing for the same people: supply chain software maker Enmovil plans to expand its FDE team from around 30 people to 100–120 within a year.",
+      "Saravanan Balasundaram, founder and CEO of consulting firm Han Digital Group, estimates that India has about 1,200 FDE-ready professionals, while projected demand from large IT services companies could be as much as 20 times that number. Bengaluru is the largest base for this talent, with a 34% share according to FDE Academy.",
+      "Employers increasingly ask candidates to work through deployment problems, design systems, handle mock client situations and present previous work, the report said. A conventional coding test measures only part of what the job requires.",
+      "The job title itself is inconsistent. Research firm UnearthInsight estimates that 75–80% of Indian jobs labelled as FDE positions are actually solutions or implementation engineering roles. That makes it important for applicants to read the actual responsibilities rather than rely on the title.",
+      "Pay estimates also vary widely. TeamLease Digital reports entry-level pay of ₹18–25 lakh a year, while Han Digital Group placed people with four to eight years of experience at ₹25–50 lakh. Glassdoor's average base salary is about ₹12 lakh, based on 28 submissions.",
+      "Balasundaram estimates that nearly 20% of the existing delivery and solution engineering workforce could move into FDE roles with the right training, especially people with five to 10 years of experience. Engineers who already understand a client's industry may therefore have an advantage over those who know only the latest AI tools.",
+      "Fresh graduates face a harder path. According to AIM GCC Explorer, entry-level roles fell from 6.6% of job advertisements between March and June to 4.3% between August and November.",
+      "The hiring trend matters because it shows where Indian employers see value as companies move from testing AI to using it in production. The measure of success in 2027, Analytics India Magazine noted, will be whether the deployed systems continue to work after the engineers who installed them have left."
+    ],
+    "tags": [
+      "AI Jobs",
+      "India Tech",
+      "IT Services",
+      "Forward Deployed Engineers",
+      "Careers"
+    ],
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder",
+    "verifiedAt": "2026-12-30T12:15:43+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "telegram-tinyasr-apache-2-offline-multilingual-speech-recognition-2026",
+    "title": "Telegram Moves TinyASR Offline Speech Recognition to Apache 2.0, With Uneven Accuracy Across Indian Languages",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "30 Dec 2026",
+    "publishedIso": "2026-12-30T12:15:43+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/telegram-tinyasr-apache-2-offline-multilingual-speech-recognition-2026.jpg",
+    "imageAlt": "Telegram founder Pavel Durov at TechCrunch Disrupt Europe in Berlin in 2013",
+    "imageCredit": "Photo: TechCrunch / Wikimedia Commons, CC BY 2.0",
+    "summary": "Telegram has made its compact TinyASR speech recognition project available under the Apache 2.0 licence. The models transcribe speech on phones, computers and browsers without a GPU, but published error rates differ considerably among Indian languages.",
+    "keyTakeaways": [
+      "TinyASR covers 75 languages and script variants, with language packs of about 30–38 MiB each.",
+      "Reported FLEURS word error rates are 10.4% for Hindi, 25.0% for Tamil and 21.2% for Telugu.",
+      "Each recognition session handles only one language, a limitation for conversations that mix languages."
+    ],
+    "body": [
+      "Telegram has moved TinyASR, its lightweight speech recognition library and collection of models, to the permissive Apache 2.0 licence, MarkTechPost reported on 29 December 2026. The change allows developers to include the technology in commercial and closed-source applications. MarkTechPost noted that a package published on the Rust registry crates.io remains under GPL-3.0 and advised developers to build from GitHub.",
+      "Automatic speech recognition converts spoken words into text. Many dictation services send audio to remote servers for this task. TinyASR instead runs on the user's own device: a phone, a laptop or server CPU, or a web browser through WebAssembly.",
+      "According to Telegram's model card on Hugging Face, TinyASR supports 75 languages and script variants. Each compressed language model is roughly 30–38 MiB, and running one takes about 100 MiB of memory. The models use 4-bit quantisation, a compression method that reduces storage requirements, and contain about 60 million parameters.",
+      "The system produces live text while a person is speaking and then runs a second, more accurate pass over the finished recording. Its output includes punctuation, capitalisation, word timestamps and paragraph breaks. A separate model of about 4 MiB can identify 78 spoken languages.",
+      "Telegram reports processing speeds of about 39 times real time on a Samsung Galaxy Z Fold7 and 120 times real time on an Apple M5 Pro. MarkTechPost found that different Telegram pages list different speed and memory figures, so those numbers should be treated as approximate.",
+      "Telegram's published benchmarks, as analysed by MarkTechPost, show TinyASR outperforming OpenAI's Whisper Small on 193 of 197 shared test sets. It was less clearly ahead of Apple Speech, leading on 35 of 70 shared tests. Apple remained more accurate on FLEURS tests in English, Spanish, French, German and Japanese.",
+      "Independent results show both strengths and weaknesses. ComputingForGeeks measured a 9.01% word error rate on 200 English clips from FLEURS; lower word error rates are better. On the AMI collection of meeting recordings, the reported English error rate for TinyASR rises to 27.7%, compared with 20.6% for Apple Speech, indicating that meeting audio remains difficult. Larger models can also be more accurate: Whisper Large v3 records 4.1% on FLEURS English, but its download is 3.1 GB.",
+      "The official model list includes Hindi, Bengali, Marathi, Gujarati, Kannada, Tamil, Telugu, Malayalam, Punjabi, Odia, Assamese and Urdu. Reported accuracy varies across these languages. On FLEURS, Hindi has a 10.4% word error rate, compared with 26.1% for Apple Speech. Tamil and Telugu are considerably weaker, at 25.0% and 21.2% respectively.",
+      "Another constraint is that each recognition session accepts exactly one language. Switching languages requires starting a new session. That could affect Indian users who routinely switch between Hindi or a regional language and English within the same conversation.",
+      "For Indian developers building apps for lower-cost phones or areas with unreliable connectivity, a small offline model can reduce server costs and keep voice recordings on the device. Possible uses include taking notes, captioning lessons and adding dictation to public-service apps. Before deploying it, teams would need to test it with their own users' accents and recording conditions. Telegram has also published training material that developers can use to fine-tune the models."
+    ],
+    "tags": [
+      "Telegram",
+      "Speech Recognition",
+      "Open Source",
+      "Indian Languages",
+      "On-device AI"
+    ],
+    "sourceName": "MarkTechPost",
+    "sourceUrl": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+    "verifiedAt": "2026-12-30T12:15:43+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "india-defence-ai-startups-integration-adoption-challenge-2027",
+    "title": "India's Defence AI Startups Face a 2027 Test in Connecting Systems and Scaling Adoption",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "30 Dec 2026",
+    "publishedIso": "2026-12-30T12:15:43+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/india-defence-ai-startups-integration-adoption-challenge-2027.jpg",
+    "imageAlt": "India's DRDO Rustom unmanned aerial vehicle flying against a blue-grey sky",
+    "imageCredit": "Photo: Government of India / Wikimedia Commons, CC BY-SA 4.0",
+    "summary": "Indian defence AI startups are building sovereign language models, drone systems and platforms that connect military equipment. Inc42 reports that integration, security testing, manufacturing and slow procurement will determine how widely these products are adopted in 2027.",
+    "keyTakeaways": [
+      "Neuralix AI and the government each contributed ₹25 crore under iDEX Aditi 2.0 to develop AI systems for the Indian Army.",
+      "Startups including Armory, ASTRM Intelligence Labs and VECROS are working on counter-drone technology, interoperability and computing on drones.",
+      "Human oversight and large-scale manufacturing remain central concerns alongside technical performance."
+    ],
+    "body": [
+      "India's defence artificial intelligence startups have built a growing range of sovereign models, intelligence platforms and autonomous drones. The harder task now is connecting those systems and getting the armed forces to adopt them at scale, according to a report published by Inc42 on 30 December 2026.",
+      "Military units collect information from many sources at once. A drone may record images, a radar may detect unusual movement and an intelligence platform may hold related records, but combining these inputs into a timely decision remains difficult. Connecting such systems could matter as much as improving any single technology.",
+      "Neuralix AI has developed EKAM AI, a common platform that provides chatbots, document processing, transcription, translation and AI agents within the Indian Army's air-gapped network, which is isolated from outside networks. The startup has also developed PRATHAM, a sovereign large language model trained on Army-specific data.",
+      "Lt Col Arjun Singh (Retd.), the company's senior vice president for AI, technology and strategy, told Inc42 that using foreign models can raise questions about data control, training biases and the underlying technology. Neuralix and the government each contributed ₹25 crore to develop the platform and model under the iDEX Aditi 2.0 challenge. Both technologies still face further security vetting, testing and evaluation.",
+      "Other startups are concentrating on individual layers of the defence technology stack. Armory has developed SURGE, an AI-enabled threat detection and decision-support system deployed with the Ministry of Defence. Its founder and CEO, Amardeep Singh, said future systems will increasingly operate as a network to counter autonomous drones and swarms, while final decisions must remain with human operators.",
+      "ASTRM Intelligence Labs raised $8.3 million in December to develop technology that lets defence systems from different manufacturers communicate with one another. VECROS is building hardware and software that run AI directly on drones and robots, reducing the need for a continuous internet connection. It is also working on navigation where GPS signals are weak or unavailable.",
+      "The government is trying to support the transition from research to production. The ₹500 crore National Military Drone Technology Hub at IIT Kanpur aims to bring together the armed forces, DRDO, startups, industry and academia for drone research, development and manufacturing.",
+      "Manish Gupta, general partner at growX Ventures, sees opportunities in space domain awareness, sensor fusion, counter-drone technology and autonomous maritime systems. He cautioned, however, against expecting India's entire defence technology stack to become globally competitive by 2027.",
+      "Startups also need access to relevant data and feedback from military users. Long procurement cycles mean they must keep funding development while waiting for orders. Even after a successful trial, producing equipment in volume is a separate challenge. Armory's Singh told Inc42 that a prototype proves an idea, but only volume manufacturing puts it in the hands of the forces.",
+      "The report describes India's defence technology efforts moving beyond individual machines toward the software and data infrastructure that connect them. Common platforms could help smaller Indian suppliers sell into military programmes without building every component themselves. At the same time, systems that support military decisions require clear responsibility for errors, reliable operation in difficult conditions and continued human control.",
+      "For founders, investors and engineers in India, the indicators to watch in 2027 are completed security evaluations and repeat procurement orders, rather than the number of new prototypes announced."
+    ],
+    "tags": [
+      "Defence AI",
+      "India AI",
+      "Drones",
+      "Indian Army",
+      "Startups"
+    ],
+    "sourceName": "Inc42",
+    "sourceUrl": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
+    "verifiedAt": "2026-12-30T12:15:43+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "moore-threads-mtt-s180-96gb-gpu-local-ai-mtt-x500-2026",
+    "title": "Moore Threads Unveils 96 GB MTT S180 GPU for Local AI, but Pricing and Sales Are Still Pending",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "30 Dec 2026",
+    "publishedIso": "2026-12-30T12:15:43+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/moore-threads-mtt-s180-96gb-gpu-local-ai-mtt-x500-2026.jpg",
+    "imageAlt": "Exterior of the Beijing International Convention Center in Chaoyang, Beijing",
+    "imageCredit": "Photo: Bjoertvedt / Wikimedia Commons, CC BY-SA 4.0",
+    "summary": "Chinese chipmaker Moore Threads has unveiled the MTT S180 graphics card with 96 GB of memory for local AI, content creation and gaming. The company says its new products have not yet entered commercial deployment and has not announced prices.",
+    "keyTakeaways": [
+      "The MTT S180 uses Moore Threads' fifth-generation Huagang architecture and is set to support several common AI inference tools.",
+      "A second product, the professional MTT X500, carries 192 GB of memory for design, simulation and edge AI.",
+      "Performance comparisons released so far come from the company's own demonstrations."
+    ],
+    "body": [
+      "Chinese graphics processor maker Moore Threads has unveiled the MTT S180, a graphics card with 96 GB of memory designed for personal artificial intelligence computing, content creation and gaming. The company announced it at its MUSA Developer Conference 2026 in Beijing, Analytics India Magazine reported on 29 December 2026.",
+      "The launch adds to China's efforts to develop alternatives to Nvidia amid tightening US export restrictions. It is a different part of the market from the large data centre accelerators used by AI laboratories: the MTT S180 is aimed at people and teams that want to run AI models on a personal computer or workstation.",
+      "The MTT S180 is based on Moore Threads' fifth-generation Huagang architecture. The company lists 920 TFLOPS of dense FP4 AI computing performance and 57.6 TFLOPS of FP32 rendering performance. FP4 is a low-precision numerical format used to speed up AI calculations, while FP32 is more commonly associated with graphics and general computation, so the two figures are not directly comparable.",
+      "The card has a 768-bit memory interface and 920 GB/s of memory bandwidth. It supports graphics standards including DirectX 12 Ultimate, Vulkan 1.4 and OpenGL 4.6, and includes dedicated hardware for ray tracing and AI. Moore Threads also introduced MTAGR, an AI-based technology for upscaling images and generating additional frames in games.",
+      "Moore Threads says the GPU will support AI software including SGLang, vLLM, ONNX Runtime and llama.cpp. Support for these tools matters because developers often choose hardware according to whether their existing software runs on it.",
+      "Alongside it, the company unveiled the professional MTT X500 with 192 GB of memory. That card is intended for industrial design, engineering simulation, building information modelling and AI inference at the edge.",
+      "At the conference, Moore Threads compared the MTT S180 with Nvidia's GeForce RTX 5080. It showed up to seven times faster prefill performance, the stage in which a model processes an initial prompt, with DeepSeek V4-Flash, and up to 2.9 times faster token generation using llama-cli. These results come from the manufacturer's demonstrations and do not establish how the card performs across a wider range of models.",
+      "In a voluntary disclosure on 29 December, Moore Threads said it was discussing technical requirements and potential orders with key customers. It confirmed that the new products had not generated sales revenue as of that filing. Neither pricing nor retail availability has been disclosed for either card.",
+      "Chinese technology companies are increasingly considering domestic suppliers. Analytics India Magazine cited reports that Tencent, Alibaba and ByteDance planned to redirect some of their 2027 Nvidia spending to Chinese chipmakers. Domestic alternatives still lag leading products in computing performance, manufacturing capacity and memory technology, the report said.",
+      "For Indian developers, researchers and small businesses, local AI hardware is attractive because it can keep sensitive data on premises and reduce dependence on cloud services. A card with 96 GB of memory could hold larger models than typical consumer graphics cards. However, there is no announced availability in India, and buyers would also need to consider drivers, warranty support and software compatibility.",
+      "The next useful evidence will be published prices, independent benchmarks and confirmation of actual deliveries. Until then, the MTT S180 is best understood as a sign of growing competition in hardware for local AI rather than a product customers can readily evaluate for purchase."
+    ],
+    "tags": [
+      "Moore Threads",
+      "GPUs",
+      "AI Chips",
+      "Local AI",
+      "Nvidia"
+    ],
+    "sourceName": "Analytics India Magazine",
+    "sourceUrl": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu",
+    "verifiedAt": "2026-12-30T12:15:43+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
     "slug": "google-gemini-4-testing-environment-breach-code-theft-2026",
     "title": "Google Discloses Cyberattack on Standalone Cloud Testing Environment That Stole Code From Two Gemini 4 Models",
     "category": "ai",
@@ -36,7 +249,7 @@
     "sourceUrl": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
     "verifiedAt": "2026-12-30T06:20:00+05:30",
     "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
-    "featured": true
+    "featured": false
   },
   {
     "slug": "us-congress-february-2027-ai-hearing-musk-altman-amodei-zuckerberg-pichai",

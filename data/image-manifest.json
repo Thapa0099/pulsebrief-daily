@@ -1301,6 +1301,27 @@
       }
     ]
   },
+  "assets/images/icra-india-data-centre-capacity-3-9-gw-march-2029-hyderabad.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/icra-india-data-centre-capacity-3-9-gw-march-2029-hyderabad-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/icra-india-data-centre-capacity-3-9-gw-march-2029-hyderabad-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/icra-india-data-centre-capacity-3-9-gw-march-2029-hyderabad-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-ai-data-centre-boom-crossroads-states-power-water-jobs-costs.jpg": {
     "width": 1280,
     "height": 720,
@@ -1511,6 +1532,27 @@
       }
     ]
   },
+  "assets/images/india-defence-ai-startups-integration-adoption-challenge-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-defence-ai-startups-integration-adoption-challenge-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-defence-ai-startups-integration-adoption-challenge-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-defence-ai-startups-integration-adoption-challenge-2027-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-enterprise-ai-infrastructure-spend-outpace-people-costs-2027-gartner.jpg": {
     "width": 1280,
     "height": 720,
@@ -1550,6 +1592,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/india-first-trillion-parameter-ai-model-centre-indiaai-mission-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-forward-deployed-engineers-hiring-ai-integration-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-forward-deployed-engineers-hiring-ai-integration-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-forward-deployed-engineers-hiring-ai-integration-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-forward-deployed-engineers-hiring-ai-integration-2026-1200w.webp"
       }
     ]
   },
@@ -2663,6 +2726,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/moonshot-ai-kimi-k3-2-flash-low-cost-everyday-model-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/moore-threads-mtt-s180-96gb-gpu-local-ai-mtt-x500-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/moore-threads-mtt-s180-96gb-gpu-local-ai-mtt-x500-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/moore-threads-mtt-s180-96gb-gpu-local-ai-mtt-x500-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/moore-threads-mtt-s180-96gb-gpu-local-ai-mtt-x500-2026-1200w.webp"
       }
     ]
   },
@@ -3839,6 +3923,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/taylor-swift-noah-kahan-lady-gaga-oscar-shortlist-best-original-song-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/telegram-tinyasr-apache-2-offline-multilingual-speech-recognition-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/telegram-tinyasr-apache-2-offline-multilingual-speech-recognition-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/telegram-tinyasr-apache-2-offline-multilingual-speech-recognition-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/telegram-tinyasr-apache-2-offline-multilingual-speech-recognition-2026-1200w.webp"
       }
     ]
   },

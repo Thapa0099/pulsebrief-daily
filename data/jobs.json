@@ -1,5 +1,950 @@
 [
   {
+    "slug": "pstcl-assa-junior-engineer-ldc-recruitment-2026-27",
+    "title": "PSTCL Assistant Sub Station Attendant, Junior Engineer and LDC Recruitment 2026–27 - 637 Posts",
+    "company": "Punjab State Transmission Corporation Limited (PSTCL)",
+    "sector": "govt",
+    "category": "State Govt Jobs",
+    "jobCategory": "State Govt Jobs",
+    "advtNo": "CRA No. 14/2026, 15/2026 & 16/2026",
+    "location": "Punjab",
+    "state": "Punjab",
+    "vacancies": "637",
+    "qualification": "As per official notification",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time",
+    "applyMode": "Online",
+    "startDate": "05 January 2027",
+    "lastDate": "04 February 2027",
+    "lastDateIso": "2027-02-04",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T12:12:37+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "applyUrl": "https://pstcl.org/recruitindex_rec.aspx",
+    "summary": "Punjab State Transmission Corporation Limited has announced 637 tentative vacancies across ten technical, clerical, accounts and management posts in Punjab. Online applications open on 05 January 2027 and close on 04 February 2027.",
+    "about": [
+      "Punjab State Transmission Corporation Limited (PSTCL), the power transmission organisation of the Government of Punjab, issued a public notice on 29 December 2026 inviting online applications under CRA Nos. 14/2026, 15/2026 and 16/2026.",
+      "The largest group is Assistant Sub Station Attendant, with 400 posts, followed by 100 Junior Engineer (Electrical) posts. PSTCL says the vacancy numbers are tentative and may increase or decrease according to its requirements."
+    ],
+    "eligibilityNotes": [
+      "PSTCL will publish the detailed advertisement, including eligibility criteria, pay scale and other terms, on its website when online applications open on 05 January 2027."
+    ],
+    "ageLimit": [
+      "Age limits are to be specified in the detailed advertisement to be published by PSTCL."
+    ],
+    "selectionProcess": [
+      "Online Computer Based Test (CBT) conducted by PSTCL.",
+      "Recruitment will be based purely on the merit list prepared from CBT marks."
+    ],
+    "howToApply": [
+      "Apply online through the official PSTCL website from 05 January 2027 at 2:00 PM (14:00 Hrs).",
+      "Read the detailed advertisement for the eligibility, pay and terms of each post before submitting.",
+      "Complete registration, submit the online application and pay the requisite online application fee by 04 February 2027 at 11:55 PM (23:55 Hrs).",
+      "PSTCL advises candidates not to wait until the last day and states that no further extension will be given."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Advertisement",
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "CRA 14/2026",
+          "Accounts Officer",
+          "2"
+        ],
+        [
+          "CRA 14/2026",
+          "Assistant Manager/HR",
+          "2"
+        ],
+        [
+          "CRA 14/2026",
+          "Assistant Manager/IT",
+          "8"
+        ],
+        [
+          "CRA 15/2026",
+          "Junior Engineer/Electrical",
+          "100"
+        ],
+        [
+          "CRA 15/2026",
+          "Junior Engineer/Civil",
+          "10"
+        ],
+        [
+          "CRA 15/2026",
+          "Junior Engineer/IT",
+          "5"
+        ],
+        [
+          "CRA 16/2026",
+          "Assistant Sub Station Attendant (ASSA)",
+          "400"
+        ],
+        [
+          "CRA 16/2026",
+          "Electrician Grade-II",
+          "10"
+        ],
+        [
+          "CRA 16/2026",
+          "Lower Division Clerk/Accounts",
+          "40"
+        ],
+        [
+          "CRA 16/2026",
+          "Lower Division Clerk/Typist",
+          "60"
+        ],
+        [
+          "All",
+          "Total",
+          "637"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Public Notice",
+          "29 December 2026"
+        ],
+        [
+          "Online Registration Opens",
+          "05 January 2027, 2:00 PM"
+        ],
+        [
+          "Last Date for Online Application and Fee Payment",
+          "04 February 2027, 11:55 PM"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "PSTCL public notice for CRA Nos. 14/2026, 15/2026 and 16/2026",
+        "url": "https://pstcl.org/PDF/rec/2017_O/2026123011044923.pdf"
+      },
+      {
+        "label": "Official PSTCL Recruitment Portal",
+        "detail": "PSTCL recruitment notices and application information",
+        "url": "https://pstcl.org/recruitindex_rec.aspx"
+      }
+    ]
+  },
+  {
+    "slug": "cgssb-group-4-constable-jail-prahari-recruitment-2026-27",
+    "title": "CGSSB Group 4 Constable, Excise Constable and Jail Prahari Recruitment 2026–27 - 5,659 Posts",
+    "company": "Chhattisgarh Employee Selection Board (CGSSB)",
+    "sector": "govt",
+    "category": "Police/Defence Jobs",
+    "jobCategory": "Police/Defence Jobs",
+    "advtNo": "G40027",
+    "location": "Chhattisgarh",
+    "state": "Chhattisgarh",
+    "vacancies": "5,659",
+    "qualification": "As per official notification",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time",
+    "applyMode": "Online",
+    "startDate": "29 December 2026",
+    "lastDate": "18 January 2027",
+    "lastDateIso": "2027-01-18",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T12:12:37+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "applyUrl": "https://cgssb.cgstate.gov.in/",
+    "summary": "The Chhattisgarh Employee Selection Board is accepting online applications for 5,659 posts, mostly Police Constables, under its Group 4 uniformed services recruitment examination. Applications close on 18 January 2027, and the written examination is scheduled for 04 April 2027.",
+    "about": [
+      "The Chhattisgarh Employee Selection Board (छत्तीसगढ़ कर्मचारी चयन मण्डल), Raipur, issued a notice dated 29 December 2026 for the Group-4, Class III (Uniformed Services) written recruitment examination, code G40027.",
+      "Of the 5,659 vacancies, 4,000 are for Constable (General Duty) in the District Police Force and 1,417 are for Constable (General Duty) in the Chhattisgarh Armed Force. The remaining posts are in excise, jails and specialised police units, along with Sipahi posts."
+    ],
+    "eligibilityNotes": [
+      "The Board says detailed information about this recruitment is available on its official website, cgssb.cgstate.gov.in. Check the detailed rules before applying."
+    ],
+    "ageLimit": [
+      "Age details are not stated in this schedule notice; refer to the detailed recruitment information on the Board's website."
+    ],
+    "selectionProcess": [
+      "Written recruitment examination on 04 April 2027, from 10:00 AM to 12:15 PM."
+    ],
+    "applicationFee": [
+      "The examination fee must be paid online while applying. The amount is not specified in this schedule notice.",
+      "Under Chhattisgarh Government rules, local residents of Chhattisgarh who attend the examination will receive a refund of the fee in the same bank account used to pay it."
+    ],
+    "howToApply": [
+      "Visit the official Chhattisgarh Employee Selection Board portal.",
+      "Fill in the online application for examination G40027 between 29 December 2026 and 18 January 2027, 5:00 PM.",
+      "Pay the examination fee online and submit the application.",
+      "Correct application errors, if needed, from 19 January 2027 until 21 January 2027, 5:00 PM."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Excise Constable",
+          "100"
+        ],
+        [
+          "Jail Prahari",
+          "100"
+        ],
+        [
+          "Constable (Band)",
+          "14"
+        ],
+        [
+          "Constable (Mounted)",
+          "4"
+        ],
+        [
+          "Constable (Dog Squad)",
+          "14"
+        ],
+        [
+          "Sipahi (Class IV)",
+          "10"
+        ],
+        [
+          "Constable (GD), Chhattisgarh Armed Force",
+          "1,417"
+        ],
+        [
+          "Constable (GD), District Police Force",
+          "4,000"
+        ],
+        [
+          "Total",
+          "5,659"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "29 December 2026"
+        ],
+        [
+          "Online Application Start",
+          "29 December 2026"
+        ],
+        [
+          "Last Date to Apply Online",
+          "18 January 2027, 5:00 PM"
+        ],
+        [
+          "Application Correction",
+          "19 January 2027 to 21 January 2027, 5:00 PM"
+        ],
+        [
+          "Expected Admit Card Release",
+          "23 March 2027"
+        ],
+        [
+          "Written Examination",
+          "04 April 2027, 10:00 AM to 12:15 PM"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Group-4 uniformed services examination G40027 schedule notice",
+        "url": "https://cgssb.cgstate.gov.in/uploads/pdfs/1798548105154-99491880.pdf"
+      },
+      {
+        "label": "Apply Online (Official Board Portal)",
+        "detail": "Official portal of the Chhattisgarh Employee Selection Board",
+        "url": "https://cgssb.cgstate.gov.in/"
+      }
+    ]
+  },
+  {
+    "slug": "southern-railway-perambur-senior-resident-cardiac-unit-recruitment-2026",
+    "title": "Southern Railway Perambur Senior Resident Cardiac Unit Recruitment 2026 - 5 Posts",
+    "company": "Southern Railway",
+    "sector": "govt",
+    "category": "Railway Jobs",
+    "jobCategory": "Railway Jobs",
+    "location": "Perambur, Chennai, Tamil Nadu",
+    "state": "Tamil Nadu",
+    "vacancies": "5",
+    "qualification": "Postgraduate degree / DM / DNB or diploma in the concerned specialty from a university recognised by the State or Central Government",
+    "shortQualification": "a postgraduate degree, DM, DNB or diploma in the concerned specialty",
+    "type": "CONTRACTOR",
+    "typeLabel": "Contractual",
+    "applyMode": "Online",
+    "startDate": "30 December 2026",
+    "lastDate": "08 January 2027",
+    "lastDateIso": "2027-01-08",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T12:12:37+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "applyUrl": "https://www.rrcmas.in",
+    "summary": "Southern Railway invites online applications for 5 contractual Senior Resident posts in the Cardiac Unit of its Headquarters Railway Hospital at Perambur, Chennai. Eligible doctors can apply through RRC Chennai by 08 January 2027.",
+    "about": [
+      "The Medical Department of Southern Railway is appointing five Senior Residents in cardiac anaesthesiology, cardiology and cardiac thoracic surgery at the Headquarters Railway Hospital, Perambur, Chennai.",
+      "These appointments are contractual and give no right to a regular railway job. Senior Residents must be available for on-call duty not exceeding 12 hours a day, and private practice is not permitted."
+    ],
+    "eligibilityNotes": [
+      "Postgraduate degree, DM, DNB or diploma in the concerned specialty from a university recognised by the State or Central Government.",
+      "If no such candidate is available in a specialty, Southern Railway may consider MBBS doctors with at least three years of post-MBBS experience, including one year of junior residency in that specialty at a government hospital or an MCI-recognised private hospital. This alternative appointment is for one year, followed by a fresh selection process.",
+      "An MBBS doctor appointed under this alternative may be extended only if no diploma, postgraduate, DNB or DM candidate applies again, within a total senior residency period of three years."
+    ],
+    "ageLimit": [
+      "Postgraduate qualification holders: 33 years.",
+      "Post-doctoral degree holders: 35 years.",
+      "Relaxation of the age limit up to 40 years will be considered only if no candidate meets the 33/35-year limit.",
+      "SC/ST: 5 years of relaxation; OBC: 3 years of relaxation."
+    ],
+    "payAndTenure": [
+      "Postgraduate degree holders, monthly emoluments: first year ₹67,700 + 20% NPA; second year ₹69,700 + 20% NPA; third year ₹71,800 + 20% NPA.",
+      "For Senior Residents with only a PG diploma, the amount is reduced by ₹325 per month; for those without a diploma or PG degree, it is reduced by ₹650 per month.",
+      "For candidates also pursuing DNB training, emoluments are as fixed by the National Board of Examinations or the above amounts, whichever is higher.",
+      "Dearness Allowance, House Rent Allowance and Transport Allowance are paid under Central Government rules. Book allowance is ₹1,500 per year.",
+      "Free unfurnished residential accommodation is subject to availability.",
+      "The contract is for one year and may be renewed annually, up to a maximum total senior residency of three years."
+    ],
+    "selectionProcess": [
+      "Interview."
+    ],
+    "howToApply": [
+      "Open the official Railway Recruitment Cell, Chennai website, www.rrcmas.in.",
+      "Fill in the online application for Senior Residents and upload the required documents and certificates.",
+      "Submit between 30 December 2026 (10:00 Hrs) and 08 January 2027 (17:00 Hrs). Physical applications will not be accepted."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Senior Resident in Cardiac Anaesthesiology",
+          "1"
+        ],
+        [
+          "Senior Resident in Cardiology",
+          "2"
+        ],
+        [
+          "Senior Resident in Cardiac Thoracic Surgery",
+          "2"
+        ],
+        [
+          "Total",
+          "5"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Online Application Start",
+          "30 December 2026, 10:00 AM"
+        ],
+        [
+          "Last Date to Apply Online",
+          "08 January 2027, 5:00 PM"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Southern Railway Senior Resident notification and terms",
+        "url": "https://rrcmas.in/downloads/notification_Sr.Residency.pdf"
+      },
+      {
+        "label": "Apply Online (RRC Chennai)",
+        "detail": "Official online application website",
+        "url": "https://www.rrcmas.in"
+      },
+      {
+        "label": "Southern Railway Official Website",
+        "detail": "Further terms and conditions under Careers",
+        "url": "https://sr.indianrailways.gov.in"
+      }
+    ]
+  },
+  {
+    "slug": "iit-delhi-assistant-professor-special-drive-recruitment-2027",
+    "title": "IIT Delhi Assistant Professor Grade-I and Grade-II Special Drive Recruitment 2027",
+    "company": "Indian Institute of Technology Delhi",
+    "sector": "govt",
+    "category": "Teaching Jobs",
+    "jobCategory": "Teaching Jobs",
+    "advtNo": "IITD/EST-1/01/2027/SRD",
+    "location": "Hauz Khas, New Delhi",
+    "state": "Delhi",
+    "vacancies": "Not disclosed in official notification",
+    "qualification": "Ph.D. with first class or equivalent in the preceding degree; open to SC/ST/OBC-NCL/PwBD/EWS candidates",
+    "shortQualification": "a Ph.D. with first class or equivalent in the preceding degree for candidates from SC, ST, OBC-NCL, PwBD or EWS categories",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time",
+    "applyMode": "Online",
+    "lastDate": "30 April 2027",
+    "lastDateIso": "2027-04-30",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T12:12:37+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "applyUrl": "https://home.iitd.ac.in/jobs-iitd/index.php",
+    "summary": "IIT Delhi invites applications from SC, ST, OBC-NCL, PwBD and EWS candidates for Assistant Professor (Grade-I/II) positions across 28 academic units. Online applications are due by 30 April 2027.",
+    "about": [
+      "The Indian Institute of Technology Delhi has advertised a special recruitment drive under Advertisement No. IITD/EST-1/01/2027/SRD, dated 01 January 2027. It seeks candidates from the listed categories who have an established record of independent, high-quality research and a commitment to teaching and research.",
+      "The recruiting units include engineering and science departments, Humanities and Social Sciences, Management Studies, the School of Artificial Intelligence and the School of Public Policy. The advertisement does not specify the number of vacancies. Women applicants from the reserved categories are specially encouraged to apply."
+    ],
+    "eligibilityNotes": [
+      "Open to individuals belonging to SC, ST, OBC-NCL, PwBD or EWS categories. A valid certificate issued by the appropriate authority in the Government of India format must be uploaded with the application.",
+      "Ph.D., with first class or equivalent in the preceding degree, and specialisation in the appropriate area or branch, with a consistently good academic record.",
+      "Candidates with at least three years of industrial, research or teaching experience may be considered for Assistant Professor. Experience gained before and during the Ph.D. is excluded. Ph.D. holders with less than three years of such experience may be considered for Assistant Professor (Grade II).",
+      "Candidates should have good communication skills, a commitment to undergraduate and postgraduate education, and demonstrated ability to carry out original research. PwBD eligibility is specified in Annexure-II of the advertisement.",
+      "Qualification, experience and age will be assessed as on 01 January 2027."
+    ],
+    "ageLimit": [
+      "Male candidates: maximum 35 years.",
+      "Female candidates: maximum 38 years.",
+      "Age relaxation as per Government of India norms: SC/ST up to 5 years; OBC-NCL 3 years; General PwBD up to 10 years; EWS no age relaxation.",
+      "Female candidates may avail only one applicable age relaxation at a time."
+    ],
+    "payAndTenure": [
+      "Assistant Professor Grade-I: 7th CPC Academic Pay Level 12, minimum pay ₹1,01,500, with one-year probation.",
+      "Assistant Professor Grade-II: 7th CPC Academic Pay Level 10, minimum pay ₹70,900.",
+      "Allowances include Dearness Allowance, House Rent Allowance and Transport Allowance as per Institute rules. LTC, Children Education Allowance and NPS contribution are permissible under Government of India rules."
+    ],
+    "selectionProcess": [
+      "Shortlisting based on qualifications, experience, research and publication records, and the requirements of individual academic units.",
+      "Interview."
+    ],
+    "howToApply": [
+      "Submit the application online through the faculty recruitment facility linked from the IIT Delhi jobs website.",
+      "Upload a detailed academic profile, including a cover letter, educational certificates, work experience, a teaching plan, publications, a research plan and a list of referees.",
+      "Submit a separate application for each academic unit if applying to more than one.",
+      "Candidates employed in government, semi-government, public sector or educational organisations must apply with their employer's consent.",
+      "Submit by 30 April 2027, 23:59 IST, retain a copy, and check the receipt status on the IIT Delhi faculty recruitment portal."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Assistant Professor (Grade-I/II)",
+          "Not disclosed"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Date",
+          "01 January 2027"
+        ],
+        [
+          "Cutoff Date for Qualification, Experience and Age",
+          "01 January 2027"
+        ],
+        [
+          "Last Date to Apply Online",
+          "30 April 2027, 11:59 PM IST"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "IIT Delhi special drive advertisement and annexures",
+        "url": "https://home.iitd.ac.in/jobs-iitd/uploads/MAIN%20SRD%20ADVERTISEMENT_01.01.2027.pdf"
+      },
+      {
+        "label": "Official IIT Delhi Jobs Portal",
+        "detail": "Faculty recruitment advertisement and application information",
+        "url": "https://home.iitd.ac.in/jobs-iitd/index.php"
+      }
+    ]
+  },
+  {
+    "slug": "gem-manager-architect-contract-recruitment-2026-27",
+    "title": "Government eMarketplace (GeM) Manager - Architect Contract Recruitment 2026–27",
+    "company": "Government eMarketplace (GeM)",
+    "sector": "govt",
+    "category": "Engineering Jobs",
+    "jobCategory": "Engineering Jobs",
+    "location": "New Delhi",
+    "state": "Delhi",
+    "vacancies": "Not disclosed in official notification",
+    "qualification": "B.E., B.Tech., MCA or graduation in Computer Science, with 6+ years of relevant experience",
+    "shortQualification": "a B.E., B.Tech., MCA or Computer Science degree with at least 6 years of relevant experience",
+    "type": "CONTRACTOR",
+    "typeLabel": "Contractual",
+    "applyMode": "Offline",
+    "startDate": "18 December 2026",
+    "lastDate": "04 January 2027",
+    "lastDateIso": "2027-01-04",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T12:12:37+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "applyUrl": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/jd-manager-architect-1512_1798609549.pdf",
+    "summary": "Government eMarketplace has extended the deadline to 04 January 2027 for applications to the contractual Manager - Architect post in its Project Management Unit in New Delhi. Candidates must email the completed application form and an updated CV.",
+    "about": [
+      "Government eMarketplace (GeM), a Section 8 government company under the Ministry of Commerce and Industry, runs the online procurement platform used by government departments and public sector undertakings. It is hiring a Manager - Architect at level E-3 on a contractual basis.",
+      "The original circular dated 18 December 2026 set a deadline of 28 December 2026. A circular dated 28 December 2026 extended the last date to 04 January 2027. The circular does not state the number of vacancies.",
+      "The architect will design, validate and review the architecture of GeM systems, covering security, scalability, cloud infrastructure and integrations, and review deliverables from implementation partners.",
+      "The engagement is for an initial period of 5 years, extendable based on performance and organisational requirements."
+    ],
+    "eligibilityNotes": [
+      "B.E., B.Tech., MCA or any graduate degree in Computer Science from a recognised university.",
+      "At least 6 years of experience in software engineering, solution architecture, enterprise applications, cloud-native platforms or distributed systems.",
+      "At least 3 years of experience in solution design, architecture reviews, HLD/LLD validation and architecture governance.",
+      "Experience with Java/Spring Boot, AWS, Kubernetes/EKS or ECS, and Kafka/Amazon MSK, as well as microservices, REST APIs, event-driven architecture and distributed transactions.",
+      "Exposure to AI/ML integration, model-serving APIs, MLOps and generative AI is listed as desirable.",
+      "Eligibility will be determined as on the last date for receipt of applications."
+    ],
+    "ageLimit": [
+      "No age limit is specified in the vacancy circular."
+    ],
+    "selectionProcess": [
+      "Shortlisting by GeM.",
+      "Interview; meeting the minimum eligibility criteria does not guarantee a call for interview."
+    ],
+    "howToApply": [
+      "Download and read the official vacancy circular.",
+      "Complete the candidate application form linked in the circular.",
+      "Email the completed application form and an updated CV to resume.gem@gem.gov.in by 04 January 2027.",
+      "Applications without the application form will not be considered."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Manager - Architect (E-3)",
+          "Not disclosed"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Original Vacancy Circular",
+          "18 December 2026"
+        ],
+        [
+          "Original Last Date",
+          "28 December 2026"
+        ],
+        [
+          "Extension Circular",
+          "28 December 2026"
+        ],
+        [
+          "Extended Last Date",
+          "04 January 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Extension circular dated 28 December 2026 with the original vacancy circular",
+        "url": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/jd-manager-architect-1512_1798609549.pdf"
+      },
+      {
+        "label": "Candidate Application Form",
+        "detail": "Application form specified in the GeM circular; completed form must be emailed",
+        "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2aKxX54Kck-comFauthHbH6oFvCjj8xFpeOTeLzdJs1UNVIzRkVTRUFSOVlPNDVUTFFCRzUxVlBCUi4u"
+      },
+      {
+        "label": "GeM Official Website",
+        "detail": "Government eMarketplace",
+        "url": "https://gem.gov.in/"
+      }
+    ]
+  },
+  {
+    "slug": "cement-corporation-india-consultant-hr-pps-recruitment-2026",
+    "title": "Cement Corporation of India Consultant (Human Resource Management) and Consultant (PPS) Recruitment 2026 - 2 Posts",
+    "company": "Cement Corporation of India Limited",
+    "sector": "govt",
+    "category": "All India Govt Jobs",
+    "jobCategory": "All India Govt Jobs",
+    "advtNo": "CO/10/2026",
+    "location": "Lodhi Road, New Delhi",
+    "state": "Delhi",
+    "vacancies": "2",
+    "qualification": "Two-year MBA, postgraduate degree, diploma or MSW specialising in HR, personnel management, labour welfare or industrial relations with 8 years of experience for HR; retired Under Secretary or equivalent for PPS",
+    "shortQualification": "an HR qualification with 8 years of experience, or retired Under Secretary or equivalent status, depending on the post",
+    "type": "CONTRACTOR",
+    "typeLabel": "Fixed-Term Contractual",
+    "applyMode": "Walk-in",
+    "lastDate": "15 January 2027",
+    "lastDateIso": "2027-01-15",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T12:12:37+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "applyUrl": "https://www.cciltd.in/UserFiles/files/Consultant%20HR%20%20Consultant%20PPS%20-%20detailed%20advertisement.docx(1).pdf",
+    "summary": "Cement Corporation of India Limited will hold a walk-in interview on 15 January 2027 in New Delhi for two fixed-term contractual posts: Consultant (Human Resource Management) and Consultant (Principal Private Secretary).",
+    "about": [
+      "Cement Corporation of India Limited (CCI), a Central Public Sector Enterprise, has issued Advertisement No. CO/10/2026 to engage two experienced professionals at its Corporate Office in New Delhi.",
+      "One consultant will work in human resource management. The Principal Private Secretary position is intended for a retired official familiar with Government of India rules and correspondence."
+    ],
+    "eligibilityNotes": [
+      "Consultant (HR): Two-year MBA, postgraduate degree, diploma or MSW with specialisation in Human Resource Management, Personnel Management, Labour Welfare or Industrial Relations, and a minimum of 8 years of work experience. Preference will be given to candidates with experience in government departments.",
+      "Consultant (PPS): Retired from the post of Under Secretary or equivalent in a Central Ministry, department, PSU, autonomous body or other organisation under the Central Government.",
+      "Consultant (PPS): Thorough knowledge of Government of India rules and guidelines, experience in correspondence with ministries, departments, PSUs and autonomous bodies, and working knowledge of computers."
+    ],
+    "ageLimit": [
+      "Consultant (HR): Below 45 years on the date of the walk-in interview.",
+      "Consultant (PPS): Not exceeding 63 years on the date of the walk-in interview."
+    ],
+    "payAndTenure": [
+      "Monthly remuneration is negotiable and may be enhanced by 5% annually, subject to satisfactory performance appraisal and organisational requirements.",
+      "Initial tenure is one year, extendable according to the company's requirements. Tenure will not extend beyond 60 years of age for Consultant (HR) or 65 years for Consultant (PPS).",
+      "CCI may terminate the engagement by giving one month's notice."
+    ],
+    "selectionProcess": [
+      "Walk-in interview."
+    ],
+    "howToApply": [
+      "Attend the walk-in interview on Friday, 15 January 2027, reporting at 10:00 AM, at Cement Corporation of India Limited, Core-V, SCOPE Complex, 7, Lodhi Road, New Delhi – 110003.",
+      "Bring an updated resume and original certificates or testimonials, with one set of self-attested photocopies, as proof of age, educational qualifications and experience.",
+      "Candidates reporting after 12:00 noon will not be interviewed."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Consultant (Human Resource Management)",
+          "1"
+        ],
+        [
+          "Consultant (Principal Private Secretary)",
+          "1"
+        ],
+        [
+          "Total",
+          "2"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Walk-in Interview",
+          "15 January 2027, reporting at 10:00 AM (reporting cut-off 12:00 noon)"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Advertisement No. CO/10/2026",
+        "url": "https://www.cciltd.in/UserFiles/files/Consultant%20HR%20%20Consultant%20PPS%20-%20detailed%20advertisement.docx(1).pdf"
+      },
+      {
+        "label": "CCI Official Website",
+        "detail": "Cement Corporation of India Limited",
+        "url": "https://cciltd.in/"
+      }
+    ]
+  },
+  {
+    "slug": "csir-cftri-mysuru-project-associate-i-recruitment-2026",
+    "title": "CSIR-CFTRI Mysuru Project Associate-I Recruitment 2026 - 1 Post",
+    "company": "CSIR – Central Food Technological Research Institute, Mysuru",
+    "sector": "govt",
+    "category": "All India Govt Jobs",
+    "jobCategory": "All India Govt Jobs",
+    "advtNo": "PAT 70/2026",
+    "location": "Mysuru, Karnataka",
+    "state": "Karnataka",
+    "vacancies": "1",
+    "qualification": "First class in M.Sc. Biochemistry, Biotechnology or Molecular Biology from a recognised university",
+    "shortQualification": "a first-class M.Sc. in Biochemistry, Biotechnology or Molecular Biology",
+    "type": "CONTRACTOR",
+    "typeLabel": "Temporary Contractual",
+    "applyMode": "Online",
+    "startDate": "30 December 2026",
+    "lastDate": "14 January 2027",
+    "lastDateIso": "2027-01-14",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T12:12:37+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "applyUrl": "https://patcell.cftri.res.in",
+    "summary": "CSIR-Central Food Technological Research Institute, Mysuru, invites online applications for 1 temporary contractual Project Associate-I position. The post carries a monthly stipend of ₹25,000 plus HRA, and applications close on 14 January 2027.",
+    "about": [
+      "CSIR-CFTRI has issued Advertisement No. PAT 70/2026 dated 30 December 2026 for a Project Associate-I under the project \"Sustainable food processing for nutritional wellness, safety and food security\" (MLP002608).",
+      "The selected candidate will carry out laboratory bench work according to the project's work packages in Mysuru, Karnataka. The post is provisional and depends on the availability of project funds."
+    ],
+    "eligibilityNotes": [
+      "First class in M.Sc. Biochemistry, Biotechnology or Molecular Biology from a recognised university.",
+      "Desirable: hands-on experience with cell line and animal experiments, and molecular biology techniques such as RT-PCR, Western blot and immunohistochemistry.",
+      "Only candidates who have acquired the essential qualification and whose results have been declared are eligible. Candidates awaiting results are not eligible.",
+      "Candidates who have completed a total of 6 years as project staff in CSIR laboratories or institutes are not eligible. Current CSIR project staff must provide an NOC from their Principal Investigator."
+    ],
+    "ageLimit": [
+      "Not more than 35 years as on 14 January 2027.",
+      "Relaxation of 5 years for SC/ST/PwBD/Women and 3 years for OBC candidates."
+    ],
+    "payAndTenure": [
+      "Stipend of ₹25,000 plus HRA.",
+      "Temporary contractual engagement, initially up to March, extendable based on requirements or until the project ends, whichever is earlier. The post does not confer any right to regular employment."
+    ],
+    "selectionProcess": [
+      "Shortlisting by a designated committee; shortlisted candidates will be listed on the CSIR-CFTRI website and informed by email.",
+      "Interview. No travel or daily allowance will be paid for attending the interview."
+    ],
+    "howToApply": [
+      "Apply only online at https://patcell.cftri.res.in.",
+      "Upload certificates supporting date of birth, caste, qualification and experience.",
+      "Submit on or before 14 January 2027. No other mode and no late applications will be accepted."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Post Code",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Project Associate-I (PAT-I)",
+          "MLP002608-01",
+          "1"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Date",
+          "30 December 2026"
+        ],
+        [
+          "Last Date to Apply Online",
+          "14 January 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Advertisement No. PAT 70/2026",
+        "url": "https://cftri.res.in/sites/default/files/recruitments/2026-12/MLP002608%20-DMN.pdf"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "CSIR-CFTRI project associate application portal",
+        "url": "https://patcell.cftri.res.in"
+      },
+      {
+        "label": "CSIR-CFTRI Official Website",
+        "detail": "Shortlists, results and other updates",
+        "url": "https://cftri.res.in/"
+      }
+    ]
+  },
+  {
+    "slug": "goa-university-business-school-research-assistant-recruitment-2026",
+    "title": "Goa University Goa Business School Research Assistant Recruitment 2026 - 1 Post",
+    "company": "Goa University",
+    "sector": "govt",
+    "category": "State Govt Jobs",
+    "jobCategory": "State Govt Jobs",
+    "location": "Taleigao Plateau, Goa",
+    "state": "Goa",
+    "vacancies": "1",
+    "qualification": "Post-graduation in any discipline or subject",
+    "shortQualification": "a postgraduate degree in any discipline",
+    "type": "CONTRACTOR",
+    "typeLabel": "Temporary Contractual",
+    "applyMode": "Walk-in",
+    "lastDate": "05 January 2027",
+    "lastDateIso": "2027-01-05",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T12:12:37+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "applyUrl": "https://webassets.unigoa.ac.in/uploads/confg_docs/20261230.104803~Pressnote_GBS_1081.pdf",
+    "summary": "Goa Business School, Goa University, will hold a walk-in interview on 05 January 2027 for 1 contractual Research Assistant position in a tourism research project. The fellowship is ₹20,000 per month.",
+    "about": [
+      "Goa University is engaging a Research Assistant at Goa Business School for the time-bound project \"Reviving Lake and River Tourism in Goa: Sustainable Livelihood and Carrying Capacity Assessment\".",
+      "The selected candidate will conduct tourism research, enter data, transcribe interviews, process GIS data, coordinate with stakeholders, and supervise and validate data collection."
+    ],
+    "eligibilityNotes": [
+      "Minimum qualification: post-graduation in any discipline or subject.",
+      "Preference will be given to candidates whose qualifications and skills relate to tourism or business, and to those who have worked in a similar capacity in an earlier research project."
+    ],
+    "ageLimit": [
+      "No age limit is specified in the advertisement."
+    ],
+    "payAndTenure": [
+      "Fellowship of ₹20,000 per month.",
+      "Temporary contractual engagement. The project tenure is October 2026 to March 2027."
+    ],
+    "selectionProcess": [
+      "Walk-in interview."
+    ],
+    "howToApply": [
+      "Attend the walk-in interview on 05 January 2027 at 11:00 AM with a written application and all relevant documents.",
+      "Applications with copies of relevant certificates may also be emailed to the Project Investigator, Dr. Paresh Lingadkar, Goa Business School, Goa University, at paresh.lingadkar@unigoa.ac.in."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Research Assistant, Goa Business School",
+          "1"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Walk-in Interview",
+          "05 January 2027, 11:00 AM"
+        ],
+        [
+          "Shortlisted Candidates Informed by Email",
+          "By 12 January 2027"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Goa University Research Assistant advertisement",
+        "url": "https://webassets.unigoa.ac.in/uploads/confg_docs/20261230.104803~Pressnote_GBS_1081.pdf"
+      },
+      {
+        "label": "Goa University Official Website",
+        "detail": "Official university website",
+        "url": "https://unigoa.ac.in/"
+      }
+    ]
+  },
+  {
+    "slug": "mongodb-staff-forward-deployed-ai-engineer-bengaluru",
+    "title": "MongoDB Staff Forward Deployed AI Engineer - Bengaluru",
+    "company": "MongoDB",
+    "sector": "private",
+    "category": "IT Jobs",
+    "jobCategory": "IT Jobs",
+    "location": "Bengaluru, Karnataka",
+    "state": "Karnataka",
+    "vacancies": "Not disclosed in official listing",
+    "qualification": "10+ years of experience as a field engineer, professional services consultant or full stack developer working with enterprise clients",
+    "shortQualification": "10+ years of field engineering, consulting or full stack development experience",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time",
+    "applyMode": "Online",
+    "lastDate": "Rolling (Apply Early)",
+    "postedDate": "2026-12-30",
+    "verifiedAt": "2026-12-30T12:12:37+05:30",
+    "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
+    "applyUrl": "https://www.mongodb.com/careers/jobs/8304154",
+    "summary": "MongoDB is hiring a Staff Forward Deployed AI Engineer in Bengaluru to apply generative AI tools to customer application modernisation projects. The full-time role follows a hybrid working model, and no closing date is stated.",
+    "about": [
+      "MongoDB's Field Engineering team connects project teams working on application modernisation with the company's Product and Engineering teams. This role evaluates, builds and applies generative AI tools in customer migration projects.",
+      "Requisition ID: 3273590475. The employee will work on site with customers for 7 days per month and travel to Australia for two weeks per year to collaborate with the product development team."
+    ],
+    "eligibilityNotes": [
+      "10+ years of experience as a field engineer, professional services consultant or full stack developer working directly with enterprise clients.",
+      "Proficiency in Python and Java or C#, and familiarity with common database access patterns and frameworks.",
+      "Expert knowledge of enterprise-scale software architecture, application development methodologies, and software deployment and operations.",
+      "Deep experience with relational databases, SQL and stored procedures in Oracle, MS SQL Server, Sybase and/or PostgreSQL.",
+      "Good understanding of generative AI concepts, tools and services. Experience with MongoDB and JSON document models is highly desirable."
+    ],
+    "selectionProcess": [
+      "MongoDB does not disclose the selection process in its official listing."
+    ],
+    "howToApply": [
+      "Open the official MongoDB careers listing for Staff Forward Deployed AI Engineer.",
+      "Review the role requirements and submit your application through the official listing."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Staff Forward Deployed AI Engineer",
+          "Not disclosed"
+        ]
+      ]
+    },
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Official Listing First Published",
+          "26 November 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "Rolling (Apply Early); no closing date disclosed"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Apply Online (MongoDB Careers)",
+        "detail": "Official job listing for Requisition ID 3273590475",
+        "url": "https://www.mongodb.com/careers/jobs/8304154"
+      }
+    ]
+  },
+  {
     "slug": "dio-idex-individual-consultants-recruitment-2026-27",
     "title": "Defence Innovation Organisation (DIO / iDEX) Individual Consultants Recruitment 2026–27 - 13 Posts",
     "company": "Defence Innovation Organisation (DIO), Ministry of Defence",
