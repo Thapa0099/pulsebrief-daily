@@ -1,5 +1,214 @@
 [
   {
+    "slug": "jio-financial-jio-payments-bank-vendor-cyber-incident-december-2026",
+    "title": "Jio Financial Says Jio Payments Bank Shut Vendor System Within 32 Minutes of Detecting Cyber Incident",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "31 Dec 2026",
+    "publishedIso": "2026-12-31T00:19:15+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/jio-financial-jio-payments-bank-vendor-cyber-incident-december-2026.jpg",
+    "imageAlt": "National Stock Exchange of India building at Exchange Plaza, Mumbai",
+    "imageCredit": "Photo: Nsewebmaster / Wikimedia Commons, CC BY-SA 4.0",
+    "summary": "Jio Financial Services has told stock exchanges that a cyber incident affected a vendor system used by Jio Payments Bank. The company said the incident was identified on 19 December 2026 and had no material impact on the parent company.",
+    "keyTakeaways": [
+      "The incident affected a vendor system used to manage Jio Payments Bank’s Business Correspondence network.",
+      "Jio Payments Bank shut the system down within 32 minutes and reported the matter to CERT-In and CSITE-RBI.",
+      "Jio Financial’s filing does not confirm the ₹3.63 crore loss described in the news headline on which exchanges sought clarification."
+    ],
+    "body": [
+      "Jio Financial Services Limited has confirmed that its subsidiary Jio Payments Bank experienced a cyber incident involving an outside technology vendor. In a letter dated 30 December 2026 to BSE and the National Stock Exchange, the company said the incident did not have a material impact on Jio Financial Services.",
+      "The letter was signed by the company’s group company secretary and compliance officer and identified Jio Payments Bank as the subsidiary affected.",
+      "The disclosure responds to a clarification sought by the exchanges on 29 December. The exchanges had asked about a news item whose headline referred to ₹3.63 crore being siphoned from Jio Payments Bank in 17 minutes and questioned whether Indian banks were prepared for rising cyber threats.",
+      "According to the company, the incident affected one vendor system used to manage the bank’s Business Correspondence network. Jio Payments Bank is a wholly owned subsidiary of Jio Financial Services. The bank identified the incident on 19 December 2026 and shut the affected system down within 32 minutes of identifying it.",
+      "Jio Financial said all corrective actions had been carried out, including a forensic investigation, a root cause analysis and remediation. It also said Jio Payments Bank reported the matter to regulatory authorities, including CERT-In, India’s national computer emergency response team, and CSITE-RBI, the Reserve Bank of India’s cyber security cell.",
+      "The letter does not state whether any money was lost, how many customers or banking correspondents were affected, or whether personal data was accessed. It therefore neither confirms nor explicitly rejects the loss figure in the reported headline. The parent company said there was no undisclosed information that it should have announced under SEBI’s listing and disclosure regulations.",
+      "Business correspondents act as local agents through whom banks provide services to customers, often beyond regular branch networks. A system that manages such a network can therefore sit close to everyday banking activity, even when it is operated by a third party. That makes the security of vendors an important part of protecting the wider banking service.",
+      "The episode is also a reminder that a bank’s security depends on more than the systems it runs itself. When several institutions rely on external suppliers, customers and regulators need clear information about which part of the service was affected and what was done to contain the problem.",
+      "For other banks, fintech companies and their technology teams, the useful questions concern vendor access: which outside systems can connect to banking operations, how quickly unusual activity is detected, and how a compromised service can be isolated without unnecessarily disrupting customers. The filing does not describe how the intrusion occurred.",
+      "Customers should rely on official communication from their bank about their own accounts. High-profile reports of financial fraud can also create opportunities for scammers to send alarming messages, so users should avoid sharing passwords or one-time passwords with anyone claiming to help secure an account.",
+      "Further clarity would require Jio Financial or Jio Payments Bank to disclose more about the consequences for customers. For now, the company’s formal position is that containment was rapid, corrective actions were completed, regulators were informed and the parent faced no material impact."
+    ],
+    "tags": [
+      "Cybersecurity",
+      "Jio Payments Bank",
+      "India Tech",
+      "Banking"
+    ],
+    "sourceName": "Jio Financial Services filing with NSE",
+    "sourceUrl": "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf",
+    "verifiedAt": "2026-12-31T00:19:15+05:30",
+    "verifiedLabel": "Verified on 31 Dec 2026 (IST)",
+    "featured": true
+  },
+  {
+    "slug": "india-starlink-jio-oneweb-satellite-licences-spectrum-pending-2026",
+    "title": "Starlink, Jio and OneWeb Hold Satellite Licences but Still Need Spectrum to Launch in India",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "31 Dec 2026",
+    "publishedIso": "2026-12-31T00:19:15+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/india-starlink-jio-oneweb-satellite-licences-spectrum-pending-2026.jpg",
+    "imageAlt": "Starlink v1.5 satellite on display at the California Science Center",
+    "imageCredit": "Photo: Blervis / Wikimedia Commons, CC0",
+    "summary": "The government has told Parliament that Starlink, Jio Satellite and OneWeb have national satellite communication licences. Commercial services still depend on security and technical compliance and on spectrum assignment.",
+    "keyTakeaways": [
+      "The Department of Telecommunications granted Unified Licences with GMPCS authorisation to three companies.",
+      "The three licensees have demonstrated their systems’ capabilities to meet security and technical conditions.",
+      "The government said satellite spectrum is best assigned administratively because it is highly shareable."
+    ],
+    "body": [
+      "Starlink, Jio Satellite and OneWeb have the national licences needed to provide satellite communication services in India, but they cannot begin commercial operations until further conditions are met. That is the position set out by the Ministry of Communications in a written reply in the Rajya Sabha.",
+      "Minister of State for Communications and Rural Development Pemmasani Chandra Sekhar answered the question from John Brittas on 24 December 2026. The question asked about licences, security clearances, foreign investment approvals and spectrum for the three operators.",
+      "The minister said the Department of Telecommunications had granted Unified Licences with Global Mobile Personal Communication by Satellite authorisation for the national area to OneWeb India Communications Private Limited, JIO Satellite Communications Limited and Starlink Satellite Communications Private Limited. The licences were granted only after the companies agreed to comply with all licence terms, including those on foreign direct investment.",
+      "Commercial operations remain subject to the security and technical conditions of the licence, as well as the necessary assignment of spectrum. The department said the licensees had demonstrated their systems’ capabilities to comply with those security and technical conditions for the intended services. The reply did not give a launch date for any operator.",
+      "The parliamentary question covered licences, security clearances, foreign direct investment approvals and spectrum allocation. On licensing, the minister linked the grant of the three licences to each company’s agreement to comply with all applicable conditions, including foreign direct investment requirements.",
+      "The department had sought recommendations from the Telecom Regulatory Authority of India on the terms, conditions and pricing of spectrum for satellite communication. TRAI gave its recommendations on 9 May 2025 and responded to a further reference from the department on 8 December 2025.",
+      "Under the Telecommunications Act, 2023, spectrum for certain services, including satellite-based services, can be assigned through an administrative process. The government explained that satellite spectrum is obtained through global coordination managed by the International Telecommunication Union and that spectrum for satellite broadband is highly shareable. It therefore considers administrative assignment preferable and consistent with international practice.",
+      "Responding to questions about alleged obstruction of Starlink’s entry, the department said India’s regulatory framework for authorising satellite communication services is fair and non-discriminatory.",
+      "Satellite broadband can deliver internet access to places where laying fibre or building mobile towers is difficult, such as remote villages, islands and mountainous border regions. It may also provide a backup connection when terrestrial networks fail during disasters. Those are reasons the progress of these three companies matters beyond customers in large cities.",
+      "The next practical step is spectrum assignment, including the terms on which operators pay for and use frequencies. Until then, households, schools and businesses cannot assume that a licence translates into an available service, a published price or a confirmed coverage date.",
+      "Competition among three licensed operators could eventually give Indian customers a choice of satellite providers. For now, the official record shows that licensing has advanced, while the final conditions for starting commercial service remain outstanding. Consumers considering satellite internet can watch the Department of Telecommunications and the operators for announcements on spectrum, service availability and pricing.",
+      "The parliamentary reply described the three companies under the same licensing framework, without naming a preferred operator among them."
+    ],
+    "tags": [
+      "Satellite Internet",
+      "Starlink",
+      "Telecom",
+      "India Tech"
+    ],
+    "sourceName": "Department of Telecommunications, Rajya Sabha reply",
+    "sourceUrl": "https://sansad.in/getFile/annex/272/AU492_OTjs8F.pdf?source=pqars",
+    "verifiedAt": "2026-12-31T00:19:15+05:30",
+    "verifiedLabel": "Verified on 31 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "alibaba-qwen-image-3-5-consistent-multilingual-image-editing-2026",
+    "title": "Alibaba Releases Qwen-Image-3.5 to Preserve Details Across Hundreds of AI Image Edits",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "31 Dec 2026",
+    "publishedIso": "2026-12-31T00:19:15+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/alibaba-qwen-image-3-5-consistent-multilingual-image-editing-2026.jpg",
+    "imageAlt": "Office building in Phase 4 of Alibaba Xixi Park in Hangzhou",
+    "imageCredit": "Photo: Windmemories / Wikimedia Commons, CC BY-SA 4.0",
+    "summary": "Alibaba’s Qwen team released Qwen-Image-3.5 on 30 December 2026 for generating and repeatedly editing images. The model accepts up to ten reference images, creates transparent images and renders text in dozens of languages, including Hindi.",
+    "keyTakeaways": [
+      "Qwen says the model can limit changes to a requested area while preserving other details through more than a hundred rounds of editing.",
+      "It supports up to ten reference images and can generate images with transparent backgrounds.",
+      "Hindi is among the languages the team lists for text rendering."
+    ],
+    "body": [
+      "Alibaba introduced Qwen-Image-3.5 on 30 December 2026, a new artificial intelligence model for creating images and editing them over many successive steps. The Qwen team says the release is faster than its predecessor, follows instructions more closely and does a better job of preserving parts of an image that users want to keep.",
+      "AI image editors often struggle when a user makes one change after another. Qwen gives the example of designing a magazine cover: after several changes to clothing or lighting, a person’s face may start to look different or the lettering may become blurred. The team says this happened previously after only three to five edits.",
+      "The model supports text-to-image generation, image-to-image generation and multi-turn editing, which Alibaba identifies as useful for product photography, advertising, storyboarding and social media.",
+      "Qwen-Image-3.5 is designed to confine each change to the requested area. In its demonstrations, the team showed a handwritten letter built up over 158 edits, a terrarium changing across 365 edits and a Mona Lisa image undergoing 500 changes of clothing. These are examples selected by the developer, rather than independent evaluations.",
+      "The model can combine up to ten reference images in a single request. An advertiser could, for example, supply separate pictures of a person, clothing, accessories and a setting, and ask the model to bring them together. Qwen says it aligns the scale, perspective and lighting of these elements while retaining the distinctive features of each subject.",
+      "It can also generate RGBA images directly. In addition to colour information, these files record how transparent each pixel is. Designers can place the resulting assets into posters, presentations, websites or games without first cutting the subject out of a background. The model can extract a subject from a photograph or recolour an existing transparent asset while keeping its transparency.",
+      "Qwen lists Hindi among the languages in which the model natively renders text, alongside languages such as English, Chinese, Arabic, Japanese and Korean. The team also showed advertising campaigns adapted into several languages, with changes to copy and layout while the product and composition stayed the same. Its announcement says an agent mode can search the web for information relevant to a scene.",
+      "That combination could interest Indian small businesses, online sellers and regional-language publishers that need to produce many versions of product images and announcements. Consistent editing could reduce the work involved in changing a price, translating a headline or adapting one design for different formats. Businesses using Tamil, Bengali, Marathi or other Indian languages would still need to test those scripts themselves, because naming a set of example languages does not establish equal quality across all of them.",
+      "The team directs users to Model Studio to try the model. Before adopting it, creators should check the service’s current availability and terms, and review generated text carefully, especially in advertisements that contain prices, dates or official information.",
+      "Better consistency also makes edited images harder to distinguish from originals. Publishers and users therefore have more reason to label substantially altered images and to obtain permission before using photographs of other people. PulseBrief Daily continues to use real, credited photographs for its news coverage."
+    ],
+    "tags": [
+      "Generative AI",
+      "Alibaba",
+      "Qwen",
+      "Image Editing"
+    ],
+    "sourceName": "Qwen",
+    "sourceUrl": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "verifiedAt": "2026-12-31T00:19:15+05:30",
+    "verifiedLabel": "Verified on 31 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "bytedance-seedworld-programmable-world-model-preview-2026",
+    "title": "ByteDance Launches SeedWorld Preview, an AI Model for Building Interactive 4D Worlds",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "31 Dec 2026",
+    "publishedIso": "2026-12-31T00:19:15+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/bytedance-seedworld-programmable-world-model-preview-2026.jpg",
+    "imageAlt": "ByteDance building beneath a partly cloudy sky",
+    "imageCredit": "Photo: N509FZ / Wikimedia Commons, CC BY-SA 4.0",
+    "summary": "ByteDance’s Seed team has launched SeedWorld, a world model that lets users control scenes, object movement, cameras and events. The first preview is available to invited enterprise partners.",
+    "keyTakeaways": [
+      "SeedWorld can create worlds from text, images, videos, sketches and 3D shapes, and generates audio along with video.",
+      "ByteDance says robot policies trained in a robotics version of the model performed better on physical robots.",
+      "SeedWorld 1.0 Preview is initially limited to invited enterprise partners."
+    ],
+    "body": [
+      "ByteDance’s Seed research team has announced SeedWorld, an artificial intelligence system designed to generate interactive digital worlds. Unlike a conventional video generator that mainly responds to a text prompt, SeedWorld gives users separate controls over a scene’s layout, the movement of objects, the camera and the logic of events.",
+      "The team describes SeedWorld as a programmable world model. A user can begin with a prompt or an image, then place objects and cameras in space and decide when elements appear. The system can also build worlds from videos, sketches and 3D shapes, joining static scenes into a world that changes over time.",
+      "People can control characters with a keyboard, a mouse or natural-language instructions. They can also drag an object on screen to draw the path it should follow. In one example shared by the team, a user drew only the route of a rolling egg, and the model generated a cat turning its gaze and moving its paws to follow it.",
+      "SeedWorld attempts to simulate physical behaviour such as gravity, inertia and collisions. ByteDance says the model also remembers objects after they leave the camera’s view, helping a location look the same when the user returns to it. Audio, including ambient sound, dialogue and music, is generated together with the video.",
+      "ByteDance evaluated SeedWorld 1.0 Preview on five public benchmarks covering physical prediction, audio-visual physics, camera control, interactive navigation and long-horizon simulation. The company says the preview surpassed the previous best published results across all of those benchmarks, citing data as of 15 December 2026. Independent confirmation is not included in the announcement.",
+      "The team also adapted SeedWorld for robotics. A robot-control policy chose actions, SeedWorld predicted the resulting changes in the environment, and the accumulated interactions were used to improve the policy through reinforcement learning. ByteDance reports that success rates on physical robots rose as training increased from a baseline scale to 64 times that scale.",
+      "SeedWorld 1.0 Preview is currently available only to invited enterprise partners. ByteDance says access will gradually expand based on feedback, and it has opened a waitlist. The announcement does not provide pricing or say whether Indian developers will receive access at a particular time.",
+      "The company points to design, gaming and augmented reality as potential uses. For India’s game studios, animation producers and visual-effects teams, tools that separate camera control from character movement could make it easier to plan and revise a scene. Robotics researchers could also benefit if simulated training reduces the cost and risk of testing every behaviour on physical machines.",
+      "Those benefits remain to be demonstrated outside ByteDance’s own experiments. Training robots in simulation is useful only to the extent that the simulation reflects real conditions, and creators will need predictable control before relying on generated worlds in commercial projects. ByteDance says it plans to improve simulation fidelity and control precision while reducing interaction latency.",
+      "The company also says the controls it provides could become an interface for the next generation of world models. That would allow future systems to build on the same way of specifying layouts, movement and events, although the announcement presents this as a possibility rather than a released developer standard."
+    ],
+    "tags": [
+      "World Models",
+      "ByteDance",
+      "Robotics",
+      "Generative AI"
+    ],
+    "sourceName": "ByteDance Seed",
+    "sourceUrl": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+    "verifiedAt": "2026-12-31T00:19:15+05:30",
+    "verifiedLabel": "Verified on 31 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
+    "slug": "articulus-surgical-pulsar-india-built-surgical-robot-asicon-2026",
+    "title": "Bengaluru’s Articulus Surgical Unveils India-Built Pulsar Modular Surgical Robot at ASICON 2026",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "31 Dec 2026",
+    "publishedIso": "2026-12-31T00:19:15+05:30",
+    "readTime": "3 min read",
+    "image": "assets/images/articulus-surgical-pulsar-india-built-surgical-robot-asicon-2026.jpg",
+    "imageAlt": "Da Vinci Xi surgical robot in a hospital operating room, a different system from Articulus Pulsar",
+    "imageCredit": "Photo: Alvarogarciamd / Wikimedia Commons, CC BY-SA 4.0",
+    "summary": "Articulus Surgical unveiled its modular Pulsar surgical robotic system at the Association of Surgeons of India conference in Ahmedabad. The company’s website still describes Pulsar as under development and not approved for clinical use.",
+    "keyTakeaways": [
+      "Pulsar uses independently mobile carts and supports two-, three- and four-arm configurations.",
+      "The system is designed to work with existing imaging equipment and commonly used surgical energy systems.",
+      "Articulus’s website says Pulsar has not been approved by CDSCO or the US FDA for clinical use on humans."
+    ],
+    "body": [
+      "Bengaluru-based Articulus Surgical has unveiled Pulsar, a modular surgical robotic system developed and manufactured in India. The company presented it at the 86th annual conference of the Association of Surgeons of India, ASICON 2026, held in Ahmedabad, according to reports published on 29 and 30 December.",
+      "Pulsar uses independently mobile carts and supports configurations with two, three or four arms. It is designed to integrate with existing imaging equipment and commonly used bipolar and monopolar energy systems, which hospitals use during surgery to cut tissue or control bleeding.",
+      "Articulus says the system has an open instrument ecosystem, complemented by articulated instruments that the company manufactures itself. The surgeon’s console has an open, ergonomic design intended to help the surgeon remain aware of the operating room, with grips and foot pedals meant to make operation feel familiar.",
+      "Articulus developed Pulsar with a multidisciplinary team of engineers from IITs and other institutions, working alongside surgeons and clinicians employed by the company. According to the launch report, feedback from clinical settings informed successive stages of the system’s design and validation.",
+      "The company’s website says it designs its products for the space, infrastructure and economic conditions of Indian hospitals. Founder Saurya Mishra trained in manufacturing and robotics at IIT Kharagpur and started Articulus during the COVID-19 pandemic. The company says most global robotic platforms are designed for high-resource settings, whereas hospitals in India’s tier-2 and tier-3 cities face tighter limits.",
+      "At the conference, Articulus also showcased two related products. Galaxi is a robotic manipulator that allows a surgeon to control the camera during conventional laparoscopy. Nebula is a surgical simulator for practising robotic console skills.",
+      "According to its company history, Articulus received early support through BIRAC’s BIG grant and the Startup India Seed Fund. It operates a research facility recognised by the Department of Scientific and Industrial Research, and Kalaari Capital led a seed funding round. The company also says India’s drug regulator, CDSCO, granted MD-13 test licences for Galaxi and Pulsar.",
+      "Unveiling a medical system is different from receiving permission to use it in routine patient care. The disclaimer currently displayed on Articulus Surgical’s website says that Pulsar is under development and has yet to undergo animal and human trials. It also says the system has not been approved by CDSCO in India or by the US Food and Drug Administration for clinical use, and that specifications may change.",
+      "That distinction matters for hospitals considering future purchases and for patients reading about new medical technology. Pulsar’s launch coverage did not establish a price or a date for commercial availability.",
+      "Robotic surgery has largely depended on equipment developed by global manufacturers. A domestic platform could give Indian hospitals another option, particularly if modular equipment and compatibility with existing instruments reduce the changes needed in an operating room. It could also support domestic engineering, manufacturing and maintenance skills.",
+      "Mishra said the company designed and engineered Pulsar and owns its intellectual property, linking that ownership to the goal of making robotic surgery available to far more people in India. Whether Pulsar achieves that goal will depend on clinical testing, regulatory approval, training and evidence that hospitals can operate and maintain it affordably."
+    ],
+    "tags": [
+      "Robotics",
+      "Healthcare",
+      "Make in India",
+      "India Tech"
+    ],
+    "sourceName": "Articulus Surgical",
+    "sourceUrl": "https://www.articulussurgical.com/",
+    "verifiedAt": "2026-12-31T00:19:15+05:30",
+    "verifiedLabel": "Verified on 31 Dec 2026 (IST)",
+    "featured": false
+  },
+  {
     "slug": "meity-indigenous-ai-models-secure-government-networks-2026",
     "title": "MeitY Allows Indian AI Models on Secure Government Networks, Bars Sensitive Data From Unapproved Platforms",
     "category": "ai",
@@ -39,7 +248,7 @@
     "sourceUrl": "https://www.thehindubusinessline.com/info-tech/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/article71872245.ece",
     "verifiedAt": "2026-12-30T18:22:59+05:30",
     "verifiedLabel": "Verified on 30 Dec 2026 (IST)",
-    "featured": true
+    "featured": false
   },
   {
     "slug": "quess-india-tech-hiring-2026-gccs-ai-careers",

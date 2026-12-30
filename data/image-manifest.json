@@ -272,6 +272,27 @@
       }
     ]
   },
+  "assets/images/alibaba-qwen-image-3-5-consistent-multilingual-image-editing-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/alibaba-qwen-image-3-5-consistent-multilingual-image-editing-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/alibaba-qwen-image-3-5-consistent-multilingual-image-editing-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/alibaba-qwen-image-3-5-consistent-multilingual-image-editing-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/amazon-talks-meta-openai-ai-shopping-agents-store-access.jpg": {
     "width": 1280,
     "height": 720,
@@ -482,6 +503,27 @@
       }
     ]
   },
+  "assets/images/articulus-surgical-pulsar-india-built-surgical-robot-asicon-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/articulus-surgical-pulsar-india-built-surgical-robot-asicon-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/articulus-surgical-pulsar-india-built-surgical-robot-asicon-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/articulus-surgical-pulsar-india-built-surgical-robot-asicon-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/aston-villa-10-men-beat-chelsea-alysson-brace-premier-league.jpg": {
     "width": 1280,
     "height": 720,
@@ -626,6 +668,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/bqp-mou-amaravati-quantum-computing-centre-andhra-quantum-mission-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/bytedance-seedworld-programmable-world-model-preview-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/bytedance-seedworld-programmable-world-model-preview-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/bytedance-seedworld-programmable-world-model-preview-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/bytedance-seedworld-programmable-world-model-preview-2026-1200w.webp"
       }
     ]
   },
@@ -1784,6 +1847,27 @@
       }
     ]
   },
+  "assets/images/india-starlink-jio-oneweb-satellite-licences-spectrum-pending-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-starlink-jio-oneweb-satellite-licences-spectrum-pending-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-starlink-jio-oneweb-satellite-licences-spectrum-pending-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-starlink-jio-oneweb-satellite-licences-spectrum-pending-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-startup-funding-10-32-billion-2026-early-stage-ai-surge.jpg": {
     "width": 1280,
     "height": 720,
@@ -2096,6 +2180,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/jim-sarbh-joins-varun-dhawan-yrf-first-horror-film-2028-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/jio-financial-jio-payments-bank-vendor-cyber-incident-december-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/jio-financial-jio-payments-bank-vendor-cyber-incident-december-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/jio-financial-jio-payments-bank-vendor-cyber-incident-december-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/jio-financial-jio-payments-bank-vendor-cyber-incident-december-2026-1200w.webp"
       }
     ]
   },

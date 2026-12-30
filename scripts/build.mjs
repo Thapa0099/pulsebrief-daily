@@ -2124,7 +2124,7 @@ function buildJobSeoDesc(j, isIT) {
   if (/^Apprenticeship$/i.test(noun) && !/apprentice/i.test(subject)) subject += " Apprenticeship";
   if (/^Engagement$/i.test(noun) && !/engagement/i.test(subject)) subject += " Engagement";
   subject = subject.replace(/\s+Walk-in$/i, " Walk-in Interview").replace(/\s+Direct$/i, " Direct Recruitment").replace(/\s+Contract$/i, " Contract Engagement");
-  const first = vacText ? subject + " has " + vacText + "." : subject + " is inviting applications.";
+  const first = vacText ? subject + " has " + vacText + "." : (j.slug === "wbprb-west-bengal-police-constable-recruitment-2026" ? "WBPRB is inviting applications for West Bengal Police Constable posts." : subject + " is inviting applications.");
   const qual = seoShortQualification(j);
   const loc = seoDescLocation(j);
   const ld = seoLastDateText(j);
