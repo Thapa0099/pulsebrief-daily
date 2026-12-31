@@ -1049,6 +1049,27 @@
       }
     ]
   },
+  "assets/images/eternal-aspida-ai-agent-testing-zomato-blinkit-district.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/eternal-aspida-ai-agent-testing-zomato-blinkit-district-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/eternal-aspida-ai-agent-testing-zomato-blinkit-district-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/eternal-aspida-ai-agent-testing-zomato-blinkit-district-1200w.webp"
+      }
+    ]
+  },
   "assets/images/fc-goa-beat-mohun-bagan-2-1-isl-fatorda.jpg": {
     "width": 1280,
     "height": 720,
@@ -2498,6 +2519,27 @@
       }
     ]
   },
+  "assets/images/meity-deepfake-platform-responsibility-online-safety-consultation-december-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/meity-deepfake-platform-responsibility-online-safety-consultation-december-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/meity-deepfake-platform-responsibility-online-safety-consultation-december-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/meity-deepfake-platform-responsibility-online-safety-consultation-december-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/meity-indigenous-ai-models-secure-government-networks-2026.jpg": {
     "width": 1280,
     "height": 720,
@@ -3653,6 +3695,27 @@
       }
     ]
   },
+  "assets/images/rbi-financial-stability-report-december-2026-ai-financing-cyber-risks.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/rbi-financial-stability-report-december-2026-ai-financing-cyber-risks-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/rbi-financial-stability-report-december-2026-ai-financing-cyber-risks-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/rbi-financial-stability-report-december-2026-ai-financing-cyber-risks-1200w.webp"
+      }
+    ]
+  },
   "assets/images/redmi-note-18-series-china-launch-10080mah-pro-max.jpg": {
     "width": 1280,
     "height": 720,
@@ -4115,6 +4178,27 @@
       }
     ]
   },
+  "assets/images/tata-power-3-8-gw-data-centre-energy-pipeline-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/tata-power-3-8-gw-data-centre-energy-pipeline-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/tata-power-3-8-gw-data-centre-energy-pipeline-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/tata-power-3-8-gw-data-centre-energy-pipeline-2027-1200w.webp"
+      }
+    ]
+  },
   "assets/images/taylor-swift-noah-kahan-lady-gaga-oscar-shortlist-best-original-song.jpg": {
     "width": 1280,
     "height": 720,
@@ -4280,6 +4364,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/unacademy-founders-700-crore-longshot-capital-ai-deeptech-fund-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/us-agencies-priority-cryptography-post-quantum-migration-december-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/us-agencies-priority-cryptography-post-quantum-migration-december-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/us-agencies-priority-cryptography-post-quantum-migration-december-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/us-agencies-priority-cryptography-post-quantum-migration-december-2026-1200w.webp"
       }
     ]
   },

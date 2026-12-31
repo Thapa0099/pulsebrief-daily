@@ -1,5 +1,222 @@
 [
   {
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "31 Dec 2026",
+    "readTime": "3 min read",
+    "verifiedLabel": "Verified on 31 Dec 2026 (IST)",
+    "featured": true,
+    "slug": "rbi-financial-stability-report-december-2026-ai-financing-cyber-risks",
+    "title": "RBI Flags AI Financing and Cyber Risks in December Financial Stability Report",
+    "summary": "The Reserve Bank of India says the Indian economy and financial system remain resilient, but points to growing financial links created by AI financing and rising cyberattacks. Its December 2026 Financial Stability Report calls for continued vigilance.",
+    "keyTakeaways": [
+      "The RBI released its December 2026 Financial Stability Report on 30 December.",
+      "It lists global public debt, interconnected AI-related financing and cyberattacks as vulnerabilities that could amplify financial stability risks.",
+      "Domestic banks and non-bank financial institutions retain adequate capital and liquidity buffers, according to the release."
+    ],
+    "body": [
+      "The Reserve Bank of India (RBI) has warned that financial connections built around artificial intelligence financing, together with a rise in cyberattacks, could add to risks in the global financial system. The assessment appears in the December 2026 edition of its Financial Stability Report, which the central bank released on 30 December 2026.",
+      "The report reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council. That body examines the resilience of India's financial system and the threats to financial stability. The RBI's announcement summarises its main findings, covering both international conditions and the position of Indian banks and non-bank lenders.",
+      "Globally, the RBI found that the financial system remained resilient despite heightened geopolitical uncertainty and a reassessment of the prospects for AI investment. This resilience persisted even as financial conditions tightened. The reference to a reassessment is significant for technology companies: investors and lenders have been weighing whether the returns from AI will justify the money being committed to it.",
+      "The central bank identified three underlying vulnerabilities. The first is elevated public debt around the world. The second is growing financial interconnectedness linked to AI-related financing. The third is increasing operational risk driven by cyberattacks. Any of these, the RBI said, could amplify global financial stability risks over time.",
+      "Interconnectedness matters because a setback at one company or in one market can spread through the banks, investors and suppliers connected to it. Building data centres and supplying them with chips and electricity requires substantial funding. If some of that funding depends on other parts of the AI industry continuing to expand, a slowdown may affect several groups of lenders and investors at once. This is a general mechanism; the RBI's short press release does not name individual companies or quantify their exposures.",
+      "For India, the central bank's assessment is largely positive. It said the economy has shown considerable strength and resilience amid substantial global headwinds. It attributed this to strong macroeconomic fundamentals, sound corporate balance sheets, a well-capitalised banking system and prudent policies.",
+      "Indian banks and non-bank institutions have adequate capital and liquidity buffers, improved asset quality and sustained profitability, according to the release. Macro stress tests, which examine how banks would cope with adverse hypothetical conditions, showed aggregate capital ratios remaining well above regulatory minimums.",
+      "The RBI also described non-banking financial intermediaries, including non-banking financial companies and insurance firms, as financially sound. It cited strong capitalisation, healthy profitability, low non-performing assets and adequate solvency buffers.",
+      "Even so, the release said India's economy and financial system remain exposed to geopolitical shocks and to emerging cyber and AI-related risks, which warrant continued vigilance. The wording places technology risks alongside more traditional economic threats in the central bank's assessment.",
+      "That distinction is relevant to Indian financial institutions because sound balance sheets alone do not prevent an operational outage or a cyber incident. Banks, insurers and payment providers rely on digital systems and outside technology suppliers, so a disruption can affect customers even when an institution has enough capital. The press release itself does not report new figures on Indian cyber incidents.",
+      "For investors, technology firms and financial professionals, the report is a reminder to watch how AI expansion is financed as well as how quickly the technology is adopted. The RBI stopped short of calling India's domestic system unstable. Its message was that current resilience should be accompanied by continued attention to risks that may grow over time."
+    ],
+    "tags": [
+      "RBI",
+      "Financial Stability",
+      "AI Investment",
+      "Cybersecurity",
+      "India"
+    ],
+    "sourceName": "Reserve Bank of India",
+    "sourceUrl": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+    "imageAlt": "Regional office of the Reserve Bank of India near South Gandhi Maidan Marg, Patna",
+    "imageCredit": "Photo: Shivamsetu / Wikimedia Commons, CC BY-SA 4.0",
+    "image": "assets/images/rbi-financial-stability-report-december-2026-ai-financing-cyber-risks.jpg",
+    "publishedIso": "2026-12-31T06:23:21+05:30",
+    "verifiedAt": "2026-12-31T06:23:21+05:30"
+  },
+  {
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "31 Dec 2026",
+    "readTime": "3 min read",
+    "verifiedLabel": "Verified on 31 Dec 2026 (IST)",
+    "featured": false,
+    "slug": "meity-deepfake-platform-responsibility-online-safety-consultation-december-2026",
+    "title": "MeitY Presses Online Platforms to Check Deepfakes, Proposes Watermarking for AI Content",
+    "summary": "Union Minister Ashwini Vaishnaw has said online platforms should take responsibility for checking deepfake content. A Ministry of Electronics and Information Technology release outlines proposed safeguards for synthetic media, with public comments invited until 31 January 2027.",
+    "keyTakeaways": [
+      "MeitY has proposed specific responsibilities for providers of synthetically generated information.",
+      "The proposals include watermarking AI-generated content, verifying user declarations and promptly removing harmful material.",
+      "Comments on the consultation paper can be submitted until 31 January 2027."
+    ],
+    "body": [
+      "Union Minister for Electronics and Information Technology Ashwini Vaishnaw has said that online platforms must take responsibility for checking whether content is a deepfake. The Ministry of Electronics and Information Technology (MeitY) highlighted his remarks in a release on 30 December 2026, along with proposals for regulating synthetically generated information.",
+      "The ministry quoted the minister from an interaction with The Economic Times. He asked why a platform should not take responsibility for determining whether content is a deepfake. He also said that when companies' profits and revenues are weighed against citizens' safety, citizens' safety must come first.",
+      "The proposals form part of MeitY's consultation paper on Online Safety in India, released on 24 December 2026. The paper sets out proposed responsibilities for providers of synthetically generated information, a term covering content created or altered using tools such as generative AI. The ministry describes these measures as proposals, and they are still open to consultation.",
+      "According to the release, synthetic content can be misused for deepfakes, impersonation, fraud and disinformation. The proposed safeguards aim to prevent the generation of unlawful content, make synthetic material identifiable and ensure that it can be traced.",
+      "The specific measures mentioned by the ministry include watermarking AI-generated content, verifying user declarations and promptly removing harmful content. Watermarks can help identify where a piece of media came from, while tracing can help establish how harmful material was produced or distributed. The release does not specify the technical standards that providers would have to follow.",
+      "MeitY gave particular attention to women. It said sexually explicit deepfakes, morphed images and other non-consensual synthetic content can seriously harm women's safety, dignity and privacy. The ministry referred to the March 2026 Fourth Report of the Lok Sabha's Committee on Empowerment of Women on cybercrime and the cyber safety of women, which called attention to these problems and the need for stronger legal, technological and institutional safeguards.",
+      "For Indian users, the proposals address a practical problem: images, audio and video that appear convincing can circulate quickly through social media and messaging services. Making synthetic content easier to recognise could help people judge what they see, although no single detection measure is certain to catch every manipulated file.",
+      "For technology companies operating in India, including startups that build image, voice or video generation tools, the consultation signals the kinds of obligations they may need to prepare for. Depending on the final rules, providers could need processes for labelling generated output, checking what users declare and responding to harmful material. The ministry has not announced a final implementation date.",
+      "The wider consultation also addresses other aspects of online safety. In a separate release on 29 December, MeitY said its online safety framework proposes safeguards for privacy and greater user choice over digital experiences.",
+      "The latest release repeated existing reporting channels for victims. Anyone facing online financial fraud is advised to call 1930 immediately, and any cybercrime can be reported through the national cybercrime portal, cybercrime.gov.in.",
+      "Stakeholders and members of the public can submit views on the consultation paper by 31 January 2027 through the MyGov online safety consultation page or by email to the address given in the ministry's release. Those responses will be part of the consultation before the government decides on final measures."
+    ],
+    "tags": [
+      "MeitY",
+      "Deepfakes",
+      "Online Safety",
+      "AI Policy",
+      "India"
+    ],
+    "sourceName": "Press Information Bureau, Ministry of Electronics and Information Technology",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357233",
+    "imageAlt": "Shastri Bhawan, a central government office building on Dr Rajendra Prasad Road in New Delhi",
+    "imageCredit": "Photo: Pinakpani / Wikimedia Commons, CC BY-SA 4.0",
+    "image": "assets/images/meity-deepfake-platform-responsibility-online-safety-consultation-december-2026.jpg",
+    "publishedIso": "2026-12-31T06:23:21+05:30",
+    "verifiedAt": "2026-12-31T06:23:21+05:30"
+  },
+  {
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "31 Dec 2026",
+    "readTime": "3 min read",
+    "verifiedLabel": "Verified on 31 Dec 2026 (IST)",
+    "featured": false,
+    "slug": "tata-power-3-8-gw-data-centre-energy-pipeline-2027",
+    "title": "Tata Power Enters 2027 With a Data Centre Energy Pipeline Exceeding 3.8 GW",
+    "summary": "Tata Power says it is working with 20 global and domestic data centre operators on energy opportunities totalling more than 3.8 GW. The company describes these as opportunities, while separately upgrading Mumbai's electricity grid.",
+    "keyTakeaways": [
+      "The pipeline includes distribution, transmission-linked and green energy opportunities across 29 workstreams.",
+      "Tata Power is upgrading Mumbai's transmission network as part of a ₹15,000 crore grid plan.",
+      "The company cited an estimate that AI-led data centres could add about 26.3 GW to India's electricity demand by FY2031-32."
+    ],
+    "body": [
+      "Tata Power is entering 2027 with a pipeline of data centre energy opportunities exceeding 3.8 gigawatts, the company announced on 30 December 2026. It is engaged with 20 global and domestic data centre operators across 29 active workstreams, reflecting the demand for electricity from artificial intelligence, cloud computing and digital platforms.",
+      "The pipeline is divided into three parts. Approximately 430 megawatts is upcoming load within Tata Power's electricity distribution network. Another 1,236 megawatts consists of transmission-linked opportunities, and 2,150 megawatts is green energy capacity under active engagement. Together, these figures come to roughly 3,816 megawatts.",
+      "Tata Power describes the total as an opportunity pipeline. That means the figure should not be read as capacity already built or as electricity supply already contracted. The announcement does not state when the individual opportunities might be converted into operating projects.",
+      "The company said it wants to offer more than conventional power supply. Its proposed package includes powered land, transmission and grid connectivity, renewable energy, energy storage, cooling systems and other utility infrastructure. It is targeting hyperscalers, the operators of very large computing facilities, as well as newer data centres designed for AI workloads.",
+      "Cooling and storage are relevant because data centres must operate continuously. Combining several services could allow an operator to coordinate land, grid access and power supply with one provider during project planning.",
+      "Mumbai is a major focus of the company's grid work. Tata Power said it is upgrading its 110 kV and 220 kV transmission network in the Mumbai Metropolitan Region, increasing capacity, adding network redundancy and developing new receiving stations to provide uninterrupted electricity to large digital infrastructure projects.",
+      "It is also advancing a 400 kV transmission ring network for the region. In Raigad district, the company is working with hyperscalers on extra-high-voltage infrastructure and has prepared a 220 kV transmission corridor plan. That corridor is proposed to connect with the upcoming South Kalamb transmission project, which would help carry renewable energy and supply future data centres.",
+      "These Mumbai-region initiatives are part of Tata Power's ₹15,000 crore Mumbai Grid Upgradation and Expansion Plan. The announcement does not say how much of that investment is specifically attributable to data centres.",
+      "Praveer Sinha, Tata Power's CEO and Managing Director, said reliable, resilient and clean energy infrastructure would be fundamental to India's AI and digital growth. He described the expanding pipeline as a sign of industry confidence in the company's ability to support that growth.",
+      "The national context is larger than any one utility's pipeline. Citing Central Electricity Authority estimates referred to by the Ministry of Power, Tata Power said AI-led data centres could add approximately 26.3 GW to India's electricity demand by FY2031-32. That is a projection for additional demand, rather than a measure of current consumption.",
+      "For India's technology sector, the announcement shows how AI expansion depends on physical infrastructure outside the data centre itself. Computing capacity can be ordered from hardware suppliers, but a facility still needs a reliable grid connection and a long-term source of power. Delays in transmission lines or substations could therefore affect where and when new facilities begin operating.",
+      "The scale of projected demand may also create work for electrical engineers, grid planners and renewable energy specialists in India. The announcement did not provide employment figures. The next indicators to watch will be which of Tata Power's 29 workstreams become signed projects and how quickly the Mumbai and Raigad transmission upgrades progress."
+    ],
+    "tags": [
+      "Tata Power",
+      "Data Centres",
+      "AI Infrastructure",
+      "Energy",
+      "India"
+    ],
+    "sourceName": "Tata Power",
+    "sourceUrl": "https://www.tatapower.com/news-and-media/media-releases/tata-power-poised-to-enter-2027-with-3-8-gw-data-centre-opportunity-pipeline-supporting-india-ai-and-digital-growth",
+    "imageAlt": "Tata Power office building in Bengaluru surrounded by trees and landscaped grounds",
+    "imageCredit": "Photo: Ameyajkamat / Wikimedia Commons, CC BY-SA 3.0",
+    "image": "assets/images/tata-power-3-8-gw-data-centre-energy-pipeline-2027.jpg",
+    "publishedIso": "2026-12-31T06:23:21+05:30",
+    "verifiedAt": "2026-12-31T06:23:21+05:30"
+  },
+  {
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "31 Dec 2026",
+    "readTime": "3 min read",
+    "verifiedLabel": "Verified on 31 Dec 2026 (IST)",
+    "featured": false,
+    "slug": "us-agencies-priority-cryptography-post-quantum-migration-december-2026",
+    "title": "US Agencies Name Encryption Algorithms to Replace First as They Urge Faster Post-Quantum Shift",
+    "summary": "Five US government agencies have identified the cryptographic algorithms that organisations should prioritise when moving to post-quantum security. The guidance follows mathematical discoveries that the agencies say pose a risk to some traditional public-key cryptography.",
+    "keyTakeaways": [
+      "DSA, deprecated Diffie-Hellman groups and pairing-based cryptography were identified as the most vulnerable.",
+      "The guidance also covers several widely used elliptic curve algorithms, including P-256 and Ed25519.",
+      "High-value systems, long-lived sensitive data and internet-facing services should receive priority."
+    ],
+    "body": [
+      "Five United States government agencies released guidance on 30 December 2026 naming the cryptographic algorithms that should be replaced first in the transition to post-quantum cryptography. The joint statement was published by the Cybersecurity and Infrastructure Security Agency (CISA), with contributions from intelligence, cybersecurity and standards bodies.",
+      "The agencies involved were the Office of the Director of National Intelligence, the Office of the National Cyber Director, the National Security Agency, CISA and the National Institute of Standards and Technology (NIST). Their statement follows an earlier joint statement on 2 December 2026.",
+      "According to the agencies, mathematical discoveries by US frontier SI laboratories revealed findings that pose a risk to some traditional public-key cryptography. They said their assessment had not changed and that the transition should be treated with greater urgency. The statement does not describe the discoveries themselves.",
+      "Public-key cryptography is used to establish secure connections and to create digital signatures that verify identity and the integrity of data. Post-quantum cryptography refers to algorithms designed to remain secure against attacks using future quantum computers.",
+      "The first group named for accelerated migration includes the Digital Signature Algorithm (DSA) and deprecated Diffie-Hellman groups, such as IKE groups 22, 23 and 24. It also includes cryptography based on elliptic curve pairings. The agencies called these the most vulnerable and said organisations should mitigate them immediately.",
+      "A further group covers cryptography based on prime-field elliptic curves other than P-384 and P-521. Examples given were ECDH P-256, ECDSA P-256 and Ed25519. The agencies said elliptic curve cryptography should be transitioned quickly in line with existing government guidance.",
+      "Organisations are encouraged to move to NIST's post-quantum standards when protecting sensitive information or systems. Where necessary as an interim step, industry should use algorithms that remain approved under NIST's revised guidelines. Owners of national security systems are directed to the government's Commercial National Security Algorithm suite.",
+      "Until full updates are possible, the agencies said organisations can use other controls that remove exposure to attack or add layers of protection. They also repeated basic security advice, including regularly reaffirming credentials and installing patches.",
+      "For deciding what to change first, the statement lists several factors beyond the weakness of an algorithm. These include the confidentiality of data that must remain secret for a long time, keys that support trust and authentication, whether a system faces the internet, and how long migration will take. Where algorithms and exposure are the same, high-value assets should come first.",
+      "The guidance is directed at the US private sector and US national security systems; it does not itself impose requirements on Indian organisations. It is nevertheless relevant in India. Indian banks, government services, software exporters and cloud users operate systems that rely on the same broad families of public-key algorithms, and Indian technology companies often supply software to customers in the United States.",
+      "A practical starting point for any organisation is to inventory where cryptography is used, including websites, virtual private networks, mobile applications, internal services and third-party libraries. Teams can then identify deprecated algorithms and plan upgrades during normal maintenance. This is general security practice rather than a specific instruction issued to Indian firms.",
+      "The December statement adds detail to a transition that US agencies say they have promoted for more than a decade. For security and engineering teams, its main contribution is a clearer order of work: address the weakest and deprecated algorithms immediately, and schedule an accelerated replacement of the remaining listed elliptic curve systems."
+    ],
+    "tags": [
+      "Cybersecurity",
+      "Cryptography",
+      "Post-Quantum Computing",
+      "CISA"
+    ],
+    "sourceName": "Cybersecurity and Infrastructure Security Agency (CISA)",
+    "sourceUrl": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+    "imageAlt": "Entrance sign at the National Institute of Standards and Technology campus in Gaithersburg, Maryland",
+    "imageCredit": "Photo: G. Edward Johnson / Wikimedia Commons, CC BY 4.0",
+    "image": "assets/images/us-agencies-priority-cryptography-post-quantum-migration-december-2026.jpg",
+    "publishedIso": "2026-12-31T06:23:21+05:30",
+    "verifiedAt": "2026-12-31T06:23:21+05:30"
+  },
+  {
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "31 Dec 2026",
+    "readTime": "3 min read",
+    "verifiedLabel": "Verified on 31 Dec 2026 (IST)",
+    "featured": false,
+    "slug": "eternal-aspida-ai-agent-testing-zomato-blinkit-district",
+    "title": "Eternal Says Its Aspida AI Testing Agent Cut Pre-Release Smoke-Test Time by 70%",
+    "summary": "Eternal has described how its in-house AI agent, Aspida, tests the Zomato, Blinkit and District apps using plain-English instructions. The company says the reported time saving comes from a limited set of test runs and that people still make the final decisions about app changes.",
+    "keyTakeaways": [
+      "Aspida has been used on more than 20 apps and websites across Eternal over three months.",
+      "A separate AI model checks the testing agent's claims against recorded evidence.",
+      "The company says it has never had a separate quality assurance team; engineers own the quality of their features."
+    ],
+    "body": [
+      "Eternal, the company behind Zomato, Blinkit and District, has detailed an in-house artificial intelligence system called Aspida that checks its apps before release. In an engineering blog published on 24 December 2026, the company said the system reduced engineering time spent on pre-release smoke checks by 70%.",
+      "Eternal placed clear limits on that figure. The 70% reduction was measured across 15 smoke-test runs on Zomato, Blinkit and District, and the company said it had not extrapolated the result to an entire release. Over three months, teams across Eternal used Aspida on more than 20 apps and websites.",
+      "The company also clarified its staffing arrangement: it says it has never had a separate quality assurance team. Engineers are responsible for the quality of the features they build, supported by code review, automated tests, staged rollouts and monitoring. Aspida was built to help with the last check before a release, when someone uses the app as a customer would.",
+      "Earlier scripted tests were fragile, Eternal explained. Its screens often reuse interface components, so a script looking for a particular identifier could select the wrong restaurant. Scripts based on an item's position broke when promotions or redesigns changed the layout. The company said AI coding tools added to the pressure because faster code production created more software to check.",
+      "Engineers write Aspida tests as a few sentences of plain English, which Android and iOS teams can share. One example asks the agent to search for pizza, choose a medium size and confirm that the size and price in the cart are correct. Aspida converts the instruction into specific conditions that determine whether the test passes.",
+      "The system has three main parts. A relatively small model operates the device, with an adviser model helping when it gets stuck. A memory system records screens and the routes between them. A separate checker then examines the evidence before accepting that a step succeeded.",
+      "Eternal said the separation followed early mistakes. In one case, an agent tapped a button to place an order and declared success while the app was still loading. The checker cannot operate the app itself and must find proof in the recorded run.",
+      "The memory system also reduces repeated work. Once a login succeeds, Aspida can replay the recorded steps on later runs. The company said that during one 30-day period, 67% of logins ran from the recording without the agent having to choose individual steps.",
+      "Among the problems Aspida caught before release were a failure to switch a scheduled order back to immediate delivery and an inability to record voice messages in support chat. Eternal also reported that Aspida solved all 116 tasks in AndroidWorld, a public benchmark for AI agents using Android apps.",
+      "When an app changes, Aspida can propose an edit to a test, but a person decides whether to accept it. Eternal gave the example of a search function moving within the District app: updating the test would be reasonable for checking search results, but not if the test was specifically meant to confirm that search remained in the header.",
+      "For Indian software teams, the account offers a concrete example of how an AI agent can be introduced into everyday development with checks around it. Eternal acknowledged that Aspida knows only the parts of an app it has explored and will not catch every problem.",
+      "The company wants to extend the system so that it can identify missing tests for a proposed code change, reproduce problems reported in support tickets and compare loading speeds between releases. Those uses remain future plans. Eternal's broader conclusion was that using a larger AI model did not solve its original difficulties; giving the agent better information and independent verification did."
+    ],
+    "tags": [
+      "Eternal",
+      "AI Agents",
+      "Software Testing",
+      "Zomato",
+      "India Tech"
+    ],
+    "sourceName": "Eternal",
+    "sourceUrl": "https://www.eternal.com/blog/how-we-ship-to-millions-of-users-every-week-without-a-qa-team",
+    "imageAlt": "Headquarters of Eternal Limited, the parent company of Zomato and Blinkit, in Gurugram",
+    "imageCredit": "Photo: Uttsaav / Wikimedia Commons, CC0",
+    "image": "assets/images/eternal-aspida-ai-agent-testing-zomato-blinkit-district.jpg",
+    "publishedIso": "2026-12-31T06:23:21+05:30",
+    "verifiedAt": "2026-12-31T06:23:21+05:30"
+  },
+  {
     "slug": "jio-financial-jio-payments-bank-vendor-cyber-incident-december-2026",
     "title": "Jio Financial Says Jio Payments Bank Shut Vendor System Within 32 Minutes of Detecting Cyber Incident",
     "category": "ai",
@@ -39,7 +256,7 @@
     "sourceUrl": "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf",
     "verifiedAt": "2026-12-31T00:19:15+05:30",
     "verifiedLabel": "Verified on 31 Dec 2026 (IST)",
-    "featured": true
+    "featured": false
   },
   {
     "slug": "india-starlink-jio-oneweb-satellite-licences-spectrum-pending-2026",
