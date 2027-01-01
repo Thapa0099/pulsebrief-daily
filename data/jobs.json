@@ -2,6 +2,1071 @@
   {
     "sector": "govt",
     "country": "IN",
+    "slug": "hssc-cet-phase-ii-group-c-advt-05-2027",
+    "title": "HSSC CET Phase-II Group C Recruitment 2027 - 1,230 Posts",
+    "company": "Haryana Staff Selection Commission (HSSC)",
+    "category": "State Govt Jobs",
+    "advtNo": "05/2027",
+    "location": "Haryana",
+    "state": "Haryana",
+    "vacancies": "1230",
+    "qualification": "CET Group C (Advt. No. 01/2025) qualified, with Hindi or Sanskrit as specified and post-wise educational qualifications",
+    "shortQualification": "a qualifying score in the HSSC CET Group C test plus the educational qualifications specified for each post",
+    "applyMode": "Online",
+    "startDate": "11 January 2027",
+    "lastDate": "23 January 2027 (11:59 PM)",
+    "lastDateIso": "2027-01-23",
+    "validThroughIso": "2027-01-23T23:59:00+05:30",
+    "postedDate": "2027-01-01",
+    "orgSite": "https://www.hssc.gov.in/",
+    "applyUrl": "https://www.hssc.gov.in/",
+    "summary": "The Haryana Staff Selection Commission invites online applications for 1,230 Group C posts under Advertisement No. 05/2027. Candidates who qualified in CET Group C must apply between 11 and 23 January 2027.",
+    "about": [
+      "The Haryana Staff Selection Commission published Advertisement No. 05/2027 on 1 January 2027 for direct recruitment to Group C posts in Haryana government departments, boards and corporations.",
+      "The 72 advertised position entries are arranged in four groups, covering accounts and audit, clerical work, statistics, agriculture and sports coaching. The total of 1,230 vacancies is the sum of the position-wise totals in Appendix A."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Group",
+        "Examples of Posts",
+        "Vacancies"
+      ],
+      "rows": [
+        [
+          "Group 1",
+          "Auditors, accounts posts, clerks and other administrative posts",
+          "507"
+        ],
+        [
+          "Group 2",
+          "Statistical posts and related research posts",
+          "102"
+        ],
+        [
+          "Group 3",
+          "Junior Scientific Officer and agriculture posts",
+          "226"
+        ],
+        [
+          "Group 4",
+          "Junior Coach",
+          "395"
+        ],
+        [
+          "Total",
+          "All advertised Group C posts",
+          "1,230"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Applicants must have qualified in the Common Eligibility Test (CET), Advertisement No. 01/2025, for Group C.",
+      "Hindi or Sanskrit must have been a subject in Matric, or Hindi a subject in higher education.",
+      "Educational qualifications and experience differ by post; see Appendix A of the official advertisement for each category number.",
+      "Reservation benefits apply to eligible bona fide residents of Haryana under the conditions in the advertisement."
+    ],
+    "ageLimit": [
+      "18 to 42 years.",
+      "Age relaxation for eligible Haryana residents follows Haryana Government instructions dated 25 March 2022."
+    ],
+    "payAndTenure": [
+      "Fixed Pay Levels (FPL) vary by post, from FPL-2 to FPL-7, as listed in Appendix A."
+    ],
+    "selectionProcess": [
+      "Shortlisting based on CET marks",
+      "Offline bilingual OMR-based written examination: 100 compulsory multiple-choice questions, 100 marks, 1 hour 45 minutes",
+      "Qualifying marks: 50% for general category and 40% for reserved category; one mark is deducted for an unanswered question if the fifth bubble is not filled",
+      "Document scrutiny and recommendation based on merit and post preferences"
+    ],
+    "applicationFee": [
+      "No application fee for any candidate or post."
+    ],
+    "howToApply": [
+      "Open https://adv052027.hryssc.com/ from 11 January 2027 and read the advertisement before applying.",
+      "Fill in the online form, upload the required documents and attach the signed copy of the application.",
+      "Choose post and department preferences carefully. Only online applications are accepted.",
+      "Submit by 11:59 PM on 23 January 2027 and save a printout of the submitted application."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "01 January 2027"
+        ],
+        [
+          "Online Application Start",
+          "11 January 2027"
+        ],
+        [
+          "Last Date to Apply",
+          "23 January 2027 (11:59 PM)"
+        ],
+        [
+          "Correction Window (as listed on first page)",
+          "24 January 2027 to 26 January 2027 (11:59 PM)"
+        ],
+        [
+          "Admit Card and Examination",
+          "To be communicated separately"
+        ]
+      ]
+    },
+    "jobCategory": "State Govt Jobs",
+    "type": "FULL_TIME",
+    "typeLabel": "Full-Time · Regular",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "HSSC website; dedicated application portal https://adv052027.hryssc.com opens on 11 January 2027",
+        "url": "https://adv052027.hryssc.com/"
+      }
+    ],
+    "verifiedAt": "2027-01-01T18:17:27+05:30",
+    "verifiedLabel": "Verified on 01 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "slug": "nabcons-new-delhi-gis-expert-recruitment-2026",
+    "title": "NABCONS New Delhi GIS Expert Recruitment 2026 - 1 Post",
+    "company": "NABARD Consultancy Services (NABCONS)",
+    "category": "Bank Jobs",
+    "location": "New Delhi",
+    "state": "Delhi",
+    "vacancies": "1",
+    "qualification": "B.Tech or postgraduate degree in GIS, Remote Sensing, Geomatics or Geoinformatics, with at least 3 years of relevant professional experience",
+    "shortQualification": "a B.Tech or postgraduate degree in GIS or a related field and 3 years of relevant experience",
+    "type": "CONTRACTOR",
+    "applyMode": "Online",
+    "startDate": "31 December 2026",
+    "lastDate": "09 January 2027 (Midnight)",
+    "lastDateIso": "2027-01-09",
+    "validThroughIso": "2027-01-09T23:59:59+05:30",
+    "postedDate": "2026-12-31",
+    "orgSite": "https://www.nabcons.com/",
+    "applyUrl": "https://forms.cloud.microsoft/r/Ng1uDY9CkK",
+    "summary": "NABARD Consultancy Services invites online applications from Indian citizens for 1 GIS Expert vacancy at its New Delhi corporate office. Applications close on 9 January 2027.",
+    "about": [
+      "NABCONS, a wholly owned subsidiary of NABARD, is hiring a GIS Expert as project-based contract staff for its Corporate Office in New Delhi.",
+      "The work includes processing satellite imagery, maintaining GIS and management information databases, preparing thematic maps and producing spatial assessments for agriculture, watershed development, forestry and climate-related projects."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "GIS Expert",
+          "1",
+          "New Delhi"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Indian citizens only.",
+      "B.Tech or postgraduate degree in GIS, Remote Sensing, Geomatics or Geoinformatics from a recognised institution.",
+      "At least 3 years of relevant professional experience working directly on GIS, Remote Sensing, Geomatics or Geoinformatics projects.",
+      "Hands-on mapping and satellite imagery experience, with working knowledge of tools such as ArcGIS, ERDAS Imagine, AutoCAD or Autodesk Map 3D.",
+      "Knowledge of GIS applications in watershed development, agriculture, forestry and natural resource management is desirable."
+    ],
+    "ageLimit": [
+      "Preferred age: up to 35 years."
+    ],
+    "payAndTenure": [
+      "Professional fees: ₹10,00,000 CTC per annum, commensurate with experience and last drawn salary.",
+      "Contract for 11 months, extendable based on project needs and performance, or co-terminus with the project.",
+      "NABCONS does not provide accommodation to selected candidates."
+    ],
+    "selectionProcess": [
+      "Screening of online applications",
+      "Interview, in person or virtual, with possible assessment of MS Office or data management skills",
+      "Document verification and medical examination"
+    ],
+    "howToApply": [
+      "Open the Microsoft Forms application link specified in the NABCONS advertisement.",
+      "Complete the online application and declare educational qualifications and experience.",
+      "Submit by midnight on 9 January 2027. Shortlisted candidates must bring self-attested certificates and original documents to the interview."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Online Application Start",
+          "31 December 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "09 January 2027 (Midnight)"
+        ]
+      ]
+    },
+    "jobCategory": "Bank Jobs",
+    "typeLabel": "Contractual",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://nabcons.com/uploads/career/NABCONS1798784614Advertisement_GIS_EXPERT.pdf"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "Official application link",
+        "url": "https://forms.cloud.microsoft/r/Ng1uDY9CkK"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "NABARD Consultancy Services (NABCONS)",
+        "url": "https://www.nabcons.com/"
+      }
+    ],
+    "verifiedAt": "2027-01-01T18:17:27+05:30",
+    "verifiedLabel": "Verified on 01 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "slug": "central-university-rajasthan-assistant-professor-hindi-economics-2026",
+    "title": "Central University of Rajasthan Assistant Professor Hindi and Economics Recruitment 2026 - 2 Posts",
+    "company": "Central University of Rajasthan",
+    "category": "Teaching Jobs",
+    "advtNo": "CURAJ/R/F.181/Rectt./2026/8009",
+    "location": "Rajasthan",
+    "state": "Rajasthan",
+    "vacancies": "2",
+    "qualification": "Master's degree in Hindi or Economics with at least 55% marks and UGC-NET, or Ph.D. exemption as specified",
+    "shortQualification": "a master's degree in Hindi or Economics and UGC-NET or an eligible Ph.D.",
+    "type": "CONTRACTOR",
+    "applyMode": "Walk-in",
+    "lastDate": "19 January 2027",
+    "lastDateIso": "2027-01-19",
+    "postedDate": "2026-12-31",
+    "orgSite": "https://www.curaj.ac.in/",
+    "applyUrl": "https://www.curaj.ac.in/",
+    "summary": "The Central University of Rajasthan will hold walk-in interviews for 2 contractual Assistant Professor positions, one each in Hindi and Economics. Economics candidates must attend on 18 January 2027 and Hindi candidates on 19 January 2027.",
+    "about": [
+      "The Centre for Distance & Online Education (CDOE) at the Central University of Rajasthan is recruiting two Assistant Professors on a purely contractual basis.",
+      "Each interview takes place in the Administrative Building of the university. Candidates for different subjects must attend on their respective dates."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Interview Date"
+      ],
+      "rows": [
+        [
+          "Assistant Professor – Economics",
+          "1 (UR)",
+          "18 January 2027, 10:00 AM"
+        ],
+        [
+          "Assistant Professor – Hindi",
+          "1 (UR)",
+          "19 January 2027, 10:00 AM"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Master's degree in Hindi or Economics, according to the post, from an Indian university or an equivalent degree from an accredited foreign university.",
+      "At least 55% marks in the master's degree and at least 60% marks in at least two preceding examinations.",
+      "UGC-NET in the relevant subject. Candidates awarded a Ph.D. under Para 4.1(I)(A)(ii) of the UGC Regulations, 2018 are exempt from NET.",
+      "Economics specialisation: all core courses of Economics, including knowledge of Econometrics and Finance.",
+      "Relaxations for SC, ST, OBC and physically challenged candidates apply as per university and Government of India rules."
+    ],
+    "payAndTenure": [
+      "Consolidated salary of ₹60,000 per month. Benefits available to regular employees are not included.",
+      "Contract for one year or until further orders, whichever is earlier, with no right to a regular appointment."
+    ],
+    "selectionProcess": [
+      "Walk-in interview",
+      "Verification of eligibility and original documents"
+    ],
+    "howToApply": [
+      "Download the prescribed application form from the Central University of Rajasthan website.",
+      "Report to the Administrative Building at 10:00 AM on the date for your subject: 18 January 2027 for Economics or 19 January 2027 for Hindi.",
+      "Bring the completed application form and all relevant original documents."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "31 December 2026"
+        ],
+        [
+          "Walk-in Interview – Economics",
+          "18 January 2027 (10:00 AM)"
+        ],
+        [
+          "Walk-in Interview – Hindi",
+          "19 January 2027 (10:00 AM)"
+        ]
+      ]
+    },
+    "jobCategory": "Teaching Jobs",
+    "typeLabel": "Contractual",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://curaj.ac.in/public/uploads/1798793728-3af77f-Advt._8009_dated_31.12.2026_Assistant_Professor_Economics_Hindi_CDOE_1_.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Central University of Rajasthan",
+        "url": "https://www.curaj.ac.in/"
+      }
+    ],
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-01T18:17:27+05:30",
+    "verifiedLabel": "Verified on 01 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "slug": "central-university-punjab-contractual-part-time-faculty-2026",
+    "title": "Central University of Punjab Contractual and Part-Time Faculty Recruitment 2026 - 5 Posts",
+    "company": "Central University of Punjab",
+    "category": "Teaching Jobs",
+    "advtNo": "CUPB/26-27/018",
+    "location": "Bathinda, Punjab",
+    "state": "Punjab",
+    "vacancies": "5",
+    "qualification": "UGC qualifications and pharmacist registration for Pharmacy; postgraduate degree, B.Ed and NET/SLET or Ph.D. for part-time faculty posts",
+    "shortQualification": "UGC-prescribed qualifications or subject-specific postgraduate and teaching qualifications, depending on the post",
+    "type": "CONTRACTOR",
+    "applyMode": "Online",
+    "lastDate": "08 January 2027 (10:00 AM)",
+    "lastDateIso": "2027-01-08",
+    "validThroughIso": "2027-01-08T10:00:00+05:30",
+    "postedDate": "2026-12-31",
+    "orgSite": "https://www.cup.edu.in/",
+    "applyUrl": "https://cuprec.samarth.edu.in/",
+    "summary": "The Central University of Punjab invites online applications for 5 contractual and part-time faculty posts in Bathinda. The deadline for each post is 10:00 AM on 8 January 2027.",
+    "about": [
+      "The university is recruiting teaching staff for one semester, until dispersal of classes on 28 May 2027, or until the posts are filled on a regular basis, whichever is earlier.",
+      "Candidates who submit an online application must attend the interview without waiting for a separate call letter."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Category"
+      ],
+      "rows": [
+        [
+          "Contractual Faculty (Pharmacy)",
+          "2",
+          "1 EWS, 1 OBC"
+        ],
+        [
+          "Part-Time Faculty (Mathematics)",
+          "1",
+          "—"
+        ],
+        [
+          "Part-Time Faculty (Geography)",
+          "1",
+          "—"
+        ],
+        [
+          "Part-Time Faculty (Zoology)",
+          "1",
+          "—"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Pharmacy: qualifications as per UGC Regulations 2018 and registration as a pharmacist under the Pharmacy Act, 1948.",
+      "Part-time Mathematics, Geography and Zoology: postgraduate degree in the relevant subject with at least 55% marks or equivalent grade; B.Ed with at least 55% marks or equivalent grade; and NET/SLET or Ph.D. in Education or the relevant subject as prescribed by UGC.",
+      "Eligibility will be assessed on the interview date. Candidates with experience in central or state government universities will be preferred."
+    ],
+    "payAndTenure": [
+      "Contractual Faculty (Pharmacy): consolidated monthly emoluments of ₹64,000.",
+      "Part-Time Faculty: ₹1,000 per lecture, subject to a maximum of ₹50,000 per month.",
+      "Temporary and contractual engagement for one semester, up to 28 May 2027 or until regular appointments are made."
+    ],
+    "selectionProcess": [
+      "Eligibility check at the time of interview",
+      "Ten-minute presentation in English or Hindi and interview",
+      "Verification of documents"
+    ],
+    "applicationFee": [
+      "₹100 for each application from candidates other than SC, ST, PwD and women.",
+      "SC / ST / PwD / Women: exempt from the ₹100 fee.",
+      "Fees are non-refundable."
+    ],
+    "howToApply": [
+      "Apply online at https://cuprec.samarth.edu.in/ by 10:00 AM on 8 January 2027, selecting the relevant post and department. Submit a separate application for each post.",
+      "Report at 09:00 AM on 8 January 2027 to the Conference Room, VC Office, New Administrative Building, Central University of Punjab, Ghudda, Bathinda.",
+      "Bring a printed application, original educational and experience documents with one set of self-attested copies, two passport-size photographs, Aadhaar and any applicable category certificate or no-objection certificate."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "31 December 2026"
+        ],
+        [
+          "Interview Reporting",
+          "08 January 2027 (09:00 AM)"
+        ],
+        [
+          "Last Date to Apply",
+          "08 January 2027 (10:00 AM)"
+        ],
+        [
+          "End of Semester Tenure",
+          "28 May 2027"
+        ]
+      ]
+    },
+    "jobCategory": "Teaching Jobs",
+    "typeLabel": "Contractual",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://www.cup.edu.in/sites/default/files/Contractual%20Faculty_018_12_26.pdf"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "Official application link",
+        "url": "https://cuprec.samarth.edu.in/"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Central University of Punjab",
+        "url": "https://www.cup.edu.in/"
+      }
+    ],
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-01T18:17:27+05:30",
+    "verifiedLabel": "Verified on 01 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "slug": "svnit-surat-site-engineer-civil-recruitment-2026",
+    "title": "SVNIT Surat Site Engineer (Civil) Recruitment 2026 - 1 Post",
+    "company": "Sardar Vallabhbhai National Institute of Technology, Surat",
+    "category": "Engineering Jobs",
+    "advtNo": "SVNIT/Rect.-Contract/SE(C)/2026/2868",
+    "location": "Surat, Gujarat",
+    "state": "Gujarat",
+    "vacancies": "1",
+    "qualification": "B.E./B.Tech in Civil Engineering, or diploma in Civil Engineering with 1 year of relevant experience, with 60% marks or 6.0 CGPA",
+    "shortQualification": "a civil engineering degree or a civil engineering diploma with relevant experience",
+    "type": "CONTRACTOR",
+    "applyMode": "Walk-in",
+    "lastDate": "13 January 2027",
+    "lastDateIso": "2027-01-13",
+    "postedDate": "2026-12-31",
+    "orgSite": "https://svnit.ac.in/",
+    "applyUrl": "https://svnit.ac.in/",
+    "summary": "SVNIT Surat will conduct a walk-in interview for 1 contractual Site Engineer (Civil) vacancy on 13 January 2027 at 11:00 AM.",
+    "about": [
+      "Sardar Vallabhbhai National Institute of Technology, Surat is engaging a Site Engineer to handle civil maintenance and repairs at the institute.",
+      "The role also covers CAD work, supervision of construction work, preparation of estimates, bills and measurement books, and tender-related work."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Site Engineer (Civil)",
+          "1",
+          "Surat, Gujarat"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "B.E./B.Tech in Civil Engineering with 60% marks or 6.0 CGPA from a recognised institute or university; or",
+      "Diploma in Civil Engineering with 60% marks or 6.0 CGPA from a recognised institute or university, with at least 1 year of relevant experience.",
+      "Age, qualifications and experience will be assessed as on the walk-in interview date."
+    ],
+    "ageLimit": [
+      "Not more than 35 years on the day of the walk-in interview."
+    ],
+    "payAndTenure": [
+      "Consolidated remuneration of ₹35,000 per month.",
+      "Initial contract of 1 year, extendable for another 2 years based on performance and the institute’s requirements.",
+      "Six working days a week and 8 days of casual leave per calendar year; no medical facility, accommodation or other allowances. No right to absorption."
+    ],
+    "selectionProcess": [
+      "Personal interview",
+      "Document verification",
+      "Medical fitness"
+    ],
+    "howToApply": [
+      "Download the application form and fill it in.",
+      "Bring a printed copy, all original documents and one set of self-attested copies to the walk-in interview on 13 January 2027 at 11:00 AM.",
+      "Venue: Registrar Office, Administrative Building, Sardar Vallabhbhai National Institute of Technology, Surat – 395 007."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "31 December 2026"
+        ],
+        [
+          "Walk-in Interview",
+          "13 January 2027 (11:00 AM)"
+        ]
+      ]
+    },
+    "jobCategory": "Engineering Jobs",
+    "typeLabel": "Contractual",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://www.svnit.ac.in/Data/jobs/2026/December/Notification%20-%20Walk-In-Interview%20-%20Site%20Engineer%20(Civil)%20-%202026%20Dec.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Sardar Vallabhbhai National Institute of Technology, Surat",
+        "url": "https://svnit.ac.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-01T18:17:27+05:30",
+    "verifiedLabel": "Verified on 01 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "slug": "dfccil-noida-retired-dgm-jgm-procurement-contract-management-2027",
+    "title": "DFCCIL Noida DGM/JGM (Procurement & Contract Management) Re-employment 2027 - 1 Post",
+    "company": "Dedicated Freight Corridor Corporation of India Limited (DFCCIL)",
+    "category": "Railway Jobs",
+    "advtNo": "01/2027",
+    "location": "Noida, Uttar Pradesh",
+    "state": "Uttar Pradesh",
+    "vacancies": "1",
+    "qualification": "Graduate in Civil Engineering; retired Indian Railways, railway PSU or DFCCIL officer in E5/E6 or equivalent grade with specified experience",
+    "shortQualification": "a civil engineering degree and relevant experience as a retired railway or DFCCIL officer",
+    "type": "CONTRACTOR",
+    "typeLabel": "Contractual · Re-employment",
+    "applyMode": "Walk-in",
+    "lastDate": "11 January 2027",
+    "lastDateIso": "2027-01-11",
+    "postedDate": "2027-01-01",
+    "orgSite": "https://dfccil.com/",
+    "applyUrl": "https://dfccil.com/Carrer/index?Id=3",
+    "summary": "DFCCIL will hold a walk-in interview on 11 January 2027 for 1 DGM/JGM (Procurement & Contract Management) vacancy in Noida. Only eligible retired officers can apply.",
+    "about": [
+      "Dedicated Freight Corridor Corporation of India Limited is forming a panel of retired government employees for need-based re-employment in its Civil Department under Advertisement No. 01/2027.",
+      "The advertised post is DGM/JGM (Procurement & Contract Management) at the Corporate Office in Noida."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "DGM/JGM (Procurement & Contract Management)",
+          "1",
+          "Corporate Office, Noida"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Graduate in Civil Engineering or equivalent.",
+      "Retired Indian Railways, railway PSU or DFCCIL officer in E5/E6 or an equivalent CDA grade. Only substantive regular pay levels are considered.",
+      "Minimum 10 years in large railway infrastructure projects and minimum 10 years in Indian Railways, a PSU or DFCCIL.",
+      "Minimum 5 years each in procurement of FIDIC-based contracts (1999 Yellow Book), contract management of FIDIC-based contracts, and handling dispute adjudication board or arbitration cases under such contracts.",
+      "Vigilance and service-record conditions in the advertisement apply."
+    ],
+    "ageLimit": [
+      "Age should not exceed 64 years on the date of the walk-in interview. Re-employed personnel may work up to 65 years."
+    ],
+    "payAndTenure": [
+      "Pay will be fixed under DFCCIL HR policy. Conveyance allowance and mobile charges are governed by DFCCIL policy.",
+      "Initial deployment for 1 year, extendable based on requirements and performance. The engagement carries no right to regularisation."
+    ],
+    "selectionProcess": [
+      "Checking of eligibility and service documents",
+      "Walk-in interview",
+      "Medical examination"
+    ],
+    "howToApply": [
+      "Fill in the prescribed application form attached to the official advertisement.",
+      "Report between 10:00 AM and 12:00 noon on 11 January 2027 at DFCCIL Corporate Office Complex, Sector 145, near Sector 146 Metro Station, Noida, Uttar Pradesh – 201306.",
+      "Bring original service certificate and PPO, self-attested copies, last pay slip, identity and residence proof, bank details and two photographs.",
+      "DFCCIL will not pay travel expenses for attending the interview."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "01 January 2027"
+        ],
+        [
+          "Walk-in Interview",
+          "11 January 2027 (reporting 10:00 AM to 12:00 noon)"
+        ]
+      ]
+    },
+    "jobCategory": "Railway Jobs",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://dfccil.com/upload/Advt-No-01_2027_merged_OS8M.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Dedicated Freight Corridor Corporation of India Limited (DFCCIL)",
+        "url": "https://dfccil.com/"
+      }
+    ],
+    "verifiedAt": "2027-01-01T18:17:27+05:30",
+    "verifiedLabel": "Verified on 01 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "slug": "bhel-trichy-rajbhasha-translator-recruitment-2027",
+    "title": "BHEL Trichy Rajbhasha Translator Recruitment 2027 - 1 Post",
+    "company": "Bharat Heavy Electricals Limited (BHEL)",
+    "category": "All India Govt Jobs",
+    "advtNo": "HPBP/FTA/01/2027",
+    "location": "Thirumayam, Pudukkottai, Tamil Nadu",
+    "state": "Tamil Nadu",
+    "vacancies": "1",
+    "qualification": "Postgraduate degree in Hindi or English with the other language at graduation, master's degrees in both Hindi and English, or a bachelor's degree with Hindi and English as main subjects",
+    "shortQualification": "a bachelor's or master's degree involving Hindi and English, as specified",
+    "type": "CONTRACTOR",
+    "typeLabel": "Fixed-Term Appointment",
+    "applyMode": "Walk-in",
+    "lastDate": "21 January 2027",
+    "lastDateIso": "2027-01-21",
+    "postedDate": "2027-01-01",
+    "orgSite": "https://careers.bhel.in/",
+    "applyUrl": "https://careers.bhel.in/static/Rajbhasha%20Translator_English_Advertisement%20cum%20Application.pdf",
+    "summary": "BHEL invites applications for 1 fixed-term Rajbhasha Translator vacancy at its Power Plant Piping Unit in Thirumayam, Tamil Nadu. The walk-in interview will be held in Trichy on 21 January 2027.",
+    "about": [
+      "Bharat Heavy Electricals Limited, through its High Pressure Boiler Plant in Trichy, is recruiting a Rajbhasha Translator (FTA Grade III) under Advertisement No. HPBP/FTA/01/2027.",
+      "The selected candidate will work at the Power Plant Piping Unit, Thirumayam, in Pudukkottai district, Tamil Nadu."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Rajbhasha Translator (FTA Gr-III)",
+          "1 (UR)",
+          "Thirumayam, Pudukkottai, Tamil Nadu"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Master's degree in Hindi from a recognised university with English as a subject at graduation; or",
+      "Master's degree in English from a recognised university with Hindi as a subject at graduation; or",
+      "Master's degrees in both Hindi and English from a recognised university; or",
+      "Bachelor's degree from a recognised university with Hindi and English as main subjects.",
+      "A recognised diploma or certificate in Hindi-English translation is an added advantage.",
+      "Candidates must meet the eligibility conditions as on 1 January 2027. Employees of government bodies and public sector undertakings need a no-objection certificate."
+    ],
+    "ageLimit": [
+      "Upper age limit: 35 years as on 01 January 2027."
+    ],
+    "payAndTenure": [
+      "All-inclusive consolidated remuneration: ₹45,000 per month in the first year and ₹48,000 per month in the second year.",
+      "Mediclaim premium reimbursement for cover up to ₹5 lakh, and group personal accident cover of ₹15 lakh, as specified.",
+      "Fixed tenure for 2 years or completion of assignments, whichever is earlier; renewal depends on performance and requirement."
+    ],
+    "selectionProcess": [
+      "Walk-in personal interview",
+      "Verification of original certificates"
+    ],
+    "howToApply": [
+      "Download and complete the combined advertisement and application form from BHEL Careers.",
+      "Report on 21 January 2027 at 10:00 AM to Building 24, Main Office, BHEL HPBP, Trichy – 620014.",
+      "Bring the printed application form, original supporting certificates and one set of self-attested photocopies, including date-of-birth proof and educational certificates."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Eligibility and Age Cut-off Date",
+          "01 January 2027"
+        ],
+        [
+          "Walk-in Interview",
+          "21 January 2027 (10:00 AM)"
+        ]
+      ]
+    },
+    "jobCategory": "All India Govt Jobs",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://careers.bhel.in/static/Rajbhasha%20Translator_English_Advertisement%20cum%20Application.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Bharat Heavy Electricals Limited (BHEL)",
+        "url": "https://careers.bhel.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-01T18:17:27+05:30",
+    "verifiedLabel": "Verified on 01 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "slug": "jalandhar-district-court-process-server-peon-recruitment-2027",
+    "title": "Jalandhar District Court Process Server and Peon Recruitment 2027 - 23 Posts",
+    "company": "Office of the District & Sessions Judge, Jalandhar",
+    "category": "State Govt Jobs",
+    "location": "Jalandhar, Punjab",
+    "state": "Punjab",
+    "vacancies": "23",
+    "qualification": "Matriculation with knowledge of Punjabi for Process Server; middle standard with knowledge of Punjabi for Peon and related posts",
+    "shortQualification": "matriculation or middle-school education with knowledge of Punjabi, depending on the post",
+    "applyMode": "Offline",
+    "type": "OTHER",
+    "typeLabel": "Direct Recruitment",
+    "lastDate": "12 January 2027 (5:00 PM)",
+    "lastDateIso": "2027-01-12",
+    "validThroughIso": "2027-01-12T17:00:00+05:30",
+    "postedDate": "2027-01-01",
+    "orgSite": "https://jalandhar.dcourts.gov.in/notice-category/recruitments/",
+    "applyUrl": "https://jalandhar.dcourts.gov.in/notice-category/recruitments/",
+    "summary": "The District & Sessions Judge, Jalandhar invites offline applications for 6 Process Server and 17 Peon and related posts. Applications must reach the office by 5:00 PM on 12 January 2027.",
+    "about": [
+      "The office of the District & Sessions Judge, Jalandhar has invited applications for 23 posts through a public notice.",
+      "The office will first try to fill these posts by absorbing eligible retrenched or surplus employees of the judicial department, if available."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Process Server",
+          "6",
+          "Jalandhar, Punjab"
+        ],
+        [
+          "Peon / Orderly / Waterman etc.",
+          "17",
+          "Jalandhar, Punjab"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Process Server: matriculate with knowledge of the Punjabi language.",
+      "Peon / Orderly / Waterman etc.: education up to middle standard with knowledge of Punjabi.",
+      "Only domiciles of Punjab are eligible for reservation. Candidates claiming reservation must attach the certificate issued by the competent authority."
+    ],
+    "ageLimit": [
+      "18 to 35 years as on 01 January 2027 for the general category.",
+      "Relaxation for reserved categories as per High Court and Punjab Government rules."
+    ],
+    "payAndTenure": [
+      "Pay Matrix Level 1, with a basic pay of ₹18,000, on the pattern of the 7th Central Pay Commission, as referred to in the notice."
+    ],
+    "selectionProcess": [
+      "Checking of testimonials",
+      "Interview in alphabetical order of candidates’ names"
+    ],
+    "howToApply": [
+      "Fill in the prescribed form attached to the official notice in capital letters and sign it.",
+      "Enclose attested copies of testimonials and two recent passport-size photographs, one pasted on the form. Submit a separate application for each post.",
+      "Send the application to the Office of the District & Sessions Judge, Jalandhar. If posting it, write “APPLICATION FOR THE POST OF PEON” or “APPLICATION FOR THE POST OF PROCESS SERVER” on the envelope.",
+      "Ensure the application reaches the office by 5:00 PM on 12 January 2027.",
+      "Report at 11:30 AM on your interview day at Judicial Court Complex, opposite Maya Hotel, Jalandhar, with original testimonials and valid photo identification. Interviews begin at 2:00 PM. No separate interview letters will be sent."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Last Date to Apply",
+          "12 January 2027 (5:00 PM)"
+        ],
+        [
+          "Interview – names starting A to B",
+          "17 January 2027"
+        ],
+        [
+          "Interview – C to J",
+          "18 January 2027"
+        ],
+        [
+          "Interview – K to M",
+          "19 January 2027"
+        ],
+        [
+          "Interview – N to Q",
+          "20 January 2027"
+        ],
+        [
+          "Interview – R",
+          "21 January 2027"
+        ],
+        [
+          "Interview – S",
+          "22 January 2027"
+        ],
+        [
+          "Interview – T to Z and sponsored candidates",
+          "23 January 2027"
+        ]
+      ]
+    },
+    "jobCategory": "State Govt Jobs",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3ec03d54ce9de9df77c579775a7b6b1a4/uploads/2027/01/2027010142.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Office of the District & Sessions Judge, Jalandhar",
+        "url": "https://jalandhar.dcourts.gov.in/notice-category/recruitments/"
+      }
+    ],
+    "verifiedAt": "2027-01-01T18:17:27+05:30",
+    "verifiedLabel": "Verified on 01 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "slug": "echs-delhi-cantt-ayurveda-doctor-recruitment-2026",
+    "title": "ECHS Delhi Cantt Ayurveda Doctor Recruitment 2026 - 3 Posts",
+    "company": "Ex-Servicemen Contributory Health Scheme (ECHS), Delhi Cantt",
+    "category": "Police/Defence Jobs",
+    "location": "Delhi Cantt, New Delhi",
+    "state": "Delhi",
+    "vacancies": "3",
+    "qualification": "BAMS from an NCISM-recognised college, valid medical registration and at least 3 years of experience after internship",
+    "shortQualification": "a BAMS degree, valid medical registration and 3 years of experience after internship",
+    "type": "CONTRACTOR",
+    "applyMode": "Offline",
+    "lastDate": "13 January 2027",
+    "lastDateIso": "2027-01-13",
+    "postedDate": "2026-12-24",
+    "orgSite": "https://www.echs.gov.in/",
+    "applyUrl": "https://www.echs.gov.in/assets/advertisement/Stn%20hq%20delhi%20cannt.pdf",
+    "summary": "The Ministry of Defence’s Ex-Servicemen Contributory Health Scheme is hiring 3 Ayurveda Doctors on contract for its Delhi Cantt establishments. Offline applications are due by 13 January 2027.",
+    "about": [
+      "Station Headquarters (ECHS Cell), Delhi Cantt invites applications for Ayurveda Doctors for three ECHS establishments: the Central Organisation, Regional Centre-I and Regional Centre-II.",
+      "The employment notice was published on 24 December 2026. Preference will be given to ex-servicemen."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Ayurveda Doctor",
+          "3",
+          "Delhi Cantt, New Delhi"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "BAMS degree from a college recognised by the National Commission for Indian System of Medicine (NCISM).",
+      "Valid registration with NCISM or an equivalent state medicine board or council.",
+      "At least 3 years of experience after internship."
+    ],
+    "payAndTenure": [
+      "Fixed remuneration: ₹95,000, as stated in the notice; the notice does not specify the payment period.",
+      "Contract for 1 year, renewable for an additional year or until the candidate reaches the maximum age, subject to performance and other conditions. The maximum age is not specified in this notice."
+    ],
+    "selectionProcess": [
+      "Interview; date, time and venue will be communicated by email and telephone",
+      "Verification of original documents"
+    ],
+    "howToApply": [
+      "Prepare the application in the format provided on the ECHS website.",
+      "Attach self-attested photocopies of testimonials supporting educational qualifications and work experience.",
+      "Submit the application to OIC, Station Headquarters (ECHS Cell), Delhi Cantt by 13 January 2027. Late applications will not be accepted.",
+      "If called for interview, bring original certificates, work experience records, discharge book and PPO where applicable, and two passport-size colour photographs."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Published",
+          "24 December 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "13 January 2027"
+        ],
+        [
+          "Interview",
+          "To be communicated to candidates"
+        ]
+      ]
+    },
+    "jobCategory": "Police/Defence Jobs",
+    "typeLabel": "Contractual",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://www.echs.gov.in/assets/advertisement/Stn%20hq%20delhi%20cannt.pdf"
+      }
+    ],
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-01T18:17:27+05:30",
+    "verifiedLabel": "Verified on 01 Jan 2027 (IST)"
+  },
+  {
+    "sector": "private",
+    "country": "IN",
+    "official": true,
+    "slug": "zscaler-senior-site-reliability-engineer-bangalore",
+    "title": "Zscaler — Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation) - Bangalore",
+    "company": "Zscaler",
+    "category": "IT Jobs",
+    "advtNo": "261114_B26790",
+    "location": "Bengaluru, Karnataka",
+    "state": "Karnataka",
+    "vacancies": "",
+    "qualification": "3+ years of experience building and troubleshooting large-scale distributed systems across Linux/UNIX environments, including hands-on BSD experience",
+    "type": "OTHER",
+    "typeLabel": "Not disclosed in official listing",
+    "applyMode": "Online",
+    "startDate": "29 December 2026",
+    "lastDate": "Rolling (Apply Early)",
+    "postedDate": "2026-12-29",
+    "orgSite": "https://www.zscaler.com/",
+    "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5324348007",
+    "summary": "Zscaler is hiring a Senior Site Reliability Engineer for a hybrid role in Bangalore. The engineer will build, automate and monitor the cloud security company’s customer-facing infrastructure.",
+    "about": [
+      "Zscaler provides a zero-trust cloud security platform. Its Site Reliability Engineering team is looking for a senior engineer to report to the Senior Manager, Site Reliability Engineering.",
+      "Responsibilities include automating infrastructure provisioning and recovery, developing monitoring and alerting, handling on-call incidents, leading post-incident reviews and maintaining operational runbooks."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)",
+          "Not disclosed in official listing",
+          "Bengaluru, Karnataka (Hybrid)"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Foundational understanding of AI/ML technologies and experience using, securing or positioning AI-driven solutions.",
+      "3+ years of experience building and troubleshooting large-scale distributed systems across Linux/UNIX environments, including hands-on BSD experience.",
+      "Software development proficiency in C, Java, Go or Python, including Python for automation.",
+      "Hands-on experience with Linux internals, performance troubleshooting, AWS, Terraform, Ansible and Kubernetes (EKS/GKE).",
+      "Networking fundamentals and working knowledge of HTTP, TLS/SSL, DNS and SQL.",
+      "Experience with observability tools such as Grafana, SLIs/SLOs and error budgets, and CI/CD tools such as Git and Jenkins."
+    ],
+    "selectionProcess": [
+      "Not disclosed in official listing"
+    ],
+    "howToApply": [
+      "Open Zscaler’s official job posting for requisition 261114_B26790.",
+      "Submit your application online through the posting."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Job First Published",
+          "29 December 2026"
+        ],
+        [
+          "Application Deadline",
+          "Not disclosed in official listing"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Zscaler Official Job Posting",
+        "detail": "Apply directly via Zscaler Careers",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324348007"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Zscaler",
+        "url": "https://www.zscaler.com/"
+      }
+    ],
+    "jobCategory": "IT Jobs",
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-01T18:17:27+05:30",
+    "verifiedLabel": "Verified on 01 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
     "slug": "opsc-odisha-civil-services-recruitment-2026",
     "title": "OPSC Odisha Civil Services Recruitment 2026 - Group A and Group B - 187 Posts",
     "company": "Odisha Public Service Commission (OPSC)",
@@ -21817,7 +22882,8 @@
     "advtNo": "Window Advertisement Notice - Recruitment of Para Medical Staff in CRPF",
     "orgSite": "https://rect.crpf.gov.in",
     "about": [
-      "The Central Reserve Police Force (CRPF) is recruiting male and female Indian citizens for combatised Group 'B' and 'C' paramedical posts on an all-India basis. The posts are temporary but likely to become permanent."
+      "The Central Reserve Police Force (CRPF) is recruiting male and female Indian citizens for combatised Group 'B' and 'C' paramedical posts on an all-India basis. The posts are temporary but likely to become permanent.",
+      "Update on 01 January 2027: CRPF added paragraph 22 to the paramedical staff advertisement. After the final result, CRPF will publish candidates' examination scores, rankings and personal details on its website. Candidates can choose to opt out of this disclosure when filling in the online application form."
     ],
     "vacancyTable": {
       "headers": [
@@ -21959,7 +23025,8 @@
     ],
     "howToApply": [
       "Apply online through the CRPF recruitment website from 1 January 2027 to 30 January 2027.",
-      "Upload the required documents and pay the fee online, if applicable."
+      "Upload the required documents and pay the fee online, if applicable.",
+      "While filling in the online application, candidates who do not want their details disclosed after the final result can opt out, as provided by CRPF's amendment of 01 January 2027."
     ],
     "importantDatesTable": {
       "headers": [
@@ -21974,6 +23041,10 @@
         [
           "Closing date of application",
           "30 January 2027"
+        ],
+        [
+          "Amendment on Disclosure of Scores and Rankings",
+          "01 January 2027"
         ]
       ]
     },
@@ -21989,13 +23060,20 @@
         "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf"
       },
       {
+        "label": "CRPF Amendment Notice (01 January 2027)",
+        "detail": "Adds disclosure of scores and rankings after the final result",
+        "url": "https://rect.crpf.gov.in/Upload/Recruitment/Amendment_notice_for_PARAMEDICAL_STAFF_2027-494.pdf"
+      },
+      {
         "label": "CRPF Official Website",
         "detail": "Updates and results",
         "url": "https://www.crpf.gov.in/"
       }
     ],
     "seoTitle": "CRPF Paramedical Staff Recruitment 2027: 502 Posts, Eligibility, Apply Online Dates & Selection | PulseBrief Daily",
-    "sector": "govt"
+    "sector": "govt",
+    "verifiedAt": "2027-01-01T18:17:27+05:30",
+    "verifiedLabel": "Verified on 01 Jan 2027 (IST)"
   },
   {
     "slug": "indian-navy-10-2-btech-cadet-entry-2027",

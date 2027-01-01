@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/adani-2027-ai-data-centres-compute-model-services/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:17:27+05:30</news:publication_date>
+      <news:title>Adani Group Plans to Move Beyond AI Data Centres Into Computing and Model Services</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/new-york-raise-act-frontier-ai-safety-january-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:17:27+05:30</news:publication_date>
+      <news:title>New York’s RAISE Act Takes Effect, Requiring Frontier AI Developers to Report Safety Incidents</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/microsoft-mai-cyber-2-flash-mdash-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:17:27+05:30</news:publication_date>
+      <news:title>Microsoft Brings Lower-Cost MAI Cyber 2 Flash to MDASH for Finding Software Vulnerabilities</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-saas-startup-funding-decline-2026-inc42/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:17:27+05:30</news:publication_date>
+      <news:title>Funding for Indian SaaS Startups Fell 60% to $520 Million in 2026 as AI Investment Rose, Inc42 Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/faa-air-space-intelligence-smart-warrant-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:17:27+05:30</news:publication_date>
+      <news:title>US Aviation Regulator Gains Option to Take Stake in Air Traffic Technology Firm Air Space Intelligence</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/google-gemini-3-8-flash-3-6-flash-api-price-increase-january-2027/</loc>
     <news:news>
       <news:publication>

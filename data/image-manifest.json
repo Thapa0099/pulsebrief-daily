@@ -83,6 +83,27 @@
       }
     ]
   },
+  "assets/images/adani-2027-ai-data-centres-compute-model-services.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/adani-2027-ai-data-centres-compute-model-services-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/adani-2027-ai-data-centres-compute-model-services-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/adani-2027-ai-data-centres-compute-model-services-1200w.webp"
+      }
+    ]
+  },
   "assets/images/ahaan-panday-first-look-beparwah-sharvari-march-26-2027.jpg": {
     "width": 1280,
     "height": 720,
@@ -1091,6 +1112,27 @@
       }
     ]
   },
+  "assets/images/faa-air-space-intelligence-smart-warrant-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/faa-air-space-intelligence-smart-warrant-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/faa-air-space-intelligence-smart-warrant-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/faa-air-space-intelligence-smart-warrant-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/fc-goa-beat-mohun-bagan-2-1-isl-fatorda.jpg": {
     "width": 1280,
     "height": 720,
@@ -1844,6 +1886,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/india-rbi-regulated-entities-cyber-incidents-losses-419-crore-2026-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-saas-startup-funding-decline-2026-inc42.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-saas-startup-funding-decline-2026-inc42-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-saas-startup-funding-decline-2026-inc42-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-saas-startup-funding-decline-2026-inc42-1200w.webp"
       }
     ]
   },
@@ -2876,6 +2939,27 @@
       }
     ]
   },
+  "assets/images/microsoft-mai-cyber-2-flash-mdash-december-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/microsoft-mai-cyber-2-flash-mdash-december-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/microsoft-mai-cyber-2-flash-mdash-december-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/microsoft-mai-cyber-2-flash-mdash-december-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/milwaukee-bucks-fire-general-manager-jon-horst-salary-cap-punishment.jpg": {
     "width": 1280,
     "height": 720,
@@ -3062,6 +3146,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/naseeruddin-shah-dhurandhar-remark-film-bodies-apology-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/new-york-raise-act-frontier-ai-safety-january-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/new-york-raise-act-frontier-ai-safety-january-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/new-york-raise-act-frontier-ai-safety-january-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/new-york-raise-act-frontier-ai-safety-january-2027-1200w.webp"
       }
     ]
   },
