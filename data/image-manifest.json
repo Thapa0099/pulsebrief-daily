@@ -377,6 +377,27 @@
       }
     ]
   },
+  "assets/images/andhra-pradesh-ai-living-labs-shared-compute-data-skills.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/andhra-pradesh-ai-living-labs-shared-compute-data-skills-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/andhra-pradesh-ai-living-labs-shared-compute-data-skills-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/andhra-pradesh-ai-living-labs-shared-compute-data-skills-1200w.webp"
+      }
+    ]
+  },
   "assets/images/ant-group-inclusionai-ling-3-3-flash-560b-open-weights-mit.jpg": {
     "width": 1280,
     "height": 720,
@@ -437,6 +458,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/anthropic-claude-5-6-release-and-self-improving-ai-timeline-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/anthropic-claude-chat-titles-location-data-shared-with-sift.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/anthropic-claude-chat-titles-location-data-shared-with-sift-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/anthropic-claude-chat-titles-location-data-shared-with-sift-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/anthropic-claude-chat-titles-location-data-shared-with-sift-1200w.webp"
       }
     ]
   },
@@ -1466,6 +1508,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/honda-explains-battery-vibration-problems-derailed-aston-martin-2026-f1-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/hugging-face-agentic-resource-discovery-banyan-open-data.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/hugging-face-agentic-resource-discovery-banyan-open-data-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/hugging-face-agentic-resource-discovery-banyan-open-data-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/hugging-face-agentic-resource-discovery-banyan-open-data-1200w.webp"
       }
     ]
   },
@@ -3296,6 +3359,27 @@
       }
     ]
   },
+  "assets/images/npci-upi-30-percent-market-share-cap-extended-december-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/npci-upi-30-percent-market-share-cap-extended-december-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/npci-upi-30-percent-market-share-cap-extended-december-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/npci-upi-30-percent-market-share-cap-extended-december-2027-1200w.webp"
+      }
+    ]
+  },
   "assets/images/nvidia-dory-2-0-4b-looped-language-model-aime25-94-6-open-weights.jpg": {
     "width": 1280,
     "height": 720,
@@ -3902,6 +3986,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/rbi-financial-stability-report-december-2026-ai-financing-cyber-risks-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/rbi-lateral-hiring-ai-technology-cybersecurity-leaders-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/rbi-lateral-hiring-ai-technology-cybersecurity-leaders-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/rbi-lateral-hiring-ai-technology-cybersecurity-leaders-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/rbi-lateral-hiring-ai-technology-cybersecurity-leaders-2027-1200w.webp"
       }
     ]
   },

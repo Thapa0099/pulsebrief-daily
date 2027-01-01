@@ -1,5 +1,210 @@
 [
   {
+    "slug": "andhra-pradesh-ai-living-labs-shared-compute-data-skills",
+    "title": "Andhra Pradesh Launches AI Living Labs to Share Computing Power, Data and AI Skills",
+    "summary": "Andhra Pradesh has launched AI Living Labs, a state-led platform that brings together GPU computing, government data, AI models and training. Several features are available, while others are still listed as coming soon.",
+    "keyTakeaways": [
+      "Chief Minister N. Chandrababu Naidu unveiled AI Living Labs on 28 December 2026.",
+      "The platform offers hourly computing, hosted models including Telugu-first ones, and open government datasets.",
+      "The data clean room, courses and public marketplace are marked as coming soon on the official website."
+    ],
+    "body": [
+      "Andhra Pradesh Chief Minister N. Chandrababu Naidu unveiled AI Living Labs at the state Secretariat on 28 December 2026, launching a statewide platform intended to make artificial intelligence tools more accessible to students, researchers, startups and industry.",
+      "The Real Time Governance Society, the state body known as RTGS, guided the development and launch, according to The Hindu. The platform is run by the AI Living Labs Foundation, which describes itself as a state-led, not-for-profit foundation based at the AP Secretariat in Velagapudi, Amaravati.",
+      "The initiative rests on five pillars: AI skilling, support for people building AI systems, solving real-world problems, testing and validation, and research and development. Its stated ambitions include training at least one person in AI in every family and creating a path from public-sector problems to deployed solutions.",
+      "Computing is one of the main services. The official website lists on-demand AI and machine learning resources charged by the hour, allowing users to run their own projects without owning hardware. A separate reserved-compute option offers dedicated GPU clusters to organisations on a monthly basis. India Today reported that the platform offers NVIDIA H100 GPU access for ₹100 an hour to students, startups and researchers in the state.",
+      "The platform also hosts models and application programming interfaces, including models designed with a focus on Telugu. Users can access an assistant in English or Telugu. For a state where many people are more comfortable in Telugu than English, language support could help extend AI use beyond specialist developers.",
+      "Data is the third part of the offering. The site describes open government datasets covering areas such as agriculture, health and education, and its catalogue lists 28 documented government APIs across two collections. These resources give builders material with which to test applications against conditions in the state.",
+      "Not every announced feature is operational yet. A data clean room, which would allow approved code to run on restricted government data while releasing only aggregate results, is marked as coming soon. The website uses the same label for courses, a public marketplace where departments could discover and procure solutions, and a forum for proposing public problems. A Hackathon Arena built around real government problems is also part of the platform.",
+      "Students, educational institutions, startups, researchers and industry representatives can register through the official portal, which offers free account creation. Naidu said the aim was to spread AI knowledge and opportunities across all sections of society, particularly young people. Information Technology Minister Nara Lokesh described the platform as a launchpad for innovators to build quickly and deploy solutions.",
+      "The launch combines several resources that small teams often struggle to assemble separately. Access to computing power alone does not solve the difficulty of finding usable data, and data is of limited use without the skills to work with it. Bringing these elements together may shorten the time needed to move from a classroom exercise to a working prototype.",
+      "The practical value of AI Living Labs will depend on how widely the service is used and when the remaining features open. The marketplace and data clean room, in particular, are where experimental projects could connect with government departments. Until then, users can begin with the computing, model and open-data services already presented on the portal."
+    ],
+    "tags": [
+      "AI in India",
+      "Andhra Pradesh",
+      "AI Skills",
+      "GPU Computing"
+    ],
+    "sourceName": "AI Living Labs Foundation, Government of Andhra Pradesh",
+    "sourceUrl": "https://ailivinglabs.ap.gov.in/",
+    "image": "assets/images/andhra-pradesh-ai-living-labs-shared-compute-data-skills.jpg",
+    "imageAlt": "The Andhra Pradesh Capital Region Development Authority office in Amaravati",
+    "imageCredit": "Photo: iMahesh · CC BY-SA 4.0, via Wikimedia Commons (File:APCRDA office, getting ready for Inauguration at Amaravati.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": true,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T00:25:29+05:30",
+    "verifiedAt": "2027-01-02T00:25:29+05:30"
+  },
+  {
+    "slug": "rbi-lateral-hiring-ai-technology-cybersecurity-leaders-2027",
+    "title": "RBI Seeks Four Senior Leaders for Artificial Intelligence, Technology, FinTech and Cybersecurity",
+    "summary": "The Reserve Bank of India has opened lateral recruitment for four Mumbai-based contractual leadership roles, including a Chief Artificial Intelligence Officer. Online applications open on 4 January and close on 6 February 2027.",
+    "keyTakeaways": [
+      "The four posts cover technology, artificial intelligence, financial technology and information security.",
+      "Applicants need at least 10 years of relevant experience, rising to 15 years for the Chief Technology Officer.",
+      "The Chief Technology Officer role will be equivalent to an RBI Executive Director; the other three will be equivalent to Chief General Manager."
+    ],
+    "body": [
+      "The Reserve Bank of India is looking outside its regular recruitment channels for senior professionals to lead its work on technology, artificial intelligence, financial technology and cybersecurity. The Reserve Bank of India Services Board published the advertisement on 1 January 2027.",
+      "The four full-time contract positions, all based in Mumbai, are Chief Technology Officer, Chief Artificial Intelligence Officer, Chief FinTech Officer and Chief Information Security Officer. There is one vacancy for each post. The technology chief will hold a level equivalent to Executive Director, while the other three will be equivalent to Chief General Manager.",
+      "In its advertisement, the central bank cited the rapid digitalisation of monetary and financial infrastructure, emerging cyber threats and the widespread use of AI. It also referred to the challenges posed by quantum computing and to the growth of digital payments, digital lending and tokenisation.",
+      "The Chief Technology Officer will steer the bank’s internal technology transformation and advise on technology and innovation for the wider financial sector. The Chief Artificial Intelligence Officer will establish a common strategy, capabilities and standards so that departments can adopt and scale AI securely. The bank specifically mentions experience with generative AI, large language models and agentic AI among the desirable leadership attributes.",
+      "The Chief FinTech Officer will manage engagement with the FinTech ecosystem, including regulatory sandboxes and the assessment of new business models. The Chief Information Security Officer will set security strategy and oversee security monitoring, incident response and the resilience of critical systems, including payment and settlement systems.",
+      "Candidates must be Indian citizens and no older than 55 as on 1 January 2027. The technology chief needs at least 15 years of relevant professional experience, including 10 years in executive or strategic technology leadership. Each of the other roles requires at least 10 years of relevant experience, including seven years in the corresponding field. Educational requirements vary by post, and the information security role also requires a recognised professional certification such as CISSP, CISM, CISA, CRISC or CCISO.",
+      "The RBI said experience in a central bank, financial regulator, bank, payment system operator or financial market infrastructure would be particularly welcome. It added that comparable experience in large technology companies, FinTech firms, corporations, public service, academia or international organisations would also be acceptable.",
+      "Appointments will initially last up to three years and can be extended to a total of five years. Pay will be market-linked and based on the selected candidate’s qualifications and experience; the advertisement does not specify a salary figure.",
+      "The online application link is scheduled to appear on the RBI website on 4 January 2027. Applications must be submitted by 23:59 IST on 6 February 2027. General, OBC and EWS candidates must pay ₹600 plus GST, while SC, ST and PwBD candidates pay intimation charges of ₹100 plus GST. Candidates may apply for more than one post but must submit a separate application for each.",
+      "Selection will involve screening, shortlisting and a personal interview. Shortlisted candidates may also be asked to complete a case study or give a presentation. The recruitment shows how AI and cybersecurity have become matters of institutional leadership at India’s central bank, with responsibility extending from internal systems to the security of the financial infrastructure used across the country."
+    ],
+    "tags": [
+      "RBI",
+      "AI Careers",
+      "AI in India",
+      "Cybersecurity",
+      "FinTech"
+    ],
+    "sourceName": "Reserve Bank of India Services Board",
+    "sourceUrl": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/CISO01012027_ENF88694A7BF184575892F06B01C8165C1.PDF",
+    "image": "assets/images/rbi-lateral-hiring-ai-technology-cybersecurity-leaders-2027.jpg",
+    "imageAlt": "Reserve Bank of India building in Mumbai",
+    "imageCredit": "Photo: Sailko · CC BY 3.0, via Wikimedia Commons (File:Mumbai, reserve bank of india 02.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T00:25:29+05:30",
+    "verifiedAt": "2027-01-02T00:25:29+05:30"
+  },
+  {
+    "slug": "anthropic-claude-chat-titles-location-data-shared-with-sift",
+    "title": "Anthropic Says It Unintentionally Shared Claude Chat Titles and Some Location Data With Fraud Vendor",
+    "summary": "Anthropic has disclosed that data from several Claude products was mistakenly sent to its fraud prevention provider, Sift. The company says full conversations were not shared and that it is auditing data sent to other vendors.",
+    "keyTakeaways": [
+      "Shared information included chat, project and artifact titles, certain page addresses and, in limited cases, mobile location data.",
+      "Anthropic says Sift has assured it that the title data is not used to train models and is deleting the relevant data.",
+      "Users of the Claude mobile apps are advised to update to version 1.260709 or later."
+    ],
+    "body": [
+      "Anthropic has acknowledged that it unintentionally sent information about users’ Claude activity to Sift, a vendor it uses to detect fake accounts and fraud. The disclosure, published on the Claude Help Center, covers several versions of Claude over a period extending back to June 2024.",
+      "The company said it had sent chat, project and artifact titles to Sift and, in some limited cases, mobile location data. Anthropic stated that Sift does not need all of this data and that it should not have been sent. It said it is fixing the issue for all users and that Sift is cooperating to delete the relevant data promptly.",
+      "Chat titles are usually short summaries generated automatically by Claude. However, Anthropic noted that they can also quote a user’s prompt word for word or be edited directly by the user. A title can therefore reveal something about the subject of a conversation even when the conversation itself remains private. Anthropic said full conversations were not shared, and that Sift had assured it that it does not use the title data to train its models.",
+      "The affected products and periods differ. Titles were shared from Claude on the web and Claude Desktop, across all plans, between June 2024 and December 2026. Claude Code on the web was affected from January to May 2026, and Claude Code on Claude Desktop throughout January to December 2026. Claude Duet on the web and in Claude Desktop was affected from September to December 2026.",
+      "Anthropic listed several services from which titles were not shared: the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal, Claude Desktop in third-party mode and Claude for Government.",
+      "Some page addresses were also sent. If a user opened Claude through a link containing a pre-filled prompt, the address may have included that prompt. On Claude Console, addresses may have contained search text, usage filters or the beginning of a prompt from a shared Playground link. The company said API requests and responses were not shared.",
+      "Location sharing was limited to users who had granted location access to the Claude mobile app. For those users, Sift may have collected device location from app versions released between September 2025 and July 2026.",
+      "Anthropic advised iOS and Android users to make sure their app is version 1.260709 or later. People using Claude or Claude Duet on the web should refresh open tabs, and desktop users should restart Claude Desktop.",
+      "The company said its investigation is continuing and that it will update the notice if it discovers further erroneous sharing with Sift. It is also auditing the data it shares with all other vendors. The notice does not give the number of affected users.",
+      "For organisations that allow employees to use AI assistants, the incident highlights a distinction between sharing the content of a conversation and sharing metadata about it. Titles and page addresses may be treated as secondary information, yet both can contain fragments of the original input. Reviewing which fields each outside service receives, rather than assuming that excluding full conversations is sufficient, is a practical lesson from the disclosure."
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Data Privacy",
+      "AI Policy"
+    ],
+    "sourceName": "Claude Help Center",
+    "sourceUrl": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "image": "assets/images/anthropic-claude-chat-titles-location-data-shared-with-sift.jpg",
+    "imageAlt": "Anthropic chief executive Dario Amodei speaking at TechCrunch Disrupt 2023",
+    "imageCredit": "Photo: TechCrunch · CC BY 2.0, via Wikimedia Commons (File:Dario Amodei at TechCrunch Disrupt 2023 01.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T00:25:29+05:30",
+    "verifiedAt": "2027-01-02T00:25:29+05:30"
+  },
+  {
+    "slug": "hugging-face-agentic-resource-discovery-banyan-open-data",
+    "title": "Hugging Face Releases Agentic Resource Discovery 1.0 and Banyan for Finding Open Data",
+    "summary": "Hugging Face has released version 1.0 of its Agentic Resource Discovery protocol and connected it to Banyan, a service describing more than 125,000 public data variables. The company says its tests showed faster and cheaper retrieval for AI agents.",
+    "keyTakeaways": [
+      "Agentic Resource Discovery 1.0 extends a common discovery method from AI tools and skills to datasets.",
+      "Banyan describes data from publishers including the US Census Bureau, the SEC, Eurostat and the World Bank, leaving the underlying data with those publishers.",
+      "Hugging Face reported a 65% reduction in average completion time in its own test of multi-step public-data questions."
+    ],
+    "body": [
+      "Hugging Face on 31 December 2026 released Agentic Resource Discovery 1.0, a protocol that helps AI agents find tools and data, and made it available with Banyan, a discovery service covering more than 125,000 public variables.",
+      "The company first introduced Agentic Resource Discovery in June 2026 as a way for agents to search for Model Context Protocol servers, agent skills and Hugging Face Spaces while carrying out a task. The aim was to avoid hardcoding every capability into a configuration file or filling a model’s context with thousands of tool descriptions.",
+      "Version 1.0 stabilises the protocol around three elements. Entries use a standard AI Catalog format with identifiers tied to publishers and information about identity, provenance and compliance. Publishers can attach additional metadata for specific domains. Registries can also pass searches to other registries while preserving attribution and keeping credentials within each boundary.",
+      "With the new version, the same discovery layer can point to datasets. Hugging Face combines it with the Open Knowledge Format, which describes what a data variable measures, its units, its source, relevant caveats and how to query it. These descriptions are written in plain Markdown with structured metadata that language models can read.",
+      "Banyan applies this approach to statistical and financial information. Its catalogue includes variables from the US Census Bureau, several national statistics offices, Data Commons, the US Securities and Exchange Commission, Eurostat, the World Bank, the United Nations and the Federal Reserve. It stores descriptions rather than copying the underlying tables, so an agent can identify the right variable and then retrieve current figures directly from the publisher.",
+      "Hugging Face illustrated the process with a question comparing Apple’s research and development spending in 2023 with that of Spain. The agent found descriptions of the relevant company and country indicators, retrieved data from the SEC and the World Bank, and combined the results without having those sources configured in advance.",
+      "The company said this method can help smaller open-weight models in particular, because they do not need to memorise which publisher holds each indicator. New data sources can also be added without retraining a model.",
+      "In a Hugging Face test using 18 multi-step public-data questions, live discovery reduced average completion time by 65%, from 130.8 seconds to 45.9 seconds. Average inference cost fell by 50%, from 4.30 cents to 2.15 cents, while accuracy matched or improved for every model tested. These are the company’s own benchmark results.",
+      "Developers can connect a compatible client to the Hugging Face-hosted Banyan service without an API key. Organisations can also run an internal discovery service behind their firewall, enforce permissions for each user and combine searches of private catalogues with searches of public data.",
+      "The release addresses a common problem in automated research: finding a number is only part of the task, because the agent must also understand the unit, time period and limitations attached to it. Including those details in the description gives agents a better basis for retrieving and comparing information. Users will still need to check important figures against the original publisher."
+    ],
+    "tags": [
+      "Hugging Face",
+      "AI Agents",
+      "Open Data",
+      "Open Source"
+    ],
+    "sourceName": "Hugging Face",
+    "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+    "image": "assets/images/hugging-face-agentic-resource-discovery-banyan-open-data.jpg",
+    "imageAlt": "Exterior of the World Bank Group headquarters in Washington, D.C.",
+    "imageCredit": "Photo: ajay_suresh · CC BY 2.0, via Wikimedia Commons (File:The World Bank Group (53844804648).jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T00:25:29+05:30",
+    "verifiedAt": "2027-01-02T00:25:29+05:30"
+  },
+  {
+    "slug": "npci-upi-30-percent-market-share-cap-extended-december-2027",
+    "title": "NPCI Gives UPI Apps Until December 2027 to Meet 30% Market Share Cap",
+    "summary": "The National Payments Corporation of India has postponed by one year the cap on the share of UPI transactions handled by a single third-party app. PhonePe and Google Pay, the two largest apps, remain above the proposed limit.",
+    "keyTakeaways": [
+      "Existing third-party UPI apps now have until 31 December 2027 to comply with the 30% transaction-volume cap.",
+      "PhonePe and Google Pay processed 45.3% and 31.7% of UPI transactions respectively in November, according to NPCI data cited by The Indian Express.",
+      "NPCI cited continuity of service and customer convenience, and said periodic reviews would take place."
+    ],
+    "body": [
+      "The National Payments Corporation of India has given existing third-party Unified Payments Interface apps another year to comply with a rule limiting each app to 30% of UPI transactions. The decision, announced late on 31 December 2026, moves the compliance deadline to 31 December 2027.",
+      "The cap had been due to take effect on 1 January 2027. According to The Indian Express, NPCI first announced the measure in November 2020, with implementation originally planned for January 2023. It has been postponed several times since then. The limit is based on the number of transactions processed through an app.",
+      "NPCI said in its circular that it had considered developments in the payments ecosystem and the importance of ensuring operational continuity and customer convenience. The organisation added that it would conduct periodic reviews and communicate a phased approach in due course, based on market conditions and UPI’s growth.",
+      "The extension is most significant for Walmart-owned PhonePe and Google’s Google Pay. NPCI data cited by The Indian Express show that PhonePe processed 45.3% of all UPI transactions in November and Google Pay processed 31.7%. Paytm was third with 7.9%. Both leading apps would therefore have needed substantial changes in transaction distribution to meet the limit.",
+      "NPCI also pointed to changes already under way. It said the combined share of the top two players had declined from 86.45% to 76.81% over the previous two and a half years, and that 25 new third-party app providers had joined the system. The payments body presented these figures as evidence of continued efforts to broaden participation and address market concentration.",
+      "The rule is intended to prevent any single app from becoming dominant in a payment system that connects many banks and applications. Spreading transactions across more providers can reduce the impact if one service experiences an outage. At the same time, shifting large volumes of payments quickly could disrupt users who are accustomed to a particular app, which helps explain NPCI’s emphasis on continuity and convenience.",
+      "The cap has also drawn criticism from the United States, home to Walmart and Google. In its March 2026 National Trade Estimate Report, the Office of the US Trade Representative cited the proposed limit as one of the measures it considered to create an uneven playing field in India’s electronic payments market.",
+      "The postponement comes while the industry is also waiting for a separate decision on merchant discount rates for UPI. A fee on certain person-to-merchant transactions had been scheduled to begin in October 2026 but was deferred until after Diwali. The Indian Express reported that NPCI had not yet announced when that fee would begin, and that smaller payment companies have linked their ability to compete with the revenue available to them.",
+      "For consumers, the decision means there is no immediate requirement to change payment apps because of the cap. The next developments to watch are NPCI’s periodic reviews and any details of the phased implementation it has promised. Those steps will indicate how the payments authority intends to balance competition among apps with the stability of digital payments during 2027."
+    ],
+    "tags": [
+      "UPI",
+      "NPCI",
+      "Digital Payments",
+      "India Tech"
+    ],
+    "sourceName": "The Indian Express",
+    "sourceUrl": "https://indianexpress.com/article/business/phonepe-google-pay-get-more-time-as-npci-defers-30-cap-on-upi-market-share-to-dec-2027-11028788/",
+    "image": "assets/images/npci-upi-30-percent-market-share-cap-extended-december-2027.jpg",
+    "imageAlt": "Digital payment QR codes displayed at a sweet shop in North 24 Parganas, West Bengal",
+    "imageCredit": "Photo: Yooktashree barai · CC BY-SA 4.0, via Wikimedia Commons (File:Local Sweet Shop - North 24 Parganas.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T00:25:29+05:30",
+    "verifiedAt": "2027-01-02T00:25:29+05:30"
+  },
+  {
     "slug": "adani-2027-ai-data-centres-compute-model-services",
     "title": "Adani Group Plans to Move Beyond AI Data Centres Into Computing and Model Services",
     "category": "ai",
@@ -38,7 +243,7 @@
     "sourceUrl": "https://www.adani.com/newsroom/media-releases/chairmans-2027-new-year-message",
     "verifiedAt": "2027-01-01T18:17:27+05:30",
     "verifiedLabel": "Verified on 01 Jan 2027 (IST)",
-    "featured": true
+    "featured": false
   },
   {
     "slug": "new-york-raise-act-frontier-ai-safety-january-2027",

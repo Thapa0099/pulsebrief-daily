@@ -2,6 +2,1705 @@
   {
     "sector": "govt",
     "country": "IN",
+    "official": true,
+    "slug": "rbi-cto-chief-ai-fintech-ciso-recruitment-2027",
+    "title": "RBI Chief Technology Officer, Chief AI Officer, Chief FinTech Officer and CISO Recruitment 2027 - 4 Posts",
+    "company": "Reserve Bank of India (RBI)",
+    "category": "Bank Jobs",
+    "advtNo": "RBISB/DA/05/2026-27",
+    "location": "Mumbai, Maharashtra",
+    "state": "Maharashtra",
+    "vacancies": "4",
+    "qualification": "Bachelor’s or Master’s degree in a relevant discipline and 10 to 15 years of professional experience, depending on the post",
+    "shortQualification": "a Bachelor’s or Master’s degree in a relevant discipline and 10 to 15 years of experience, depending on the post",
+    "type": "CONTRACTOR",
+    "applyMode": "Online",
+    "startDate": "04 January 2027",
+    "lastDate": "06 February 2027",
+    "lastDateIso": "2027-02-06",
+    "validThroughIso": "2027-02-06T23:59:00+05:30",
+    "orgSite": "https://www.rbi.org.in/",
+    "applyUrl": "https://www.rbi.org.in/",
+    "summary": "The Reserve Bank of India Services Board invites online applications for four senior technology, artificial intelligence, FinTech and information security positions in Mumbai. Each role is a full-time contractual appointment, and applications close on 6 February 2027.",
+    "about": [
+      "Advertisement RBISB/DA/05/2026-27, published on 1 January 2027, seeks experienced leaders for the central bank’s technology and security functions.",
+      "The Chief Technology Officer will lead internal technology transformation. The Chief Artificial Intelligence Officer will coordinate secure AI adoption across departments, the Chief FinTech Officer will shape the Bank’s engagement with the FinTech ecosystem, and the Chief Information Security Officer will lead cybersecurity and incident response."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Level"
+      ],
+      "rows": [
+        [
+          "Chief Technology Officer (CTO)",
+          "1 (Unreserved)",
+          "Equivalent to Executive Director"
+        ],
+        [
+          "Chief Artificial Intelligence Officer (CAIO)",
+          "1 (Unreserved)",
+          "Grade F, equivalent to Chief General Manager"
+        ],
+        [
+          "Chief FinTech Officer (CFTO)",
+          "1 (Unreserved)",
+          "Grade F, equivalent to Chief General Manager"
+        ],
+        [
+          "Chief Information Security Officer (CISO)",
+          "1 (Unreserved)",
+          "Grade F, equivalent to Chief General Manager"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Applicants must be Indian citizens.",
+      "CTO: Bachelor’s or Master’s degree in Engineering or Technology in Computer Science, Information Technology or a related discipline, or MCA or equivalent; at least 15 years of relevant experience, including 10 years in executive or strategic technology leadership.",
+      "CAIO: Bachelor’s or Master’s degree in Computer Science, IT, AI/ML, Data Science, Engineering, Statistics, Mathematics, Operations Research, Economics or a closely related discipline; at least 10 years of relevant experience, including 7 years with substantial AI/ML, analytics or digital transformation responsibility.",
+      "CFTO: Bachelor’s or Master’s degree in Engineering, Technology, Computer Science, IT, Economics, Finance, Commerce, Management, Law or a related discipline; at least 10 years of relevant experience, including 7 years in FinTech, digital payments, digital banking or financial innovation.",
+      "CISO: Bachelor’s or Master’s degree in Engineering or Technology in a relevant discipline, or MCA or equivalent, plus a recognised information security certification such as CISSP, CISM, CISA, CRISC or CCISO; at least 10 years of relevant experience, including 7 years in roles such as head of security operations.",
+      "Currently employed applicants must apply with their employer’s concurrence and provide an NOC and character and integrity certificate if shortlisted."
+    ],
+    "ageLimit": [
+      "Not more than 55 years as on 1 January 2027.",
+      "For PwBD applicants, the maximum age after relaxation cannot exceed 56 years as on 1 January 2027."
+    ],
+    "payAndTenure": [
+      "Remuneration will be market-linked and commensurate with the selected candidate’s qualifications and experience.",
+      "Initial contract of up to three years, extendable up to a total tenure of five years based on satisfactory performance and at the Bank’s discretion."
+    ],
+    "selectionProcess": [
+      "Screening and shortlisting",
+      "Case study or presentation, if required",
+      "Personal interview, in person or online"
+    ],
+    "applicationFee": [
+      "GEN / OBC / EWS: ₹600 plus GST, including intimation charges",
+      "SC / ST / PwBD: ₹100 intimation charges plus GST",
+      "Transaction charges are borne by the candidate. Fees are non-refundable."
+    ],
+    "howToApply": [
+      "Use the online application link that the RBI will make available on its official website on 4 January 2027.",
+      "Attach a curriculum vitae and pay the prescribed fee.",
+      "Submit a separate application for each position; only one position will be offered to a candidate.",
+      "Complete the application by 23:59 IST on 6 February 2027."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Published",
+          "01 January 2027"
+        ],
+        [
+          "Online Application Link Available",
+          "04 January 2027"
+        ],
+        [
+          "Last Date to Apply",
+          "06 February 2027, 23:59 IST"
+        ]
+      ]
+    },
+    "jobCategory": "Bank Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/CISO01012027_ENF88694A7BF184575892F06B01C8165C1.PDF"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "Official application link",
+        "url": "https://www.rbi.org.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "nabfid-senior-analyst-regular-recruitment-2027",
+    "title": "NaBFID Senior Analyst Regular Recruitment 2027 - 19 Posts",
+    "company": "National Bank for Financing Infrastructure and Development (NaBFID)",
+    "category": "Bank Jobs",
+    "advtNo": "NaBFID/REC/SNA/2026-27/01",
+    "location": "Mumbai, New Delhi or other locations in India",
+    "vacancies": "19",
+    "qualification": "Stream-specific postgraduate, graduate or professional qualification and at least four years of post-qualification experience",
+    "shortQualification": "a stream-specific educational or professional qualification and at least four years of post-qualification experience, depending on the post",
+    "type": "FULL_TIME",
+    "applyMode": "Online",
+    "startDate": "31 December 2026",
+    "lastDate": "21 January 2027",
+    "lastDateIso": "2027-01-21",
+    "orgSite": "https://www.nabfid.org/",
+    "applyUrl": "https://ibpsreg.ibps.in/nabsagnov26/",
+    "summary": "NaBFID invites online applications from Indian citizens for 19 regular Senior Analyst positions across lending, accounts, treasury, risk, compliance, legal and human resources. Applications and fee payment close on 21 January 2027.",
+    "about": [
+      "NaBFID was established under the NaBFID Act, 2021 and is regulated and supervised by the Reserve Bank of India as an All-India Financial Institution.",
+      "Selected candidates may be posted in Mumbai, New Delhi or anywhere else in India."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Stream",
+        "Vacancies",
+        "Category Breakdown"
+      ],
+      "rows": [
+        [
+          "Lending Operations (Lending & Project Finance)",
+          "6",
+          "2 ST, 1 OBC, 2 EWS, 1 UR"
+        ],
+        [
+          "Accounts",
+          "1",
+          "1 UR"
+        ],
+        [
+          "Investment & Treasury",
+          "2",
+          "1 OBC, 1 UR"
+        ],
+        [
+          "Risk Management",
+          "5",
+          "1 SC, 1 ST, 3 UR"
+        ],
+        [
+          "Risk Management (Information Security)",
+          "1",
+          "1 UR"
+        ],
+        [
+          "Compliance",
+          "1",
+          "1 OBC"
+        ],
+        [
+          "Legal",
+          "2",
+          "2 UR"
+        ],
+        [
+          "Human Resources",
+          "1",
+          "1 UR"
+        ],
+        [
+          "Total",
+          "19",
+          "Includes 4 horizontal PwBD vacancies"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Indian citizenship is required. All posts require at least four years of post-qualification experience.",
+      "Lending Operations and Risk Management: CA, CFA or CMA, or a relevant finance or banking postgraduate qualification, as specified for each stream.",
+      "Accounts: CA or CMA, or a postgraduate degree in Commerce, Finance or Accounting, or a relevant management qualification.",
+      "Investment & Treasury: relevant postgraduate management qualification in Finance, Banking and Finance, Forex or International Business, or CMA, CA or CFA.",
+      "Information Security: relevant computer science, information technology, electronics or cyber security qualification and CISA, CISM, CISSP or CRISC certification.",
+      "Compliance: Chartered Accountant from ICAI. Legal: LLB from a recognised university in India. Human Resources: postgraduate management qualification in HR, Industrial Relations or Personnel Management.",
+      "Educational qualifications must have been completed, with final results declared, on or before 30 November 2026. Experience details for each stream are in the official advertisement."
+    ],
+    "ageLimit": [
+      "21 to 40 years as on 30 November 2026.",
+      "Relaxation in the upper age limit is available for SC/ST, OBC (Non-Creamy Layer), PwBD and Ex-Servicemen candidates as specified in the advertisement. Relaxations cannot be combined."
+    ],
+    "payAndTenure": [
+      "Annual fixed compensation of approximately ₹27 lakh.",
+      "Variable performance bonus of up to 20% of fixed compensation may be paid, at the Bank’s discretion. Group insurance is provided in addition."
+    ],
+    "selectionProcess": [
+      "Online examination",
+      "Personal interview in Mumbai",
+      "Document verification and medical fitness",
+      "NaBFID may use shortlisting and interview if fewer applications are received for a stream."
+    ],
+    "applicationFee": [
+      "General / EWS / OBC: ₹800 plus applicable taxes",
+      "SC / ST / PwBD: ₹100 intimation charges plus applicable taxes",
+      "Fees are non-refundable."
+    ],
+    "howToApply": [
+      "Register online through the IBPS portal for NaBFID Senior Analyst recruitment.",
+      "Upload the required documents, including resume, identity proof and educational and experience certificates.",
+      "Pay the application fee online by 21 January 2027. Apply for only one position.",
+      "No hard copy of the application should be sent."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Online Registration Starts",
+          "31 December 2026"
+        ],
+        [
+          "Last Date to Apply and Pay Fee",
+          "21 January 2027"
+        ],
+        [
+          "Online Examination (Tentative)",
+          "February/March 2027"
+        ]
+      ]
+    },
+    "jobCategory": "Bank Jobs",
+    "typeLabel": "Full-Time · Regular",
+    "postedDate": "2027-01-02",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://ibpsreg.ibps.in/nabsagnov26/uploads/loadpdf.php?file=k7m5p+fQ15e2u83mwtDT2d+YoJS+pdGTpaeV6Kqlcg==&t=xa3HneXVzdutx9Dh1ZfVzs8="
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "Official application link",
+        "url": "https://ibpsreg.ibps.in/nabsagnov26/"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "National Bank for Financing Infrastructure and Development (NaBFID)",
+        "url": "https://www.nabfid.org/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "bric-nabi-scientist-d-scientist-c-recruitment-2027",
+    "title": "BRIC-NABI Scientist-D and Scientist-C Recruitment 2027 - 5 Posts",
+    "company": "BRIC-National Agri-Food and Biomanufacturing Institute (BRIC-NABI)",
+    "category": "All India Govt Jobs",
+    "advtNo": "NABI/ADMIN/1/(001)/2027-01/Rectt.",
+    "location": "Mohali, Punjab",
+    "state": "Punjab",
+    "vacancies": "5",
+    "qualification": "Ph.D. in a relevant discipline, or MD, MDS or MVSc; Scientist-D also requires three years of post-qualification experience",
+    "shortQualification": "a Ph.D. in a relevant discipline, or MD, MDS or MVSc, with additional experience for Scientist-D",
+    "type": "FULL_TIME",
+    "applyMode": "Online",
+    "lastDate": "01 February 2027",
+    "lastDateIso": "2027-02-01",
+    "validThroughIso": "2027-02-01T17:30:00+05:30",
+    "orgSite": "https://nabi.res.in/site/career",
+    "applyUrl": "https://nabi.res.in/site/career",
+    "summary": "BRIC-NABI in Mohali invites online applications from Indian nationals for 3 Scientist-D and 2 Scientist-C posts on a direct recruitment basis. The last date for online applications is 1 February 2027.",
+    "about": [
+      "BRIC-National Agri-Food and Biomanufacturing Institute, formerly the National Agri-Food Biotechnology Institute, is an autonomous institute under the Department of Biotechnology, Government of India.",
+      "Research areas include computational biology and artificial intelligence, advanced analytical sciences and multi-omics, fermentation and synthetic biology, and biomaterials. Veterinary biotechnology is an additional area for Scientist-C."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Post Code"
+      ],
+      "rows": [
+        [
+          "Scientist-D",
+          "3 (1 UR, 1 OBC, 1 ST)",
+          "20270101"
+        ],
+        [
+          "Scientist-C",
+          "2 (1 UR, 1 OBC)",
+          "20270102"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Only Indian nationals may apply.",
+      "Ph.D. in Life Sciences, Biotechnology, Biochemistry, Chemistry, Computational Biology, Pharmaceutical Sciences, Molecular Biology, Agricultural Sciences, Plant Sciences or related disciplines; or Ph.D. in Engineering or Technology such as Chemical, Biomedical or Pharmaceutical Engineering; or MD, MDS or MVSc.",
+      "Scientist-D additionally requires at least three years of post-qualification experience in a responsible higher position in a research or teaching institute, university or industry.",
+      "Candidates should have publications, patents or products in the advertised research areas."
+    ],
+    "ageLimit": [
+      "Scientist-D: not exceeding 40 years; Scientist-C: not exceeding 35 years.",
+      "Age, experience and qualifications will be determined as on 1 February 2027. Age relaxation, if any, will follow Government of India norms."
+    ],
+    "payAndTenure": [
+      "Scientist-D: Level 12, ₹78,800 – ₹2,09,200, as per 7th CPC.",
+      "Scientist-C: Level 11, ₹67,700 – ₹2,08,700, as per 7th CPC.",
+      "Probation period: 2 years."
+    ],
+    "selectionProcess": [
+      "Screening and shortlisting",
+      "Interview and any additional procedure adopted by the selection committee"
+    ],
+    "applicationFee": [
+      "Unreserved and OBC: ₹1,500 for each post, for both Scientist-D and Scientist-C",
+      "SC / ST / Women / Ex-Servicemen / PwBD: Nil",
+      "Pay online through SBI Collect using the payment link on the BRIC-NABI website. The fee is non-refundable."
+    ],
+    "howToApply": [
+      "Pay the application fee if applicable and keep the payment receipt.",
+      "Submit the online application through the BRIC-NABI website. The institute says the link will be available from the date the advertisement is published in Employment News.",
+      "Upload identity and qualification documents, research experience details, publications, a 1,000-word research statement, category certificate and curriculum vitae.",
+      "Submit by 17:30 IST on 1 February 2027. A separate application is required for each post."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Published",
+          "01 January 2027"
+        ],
+        [
+          "Last Date to Apply Online",
+          "01 February 2027, 17:30 IST"
+        ]
+      ]
+    },
+    "jobCategory": "All India Govt Jobs",
+    "typeLabel": "Full-Time · Regular",
+    "postedDate": "2027-01-02",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://nabi.res.in/backend/web/img/jobs/jobs-684-Scientist%20Advertisement%202027.pdf"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "Official application link",
+        "url": "https://nabi.res.in/site/career"
+      }
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "nit-goa-administrative-officer-training-placement-recruitment-2027",
+    "title": "NIT Goa Administrative Officer (Training and Placement) Recruitment 2027 - 1 Post",
+    "company": "National Institute of Technology Goa",
+    "category": "All India Govt Jobs",
+    "advtNo": "NITGOA/RECT/CONT/2027/68",
+    "location": "Cuncolim, Goa",
+    "state": "Goa",
+    "vacancies": "1",
+    "qualification": "Master’s degree in any discipline or equivalent with at least 60% marks; MBA preferred",
+    "shortQualification": "a Master’s degree in any discipline or an equivalent degree",
+    "type": "TEMPORARY",
+    "applyMode": "Walk-in",
+    "lastDate": "12 January 2027",
+    "lastDateIso": "2027-01-12",
+    "orgSite": "https://nitgoa.ac.in/",
+    "summary": "NIT Goa will hold a walk-in interview on 12 January 2027 for one temporary Administrative Officer (Training and Placement) position at its Cuncolim campus.",
+    "about": [
+      "The selected candidate will handle student placements, coordinate internships and vocational training with industry, organise guest lectures and campus interviews, and support career planning.",
+      "This is a purely temporary appointment initially lasting six months."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Administrative Officer (Training and Placement)",
+          "1",
+          "Cuncolim, Goa"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Master’s degree in any discipline or equivalent, preferably MBA, with at least 60% marks or equivalent grade from a recognised university or institute.",
+      "Desirable: at least two years of work experience in a recognised organisation, preferably in training and placement."
+    ],
+    "ageLimit": [
+      "40 years, as stated in the advertisement; no separate cut-off date is specified."
+    ],
+    "payAndTenure": [
+      "Consolidated pay up to ₹50,000 per month.",
+      "Six months initially, extendable by another six months based on satisfactory performance."
+    ],
+    "selectionProcess": [
+      "Offline walk-in interview",
+      "Document verification"
+    ],
+    "howToApply": [
+      "Fill in the application form attached to the official advertisement.",
+      "Report at 09:30 AM on 12 January 2027 at Sardar Patel Complex, NIT Goa, Cuncolim, Goa 403703.",
+      "Submit the application with copies of supporting documents and carry original documents. Candidates must bear their own costs."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Published",
+          "01 January 2027"
+        ],
+        [
+          "Application Submission and Walk-in Interview",
+          "12 January 2027, reporting at 09:30 AM"
+        ]
+      ]
+    },
+    "jobCategory": "All India Govt Jobs",
+    "typeLabel": "Temporary",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://nitgoa.ac.in/uploads/Advt-AOP-TPO-1jan2027.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://nitgoa.ac.in/uploads/Advt-AOP-TPO-1jan2027.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "National Institute of Technology Goa",
+        "url": "https://nitgoa.ac.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "aiims-new-delhi-veterinary-officer-contract-recruitment-2027",
+    "title": "AIIMS New Delhi Veterinary Officer on Contract Recruitment 2027 - 1 Post",
+    "company": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+    "category": "All India Govt Jobs",
+    "advtNo": "F. No. 3-2/2025-Estt. (RCT)",
+    "location": "New Delhi, Delhi",
+    "state": "Delhi",
+    "vacancies": "1",
+    "qualification": "Degree in Veterinary Science and three years of practical experience in scientific breeding and maintenance of laboratory animals",
+    "shortQualification": "a degree in Veterinary Science and three years of relevant practical experience",
+    "type": "CONTRACTOR",
+    "applyMode": "Offline",
+    "lastDate": "15 February 2027",
+    "lastDateIso": "2027-02-15",
+    "orgSite": "https://www.aiims.edu/",
+    "summary": "AIIMS New Delhi invites applications for one contractual Veterinary Officer position. Applications sent by email or speed post must reach the institute by 15 February 2027.",
+    "about": [
+      "The Veterinary Officer will handle, breed and maintain experimental animal colonies, supervise technical staff, monitor animal health and oversee experimental and investigative laboratory facilities.",
+      "The role also involves coordinating the Nude Mice Facility and related animal housing and sanitation arrangements."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Veterinary Officer (Contract)",
+          "1",
+          "New Delhi, Delhi"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Degree in Veterinary Science from a recognised university or equivalent.",
+      "Three years of practical experience in scientific breeding and maintenance of transgenic and nude mice and care of laboratory animals.",
+      "Desirable: postgraduate degree or diploma in genetics."
+    ],
+    "ageLimit": [
+      "Upper age limit: 35 years."
+    ],
+    "payAndTenure": [
+      "Consolidated monthly remuneration: ₹61,700."
+    ],
+    "selectionProcess": [
+      "Not disclosed in official listing"
+    ],
+    "howToApply": [
+      "Complete the prescribed application form attached to the advertisement and enclose copies of academic documents.",
+      "Email the application to recruitmentcell@aiims.edu or send it by speed post to the Administrative Officer (Recruitment Cell), 1st Floor, Administrative Block, AIIMS, New Delhi 110029.",
+      "Ensure that the application reaches AIIMS on or before 15 February 2027."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Last Date for Receipt of Applications",
+          "15 February 2027"
+        ]
+      ]
+    },
+    "jobCategory": "All India Govt Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://www.aiims.edu/images/pdf/recruitment/advertisement/rectt-1-1-27.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/rectt-1-1-27.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+        "url": "https://www.aiims.edu/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "iiser-kolkata-consultant-audit-walk-in-recruitment-2027",
+    "title": "IISER Kolkata Consultant, Audit Recruitment 2027 - 1 Post",
+    "company": "Indian Institute of Science Education and Research (IISER) Kolkata",
+    "category": "All India Govt Jobs",
+    "advtNo": "IISERK/Admin/NT-Temp/2027/01",
+    "location": "Mohanpur, Nadia, West Bengal",
+    "state": "West Bengal",
+    "vacancies": "1",
+    "qualification": "Graduate degree in any stream and retired officer of an organised audit and accounts department",
+    "shortQualification": "graduation and status as a retired officer from an organised audit or accounts department",
+    "type": "TEMPORARY",
+    "applyMode": "Walk-in",
+    "lastDate": "14 January 2027",
+    "lastDateIso": "2027-01-14",
+    "orgSite": "https://iiserkol.ac.in/",
+    "summary": "IISER Kolkata will hold a walk-in interview on 14 January 2027 to engage one retired audit or accounts officer as a temporary Internal Audit Consultant.",
+    "about": [
+      "IISER Kolkata is an autonomous institute under the Ministry of Education, Government of India. The consultant will be engaged at the Mohanpur campus in West Bengal."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Consultant, Audit",
+          "1",
+          "Mohanpur, West Bengal"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Graduate degree in any stream. SAS or an equivalent qualification is desirable.",
+      "Retired officer of the CGA, CAG, CGDA, Indian Railway, P&T Accounts, WBAA, BSNL or another organised audit and accounts department."
+    ],
+    "ageLimit": [
+      "Below 64 years as on the date of advertisement."
+    ],
+    "payAndTenure": [
+      "Consolidated salary equal to last pay drawn minus pension, if any.",
+      "Duration: one year, on a temporary basis with no scope for absorption."
+    ],
+    "selectionProcess": [
+      "Walk-in interview",
+      "Verification of testimonials"
+    ],
+    "howToApply": [
+      "Report at IISER Kolkata by 10:30 AM on 14 January 2027. The interview starts at 11:00 AM.",
+      "Bring a CV, original testimonials and one set of photocopies, pension payment order, experience certificate if any, and a recent passport-size photograph.",
+      "No travel or daily allowance will be paid."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Published",
+          "01 January 2027"
+        ],
+        [
+          "Walk-in Interview",
+          "14 January 2027, reporting by 10:30 AM"
+        ]
+      ]
+    },
+    "jobCategory": "All India Govt Jobs",
+    "typeLabel": "Temporary",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://apply.iiserkol.ac.in/jobs/docs/01_2027/adv_NT-Temp_2027_01_01.01.2027.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://apply.iiserkol.ac.in/jobs/docs/01_2027/adv_NT-Temp_2027_01_01.01.2027.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Indian Institute of Science Education and Research (IISER) Kolkata",
+        "url": "https://iiserkol.ac.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "mahabubabad-district-road-safety-coordinator-recruitment-2027",
+    "title": "Mahabubabad Collectorate District Road Safety Coordinator Recruitment 2027 - 1 Post",
+    "company": "Office of the Collector & District Magistrate, Mahabubabad",
+    "category": "State Govt Jobs",
+    "advtNo": "DCO/C-Section/Road Safety/2026",
+    "location": "Mahabubabad, Telangana",
+    "state": "Telangana",
+    "vacancies": "1",
+    "qualification": "B.E. or B.Tech in Civil Engineering or Mechanical Engineering; local candidate of Mahabubabad District",
+    "shortQualification": "a B.E. or B.Tech in Civil or Mechanical Engineering and local candidate status in Mahabubabad District",
+    "type": "CONTRACTOR",
+    "applyMode": "Offline",
+    "startDate": "02 January 2027",
+    "lastDate": "06 January 2027",
+    "lastDateIso": "2027-01-06",
+    "validThroughIso": "2027-01-06T17:00:00+05:30",
+    "orgSite": "https://mahabubabad.telangana.gov.in/",
+    "summary": "The Mahabubabad Collectorate in Telangana invites offline applications for one contractual District Road Safety Coordinator. Local candidates of the district can submit applications from 2 January to 6 January 2027.",
+    "about": [
+      "The coordinator will provide secretarial, analytical and technical support to the District Road Safety Committee.",
+      "Duties include maintaining the district road crash database and black spot register, monitoring the District Road Safety Plan and uploading reports to the MoRTH portal."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "District Road Safety Coordinator",
+          "1",
+          "Mahabubabad, Telangana"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "B.E. or B.Tech in Civil Engineering or Mechanical Engineering from a reputed college or university, with a meritorious academic record.",
+      "Candidates must be local to Mahabubabad District under Telangana State local candidate norms."
+    ],
+    "payAndTenure": [
+      "Consolidated remuneration of ₹40,000 per month, exclusive of applicable taxes.",
+      "Contract for one year from appointment."
+    ],
+    "selectionProcess": [
+      "B.E./B.Tech marks: 70% weightage",
+      "Written examination on computer knowledge: 20 marks",
+      "Personal interview: 10% weightage",
+      "Original certificate verification"
+    ],
+    "howToApply": [
+      "Collect the application form from the C-Section, Office of the Collector & District Magistrate, IDOC, Mahabubabad.",
+      "Place the completed form and self-attested copies of the required certificates in a sealed envelope marked “APPLICATION FOR THE POST OF DISTRICT ROAD SAFETY COORDINATOR - DRSC, MAHABUBABAD DISTRICT”.",
+      "Submit it in person between 10:30 AM and 5:00 PM at the C-Section by 6 January 2027."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "30 December 2026"
+        ],
+        [
+          "Applications Open",
+          "02 January 2027"
+        ],
+        [
+          "Last Date to Apply",
+          "06 January 2027, 5:00 PM"
+        ],
+        [
+          "Written Examination",
+          "10 January 2027"
+        ],
+        [
+          "Interview",
+          "13 January 2027"
+        ]
+      ]
+    },
+    "jobCategory": "State Govt Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://cdn.s3waas.gov.in/s3a3f390d88e4c41f2747bfa2f1b5f87db/uploads/2027/01/17987919726926.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://cdn.s3waas.gov.in/s3a3f390d88e4c41f2747bfa2f1b5f87db/uploads/2027/01/17987919726926.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Office of the Collector & District Magistrate, Mahabubabad",
+        "url": "https://mahabubabad.telangana.gov.in/"
+      }
+    ],
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "cutn-dace-subject-experts-recruitment-2027",
+    "title": "Central University of Tamil Nadu DACE Subject Experts Recruitment 2027 - 5 Posts",
+    "company": "Central University of Tamil Nadu",
+    "category": "Teaching Jobs",
+    "advtNo": "CUTN/DACE/2027/ADVT/01",
+    "location": "Thiruvarur, Tamil Nadu",
+    "state": "Tamil Nadu",
+    "vacancies": "5",
+    "qualification": "Bachelor’s degree in the relevant subject with at least 60% marks and qualification in UPSC or TNPSC Group I preliminary or main examination",
+    "shortQualification": "a Bachelor’s degree in the relevant subject and qualification in the UPSC or TNPSC Group I examination",
+    "type": "CONTRACTOR",
+    "applyMode": "Offline",
+    "lastDate": "15 January 2027",
+    "lastDateIso": "2027-01-15",
+    "orgSite": "https://cutn.ac.in/",
+    "summary": "The Central University of Tamil Nadu seeks five subject experts to coach aspirants for UPSC and TNPSC civil services examinations. Applications must be emailed by 15 January 2027.",
+    "about": [
+      "The Dr. Ambedkar Centre of Excellence at the university’s Neelakudi Campus is engaging the subject experts to provide coaching and academic training.",
+      "The engagement carries no right to regular appointment or continued service."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "DACE Subject Expert",
+          "5",
+          "Thiruvarur, Tamil Nadu"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Bachelor’s degree in the relevant subject with at least 60% marks from a recognised university.",
+      "Qualified in the UPSC or TNPSC Group I Civil Services preliminary or main examination.",
+      "Preferable: appearance in the UPSC or TNPSC Group I personality test, postgraduate qualification in the relevant discipline, and previous teaching experience in civil services coaching."
+    ],
+    "payAndTenure": [
+      "Consolidated salary of ₹50,000 per month. Other benefits available to regular university employees will not apply."
+    ],
+    "selectionProcess": [
+      "Interview",
+      "Verification of educational certificates and examination qualification proof"
+    ],
+    "howToApply": [
+      "Complete and sign the application form provided with the notification.",
+      "Scan the signed form and all self-attested testimonials into a single PDF.",
+      "Email the PDF to dace@cutn.ac.in on or before 15 January 2027."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Published",
+          "01 January 2027"
+        ],
+        [
+          "Last Date to Apply by Email",
+          "15 January 2027"
+        ]
+      ]
+    },
+    "jobCategory": "Teaching Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://cutn.ac.in/wp-content/uploads/2027/01/DACE_Advt_Subject_Expert_2027_Application_01012027.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://cutn.ac.in/wp-content/uploads/2027/01/DACE_Advt_Subject_Expert_2027_Application_01012027.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Central University of Tamil Nadu",
+        "url": "https://cutn.ac.in/"
+      }
+    ],
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "manit-bhopal-temporary-faculty-recruitment-2027",
+    "title": "MANIT Bhopal Temporary Faculty Recruitment 2027 - 3 Posts",
+    "company": "Maulana Azad National Institute of Technology (MANIT) Bhopal",
+    "category": "Teaching Jobs",
+    "advtNo": "AB/Rectt./Tem.Fac./2027/16",
+    "location": "Bhopal, Madhya Pradesh",
+    "state": "Madhya Pradesh",
+    "vacancies": "3",
+    "qualification": "Ph.D. with relevant undergraduate and postgraduate degrees for Computer Applications; first-class B.Arch./B.Plan. and relevant master’s degree with one year of experience for Architecture and Planning",
+    "shortQualification": "a relevant Ph.D. or architecture and planning degrees, depending on the post",
+    "type": "CONTRACTOR",
+    "applyMode": "Offline",
+    "lastDate": "06 January 2027",
+    "lastDateIso": "2027-01-06",
+    "orgSite": "https://manit.ac.in/",
+    "summary": "MANIT Bhopal invites offline applications for three temporary faculty positions under the unreserved category. Applications are due on 6 January 2027, followed by walk-in interviews on 7 January 2027.",
+    "about": [
+      "The advertisement for temporary faculty for 2027-28 lists departments of Mathematics, Bioinformatics and Computer Applications, and Architecture and Planning."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Department",
+        "Interview Date",
+        "Reporting Time"
+      ],
+      "rows": [
+        [
+          "Mathematics, Bioinformatics & Computer Applications",
+          "07 January 2027",
+          "09:00 AM to 10:00 AM"
+        ],
+        [
+          "Architecture & Planning",
+          "07 January 2027",
+          "09:00 AM to 10:00 AM"
+        ],
+        [
+          "Total vacancies across departments",
+          "3 (UR)",
+          ""
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Computer Applications: Ph.D. in a relevant discipline; first-class undergraduate degree in B.Sc., B.Sc. (Hons.) or BCA of at least three years, or four-year full-time B.Tech (CSE/IT); and first-class postgraduate degree in MCA of at least three years, or M.Tech./M.S. (CSE/IT), from a recognised university.",
+      "Architecture & Planning: B.Arch./B.Plan. and M.Arch./M.Plan./M.Tech. with first class in the relevant field, plus one year of professional experience.",
+      "Candidates who have already served at the institute for five or more semesters will not be considered."
+    ],
+    "payAndTenure": [
+      "₹80,000 per month for candidates awarded a Ph.D.",
+      "₹70,000 per month for candidates who have submitted a Ph.D.",
+      "Initial tenure of 11 months, which may or may not be extended."
+    ],
+    "selectionProcess": [
+      "Walk-in interview",
+      "Verification of original certificates"
+    ],
+    "howToApply": [
+      "Submit the application and resume, with self-attested photocopies of certificates and testimonials, to the concerned Head of Department at MANIT Bhopal on or before 6 January 2027.",
+      "Report to the department committee room between 09:00 AM and 10:00 AM on 7 January 2027 with original certificates."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Published",
+          "01 January 2027"
+        ],
+        [
+          "Last Date to Submit Application",
+          "06 January 2027"
+        ],
+        [
+          "Walk-in Interview",
+          "07 January 2027, from 10:00 AM"
+        ]
+      ]
+    },
+    "jobCategory": "Teaching Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://www.manit.ac.in/sites/default/files/documents/Advertisement%20for%20Temporary%20Faculty%202027.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://www.manit.ac.in/sites/default/files/documents/Advertisement%20for%20Temporary%20Faculty%202027.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Maulana Azad National Institute of Technology (MANIT) Bhopal",
+        "url": "https://manit.ac.in/"
+      }
+    ],
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "rie-bhubaneswar-assistant-professor-contract-recruitment-2027",
+    "title": "RIE Bhubaneswar Assistant Professor Recruitment 2027 - 4 Posts",
+    "company": "Regional Institute of Education (RIE), Bhubaneswar, NCERT",
+    "category": "Teaching Jobs",
+    "advtNo": "562",
+    "location": "Bhubaneswar, Odisha",
+    "state": "Odisha",
+    "vacancies": "4",
+    "qualification": "Postgraduate degree with NET, SLET or Ph.D., and subject-specific education qualifications depending on the post",
+    "shortQualification": "a postgraduate degree and NET, SLET or a Ph.D., with additional qualifications depending on the post",
+    "type": "CONTRACTOR",
+    "applyMode": "Walk-in",
+    "lastDate": "08 January 2027",
+    "lastDateIso": "2027-01-08",
+    "orgSite": "https://riebbs.ac.in/",
+    "summary": "RIE Bhubaneswar, under NCERT, will hold walk-in interviews on 8 January 2027 for four contractual Assistant Professor posts in English, Education and language and mathematics pedagogy.",
+    "about": [
+      "The selected faculty will teach in the Integrated Teacher Education Programme and other programmes run by the institute. The institute may change the number of tentative vacancies."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Interview Time on 08 January 2027",
+        "Consolidated Monthly Pay"
+      ],
+      "rows": [
+        [
+          "Assistant Professor in English",
+          "1",
+          "2:30 PM",
+          "₹65,000"
+        ],
+        [
+          "Assistant Professor in Education",
+          "1",
+          "10:30 AM",
+          "₹45,000"
+        ],
+        [
+          "Assistant Professor in Pedagogy of Language (Odia/Bengali)",
+          "1",
+          "12:00 Noon",
+          "₹45,000"
+        ],
+        [
+          "Assistant Professor in Pedagogy of Mathematics",
+          "1",
+          "4:00 PM",
+          "₹45,000"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "English: postgraduate degree in the concerned subject with at least 55% marks or equivalent grade, and NET, SLET or Ph.D. in the concerned subject as prescribed by UGC.",
+      "Education: either a postgraduate degree in Social Sciences and an M.Ed., both with at least 55%, or a postgraduate degree in Education and a B.Ed./B.El.Ed., both with at least 55%; plus NET, SLET or Ph.D. in Education as prescribed by UGC.",
+      "Pedagogy of Language: postgraduate degree in Odia/Bengali and M.Ed., both with at least 55%, plus NET, SLET or Ph.D. in Education or the concerned subject.",
+      "Pedagogy of Mathematics: postgraduate degree in Mathematics and M.Ed., both with at least 55%, plus NET, SLET or Ph.D. in Education or the concerned subject.",
+      "Eligibility will be assessed on the interview date."
+    ],
+    "ageLimit": [
+      "As per UGC, NCERT and Government of India norms. Relaxation for SC, ST, persons with disabilities and OBC (Non-Creamy Layer) will follow Government of India and UGC rules."
+    ],
+    "payAndTenure": [
+      "Assistant Professor in English: ₹65,000 per month, consolidated.",
+      "Other three Assistant Professor posts: ₹45,000 per month, consolidated.",
+      "Tenure runs until the end of academic session 2026-27, up to 30 April 2027, or until the regular incumbent joins from NCERT, whichever is earlier."
+    ],
+    "selectionProcess": [
+      "Walk-in interview",
+      "Document verification"
+    ],
+    "howToApply": [
+      "Download the bio-data form from the institute’s website.",
+      "Attend the walk-in interview at RIE Bhubaneswar, Sachivalaya Marg, Bhubaneswar, at least half an hour before the scheduled interview time.",
+      "Bring original and photocopies of mark sheets and certificates and a passport-size photograph. No travel allowance will be paid."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Published",
+          "01 January 2027"
+        ],
+        [
+          "Walk-in Interviews",
+          "08 January 2027"
+        ]
+      ]
+    },
+    "jobCategory": "Teaching Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://riebbs.ac.in/images/documents/doc_1798795366.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://riebbs.ac.in/images/documents/doc_1798795366.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Regional Institute of Education (RIE), Bhubaneswar, NCERT",
+        "url": "https://riebbs.ac.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "tamil-nadu-fisheries-coastal-harbour-engineer-specialists-recruitment-2027",
+    "title": "Tamil Nadu Department of Fisheries and Fishermen Welfare Coastal and Harbour Engineer and Specialists Recruitment 2027 - 6 Posts",
+    "company": "Department of Fisheries and Fishermen Welfare, Government of Tamil Nadu",
+    "category": "Engineering Jobs",
+    "advtNo": "01/2026-27/9916/C3",
+    "location": "Chennai, Tamil Nadu",
+    "state": "Tamil Nadu",
+    "vacancies": "6",
+    "qualification": "Engineering, science or postgraduate qualifications and relevant experience, depending on the post; graduation with 60% for the Administrative-cum-MIS Assistant",
+    "shortQualification": "a relevant engineering, science or postgraduate qualification with experience, or graduation for the administrative post, depending on the post",
+    "type": "CONTRACTOR",
+    "applyMode": "Offline",
+    "lastDate": "29 January 2027",
+    "lastDateIso": "2027-01-29",
+    "validThroughIso": "2027-01-29T15:00:00+05:30",
+    "orgSite": "https://fisheries.tn.gov.in/",
+    "summary": "Tamil Nadu’s Department of Fisheries and Fishermen Welfare invites applications for six fixed-term contract posts in its new Project Design and Management Unit in Chennai. Applications must be received by 3:00 PM on 29 January 2027.",
+    "about": [
+      "The unit will identify, appraise, review and monitor fisheries and coastal infrastructure projects, including fishing harbours, breakwaters, landing centres, cold-chain facilities, hatcheries and aquaculture infrastructure."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Consolidated Annual Pay"
+      ],
+      "rows": [
+        [
+          "Senior Coastal and Harbour Engineer",
+          "1",
+          "Up to ₹33.6 lakh"
+        ],
+        [
+          "Coastal Processes and Sediment Modelling Specialist",
+          "1",
+          "Up to ₹30 lakh"
+        ],
+        [
+          "Environmental and Coastal Ecology Specialist",
+          "1",
+          "Up to ₹19.2 lakh"
+        ],
+        [
+          "Independent Design and Cost-Check Reviewer",
+          "1",
+          "Up to ₹21.6 lakh"
+        ],
+        [
+          "GIS, Coastal-Cell, Monitoring and Utilisation Specialist",
+          "1",
+          "Up to ₹15.6 lakh"
+        ],
+        [
+          "Administrative-cum-MIS Assistant",
+          "1",
+          "Up to ₹5.4 lakh"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Senior Coastal and Harbour Engineer: B.E. in Civil Engineering and M.Tech in Coastal, Harbour or Ocean Engineering, Ocean Management or allied subjects; at least 12 years of experience, including leading the design of at least three coastal infrastructure projects valued above ₹50 crore each.",
+      "Coastal Processes and Sediment Modelling Specialist: M.Tech or Ph.D. in Ocean Engineering, Coastal Engineering, Coastal Processes or allied subjects; at least 10 years of experience, including evaluation work for DPR preparation of at least three such projects.",
+      "Environmental and Coastal Ecology Specialist: M.Sc in Environmental Science, Marine Biology or Marine or Coastal Ecology, or M.Tech in Environmental Engineering or similar disciplines; at least 8 years of experience, including obtaining CRZ clearance for at least three such projects.",
+      "Independent Design and Cost-Check Reviewer: B.E. in Civil Engineering and M.Tech in Coastal, Harbour or Ocean Engineering, Ocean Management or allied subjects; at least 20 years of coastal or structural design experience, including design leadership or independent review for at least three such projects.",
+      "GIS Specialist: B.E. or B.Tech in Civil, Geoinformatics, Remote Sensing or Environmental Engineering, or M.Tech or M.Sc in GIS, Remote Sensing or Geoinformatics; at least 5 years of hands-on GIS and remote-sensing experience, including support for DPR preparation of at least three such projects.",
+      "Administrative-cum-MIS Assistant: Bachelor’s degree with at least 60% marks or equivalent CGPA; proficiency in MS Office and data analysis; 1 to 3 years of relevant experience.",
+      "The application form specifies that only Indian nationals are eligible."
+    ],
+    "ageLimit": [
+      "As of 1 July 2026, candidates must not have crossed: 65 years for the first four specialist and engineering posts; 45 years for the GIS Specialist; 35 years for the Administrative-cum-MIS Assistant."
+    ],
+    "payAndTenure": [
+      "Fixed-term contract. Consolidated annual pay by post is listed in the vacancy table; the exact amount will be fixed at the time of offer.",
+      "Retired government employees will be paid according to pensioner hiring norms. Travel and daily allowance will follow PDMU norms."
+    ],
+    "selectionProcess": [
+      "Application and document screening",
+      "Technical presentation for all posts except Administrative-cum-MIS Assistant",
+      "Interview in Chennai and document verification"
+    ],
+    "applicationFee": [
+      "No registration or application fee."
+    ],
+    "howToApply": [
+      "Complete the application form in Annexure I and attach a signed self-attested resume with photograph, educational certificates and experience proofs.",
+      "Send the application by email to coffisheries@gmail.com, or submit it in person or by post to the Directorate of Fisheries and Fishermen Welfare (C Section), No. 571, 3rd Floor, Integrated Animal Husbandry and Fisheries Building, Nandanam, Chennai 600035.",
+      "Write “Application for the post of” followed by the post name in the email subject or on the envelope.",
+      "Applications must be received by 3:00 PM on 29 January 2027."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "01 January 2027"
+        ],
+        [
+          "Last Date for Receipt of Applications",
+          "29 January 2027, 3:00 PM"
+        ]
+      ]
+    },
+    "jobCategory": "Engineering Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://fisheries.tn.gov.in/frontend/imageuploads/20270101130912_6b37a578d7c7f.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://fisheries.tn.gov.in/frontend/imageuploads/20270101130912_6b37a578d7c7f.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Department of Fisheries and Fishermen Welfare, Government of Tamil Nadu",
+        "url": "https://fisheries.tn.gov.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "maha-metro-chief-vigilance-officer-deputation-recruitment-2027",
+    "title": "MAHA-Metro Chief Vigilance Officer on Deputation Recruitment 2027 - 1 Post",
+    "company": "Maharashtra Metro Rail Corporation Limited (MAHA-Metro)",
+    "category": "Railway Jobs",
+    "advtNo": "MAHA-Metro/N/HR/01/2027",
+    "location": "Nagpur, Maharashtra",
+    "state": "Maharashtra",
+    "vacancies": "1",
+    "qualification": "SAG or NFSAG (Level 14) Group A officers of technical departments of the Government of India",
+    "shortQualification": "serving as an SAG or NFSAG Group A officer in a technical department of the Government of India",
+    "type": "TEMPORARY",
+    "typeLabel": "Temporary · Deputation",
+    "applyMode": "Offline",
+    "lastDate": "31 January 2027",
+    "lastDateIso": "2027-01-31",
+    "validThroughIso": "2027-01-31T18:00:00+05:30",
+    "orgSite": "https://www.mahametro.org/Career.aspx",
+    "summary": "MAHA-Metro invites applications from senior Government of India technical officers for one Chief Vigilance Officer post on deputation at its Nagpur head office. Applications must be sent through proper channel by 31 January 2027.",
+    "about": [
+      "MAHA-Metro is a joint venture of the Government of India and the Government of Maharashtra implementing metro rail projects in Nagpur, Pune and the Mumbai region.",
+      "The Chief Vigilance Officer will oversee preventive vigilance, inspections and the processing of vigilance and disciplinary cases."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Chief Vigilance Officer (Deputation)",
+          "1",
+          "Nagpur, Maharashtra"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Officers of organised Group A services drawing pay at Senior Administrative Grade, functional or non-functional (Level 14).",
+      "Preference to officers with experience in technical disciplines of Railway engineering.",
+      "APAR grading of at least 8.0 for the last five years, or “Very Good” where numerical grading is unavailable, and integrity beyond doubt.",
+      "Officers penalised for major or minor disciplinary matters are not eligible. Prior approval for deputation from the parent organisation is required."
+    ],
+    "ageLimit": [
+      "Maximum 56 years as on 1 April 2026, the date on which the advertisement reckons age and experience."
+    ],
+    "payAndTenure": [
+      "Parent department pay plus deputation allowance and other applicable allowances of Executive Director grade.",
+      "Deputation for three years, extendable by another two years."
+    ],
+    "selectionProcess": [
+      "Selection by Search-cum-Selection Committee with the approval of the Minister, HUA"
+    ],
+    "howToApply": [
+      "Fill in the application form attached to the advertisement and obtain prior approval from the parent organisation.",
+      "Submit the application offline through proper channel, with vigilance and disciplinary clearance, APARs for the last five years and supporting documents.",
+      "Send the application by Speed Post to the General Manager (HR), MAHA-Metro, Metro Bhawan, VIP Road, Near Dikshabhoomi, Ramdaspeth, Nagpur 440010, writing the post name on the envelope."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Published",
+          "01 January 2027"
+        ],
+        [
+          "Last Date to Submit Application",
+          "31 January 2027, 18:00 hrs"
+        ]
+      ]
+    },
+    "jobCategory": "Railway Jobs",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://www.mahametro.org/pdf/R-Advt.%2001_2027%20(for%20CVO).pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://www.mahametro.org/pdf/R-Advt.%2001_2027%20(for%20CVO).pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Maharashtra Metro Rail Corporation Limited (MAHA-Metro)",
+        "url": "https://www.mahametro.org/Career.aspx"
+      }
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "cris-new-delhi-project-officer-hrms-recruitment-2027",
+    "title": "CRIS New Delhi Project Officer (HRMS) Recruitment 2027 - 1 Post",
+    "company": "Centre for Railway Information Systems (CRIS)",
+    "category": "Railway Jobs",
+    "advtNo": "44/2026(R)69/2026",
+    "location": "New Delhi, Delhi",
+    "state": "Delhi",
+    "vacancies": "1",
+    "qualification": "Retired personnel department official from Railway, Railway Board, a Railway PSU or CRIS in Pay Level 11/12 with establishment experience",
+    "shortQualification": "being a retired railway personnel official in Pay Level 11 or 12 with establishment experience",
+    "type": "CONTRACTOR",
+    "applyMode": "Offline",
+    "startDate": "30 December 2026",
+    "lastDate": "29 January 2027",
+    "lastDateIso": "2027-01-29",
+    "orgSite": "https://www.cris.org.in/loadpage?page=indexcareer",
+    "summary": "CRIS invites applications from eligible retired railway officials for one post-retirement Project Officer assignment in its HRMS group in New Delhi.",
+    "about": [
+      "CRIS is an organisation of the Ministry of Railways, Government of India. The engagement may require day or night shifts and work on holidays, including Saturdays and Sundays."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Project Officer, HRMS",
+          "1",
+          "CRIS, DMRC Building Supreme Court, New Delhi"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Retired official from Railway, Railway Board, Railway PSU or CRIS, from the Personnel department, in 7th CPC Pay Level 11 or 12.",
+      "Experience in establishment matters and familiarity with working in a computerised environment."
+    ],
+    "ageLimit": [
+      "Not more than 62 years of age on the closing date."
+    ],
+    "payAndTenure": [
+      "Initially one year. Remuneration will be as per CRIS rules."
+    ],
+    "selectionProcess": [
+      "Not disclosed in official listing"
+    ],
+    "howToApply": [
+      "Use the information format enclosed with the official vacancy notice.",
+      "Send the completed application and a copy of the PPO, service or experience certificate by post, or email it as a PDF to the address given in the official notice.",
+      "The closing date is 30 days from publication on the CRIS website. CRIS published the notice on 30 December 2026."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Published on CRIS Website",
+          "30 December 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "29 January 2027 (30 days from publication)"
+        ]
+      ]
+    },
+    "jobCategory": "Railway Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://cris.org.in/PDF/Project_Officers/VC%2044%202026%20R%2069%20of%202026.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://cris.org.in/PDF/Project_Officers/VC%2044%202026%20R%2069%20of%202026.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Centre for Railway Information Systems (CRIS)",
+        "url": "https://www.cris.org.in/loadpage?page=indexcareer"
+      }
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "drdo-cabs-bengaluru-junior-research-fellow-recruitment-2027",
+    "title": "DRDO CABS Bengaluru Junior Research Fellow Recruitment 2027 - 18 Posts",
+    "company": "Centre for Airborne Systems (CABS), DRDO",
+    "category": "Police/Defence Jobs",
+    "advtNo": "CABS/JRF/2027/01",
+    "location": "Bengaluru, Karnataka",
+    "state": "Karnataka",
+    "vacancies": "18",
+    "qualification": "First-division BE/B.Tech with valid GATE 2025 or 2026 score, or first-division ME/M.Tech with first division at graduate level, in the specified disciplines",
+    "shortQualification": "a first-division engineering degree with a valid GATE score or a first-division postgraduate engineering degree, depending on the discipline",
+    "type": "TEMPORARY",
+    "typeLabel": "Temporary · Research Fellowship",
+    "applyMode": "Walk-in",
+    "lastDate": "24 January 2027",
+    "lastDateIso": "2027-01-24",
+    "orgSite": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
+    "summary": "DRDO’s Centre for Airborne Systems in Bengaluru invites Indian nationals for 18 Junior Research Fellow positions in five engineering disciplines. Candidates are advised to email their willingness by 24 January 2027.",
+    "about": [
+      "CABS conducts research for the indigenous Airborne Early Warning and Control Programme. The selected fellows will pursue defence-related research; the fellowship does not confer a right to absorption in DRDO."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Discipline",
+        "Vacancies",
+        "Walk-in Interview"
+      ],
+      "rows": [
+        [
+          "Aeronautical Engineering",
+          "1",
+          "29 January 2027"
+        ],
+        [
+          "Computer Science & Engineering",
+          "6",
+          "29 January 2027"
+        ],
+        [
+          "Electronics & Communication Engineering",
+          "6",
+          "28 January 2027"
+        ],
+        [
+          "Electrical Engineering",
+          "4",
+          "28 January 2027"
+        ],
+        [
+          "Mechanical Engineering",
+          "1",
+          "29 January 2027"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "BE/B.Tech in first division in the specified or equivalent accepted discipline, with a valid GATE score from 2025 or 2026; or ME/M.Tech in first division in those disciplines with first division at graduate level as well.",
+      "Only Indian nationals may apply.",
+      "Candidates employed in government departments, PSUs or autonomous bodies must produce an NOC at the interview."
+    ],
+    "ageLimit": [
+      "Upper age limit: 28 years as on 31 December 2026.",
+      "Relaxation: 5 years for SC/ST and 3 years for OBC (Non-Creamy Layer)."
+    ],
+    "payAndTenure": [
+      "Monthly stipend of ₹37,000 plus admissible House Rent Allowance.",
+      "Initially two years, extendable for a further two years, one year at a time, subject to satisfactory performance."
+    ],
+    "selectionProcess": [
+      "Initial screening and verification of testimonials",
+      "Interview"
+    ],
+    "howToApply": [
+      "Download and complete the application form attached to the DRDO advertisement and attach a passport-size photograph.",
+      "Candidates willing to attend are advised to email jrf.rectt.cabs@gov.in by 24 January 2027, with the subject “Application for the post of Junior Research Fellowship- Discipline”.",
+      "Report by 08:45 AM on the relevant interview date at CABS, DRDO, Belur, Yemlur Post, Bengaluru 560037. Applications are accepted from 09:00 AM to 10:00 AM.",
+      "Bring original certificates, attested copies and a government photo identity document. Mobile phones and other electronic items are not allowed inside the campus."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Last Date to Email Willingness",
+          "24 January 2027"
+        ],
+        [
+          "Walk-in Interview: ECE and Electrical",
+          "28 January 2027"
+        ],
+        [
+          "Walk-in Interview: Aeronautical, Mechanical and Computer Science",
+          "29 January 2027"
+        ]
+      ]
+    },
+    "jobCategory": "Police/Defence Jobs",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCABS_JRF27112026.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCABS_JRF27112026.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Centre for Airborne Systems (CABS), DRDO",
+        "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies"
+      }
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "private",
+    "country": "IN",
+    "official": true,
+    "slug": "druva-director-information-security-pune-2027",
+    "title": "Druva — Director, Information Security (Pune)",
+    "company": "Druva",
+    "category": "IT Jobs",
+    "advtNo": "2923",
+    "location": "Pune, Maharashtra",
+    "state": "Maharashtra",
+    "vacancies": "",
+    "qualification": "15+ years of total experience, including 10+ years of operational information security experience leading technical security teams",
+    "type": "OTHER",
+    "applyMode": "Online",
+    "startDate": "28 December 2026",
+    "lastDate": "Rolling (Apply Early)",
+    "orgSite": "https://www.druva.com/",
+    "applyUrl": "https://job-boards.greenhouse.io/druva/jobs/8958152002",
+    "summary": "Druva is hiring a Director, Information Security in Pune to lead preventive security controls across its production cloud and corporate infrastructure.",
+    "about": [
+      "Druva provides a cloud-native data protection and resilience platform covering backup, disaster recovery, archiving and data governance.",
+      "Reporting to the Chief Security Officer, the director will also be the technical lead for Information Security in India. Responsibilities include vulnerability management, cloud and identity security, and technical guardrails for enterprise AI use."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Director, Information Security",
+          "Not disclosed in official listing",
+          "Pune, Maharashtra"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "15+ years of total experience, including 10+ years of operational information security experience leading technical security teams.",
+      "Strong knowledge of TCP/IP, HTTP, SSL, certificate authorities, DNS, web application architecture, encryption and identity and access management.",
+      "Experience leading security engineering teams responsible for production AWS or Azure infrastructure in a multi-tenant SaaS environment.",
+      "Understanding of CI/CD pipelines, virtualised and containerised environments, and AI security risks and controls."
+    ],
+    "selectionProcess": [
+      "Not disclosed in official listing"
+    ],
+    "howToApply": [
+      "Open Druva’s official job posting for requisition 2923.",
+      "Submit the application online through the posting."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Job First Published",
+          "28 December 2026"
+        ],
+        [
+          "Application Deadline",
+          "Not disclosed in official listing"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Druva Official Job Posting",
+        "detail": "Apply directly via Druva Careers",
+        "url": "https://job-boards.greenhouse.io/druva/jobs/8958152002"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Druva",
+        "url": "https://www.druva.com/"
+      }
+    ],
+    "jobCategory": "IT Jobs",
+    "typeLabel": "Not disclosed in official listing",
+    "postedDate": "2027-01-02",
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "private",
+    "country": "IN",
+    "official": true,
+    "slug": "databricks-staff-software-engineer-databricks-ai-bengaluru-2027",
+    "title": "Databricks — Staff Software Engineer, Databricks AI (Bengaluru)",
+    "company": "Databricks",
+    "category": "IT Jobs",
+    "advtNo": "1432",
+    "location": "Bengaluru, Karnataka",
+    "state": "Karnataka",
+    "vacancies": "",
+    "qualification": "BS or higher in Computer Science or a related field and 10+ years of experience with large-scale distributed systems, infrastructure or developer platforms",
+    "type": "OTHER",
+    "applyMode": "Online",
+    "startDate": "02 November 2026",
+    "lastDate": "Rolling (Apply Early)",
+    "orgSite": "https://www.databricks.com/",
+    "applyUrl": "https://job-boards.greenhouse.io/databricks/jobs/8926498002",
+    "summary": "Databricks is hiring a Staff Software Engineer in Bengaluru to serve as technical lead for its MLOps and LLMOps platform team.",
+    "about": [
+      "Databricks provides a data and AI platform. The MLOps and LLMOps team builds the platform used to track model training experiments, manage the model registry, and observe and evaluate AI agents, including the open-source MLflow project.",
+      "The successful candidate will set platform strategy and architecture, lead engineering work from design to production, and mentor senior engineers while remaining hands-on."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Staff Software Engineer- Databricks AI",
+          "Not disclosed in official listing",
+          "Bengaluru, Karnataka"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "BS or higher in Computer Science or a related field.",
+      "10+ years of experience developing large-scale distributed systems, scaling infrastructure, or building platforms and developer tools.",
+      "Strong backend experience with technologies such as Scala or Java, and experience with cloud technologies such as AWS, Azure, GCP, Docker and Kubernetes.",
+      "Proven record as a technical lead, strong communication skills and mentoring ability.",
+      "Experience with ML or LLM systems is a plus."
+    ],
+    "selectionProcess": [
+      "Not disclosed in official listing"
+    ],
+    "howToApply": [
+      "Open the official Databricks job posting for requisition 1432.",
+      "Submit the application online through the posting."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Job First Published",
+          "02 November 2026"
+        ],
+        [
+          "Application Deadline",
+          "Not disclosed in official listing"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "Databricks Official Job Posting",
+        "detail": "Apply directly via Databricks Careers",
+        "url": "https://job-boards.greenhouse.io/databricks/jobs/8926498002"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Databricks",
+        "url": "https://www.databricks.com/"
+      }
+    ],
+    "jobCategory": "IT Jobs",
+    "typeLabel": "Not disclosed in official listing",
+    "postedDate": "2027-01-02",
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-02T00:25:29+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
     "slug": "hssc-cet-phase-ii-group-c-advt-05-2027",
     "title": "HSSC CET Phase-II Group C Recruitment 2027 - 1,230 Posts",
     "company": "Haryana Staff Selection Commission (HSSC)",
@@ -25723,136 +27422,6 @@
     "sector": "govt"
   },
   {
-    "slug": "krcl-senior-section-engineer-junior-engineer-2026-27",
-    "title": "KRCL Senior Section Engineer / Junior Engineer (Mechanical) Recruitment 2026-27 - 3 Posts",
-    "company": "KRCL",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Indian Railways · Official Notification",
-    "category": "Railway Jobs",
-    "jobCategory": "Railway Jobs",
-    "vacancies": "3",
-    "qualification": "Minimum 5 years of experience as a supervisor in Indian Railways / PSUs",
-    "shortQualification": "at least 5 years as a supervisor in Indian Railways or PSUs",
-    "startDate": "11/12/2026",
-    "lastDate": "01 January 2027",
-    "lastDateIso": "2027-01-01",
-    "applyMode": "Offline",
-    "summary": "Konkan Railway Corporation Limited (KRCL) has published the Recruitment 2026 notification for 3 Senior Section Engineer / Junior Engineer (Mechanical) posts. Offline applications will be accepted till 01 January 2027.",
-    "requirements": [
-      "Educational Qualification: Minimum 5 years of experience as a supervisor in Indian Railways / PSUs from a recognised board, university, or institute.",
-      "Age Limit: Below 57 years as on 01.05.2026 Job.",
-      "Application Mode: Offline via the official KRCL recruitment portal.",
-      "Last Date to Apply: 01 January 2027."
-    ],
-    "applyUrl": "https://www.konkanrailway.com",
-    "advtNo": "DE/02/2026",
-    "orgSite": "https://www.konkanrailway.com",
-    "about": [
-      "KRCL has released an official recruitment notification for Senior Section Engineer / Junior Engineer (Mechanical) under the Railway Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 01 January 2027."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Senior Section Engineer / Junior Engineer (Mechanical)",
-          "3",
-          "Minimum 5 years of experience as a supervisor in Indian Railways / PSUs"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official KRCL notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Senior Section Engineer / Junior Engineer (Mechanical)",
-          "Minimum 5 years of experience as a supervisor in Indian Railways / PSUs",
-          "Below 57 years as on 01.05.2026 Job"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "Below 57 years as on 01.05.2026 Job"
-    ],
-    "payAndTenure": [
-      "Pay Matrix Level-7 or As per 7th CPC Pay Matrix Level-6 Experience: Minimum 5 years of experience as a supervisor in Indian Railways / PSUs."
-    ],
-    "selectionProcess": [
-      "Selection Process KRCL will short-list eligible suitable applicants on the basis of eligibility and experience, if required, and then select under the Railway Board's prescribed criteria."
-    ],
-    "applicationFee": [
-      "Refer to the official notification for category-wise application fee and exemptions."
-    ],
-    "howToApply": [
-      "Visit the official KRCL website (https://www.konkanrailway.com) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Senior Section Engineer / Junior Engineer (Mechanical) carefully.",
-      "Complete registration and fill out the offline application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 01 January 2027."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (Minimum 5 years of experience as a supervisor in Indian Railways / PSUs)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "11/12/2026"
-        ],
-        [
-          "Last Date to Apply",
-          "01 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "KRCL Vacancy Notice DE/02/2026 PDF",
-        "url": "https://konkanrailway.com/sites/default/files/2026-12/Deputation%20of%20SSE%20JE.pdf"
-      },
-      {
-        "label": "Konkan Railway Official Website",
-        "url": "https://www.konkanrailway.com"
-      }
-    ],
-    "seoTitle": "KRCL Senior Section Engineer / Junior Engineer (Mechanical) Recruitment 2026-27 - 3 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for KRCL Senior Section Engineer / Junior Engineer (Mechanical) (3 posts). Eligibility: Minimum 5 years of experience as a supervisor in Indian Rail. La",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
     "slug": "rvnl-senior-manager-manager-deputy-manager-2026-27",
     "title": "RVNL Senior Manager / Manager / Deputy Manager (HR) Recruitment 2026-27 - 2 Posts",
     "company": "RVNL",
@@ -27723,136 +29292,6 @@
     "sector": "govt"
   },
   {
-    "slug": "arde-computer-operator-and-programming-assistant-2026-27",
-    "title": "ARDE Computer Operator & Programming Assistant, ITI Apprentice and More Recruitment 2026-27 - 67 Posts",
-    "company": "ARDE",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Police & Defence · Official Notification",
-    "category": "Police/Defence Jobs",
-    "jobCategory": "Police/Defence Jobs",
-    "vacancies": "67",
-    "qualification": "ITI",
-    "shortQualification": "an ITI qualification",
-    "startDate": "10 December 2026",
-    "lastDate": "01 January 2027",
-    "lastDateIso": "2027-01-01",
-    "applyMode": "Online",
-    "summary": "Armament Research and Development Establishment, Ministry of Defence (ARDE) has released the notification for 67 vacancies across various posts. The recruitment drive includes Computer Operator & Programming Assistant, Fitter, Electrician, Carpenter, and other positions.",
-    "requirements": [
-      "Educational Qualification: ITI from a recognised board, university, or institute.",
-      "Age Limit: Not less than 18 years as on the.",
-      "Application Mode: Online via the official ARDE recruitment portal.",
-      "Last Date to Apply: 01 January 2027."
-    ],
-    "applyUrl": "https://www.drdo.gov.in",
-    "advtNo": "ARDE/HRD/NAPS/2027/01",
-    "orgSite": "https://www.drdo.gov.in",
-    "about": [
-      "ARDE has released an official recruitment notification for Computer Operator & Programming Assistant, ITI Apprentice and More under the Police/Defence Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 01 January 2027."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Computer Operator & Programming Assistant, ITI Apprentice and More",
-          "67",
-          "ITI"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official ARDE notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Computer Operator & Programming Assistant, ITI Apprentice and More",
-          "ITI",
-          "Not less than 18 years as on the"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "Not less than 18 years as on the"
-    ],
-    "payAndTenure": [
-      "stipend is Rs.13,000/- per month for 12 months of training, and shortlisted candidates take a Trade Test at Pune."
-    ],
-    "selectionProcess": [
-      "Selection Process Trade Test at Pune for shortlisted candidates Job Location ARDE, Pune, Maharashtra Official Website www."
-    ],
-    "applicationFee": [
-      "Refer to the official notification for category-wise application fee and exemptions."
-    ],
-    "howToApply": [
-      "Visit the official ARDE website (https://www.drdo.gov.in) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Computer Operator & Programming Assistant, ITI Apprentice and More carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 01 January 2027."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (ITI)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "10 December 2026"
-        ],
-        [
-          "Last Date to Apply",
-          "01 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "www.apprenticeshipindia.gov.in",
-        "url": "https://www.drdo.gov.in"
-      },
-      {
-        "label": "ARDE Apprentice Notification PDF",
-        "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NAPS09122026.pdf"
-      }
-    ],
-    "seoTitle": "ARDE Computer Operator & Programming Assistant, ITI Apprentice and More Recruitment 2026-27 - 67 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for ARDE Computer Operator & Programming Assistant, ITI Apprentice and More (67 posts). Eligibility: ITI. Last date: 01 January 2027. Official portal li",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
     "slug": "sdo-amalner-police-patil-2026-27",
     "title": "SDO Amalner Police Patil Recruitment 2026-27 - 47 Posts",
     "company": "SDO Amalner",
@@ -28105,136 +29544,6 @@
     ],
     "seoTitle": "Sub-Divisional Magistrate Office Police Patil Recruitment 2026-27 - 41 Posts | PulseBrief Daily",
     "seoDescription": "Apply for Sub-Divisional Magistrate Office Police Patil (41 posts). Eligibility: 10TH. Last date: 04 January 2027. Official portal link and full details.",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
-    "slug": "arde-graduate-apprentice-diploma-apprentice-2026-27",
-    "title": "ARDE Graduate Apprentice, Diploma Apprentice Recruitment 2026-27 - 38 Posts",
-    "company": "ARDE",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Police & Defence · Official Notification",
-    "category": "Police/Defence Jobs",
-    "jobCategory": "Police/Defence Jobs",
-    "vacancies": "38",
-    "qualification": "B.Tech/B.E, Diploma",
-    "shortQualification": "a B.Tech/B.E. or diploma",
-    "startDate": "10 December 2026",
-    "lastDate": "01 January 2027",
-    "lastDateIso": "2027-01-01",
-    "applyMode": "Online",
-    "summary": "Armament Research and Development Establishment (ARDE), Ministry of Defence has released Notification No. ARDE/HRD/NATS/2027/01 for 38 vacancies, including Graduate Apprentice, Graduate Apprentice Engineering, Diploma Apprentice, and Diploma Apprentice Engineering posts.",
-    "requirements": [
-      "Educational Qualification: B.Tech/B.E, Diploma from a recognised board, university, or institute.",
-      "Age Limit: Not less than 18 years as on.",
-      "Application Mode: Online via the official ARDE recruitment portal.",
-      "Last Date to Apply: 01 January 2027."
-    ],
-    "applyUrl": "https://nats.education.gov.in",
-    "advtNo": "ARDE/HRD/NATS/2027/01",
-    "orgSite": "https://nats.education.gov.in",
-    "about": [
-      "ARDE has released an official recruitment notification for Graduate Apprentice, Diploma Apprentice under the Police/Defence Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 01 January 2027."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Graduate Apprentice, Diploma Apprentice",
-          "38",
-          "B.Tech/B.E, Diploma"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official ARDE notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Graduate Apprentice, Diploma Apprentice",
-          "B.Tech/B.E, Diploma",
-          "Not less than 18 years as on"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "Not less than 18 years as on"
-    ],
-    "payAndTenure": [
-      "stipend is Rs. 15,000 per month for graduates and Rs."
-    ],
-    "selectionProcess": [
-      "Selection Process Shortlisted candidates face an Interview and / or Written Test at Pune, and those selected receive an Offer Letter by email."
-    ],
-    "applicationFee": [
-      "Refer to the official notification for category-wise application fee and exemptions."
-    ],
-    "howToApply": [
-      "Visit the official ARDE website (https://nats.education.gov.in) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Graduate Apprentice, Diploma Apprentice carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 01 January 2027."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (B.Tech/B.E, Diploma)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "10 December 2026"
-        ],
-        [
-          "Last Date to Apply",
-          "01 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "https://nats.education.gov.in",
-        "url": "https://nats.education.gov.in"
-      },
-      {
-        "label": "ARDE Apprentice Notification PDF",
-        "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf"
-      }
-    ],
-    "seoTitle": "ARDE Graduate Apprentice, Diploma Apprentice Recruitment 2026-27 - 38 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for ARDE Graduate Apprentice, Diploma Apprentice (38 posts). Eligibility: B.Tech/B.E, Diploma. Last date: 01 January 2027. Official portal link and full",
     "country": "IN",
     "postedDate": "2026-12-23",
     "official": true,
@@ -29051,148 +30360,6 @@
     "sector": "govt"
   },
   {
-    "slug": "moefcc-adgf-ddgf-and-more-2026-27",
-    "title": "MoEFCC ADGF, DDGF and More Recruitment 2026-27 - 81 Posts",
-    "company": "Ministry of Environment, Forest and Climate Change (IFS-I Section)",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Central Govt · Official Notification",
-    "category": "All India Govt Jobs",
-    "jobCategory": "All India Govt Jobs",
-    "vacancies": "81",
-    "qualification": "Graduate",
-    "shortQualification": "graduation",
-    "startDate": "01/12/2026",
-    "lastDate": "01 January 2027",
-    "lastDateIso": "2027-01-01",
-    "applyMode": "Online",
-    "summary": "Ministry of Environment, Forest and Climate Change (IFS-I Section) (MoEFCC) has published the Recruitment 2026 notification for 81 Indian Forest Service Officers for Central Deputation posts. Applications by email will be accepted till 01 January 2027.",
-    "requirements": [
-      "Educational Qualification: Graduate from a recognised board, university, or institute.",
-      "Age Limit: As per official notification norms (with age relaxation for reserved categories).",
-      "Application Mode: Online via the official MoEFCC recruitment portal.",
-      "Last Date to Apply: 01 January 2027."
-    ],
-    "applyUrl": "https://moef.gov.in/",
-    "advtNo": "12026/02/2026-IFS-I [E-311076]",
-    "orgSite": "https://moef.gov.in/",
-    "about": [
-      "Ministry of Environment, Forest and Climate Change (IFS-I Section) has released an official recruitment notification for ADGF, DDGF and More under the All India Govt Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 01 January 2027."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "ADGF, DDGF and More",
-          "81",
-          "Graduate"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official MoEFCC notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "ADGF, DDGF and More",
-          "Graduate",
-          "As per official notification norms (with age relaxation for reserved categories)"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "As per official notification norms (with age relaxation for reserved categories)"
-    ],
-    "payAndTenure": [
-      "pay scale and post, educational qualifications, postings of the last 10 years, all deputation postings, wildlife experience and date of return to cadre."
-    ],
-    "selectionProcess": [
-      "Selection Process Nominations are used to prepare the Offer List for vacancy year 2027."
-    ],
-    "applicationFee": [
-      "Refer to the official notification for category-wise application fee and exemptions."
-    ],
-    "howToApply": [
-      "Visit the official MoEFCC website (https://moef.gov.in/) and open the Careers / Recruitment section.",
-      "Download and read the official notification for ADGF, DDGF and More carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 01 January 2027."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (Graduate)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "01/12/2026"
-        ],
-        [
-          "Last Date to Apply",
-          "01 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "MOEF website",
-        "url": "https://moef.gov.in/"
-      },
-      {
-        "label": "IFS website",
-        "url": "https://www.ifs.nic.in"
-      },
-      {
-        "label": "MoEFCC IFS page",
-        "url": "https://moef.gov.in/ifs"
-      },
-      {
-        "label": "MoEFCC vacancy circular (PDF)",
-        "url": "https://moef.gov.in/storage/tender/1793341111.pdf"
-      },
-      {
-        "label": "MoEFCC extension notice (PDF)",
-        "url": "https://moef.gov.in/storage/tender/1796116370.pdf"
-      }
-    ],
-    "seoTitle": "MoEFCC ADGF, DDGF and More Recruitment 2026-27 - 81 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for MoEFCC ADGF, DDGF and More (81 posts). Eligibility: Graduate. Last date: 01 January 2027. Official portal link and full details.",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
     "slug": "department-of-space-personal-assistant-deputy-secretary-and-m-2026-27",
     "title": "Department of Space Personal Assistant, Deputy Secretary and More Recruitment 2026-27 - 60 Posts",
     "company": "Department of Space",
@@ -29716,136 +30883,6 @@
     ],
     "seoTitle": "FIU-IND DEO, UDC and More Recruitment 2026-27 - 13 Posts | PulseBrief Daily",
     "seoDescription": "Apply for FIU-IND DEO, UDC and More (13 posts). Eligibility: 12TH. Last date: 07 January 2027. Official portal link and full details.",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
-    "slug": "upsc-assistant-legislative-counsel-grade-iv-of-2026-27",
-    "title": "UPSC Assistant Legislative Counsel (Grade IV of Indian Legal Service) Recruitment 2026-27 - 8 Posts",
-    "company": "UPSC",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Central Govt · Official Notification",
-    "category": "All India Govt Jobs",
-    "jobCategory": "All India Govt Jobs",
-    "vacancies": "8",
-    "qualification": "Post Graduate",
-    "shortQualification": "a postgraduate degree",
-    "startDate": "11/12/2026",
-    "lastDate": "01 January 2027",
-    "lastDateIso": "2027-01-01",
-    "applyMode": "Online",
-    "summary": "Union Public Service Commission (UPSC) has released the notification for 8 Assistant Legislative Counsel posts. Eligible candidates can apply online at upsconline.nic.in from 12 December 2026 to 01 January 2027.",
-    "requirements": [
-      "Educational Qualification: Post Graduate from a recognised board, university, or institute.",
-      "Age Limit: As per official notification norms (with age relaxation for reserved categories).",
-      "Application Mode: Online via the official UPSC recruitment portal.",
-      "Last Date to Apply: 01 January 2027."
-    ],
-    "applyUrl": "https://upsconline.nic.in",
-    "advtNo": "15/2026",
-    "orgSite": "https://upsconline.nic.in",
-    "about": [
-      "UPSC has released an official recruitment notification for Assistant Legislative Counsel (Grade IV of Indian Legal Service) under the All India Govt Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 01 January 2027."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Assistant Legislative Counsel (Grade IV of Indian Legal Service)",
-          "8",
-          "Post Graduate"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official UPSC notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Assistant Legislative Counsel (Grade IV of Indian Legal Service)",
-          "Post Graduate",
-          "As per official notification norms (with age relaxation for reserved categories)"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "As per official notification norms (with age relaxation for reserved categories)"
-    ],
-    "payAndTenure": [
-      "Salary 2026 The Assistant Legislative Counsel post carries Level 11 in the Pay Matrix as per 7th CPC; the notice prints no rupee amount."
-    ],
-    "selectionProcess": [
-      "selection process are given below."
-    ],
-    "applicationFee": [
-      "application fee? The fee is Rs. 25/-."
-    ],
-    "howToApply": [
-      "Visit the official UPSC website (https://upsconline.nic.in) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Assistant Legislative Counsel (Grade IV of Indian Legal Service) carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 01 January 2027."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (Post Graduate)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "11/12/2026"
-        ],
-        [
-          "Last Date to Apply",
-          "01 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "https://upsconline.nic.in",
-        "url": "https://upsconline.nic.in"
-      },
-      {
-        "label": "Official Notification PDF",
-        "url": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf"
-      }
-    ],
-    "seoTitle": "UPSC Assistant Legislative Counsel (Grade IV of Indian Legal Service) Recruitment 2026-27 - 8 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for UPSC Assistant Legislative Counsel (Grade IV of Indian Legal Service) (8 posts). Eligibility: Post Graduate. Last date: 01 January 2027. Official po",
     "country": "IN",
     "postedDate": "2026-12-23",
     "official": true,
@@ -30800,148 +31837,6 @@
     "sector": "govt"
   },
   {
-    "slug": "jkssb-junior-engineer-mechanical-2026-27",
-    "title": "JKSSB Junior Engineer (Mechanical) Recruitment 2026-27 - 127 Posts",
-    "company": "Jammu and Kashmir Services Selection Board",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Engineering & PSU · Official Notification",
-    "category": "Engineering Jobs",
-    "jobCategory": "Engineering Jobs",
-    "vacancies": "127",
-    "qualification": "B.Tech/B.E, Diploma",
-    "shortQualification": "a B.Tech/B.E. or diploma",
-    "startDate": "23.11.2026",
-    "lastDate": "01 January 2027",
-    "lastDateIso": "2027-01-01",
-    "applyMode": "Online",
-    "summary": "Jammu and Kashmir Services Selection Board (JKSSB) has invited online applications for 127 Junior Engineer (Mechanical) posts. Online applications at jkssb.nic.in can be submitted from 23.11.2026 to 01.01.2027.",
-    "requirements": [
-      "Educational Qualification: B.Tech/B.E, Diploma from a recognised board, university, or institute.",
-      "Age Limit: 40 Years (Max).",
-      "Application Mode: Online via the official JKSSB recruitment portal.",
-      "Last Date to Apply: 01 January 2027."
-    ],
-    "applyUrl": "https://www.jkssb.nic.in",
-    "advtNo": "10 of 2026",
-    "orgSite": "https://www.jkssb.nic.in",
-    "about": [
-      "Jammu and Kashmir Services Selection Board has released an official recruitment notification for Junior Engineer (Mechanical) under the Engineering Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 01 January 2027."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Junior Engineer (Mechanical)",
-          "127",
-          "B.Tech/B.E, Diploma"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official JKSSB notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Junior Engineer (Mechanical)",
-          "B.Tech/B.E, Diploma",
-          "40 Years (Max)"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "40 Years (Max)"
-    ],
-    "payAndTenure": [
-      "Salary The post of Junior Engineer (Mechanical) carries Pay Level-6 with a pay scale of 35400-112400."
-    ],
-    "selectionProcess": [
-      "selection process."
-    ],
-    "applicationFee": [
-      "Application Fee The JKSSB Junior Engineer Mechanical application fee is Rs. 600, and Rs."
-    ],
-    "howToApply": [
-      "Visit the official JKSSB website (https://www.jkssb.nic.in) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Junior Engineer (Mechanical) carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 01 January 2027."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (B.Tech/B.E, Diploma)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "23.11.2026"
-        ],
-        [
-          "Last Date to Apply",
-          "01 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "See the notice",
-        "url": "https://jkssb.nic.in/Pdf/Extension_Notice_10OF2026_22122026.pdf"
-      },
-      {
-        "label": "Official Notification PDF",
-        "url": "https://jkssb.nic.in/Pdf/Advt_notification_10OF2026_21102026.pdf"
-      },
-      {
-        "label": "Apply Here",
-        "url": "https://www.jkssb.nic.in"
-      },
-      {
-        "label": "Official Notification PDF",
-        "url": "https://jkssb.nic.in/Pdf/Notice_10OF2026_15112026.pdf"
-      },
-      {
-        "label": "Official Notification PDF",
-        "url": "https://jkssb.nic.in/Pdf/Corrigendum_Advt_10OF2026_19112026.pdf"
-      }
-    ],
-    "seoTitle": "JKSSB Junior Engineer (Mechanical) Recruitment 2026-27 - 127 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for JKSSB Junior Engineer (Mechanical) (127 posts). Eligibility: B.Tech/B.E, Diploma. Last date: 01 January 2027. Official portal link and full details.",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
     "slug": "bel-graduate-apprentice-technician-diploma-2026-27",
     "title": "BEL Graduate Apprentice, Technician (Diploma) Apprentice and More Recruitment 2026-27 - 84 Posts",
     "company": "BEL",
@@ -31068,136 +31963,6 @@
     ],
     "seoTitle": "BEL Graduate Apprentice, Technician (Diploma) Apprentice and More Recruitment 2026-27 - 84 Posts | PulseBrief Daily",
     "seoDescription": "Apply for BEL Graduate Apprentice, Technician (Diploma) Apprentice and More (84 posts). Eligibility: Graduate, B.B.A, B.Com, B.Tech/B.E, BBM, Diploma. Last da",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
-    "slug": "pdtc-mpmkvvcl-graduate-apprentice-technician-diploma-2026-27",
-    "title": "PDTC MPMKVVCL Graduate Apprentice, Technician (Diploma) Apprentice Recruitment 2026-27 - 79 Posts",
-    "company": "PDTC MPMKVVCL",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Engineering & PSU · Official Notification",
-    "category": "Engineering Jobs",
-    "jobCategory": "Engineering Jobs",
-    "vacancies": "79",
-    "qualification": "B.Tech/B.E, Diploma",
-    "shortQualification": "a B.Tech/B.E. or diploma",
-    "startDate": "11/12/2026",
-    "lastDate": "01 January 2027",
-    "lastDateIso": "2027-01-01",
-    "applyMode": "Online",
-    "summary": "Power Distribution Training and Excellence Centre, Madhya Pradesh Madhya Kshetra Vidyut Vitran Company Limited (PDTC MPMKVVCL) has invited online applications for 79 vacancies across various posts. Applications can be submitted at portal.mpcz.in till 01 January 2027.",
-    "requirements": [
-      "Educational Qualification: B.Tech/B.E, Diploma from a recognised board, university, or institute.",
-      "Age Limit: As per official notification norms (with age relaxation for reserved categories).",
-      "Application Mode: Online via the official PDTC MPMKVVCL recruitment portal.",
-      "Last Date to Apply: 01 January 2027."
-    ],
-    "applyUrl": "https://portal.mpcz.in/web",
-    "advtNo": "Director/P.D.T.E.C./1033",
-    "orgSite": "https://portal.mpcz.in/web",
-    "about": [
-      "PDTC MPMKVVCL has released an official recruitment notification for Graduate Apprentice, Technician (Diploma) Apprentice under the Engineering Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 01 January 2027."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Graduate Apprentice, Technician (Diploma) Apprentice",
-          "79",
-          "B.Tech/B.E, Diploma"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official PDTC MPMKVVCL notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Graduate Apprentice, Technician (Diploma) Apprentice",
-          "B.Tech/B.E, Diploma",
-          "As per official notification norms (with age relaxation for reserved categories)"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "As per official notification norms (with age relaxation for reserved categories)"
-    ],
-    "payAndTenure": [
-      "stipend of Rs. 12300/- per month and 27 for Diploma/Technical Apprentices (डिप्लोमा/तकनीकी एप्रेन्टिस) at Rs."
-    ],
-    "selectionProcess": [
-      "selection process are given below."
-    ],
-    "applicationFee": [
-      "Refer to the official notification for category-wise application fee and exemptions."
-    ],
-    "howToApply": [
-      "Visit the official PDTC MPMKVVCL website (https://portal.mpcz.in/web) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Graduate Apprentice, Technician (Diploma) Apprentice carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 01 January 2027."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (B.Tech/B.E, Diploma)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "11/12/2026"
-        ],
-        [
-          "Last Date to Apply",
-          "01 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "https://portal.mpcz.in/web",
-        "url": "https://portal.mpcz.in/web"
-      },
-      {
-        "label": "PDTEC Apprentice Notification PDF",
-        "url": "https://portal.mpcz.in/upload_files/Advertisement_for_Graduate_and_Technical_Apprentice_Training.pdf"
-      }
-    ],
-    "seoTitle": "PDTC MPMKVVCL Graduate Apprentice, Technician (Diploma) Apprentice Recruitment 2026-27 - 79 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for PDTC MPMKVVCL Graduate Apprentice, Technician (Diploma) Apprentice (79 posts). Eligibility: B.Tech/B.E, Diploma. Last date: 01 January 2027. Officia",
     "country": "IN",
     "postedDate": "2026-12-23",
     "official": true,
@@ -31855,270 +32620,6 @@
     ],
     "seoTitle": "MPRDC Assistant General Manager, Computer Technician and More Recruitment 2026-27 - 36 Posts | PulseBrief Daily",
     "seoDescription": "Apply for MPRDC Assistant General Manager, Computer Technician and More (36 posts). Eligibility: B.Sc, B.Tech/B.E. Last date: 03 January 2027. Official portal",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
-    "slug": "iocl-trade-apprentice-technician-apprentice-2026-27-2",
-    "title": "IOCL Digboi Refinery (AOD) Trade & Technician Apprentice Recruitment 2026-27 - 34 Posts",
-    "company": "IOCL",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Engineering & PSU · Official Notification",
-    "category": "Engineering Jobs",
-    "jobCategory": "Engineering Jobs",
-    "vacancies": "34",
-    "qualification": "Diploma, 12TH, B.Sc",
-    "shortQualification": "a diploma, 12th pass or B.Sc.",
-    "startDate": "18/12/2026",
-    "lastDate": "01 January 2027",
-    "lastDateIso": "2027-01-01",
-    "applyMode": "Online",
-    "summary": "Indian Oil Corporation Limited (IOCL), AOD Digboi Refinery, has released Notification No. AOD-DR/TA-2026-27 for 34 vacancies, including Trade Apprentice, Trade Apprentice Discipline, and Technician Apprentice Discipline posts.",
-    "requirements": [
-      "Educational Qualification: Diploma, 12TH, B.Sc from a recognised board, university, or institute.",
-      "Age Limit: As per official notification norms (with age relaxation for reserved categories).",
-      "Application Mode: Online via the official IOCL recruitment portal.",
-      "Last Date to Apply: 01 January 2027."
-    ],
-    "applyUrl": "https://www.iocl.com",
-    "advtNo": "AOD-DR/TA-2026-27",
-    "orgSite": "https://www.iocl.com",
-    "about": [
-      "IOCL has released an official recruitment notification for Trade Apprentice, Technician Apprentice under the Engineering Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 01 January 2027."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Trade Apprentice, Technician Apprentice",
-          "34",
-          "Diploma, 12TH, B.Sc"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official IOCL notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Trade Apprentice, Technician Apprentice",
-          "Diploma, 12TH, B.Sc",
-          "As per official notification norms (with age relaxation for reserved categories)"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "As per official notification norms (with age relaxation for reserved categories)"
-    ],
-    "payAndTenure": [
-      "As per applicable government / organisation pay matrix and allowances in the official notification."
-    ],
-    "selectionProcess": [
-      "selection process are given below."
-    ],
-    "applicationFee": [
-      "Refer to the official notification for category-wise application fee and exemptions."
-    ],
-    "howToApply": [
-      "Visit the official IOCL website (https://www.iocl.com) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Trade Apprentice, Technician Apprentice carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 01 January 2027."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (Diploma, 12TH, B.Sc)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "18/12/2026"
-        ],
-        [
-          "Last Date to Apply",
-          "01 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "www.iocl.com",
-        "url": "https://www.iocl.com"
-      },
-      {
-        "label": "https://apprenticeshipindia.gov.in/",
-        "url": "https://apprenticeshipindia.gov.in/"
-      },
-      {
-        "label": "https://nats.education.gov.in",
-        "url": "https://nats.education.gov.in"
-      },
-      {
-        "label": "IOCL Apprentice Notification PDF (AOD-DR/TA-2026-27)",
-        "url": "https://iocl.com/admin/img/Apprenticeships/Files/f91812c4556d4e86bbab7a58920aa03a.pdf"
-      }
-    ],
-    "seoTitle": "IOCL Trade Apprentice, Technician Apprentice Recruitment 2026-27 - 34 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for IOCL Trade Apprentice, Technician Apprentice (34 posts). Eligibility: Diploma, 12TH, B.Sc. Last date: 01 January 2027. Official portal link and full",
-    "country": "IN",
-    "postedDate": "2026-12-23",
-    "official": true,
-    "verifiedAt": "2026-12-23",
-    "verifiedLabel": "Verified by PulseBrief Daily",
-    "sector": "govt"
-  },
-  {
-    "slug": "iiit-kota-junior-assistant-junior-technician-and-mo-2026-27",
-    "title": "IIIT Kota Junior Assistant, Junior Technician and More Recruitment 2026-27 - 30 Posts",
-    "company": "IIIT Kota",
-    "location": "All India",
-    "type": "FULL_TIME",
-    "typeLabel": "Engineering & PSU · Official Notification",
-    "category": "Engineering Jobs",
-    "jobCategory": "Engineering Jobs",
-    "vacancies": "30",
-    "qualification": "Graduate",
-    "shortQualification": "graduation",
-    "startDate": "11/12/2026",
-    "lastDate": "01 January 2027",
-    "lastDateIso": "2027-01-01",
-    "applyMode": "Online",
-    "summary": "Indian Institute of Information Technology Kota (IIIT Kota) has invited online applications for 30 vacancies across various posts. Applications can be submitted at iiitkota.ac.in till 01 January 2027.",
-    "requirements": [
-      "Educational Qualification: Graduate from a recognised board, university, or institute.",
-      "Age Limit: As per official notification norms (with age relaxation for reserved categories).",
-      "Application Mode: Online via the official IIIT Kota recruitment portal.",
-      "Last Date to Apply: 01 January 2027."
-    ],
-    "applyUrl": "https://www.iiitkota.ac.in",
-    "advtNo": "IIITK/Recruitment/2026/02",
-    "orgSite": "https://www.iiitkota.ac.in",
-    "about": [
-      "IIIT Kota has released an official recruitment notification for Junior Assistant, Junior Technician and More under the Engineering Jobs category.",
-      "Eligible candidates are advised to review the complete official notification PDF for post-wise reservation, exam pattern, and submission instructions before applying by 01 January 2027."
-    ],
-    "vacancyTable": {
-      "headers": [
-        "Post Name",
-        "Vacancies",
-        "Qualification"
-      ],
-      "rows": [
-        [
-          "Junior Assistant, Junior Technician and More",
-          "30",
-          "Graduate"
-        ]
-      ]
-    },
-    "eligibilityIntro": "Candidates must satisfy the educational qualification, age limit, and nationality criteria prescribed in the official IIIT Kota notification.",
-    "eligibilityTable": {
-      "headers": [
-        "Post",
-        "Required Qualification",
-        "Age Limit"
-      ],
-      "rows": [
-        [
-          "Junior Assistant, Junior Technician and More",
-          "Graduate",
-          "As per official notification norms (with age relaxation for reserved categories)"
-        ]
-      ]
-    },
-    "eligibilityNotes": [
-      "Upper age relaxation for SC, ST, OBC (NCL), PwBD, and Ex-Servicemen applies as per government rules.",
-      "Final-year or awaiting-result candidates should check the exact cut-off date in the official notification PDF."
-    ],
-    "experience": [
-      "Check the official notification for post-specific experience requirements, if applicable."
-    ],
-    "ageLimit": [
-      "As per official notification norms (with age relaxation for reserved categories)"
-    ],
-    "payAndTenure": [
-      "As per applicable government / organisation pay matrix and allowances in the official notification."
-    ],
-    "selectionProcess": [
-      "selection process are given below."
-    ],
-    "applicationFee": [
-      "application fee is Rs. 1,000 (non-refundable, inclusive of GST) for All candidates except exempted."
-    ],
-    "howToApply": [
-      "Visit the official IIIT Kota website (https://www.iiitkota.ac.in) and open the Careers / Recruitment section.",
-      "Download and read the official notification for Junior Assistant, Junior Technician and More carefully.",
-      "Complete registration and fill out the online application form with accurate personal and academic details.",
-      "Upload required scanned documents, pay the applicable fee (if any), and submit before 01 January 2027."
-    ],
-    "documentsRequired": [
-      "Recent passport-size photograph and signature",
-      "Educational qualification certificates and mark sheets (Graduate)",
-      "Date of birth proof (Matriculation / 10th certificate)",
-      "Valid photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
-      "Category / EWS / PwBD / Experience certificates (if applicable)"
-    ],
-    "importantInstructions": [
-      "Apply only through the official portal linked below; do not use unauthorised third-party agents.",
-      "Keep a printed or PDF copy of the submitted application form and fee receipt for future reference."
-    ],
-    "importantDatesTable": {
-      "headers": [
-        "Event",
-        "Date"
-      ],
-      "rows": [
-        [
-          "Application Start / Notification Date",
-          "11/12/2026"
-        ],
-        [
-          "Last Date to Apply",
-          "01 January 2027"
-        ]
-      ]
-    },
-    "officialLinks": [
-      {
-        "label": "Apply online for IIIT Kota Recruitment 2027",
-        "url": "https://www.iiitkota.ac.in"
-      }
-    ],
-    "seoTitle": "IIIT Kota Junior Assistant, Junior Technician and More Recruitment 2026-27 - 30 Posts | PulseBrief Daily",
-    "seoDescription": "Apply for IIIT Kota Junior Assistant, Junior Technician and More (30 posts). Eligibility: Graduate. Last date: 01 January 2027. Official portal link and full ",
     "country": "IN",
     "postedDate": "2026-12-23",
     "official": true,
