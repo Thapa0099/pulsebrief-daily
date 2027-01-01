@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/google-gemini-3-8-flash-3-6-flash-api-price-increase-january-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:16:18+05:30</news:publication_date>
+      <news:title>Google Doubles Paid Gemini 3.8 Flash and 3.6 Flash API Prices From 1 January 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-sim-binding-messaging-apps-effective-january-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:16:18+05:30</news:publication_date>
+      <news:title>India&#39;s SIM-Binding Rules for Messaging Apps Take Effect With a Gradual Transition for Existing Users</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/alibaba-qwen-audio-4-live-asr-tts-voice-models-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:16:18+05:30</news:publication_date>
+      <news:title>Alibaba Qwen Launches Qwen-Audio-4 Voice Models for Live Conversation, Transcription and Speech</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/zoho-security-incident-customer-contact-billing-records-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:16:18+05:30</news:publication_date>
+      <news:title>Zoho Says Attackers Copied Some Customer Contact and Billing Records; App Data Unaffected</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/infosys-cybersecurity-business-ai-security-estimate-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:16:18+05:30</news:publication_date>
+      <news:title>Infosys Cybersecurity Business Could Be Worth Up to $1.5 Billion a Year as AI Risks Grow</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/rbi-financial-stability-report-december-2026-ai-financing-cyber-risks/</loc>
     <news:news>
       <news:publication>
@@ -164,270 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T18:22:59+05:30</news:publication_date>
       <news:title>1X Starts Delivering NEO Humanoid Robots to Early Users, With Developer Rollout Set for 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/icra-india-data-centre-capacity-3-9-gw-march-2029-hyderabad/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:15:43+05:30</news:publication_date>
-      <news:title>India&#39;s Data Centre Capacity to Reach 3.9 GW by March 2029 as Hyderabad Rises, ICRA Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-forward-deployed-engineers-hiring-ai-integration-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:15:43+05:30</news:publication_date>
-      <news:title>India&#39;s AI Hiring Push for Forward Deployed Engineers Runs Into a Shortage of Experienced Candidates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/telegram-tinyasr-apache-2-offline-multilingual-speech-recognition-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:15:43+05:30</news:publication_date>
-      <news:title>Telegram Moves TinyASR Offline Speech Recognition to Apache 2.0, With Uneven Accuracy Across Indian Languages</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-defence-ai-startups-integration-adoption-challenge-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:15:43+05:30</news:publication_date>
-      <news:title>India&#39;s Defence AI Startups Face a 2027 Test in Connecting Systems and Scaling Adoption</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/moore-threads-mtt-s180-96gb-gpu-local-ai-mtt-x500-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:15:43+05:30</news:publication_date>
-      <news:title>Moore Threads Unveils 96 GB MTT S180 GPU for Local AI, but Pricing and Sales Are Still Pending</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/google-gemini-4-testing-environment-breach-code-theft-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T06:20:00+05:30</news:publication_date>
-      <news:title>Google Discloses Cyberattack on Standalone Cloud Testing Environment That Stole Code From Two Gemini 4 Models</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/us-congress-february-2027-ai-hearing-musk-altman-amodei-zuckerberg-pichai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T06:20:00+05:30</news:publication_date>
-      <news:title>Elon Musk, Sam Altman, Dario Amodei, Mark Zuckerberg and Sundar Pichai to Testify Before US Congress on AI Guardrails</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/anthropic-removes-claude-desktop-umber-finch-device-scanner-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T06:20:00+05:30</news:publication_date>
-      <news:title>Anthropic Pulls Hidden &#39;Umber Finch&#39; Device-Scanning Module From Claude Desktop and Deletes Collected Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/meta-chief-ai-officer-alexandr-wang-private-remarks-ai-economy-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T06:20:00+05:30</news:publication_date>
-      <news:title>Meta Chief AI Officer Alexandr Wang&#39;s Private Remarks to Founders Contrast Sharply With Mark Zuckerberg&#39;s Public AI Pitch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/indiaai-mission-40000-gpus-indigenous-ai-models-meity-s-krishnan-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T06:20:00+05:30</news:publication_date>
-      <news:title>Over 40,000 GPUs and Indigenous AI Models Set to Drive India&#39;s Next Leap in Global AI Leadership, Says MeitY Secretary S. Krishnan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/meity-online-safety-paper-algorithm-feed-opt-out-source-code-audits/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T00:27:41+05:30</news:publication_date>
-      <news:title>MeitY Proposes Letting Indian Users Switch Off Algorithmic Feeds, Wants Platforms to Publish Recommendation Code and Face Independent Audits</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/former-openai-anthropic-meta-researchers-sworn-declarations-four-states-ai-safety-lawsuit/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T00:27:41+05:30</news:publication_date>
-      <news:title>Seven Current and Former OpenAI, Anthropic and Meta Researchers Tell a US Court That Safety Standards Were Lowered</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/deepseek-moonshot-huawei-ascend-950dt-chips-cut-nvidia-reliance/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T00:27:41+05:30</news:publication_date>
-      <news:title>DeepSeek and Moonshot AI Turn to Huawei Ascend Chips as China&#39;s AI Labs Cut Reliance on Nvidia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/indian-it-firms-government-contracts-growth-engine-ai-modernisation/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T00:27:41+05:30</news:publication_date>
-      <news:title>Government Contracts Emerge as a Growth Engine for Indian IT Firms as AI Raises the Urgency to Modernise Public Systems</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/south-korea-ai-for-all-government-ai-service-errors-fix/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T00:27:41+05:30</news:publication_date>
-      <news:title>South Korea Launches &#39;All-Out Efforts&#39; to Fix Errors in Its Free Government-Backed AI Service &#39;AI for All&#39;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/minus-zero-bengaluru-self-driving-startup-shuts-down-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:18:31+05:30</news:publication_date>
-      <news:title>Bengaluru Self-Driving Startup Minus Zero to Shut Down After Five Years and Open-Source Some of Its Technology</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/ojanvu-quantum-labs-planck-2-336-qubit-public-cloud-hyderabad-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:18:31+05:30</news:publication_date>
-      <news:title>Hyderabad’s Ojanvu Quantum Labs Puts 336-Qubit Planck 2 Quantum Computer on Public Cloud</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/tripura-google-iit-madras-ai-government-schools-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:18:31+05:30</news:publication_date>
-      <news:title>Tripura Partners With Google and IIT Madras to Bring AI Teacher Training and Online Classes to Government Schools</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/india-rbi-regulated-entities-cyber-incidents-losses-419-crore-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:18:31+05:30</news:publication_date>
-      <news:title>Cybersecurity Incidents at RBI-Regulated Entities More Than Double to 384 in 2026, With Losses at ₹419.23 Crore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/microsoft-india-2027-voice-first-multilingual-ai-agents-puneet-chandok/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:19:17+05:30</news:publication_date>
-      <news:title>Microsoft India&#39;s Puneet Chandok Says 2027 AI Adoption Will Depend on Voice-First, Multilingual and Affordable Tools</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/china-draft-artificial-intelligence-law-81-articles-npc-first-review-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:19:17+05:30</news:publication_date>
-      <news:title>China Submits 81-Article Draft Artificial Intelligence Law to Its Top Legislature for First Review</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/openai-codex-cloud-iphone-ipad-live-app-previews-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:19:17+05:30</news:publication_date>
-      <news:title>OpenAI Codex Cloud Lets Users Build and Preview iPhone and iPad Apps Without Setting Up Xcode</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/robbyant-ant-group-6-billion-yuan-first-funding-round-robotics-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:19:17+05:30</news:publication_date>
-      <news:title>Ant Group&#39;s Robotics Spin-off Robbyant Raises 6 Billion Yuan in Its First Funding Round</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulsebriefdaily.com/articles/tencent-hunyuan-hypa-coding-agents-robot-control-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PulseBrief Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:19:17+05:30</news:publication_date>
-      <news:title>Tencent Hunyuan&#39;s Hypa Connects Coding Agents to Robots, Raising Simulated Task Success to 64.7%</news:title>
     </news:news>
   </url>
 </urlset>

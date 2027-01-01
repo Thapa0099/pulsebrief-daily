@@ -272,6 +272,27 @@
       }
     ]
   },
+  "assets/images/alibaba-qwen-audio-4-live-asr-tts-voice-models-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/alibaba-qwen-audio-4-live-asr-tts-voice-models-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/alibaba-qwen-audio-4-live-asr-tts-voice-models-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/alibaba-qwen-audio-4-live-asr-tts-voice-models-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/alibaba-qwen-image-3-5-consistent-multilingual-image-editing-2026.jpg": {
     "width": 1280,
     "height": 720,
@@ -1301,6 +1322,27 @@
       }
     ]
   },
+  "assets/images/google-gemini-3-8-flash-3-6-flash-api-price-increase-january-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/google-gemini-3-8-flash-3-6-flash-api-price-increase-january-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/google-gemini-3-8-flash-3-6-flash-api-price-increase-january-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/google-gemini-3-8-flash-3-6-flash-api-price-increase-january-2027-1200w.webp"
+      }
+    ]
+  },
   "assets/images/google-gemini-4-testing-environment-breach-code-theft-2026.jpg": {
     "width": 1280,
     "height": 720,
@@ -1847,6 +1889,27 @@
       }
     ]
   },
+  "assets/images/india-sim-binding-messaging-apps-effective-january-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-sim-binding-messaging-apps-effective-january-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-sim-binding-messaging-apps-effective-january-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-sim-binding-messaging-apps-effective-january-2027-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-sovereign-ai-cdac-3300-gpu-cluster-delay-chip-shortage.jpg": {
     "width": 1280,
     "height": 720,
@@ -2117,6 +2180,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/indian-it-firms-government-contracts-growth-engine-ai-modernisation-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/infosys-cybersecurity-business-ai-security-estimate-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/infosys-cybersecurity-business-ai-security-estimate-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/infosys-cybersecurity-business-ai-security-estimate-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/infosys-cybersecurity-business-ai-security-estimate-2026-1200w.webp"
       }
     ]
   },
@@ -4595,6 +4679,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/zai-open-sources-glm-5-4-weights-754b-mxfp8-loop-transformer-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/zoho-security-incident-customer-contact-billing-records-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/zoho-security-incident-customer-contact-billing-records-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/zoho-security-incident-customer-contact-billing-records-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/zoho-security-incident-customer-contact-billing-records-2026-1200w.webp"
       }
     ]
   }
