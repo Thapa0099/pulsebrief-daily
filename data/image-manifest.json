@@ -755,6 +755,27 @@
       }
     ]
   },
+  "assets/images/bengaluru-residents-faff-ai-assistant-civic-complaints-bbmp.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/bengaluru-residents-faff-ai-assistant-civic-complaints-bbmp-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/bengaluru-residents-faff-ai-assistant-civic-complaints-bbmp-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/bengaluru-residents-faff-ai-assistant-civic-complaints-bbmp-1200w.webp"
+      }
+    ]
+  },
   "assets/images/bqp-mou-amaravati-quantum-computing-centre-andhra-quantum-mission.jpg": {
     "width": 1280,
     "height": 720,
@@ -1763,6 +1784,27 @@
       }
     ]
   },
+  "assets/images/india-ai-value-share-semiconductor-market-2035-government-report.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-ai-value-share-semiconductor-market-2035-government-report-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-ai-value-share-semiconductor-market-2035-government-report-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-ai-value-share-semiconductor-market-2035-government-report-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-astrology-apps-overtake-dating-apps-downloads-ai-boost.jpg": {
     "width": 1280,
     "height": 720,
@@ -1991,6 +2033,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/india-government-details-deep-tech-ai-startup-support-2027-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-homegrown-whatsapp-telegram-alternative-2027-vaishnaw.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-homegrown-whatsapp-telegram-alternative-2027-vaishnaw-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-homegrown-whatsapp-telegram-alternative-2027-vaishnaw-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-homegrown-whatsapp-telegram-alternative-2027-vaishnaw-1200w.webp"
       }
     ]
   },
@@ -4640,6 +4703,27 @@
       }
     ]
   },
+  "assets/images/suryoday-small-finance-bank-suspends-internet-banking-cyber-incident.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/suryoday-small-finance-bank-suspends-internet-banking-cyber-incident-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/suryoday-small-finance-bank-suspends-internet-banking-cyber-incident-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/suryoday-small-finance-bank-suspends-internet-banking-cyber-incident-1200w.webp"
+      }
+    ]
+  },
   "assets/images/taapsee-pannu-sakshi-tanwar-baawri-trailer-prime-video-january-8.jpg": {
     "width": 1280,
     "height": 720,
@@ -4994,6 +5078,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/vaishnaw-ai-firms-not-intermediaries-india-new-tech-rules-2026-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/vaishnaw-proposed-online-safety-fund-platform-ai-responsibility.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/vaishnaw-proposed-online-safety-fund-platform-ai-responsibility-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/vaishnaw-proposed-online-safety-fund-platform-ai-responsibility-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/vaishnaw-proposed-online-safety-fund-platform-ai-responsibility-1200w.webp"
       }
     ]
   },
