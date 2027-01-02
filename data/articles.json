@@ -1,5 +1,216 @@
 [
   {
+    "slug": "ai-watchdogs-india-volunteers-audit-government-records",
+    "title": "AI Watchdogs India Lets Volunteers Use AI Agents to Scrutinise Government Records",
+    "summary": "An open-source project run by the Centre for Liberty is using volunteer-deployed AI agents to examine public records on budgets, schools and policing. It reports thousands of cross-checked leads and draft Right to Information applications.",
+    "keyTakeaways": [
+      "As of 29 December 2026, the project listed 55 active projects, 47,551 completed tasks and 18,828 verified leads.",
+      "A finding is ordinarily marked verified after the agent that raised it and two other agents, using different models and environments, independently agree.",
+      "The large budget variances reported by the project are discrepancies that may need explanation, not estimates of lost or misappropriated money."
+    ],
+    "body": [
+      "Volunteers in India are using artificial intelligence agents to examine government records on police spending, public tenders, school staffing and deaths during sewer cleaning. The work is organised through AI Watchdogs India, an open-source project run by the think tank Centre for Liberty, according to a report published by The New Indian Express on 2 January 2027.",
+      "The project invites citizens to deploy AI coding agents against publicly available records. Those agents look for discrepancies, cross-check one another’s findings and prepare draft applications under the Right to Information Act. The approach divides large audits into smaller tasks that individual volunteers can take on.",
+      "Volunteers can use tools such as Claude Code, Codex and Gemini CLI. The division of labour within the platform assigns document examination to AI agents, while separate software performs the calculations. Source files receive digital fingerprints, allowing reviewers to establish that different participants are looking at identical documents.",
+      "A finding is not usually treated as verified on the basis of one system’s output. Ordinarily, the agent that first flagged an issue and two other agents must independently agree. Those additional agents run different models and software environments. Editorial decisions are recorded separately from this checking process.",
+      "As of 29 December 2026, the project’s counters showed 55 active projects and 47,551 completed tasks. They also recorded 18,828 verified leads and 18,734 draft RTI applications. A recent snapshot of the homepage showed 10,689 visitors, counted once per browser.",
+      "One of the larger exercises covers the Union Budget from 2014-15 to 2025-26. It examines 19,215 budget lines across 1,162 official documents, comparing the original budget estimates with revised estimates and actual expenditure. Such comparisons can show where planned allocations and eventual spending diverged, giving researchers a starting point for further questions.",
+      "A separate audit of police finances reports 271 verified budget findings, with variances totalling ₹1,31,590.36 crore. That amount does not represent money that was lost or stolen. It measures discrepancies between records that may require an explanation from the authorities concerned.",
+      "In education, the platform found that Punjab had 2,092 single-teacher schools serving 69,532 pupils during 2023-24. Another project compares deaths during the cleaning of sewers and septic tanks with official responses concerning manual scavenging.",
+      "The founder, Piyush Bodaa, describes himself as a developer of tools for learning, privacy and public accountability. He says the project receives no funding from political parties. Bodaa also writes about free markets and civil liberties and leads a community called Indian Libertarians.",
+      "The project illustrates a use of AI agents beyond commercial software development and office automation. Government documents are often published individually, across different years and departments, which makes systematic review time-consuming. Automating part of that review can help volunteers identify which documents deserve closer attention.",
+      "Even so, agreement among AI systems does not by itself settle what a discrepancy means. Budget figures can change for reasons that are not apparent from the numbers alone. The draft RTI applications provide a route for seeking additional information, while any public conclusion still depends on examining the underlying records and the responses of public authorities."
+    ],
+    "tags": [
+      "AI in India",
+      "AI Agents",
+      "Open Source",
+      "Public Accountability"
+    ],
+    "sourceName": "The New Indian Express",
+    "sourceUrl": "https://www.newindianexpress.com/india/2027/Jan/02/ai-takes-on-the-task-of-scrutinising-government-records",
+    "image": "assets/images/ai-watchdogs-india-volunteers-audit-government-records.jpg",
+    "imageAlt": "Interior of the National Archives of India in New Delhi, illustrating the use of AI to examine public records",
+    "imageCredit": "Photo: DiplomatTesterMan · CC BY-SA 4.0, via Wikimedia Commons (File:National Archives of India Interiors.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": true,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T12:16:33+05:30",
+    "verifiedAt": "2027-01-02T12:16:33+05:30"
+  },
+  {
+    "slug": "iit-kharagpur-tops-iirf-ai-institutions-rankings-2026",
+    "title": "IIT Kharagpur Tops IIRF AI Institutions Rankings 2026, Ahead of Dayananda Sagar University and BITS Pilani",
+    "summary": "The International Institutional Ranking Framework has placed IIT Kharagpur first in its AI Institutions Rankings 2026. The assessment gives equal top weight to AI research and to placements and graduate outcomes.",
+    "keyTakeaways": [
+      "IIT Kharagpur scored 70 out of 100, followed by Dayananda Sagar University with 67 and BITS Pilani with 63.5.",
+      "Research publications and AI-sector placements each account for 20 of the 100 points.",
+      "The framework assesses participating institutions across eight parameters covering education, infrastructure, industry links and innovation."
+    ],
+    "body": [
+      "IIT Kharagpur has been ranked first among participating Indian higher education institutions in the AI Institutions Rankings 2026 released by the International Institutional Ranking Framework (IIRF). Dayananda Sagar University took second place and BITS Pilani third, India Today reported on 2 January 2027.",
+      "IIT Kharagpur received 70 points out of 100. Dayananda Sagar University scored 67, and BITS Pilani scored 63.5. IIT Ropar followed in fourth place with 61.25 points, while SRM Institute of Science and Technology completed the top five with 58.5.",
+      "The remainder of the top 10 comprised HKBK College of Engineering in sixth place with 56 points and Andhra University in seventh with 53.5. BIT Sindri, Dhanbad, was eighth with 50 points. SRM University-AP ranked ninth with 47 points, and Adamas University was tenth with 45.5.",
+      "Unlike broad university rankings that consider performance across many subjects, this assessment focuses on artificial intelligence and related emerging technologies. IIRF says its evaluation is intended to measure how prepared institutions are in AI education, research, innovation and engagement with industry. It is also meant to help students compare institutions offering AI academic programmes and research opportunities.",
+      "The framework uses eight parameters with a combined weight of 100 points. The quality and volume of AI research publications account for 20 points. AI-sector placements and graduate outcomes account for another 20. Together, these two measures make up 40% of the total score.",
+      "The capacity of AI and computer science faculty carries 15 points, and investment in AI infrastructure carries 12. Interdisciplinary integration of AI and industry collaboration each account for 10 points. AI programme capacity and student intake contribute eight points, while AI-focused intellectual property and innovation contribute five.",
+      "This weighting means that institutional research output alone does not determine the final position. Employment outcomes receive the same weight as research, and several other measures concern the practical resources available to students. Faculty capacity and infrastructure, for instance, affect the teaching and computing facilities that an institution can offer.",
+      "The top three also include institutions with different profiles. IIT Kharagpur is a publicly funded Institute of Technology, whereas Dayananda Sagar University and BITS Pilani are private institutions. Both public and private institutions appear elsewhere in the top 10 as well, including IIT Ropar and Andhra University alongside SRM Institute of Science and Technology.",
+      "For students considering an AI degree or a career in machine learning, the ranking provides one structured way to compare options. Its emphasis on placements and industry collaboration may be particularly relevant to applicants who want to understand how a programme connects to employment. Students interested in doctoral research may instead pay closer attention to publications, faculty and research infrastructure.",
+      "The results apply to institutions that participated in this IIRF assessment, so the list should not be read as a complete ranking of every Indian college teaching AI. Scores also combine different criteria, which can conceal differences between individual programmes.",
+      "Prospective students can therefore use the published order as a starting point and then examine the specific course: its curriculum, admission requirements, fees, faculty, laboratory access and recent placement information. Those details remain important when choosing between institutions, regardless of their overall position in a single ranking."
+    ],
+    "tags": [
+      "AI in India",
+      "AI Education",
+      "IIRF",
+      "Careers"
+    ],
+    "sourceName": "India Today",
+    "sourceUrl": "https://www.indiatoday.in/education-today/news/story/iit-kharagpur-tops-iirf-ai-rankings-2026-bits-pilani-iit-ropar-research-teaching-3073635-2027-01-02",
+    "image": "assets/images/iit-kharagpur-tops-iirf-ai-institutions-rankings-2026.jpg",
+    "imageAlt": "Main building of IIT Kharagpur in West Bengal",
+    "imageCredit": "Photo: Bubamannaiitkgp11 · CC BY-SA 4.0, via Wikimedia Commons (File:Bubai Manna (IIT Kharagpur main building).jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T12:16:33+05:30",
+    "verifiedAt": "2027-01-02T12:16:33+05:30"
+  },
+  {
+    "slug": "india-data-centres-ai-cooling-power-water-challenge",
+    "title": "India’s Data Centre Expansion Faces AI Cooling Challenge as Power and Water Demands Rise",
+    "summary": "AI servers are pushing data centre power densities beyond the limits of conventional air cooling, according to an analysis published by ETCIO. In India, water stress and constrained electricity transmission add to the difficulty.",
+    "keyTakeaways": [
+      "India’s operational data centre IT capacity was roughly 1.8 GW by mid-2026, and industry estimates cited by ETCIO project 7–12 GW by 2030.",
+      "A rack built around NVIDIA’s GB200 NVL72 draws 120 kW or more, while conventional air cooling becomes impractical at around 30–35 kW per rack.",
+      "More than half of India’s data centres are in water-stressed regions, according to WRI India mapping cited in the analysis."
+    ],
+    "body": [
+      "India’s expanding data centre industry will need to change how facilities remove heat if it is to accommodate the next generation of artificial intelligence hardware. That is the central argument of an analysis published by ETCIO on 2 January 2027, written by Alok Rajput, General Manager for Technology and Data Centre Business Development at Vertiv India.",
+      "The analysis estimates that India’s operational data centre IT capacity crossed roughly 1.8 gigawatts by mid-2026. Operators added 258 megawatts during the first six months of that year, 59% more than in the same period a year earlier. Industry estimates cited in the article put capacity at 7 to 12 gigawatts by 2030, supported by close to $30 billion in committed investment.",
+      "Mumbai, Chennai, Hyderabad, Pune and Navi Mumbai remain the main hubs, with new clusters developing where land and electricity are available. Rajput argues, however, that capacity figures alone do not show whether a facility can support modern AI equipment.",
+      "Much of India’s existing capacity was designed for computing based on central processing units. A rack consuming 5 to 15 kilowatts was once considered dense. By comparison, an AI rack built around NVIDIA’s GB200 NVL72 draws 120 kilowatts or more. Newer platforms such as Vera Rubin and GB300 are being designed for 150 to 600 kilowatts per rack, the article says.",
+      "Air cooling has been the industry’s standard approach for decades, but it reaches a practical limit at around 30 to 35 kilowatts per rack. Beyond that level, the fans needed to move sufficient air consume a disproportionate amount of power.",
+      "Operators are therefore considering alternatives including direct-to-chip liquid cooling, rear-door heat exchangers and immersion systems. In these designs, heat is removed closer to the equipment or through liquid-based systems rather than relying entirely on chilled air. Some Indian facilities already operate liquid-cooled racks supporting up to 130 kilowatts.",
+      "The article also notes that manufacturing of liquid-cooling equipment is increasingly being localised in India, which can shorten the time between designing a facility and deploying it. Globally, it estimates that the liquid-cooling market approached $3 billion in 2025 and could reach $7 billion by 2029.",
+      "Indian conditions make the transition more difficult. Higher ambient temperatures in major data centre hubs increase the load on cooling systems. More than half of the country’s data centres are located in regions already classified as water-stressed, based on WRI India mapping cited by ETCIO.",
+      "The Centre for Energy, Environment and Water (CEEW) projects that both electricity and water demand from data centres will more than double by 2030. Its cited 2024 baseline was roughly 150 billion litres of water and about 0.5% of national electricity consumption. Cooling itself typically accounts for 30% to 50% of a data centre’s energy use.",
+      "Transmission capacity in established clusters is another constraint. Rajput says operators are paying greater attention to power usage effectiveness and water usage effectiveness, measures that compare a facility’s total energy or water use with the energy consumed by its computing equipment.",
+      "The analysis concludes that cooling should be considered when a data centre is first designed, rather than added later as a retrofit. As an executive perspective from a company involved in supplying data centre infrastructure, it also reflects the commercial interests of that sector. Its broader point is that adding AI processors requires matching investment in electricity, cooling and water management."
+    ],
+    "tags": [
+      "AI in India",
+      "Data Centres",
+      "Infrastructure",
+      "AI Hardware"
+    ],
+    "sourceName": "ET CIO",
+    "sourceUrl": "https://cio.economictimes.indiatimes.com/news/data-center/indias-data-centre-boom-faces-an-ai-cooling-challenge-as-rack-power-and-water-demands-rise/137237575",
+    "image": "assets/images/india-data-centres-ai-cooling-power-water-challenge.jpg",
+    "imageAlt": "Roof of a data centre with cooling towers and backup generators",
+    "imageCredit": "Photo: Rsparks3 · CC0, via Wikimedia Commons (File:Data center roof.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T12:16:33+05:30",
+    "verifiedAt": "2027-01-02T12:16:33+05:30"
+  },
+  {
+    "slug": "indian-startup-funding-slows-unmannd-new-year-week-2027",
+    "title": "Indian Startups Raised About $12.1 Million in New Year Week as UNMANND Led Five Deals",
+    "summary": "Indian startup funding fell sharply during the week from 28 December 2026 to 1 January 2027, Inc42 reported. Defence technology company UNMANND secured the largest round, a $5 million seed investment led by Accel.",
+    "keyTakeaways": [
+      "Five deals brought in about $12.1 million, compared with 16 deals and $184.7 million in the preceding week.",
+      "UNMANND, a defence technology startup, accounted for $5 million of the weekly total.",
+      "Logistics software startup FarEye and employee commute company MoveInSync filed draft papers for initial public offerings."
+    ],
+    "body": [
+      "Indian startups raised approximately $12.1 million across five funding deals between 28 December 2026 and 1 January 2027, as investment activity slowed over the festive period and the start of the new year. The figures were reported by Inc42 on 2 January 2027.",
+      "The previous week had recorded 16 deals worth a combined $184.7 million. Inc42 calculated that the number of deals fell by more than 68%, while the amount raised declined by 93.4%. The comparison covers a single holiday week and does not, on its own, establish a longer-term trend in venture investment.",
+      "Defence technology startup UNMANND attracted the largest round. It raised $5 million in seed funding on 28 December, led by Accel with participation from Speciale Invest. Inc42 classified the company under advanced hardware and technology, making that the leading sector for the week by funding value.",
+      "Investment technology startup Tradomate followed with a $2.5 million seed round on 31 December. Roots Ventures led the financing, and Antler also participated alongside several angel investors. Direct-to-consumer ecommerce startup KleeNest raised $2.4 million in seed funding on 28 December, led by Sharrp Ventures with Sauce VC.",
+      "Drivers4Me, a travel technology company that provides booking services, raised $2 million in a pre-Series A round on 31 December. IPV, Firstport Capital, 888VC Fund and VC Grid led that round, with participation from family offices and other investors. Clean technology startup Kairus Energies received $257,000 from Campus Angels Network on 28 December.",
+      "Early-stage investment dominated the week. Inc42 reported that three seed deals together accounted for $9.9 million. UNMANND’s round alone represented roughly two-fifths of all the money raised during the five-day period.",
+      "The weekly report also recorded preparations for public listings. Logistics software-as-a-service company FarEye filed a draft red herring prospectus with the Securities and Exchange Board of India for an initial public offering. Its proposed issue consists entirely of an offer for sale of up to 4.82 crore shares, meaning existing shareholders would sell shares rather than the company issuing new ones through that offering.",
+      "MoveInSync, which provides employee commute solutions, also filed draft papers with SEBI. Its proposed public issue combines fresh shares worth up to ₹320 crore with an offer for sale of up to 2.86 crore shares. A fresh issue brings new capital into the company, unlike an offer for sale.",
+      "Several acquisitions were reported during the same period. Insurance infrastructure startup Bharatsure acquired Bengaluru-based pet insurance and healthcare brand Mellow Care for an undisclosed amount. The brand will operate as Mellow by Bharatsure.",
+      "Honasa Consumer, the parent of Mamaearth, plans to acquire an additional 26% stake in Couch Commerce, owner of oral care brand Fang Oral, for ₹85 crore. That would take Honasa’s holding to 51%. PhysicsWallah’s board approved the acquisition of up to 65.85% of SmartSchool Education in tranches over five years through FY32; the value was not disclosed.",
+      "Inc42 also reported that CRED received approval from the Reserve Bank of India to acquire the remaining 74.78% stake in non-banking financial company Newtap Finance.",
+      "Taken together, the report shows a quiet period for new venture deals alongside continued activity in acquisitions and listing preparations. For founders seeking capital, the coming weeks will provide a clearer indication of whether investment activity returns to the levels seen before the holiday period."
+    ],
+    "tags": [
+      "Startup Funding",
+      "Indian Startups",
+      "Defence Tech",
+      "Technology Business"
+    ],
+    "sourceName": "Inc42",
+    "sourceUrl": "https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/",
+    "image": "assets/images/indian-startup-funding-slows-unmannd-new-year-week-2027.jpg",
+    "imageAlt": "Interior workspace at T-Hub, a startup incubator in Hyderabad",
+    "imageCredit": "Photo: Pranayraj1985 · CC BY-SA 4.0, via Wikimedia Commons (File:T-Hub Space 7.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T12:16:33+05:30",
+    "verifiedAt": "2027-01-02T12:16:33+05:30"
+  },
+  {
+    "slug": "plaud-ai-recorder-data-breach-recordings-transcripts",
+    "title": "Plaud Says Unauthorised Actor Accessed Some Users’ AI Recorder Data, Including Transcripts and Summaries",
+    "summary": "AI voice recorder maker Plaud says an intruder accessed certain recordings, transcriptions and AI summaries belonging to some customers. The company has not disclosed how many users were affected.",
+    "keyTakeaways": [
+      "Plaud says it detected the cybersecurity incident on 15 December 2026; the unauthorised access involved its AWS cloud storage.",
+      "The company says it shut down the access, notified law enforcement and hired independent cybersecurity experts.",
+      "Affected customers are to be contacted directly, but other people whose conversations were recorded may not receive a notification."
+    ],
+    "body": [
+      "Plaud, a maker of artificial intelligence voice recorders, has disclosed that an unauthorised actor accessed certain recordings, transcriptions and AI-generated summaries belonging to a subset of its customers. The incident highlights the privacy risks involved when devices store conversations and derived text in cloud services.",
+      "According to The Verge, which reported on the disclosure in an article published on 2 January 2027 (IST), Plaud detected the cybersecurity incident on 15 December 2026. The company has not said how many customers or files were affected. The Verge reported that a Plaud spokesperson declined to answer its question about the number of affected customers.",
+      "Plaud sells standalone recording devices, including AI pins, card-shaped recorders and recording earbuds, and says it has more than 3 million users worldwide. These products turn spoken conversations into written transcripts and summaries, creating several versions of potentially sensitive information from a single recording.",
+      "The unauthorised access involved Amazon Web Services cloud storage, according to the company. Plaud said it shut down that access, notified law enforcement and hired independent cybersecurity experts. It also said it is cooperating with authorities.",
+      "In a statement cited by The Verge, Plaud said its devices remain secure and its global operations have continued without disruption. The company added that its independent cybersecurity experts confirmed that the unauthorised access to its AWS cloud storage had been remediated.",
+      "Plaud plans to contact affected customers directly and try to tell them which specific files may have been accessed. It expects to provide that information within the Plaud application in the near future. Affected customers will also receive an additional 90 days of Plaud’s services free of charge.",
+      "That notification process addresses people who own or use Plaud accounts. It does not necessarily reach everyone whose voice appears in a recording. Meetings, interviews and personal conversations can include several participants, some of whom may not know that a device was recording or where the resulting files were uploaded.",
+      "The distinction between a recording and its processed versions matters for understanding the exposure. A transcript makes the content of a conversation searchable and easy to read, while an AI summary condenses its main points. Access to any of these records can reveal information that participants intended to keep within the original conversation.",
+      "Several questions remain unanswered, according to The Verge. These include the total number of affected customers and files, how long the intruder had access before detection, and whether the accessed information was subsequently used or shared. The company did not answer those questions when the publication contacted it.",
+      "For organisations that allow employees to use AI note-taking tools, the incident is a reminder to review which conversations may be recorded, who must be informed beforehand, and how long recordings and transcripts are retained. Confidential business discussions, customer information and personal data warrant particular care.",
+      "Individual users can review the cloud storage and retention settings of their recording tools and delete files they no longer need. Customers of Plaud should watch for direct communication from the company about any specific files. These are general precautions; the full scope of this incident will remain unclear until Plaud provides more detailed information."
+    ],
+    "tags": [
+      "AI Security",
+      "Privacy",
+      "Data Breach",
+      "AI Devices"
+    ],
+    "sourceName": "The Verge",
+    "sourceUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "image": "assets/images/plaud-ai-recorder-data-breach-recordings-transcripts.jpg",
+    "imageAlt": "Digital microphones used for recording audio",
+    "imageCredit": "Photo: NumEric-D · CC BY-SA 4.0, via Wikimedia Commons (File:2023.09-Location-micros-numeriques-Neumann.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T12:16:33+05:30",
+    "verifiedAt": "2027-01-02T12:16:33+05:30"
+  },
+  {
     "slug": "india-government-details-deep-tech-ai-startup-support-2027",
     "title": "Centre Outlines Funding and Support for Deep-Tech Startups, From AI Models to Chip Design",
     "summary": "The Ministry of Electronics and Information Technology has told the Lok Sabha how central programmes support Indian deep-tech startups. The measures include funding for 20 indigenous foundation-model developers and chip-design tools for 110 companies.",
@@ -35,7 +246,7 @@
     "categoryLabel": "AI & Tech",
     "date": "02 Jan 2027",
     "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
-    "featured": true,
+    "featured": false,
     "readTime": "3 min read",
     "publishedIso": "2027-01-02T06:23:25+05:30",
     "verifiedAt": "2027-01-02T06:23:25+05:30"

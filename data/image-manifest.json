@@ -272,6 +272,27 @@
       }
     ]
   },
+  "assets/images/ai-watchdogs-india-volunteers-audit-government-records.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/ai-watchdogs-india-volunteers-audit-government-records-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/ai-watchdogs-india-volunteers-audit-government-records-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/ai-watchdogs-india-volunteers-audit-government-records-1200w.webp"
+      }
+    ]
+  },
   "assets/images/akira-santillan-accepts-record-seven-year-doping-ban-itia.jpg": {
     "width": 1280,
     "height": 720,
@@ -1616,6 +1637,27 @@
       }
     ]
   },
+  "assets/images/iit-kharagpur-tops-iirf-ai-institutions-rankings-2026.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/iit-kharagpur-tops-iirf-ai-institutions-rankings-2026-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/iit-kharagpur-tops-iirf-ai-institutions-rankings-2026-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/iit-kharagpur-tops-iirf-ai-institutions-rankings-2026-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-ai-data-centre-boom-crossroads-states-power-water-jobs-costs.jpg": {
     "width": 1280,
     "height": 720,
@@ -1802,6 +1844,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/india-data-centre-capacity-1800-mw-power-demand-26-gw-2032-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-data-centres-ai-cooling-power-water-challenge.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-data-centres-ai-cooling-power-water-challenge-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-data-centres-ai-cooling-power-water-challenge-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-data-centres-ai-cooling-power-water-challenge-1200w.webp"
       }
     ]
   },
@@ -2369,6 +2432,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/indian-it-firms-government-contracts-growth-engine-ai-modernisation-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/indian-startup-funding-slows-unmannd-new-year-week-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/indian-startup-funding-slows-unmannd-new-year-week-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/indian-startup-funding-slows-unmannd-new-year-week-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/indian-startup-funding-slows-unmannd-new-year-week-2027-1200w.webp"
       }
     ]
   },
@@ -3965,6 +4049,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/patriots-tommy-devito-beat-chiefs-23-20-last-second-touchdown-arrowhead-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/plaud-ai-recorder-data-breach-recordings-transcripts.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/plaud-ai-recorder-data-breach-recordings-transcripts-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/plaud-ai-recorder-data-breach-recordings-transcripts-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/plaud-ai-recorder-data-breach-recordings-transcripts-1200w.webp"
       }
     ]
   },

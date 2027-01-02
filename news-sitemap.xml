@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pulsebriefdaily.com/articles/ai-watchdogs-india-volunteers-audit-government-records/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:16:33+05:30</news:publication_date>
+      <news:title>AI Watchdogs India Lets Volunteers Use AI Agents to Scrutinise Government Records</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/iit-kharagpur-tops-iirf-ai-institutions-rankings-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:16:33+05:30</news:publication_date>
+      <news:title>IIT Kharagpur Tops IIRF AI Institutions Rankings 2026, Ahead of Dayananda Sagar University and BITS Pilani</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/india-data-centres-ai-cooling-power-water-challenge/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:16:33+05:30</news:publication_date>
+      <news:title>India’s Data Centre Expansion Faces AI Cooling Challenge as Power and Water Demands Rise</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/indian-startup-funding-slows-unmannd-new-year-week-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:16:33+05:30</news:publication_date>
+      <news:title>Indian Startups Raised About $12.1 Million in New Year Week as UNMANND Led Five Deals</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pulsebriefdaily.com/articles/plaud-ai-recorder-data-breach-recordings-transcripts/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PulseBrief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:16:33+05:30</news:publication_date>
+      <news:title>Plaud Says Unauthorised Actor Accessed Some Users’ AI Recorder Data, Including Transcripts and Summaries</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pulsebriefdaily.com/articles/india-government-details-deep-tech-ai-startup-support-2027/</loc>
     <news:news>
       <news:publication>
