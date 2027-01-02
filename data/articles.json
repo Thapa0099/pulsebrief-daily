@@ -1,5 +1,210 @@
 [
   {
+    "slug": "india-government-details-deep-tech-ai-startup-support-2027",
+    "title": "Centre Outlines Funding and Support for Deep-Tech Startups, From AI Models to Chip Design",
+    "summary": "The Ministry of Electronics and Information Technology has told the Lok Sabha how central programmes support Indian deep-tech startups. The measures include funding for 20 indigenous foundation-model developers and chip-design tools for 110 companies.",
+    "keyTakeaways": [
+      "MeitY has sanctioned ₹2,307.64 crore for foundation-model development, supporting 20 startups under the IndiaAI Mission.",
+      "The Design Linked Incentive Scheme has given 110 fabless chip-design startups and MSMEs access to advanced design tools.",
+      "A dedicated deep-tech category allows eligible startups to remain recognised for up to 20 years, with annual turnover of up to ₹300 crore."
+    ],
+    "body": [
+      "The central government has set out the funding and technical support it provides to startups working on artificial intelligence, semiconductors and other deep technologies, in a written reply to the Lok Sabha on 30 December 2026.",
+      "The information, submitted by Union Minister of State for Electronics and Information Technology Jitin Prasada and published by the Press Information Bureau, lists several programmes administered by the Ministry of Electronics and Information Technology (MeitY) and other departments. It describes existing schemes and their allocations rather than announcing a new fund.",
+      "At the centre of the AI effort is the IndiaAI Mission, approved with an outlay of ₹10,371.92 crore over five years. Its startup financing pillar has ₹1,942.5 crore to accelerate deep-tech AI startups. Separately, ₹2,307.64 crore has been sanctioned to develop indigenous foundation models, including multilingual large and small language models. Twenty startups are receiving support for that work.",
+      "In semiconductors, the Design Linked Incentive Scheme under the Semicon India Programme has an outlay of ₹1,000 crore. It has supported 110 fabless chip-design startups and micro, small and medium enterprises with access to advanced tools for designing chips and systems-on-chip. Fabless companies design semiconductors and rely on other firms to manufacture them.",
+      "MeitY also described ADAMYA, a programme connecting deep-tech startups with academia and industry. With ₹95 crore over five years, it is intended to support 20 IT and electronics projects through public-private co-funding. The ₹490 crore GENESIS scheme, focused on startups in tier-II and tier-III cities, includes support for 25 deep-tech startups, with funding of up to ₹1 crore each.",
+      "The Department for Promotion of Industry and Internal Trade has created a separate deep-tech startup category through a notification dated 4 February 2026. Such companies can be up to 20 years old from incorporation or registration and have annual turnover of up to ₹300 crore. The government said the wider limits recognise the longer development periods and high capital requirements of these businesses.",
+      "Other sources of capital include the ₹10,000 crore Startup India Fund of Funds 2.0. Rather than investing directly in each startup, it provides capital to SEBI-registered alternative investment funds, including funds focused on deep tech, which then invest in companies. The National Quantum Mission, with ₹6,003.65 crore over eight years, also provides for financial assistance and research support for quantum startups.",
+      "The reply additionally names seed funding, credit guarantees, incubators and technology commercialisation programmes among the wider network available to founders. It does not, however, give application deadlines or a single consolidated figure for money already disbursed across all of these schemes.",
+      "For founders, the list shows that support is divided by technology and stage of development. A team building a language model, a chip designer and a quantum research company would look to different programmes. Some schemes supply grants or equity funding, while others reduce costs by providing specialised tools, incubation or access to investors.",
+      "Tracking how many supported projects reach commercial use would help show the effect of this spending. The figures released so far mainly measure allocations and participation, such as the number of companies receiving model-development support or access to chip-design tools."
+    ],
+    "tags": [
+      "AI in India",
+      "MeitY",
+      "Deep Tech",
+      "Startup Funding"
+    ],
+    "sourceName": "Press Information Bureau",
+    "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357696",
+    "image": "assets/images/india-government-details-deep-tech-ai-startup-support-2027.jpg",
+    "imageAlt": "Night view of campus buildings at IIT Bombay, a centre for technical education and research",
+    "imageCredit": "Photo: Rajan 6365 · CC BY 4.0, via Wikimedia Commons (File:Night view of campus buildings at IIT Bombay.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": true,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T06:23:25+05:30",
+    "verifiedAt": "2027-01-02T06:23:25+05:30"
+  },
+  {
+    "slug": "parliamentary-panel-seeks-comprehensive-law-women-online-safety",
+    "title": "Parliamentary Panel Gives Home Ministry Three Months to Respond on Women’s Online Safety Law",
+    "summary": "A parliamentary committee wants the government to examine a comprehensive law against cybercrime affecting women and children. It has criticised the Home Ministry for merely forwarding its earlier recommendation to the IT ministry.",
+    "keyTakeaways": [
+      "The Committee on Empowerment of Women wants the Home Ministry to assess existing laws with MeitY and the Law Ministry.",
+      "The committee said offences such as stalking, deepfakes and online harassment are covered by several separate laws, causing gaps and delays.",
+      "It requested a substantive response within three months; no new law has been introduced through this recommendation."
+    ],
+    "body": [
+      "A parliamentary committee has asked the central government to consider a comprehensive law to protect women online and to give a substantive response within three months, The Hindu reported on 1 January 2027.",
+      "The Committee on Empowerment of Women repeated the recommendation in its action taken report on cybercrimes and the cyber safety of women, presented to Parliament on 29 December 2026. The committee, chaired by D. Purandeswari, had made its original recommendations in a report submitted in March 2026.",
+      "The latest report expressed concern over the Ministry of Home Affairs’ brief reply, which said the recommendation had been forwarded to the Ministry of Electronics and Information Technology (MeitY). The committee said that response did not indicate any substantive examination or a considered position on the legislative issue.",
+      "Cybercrimes affecting women and children are currently addressed through several statutes. These include the Information Technology Act, 2000, the Bharatiya Nyaya Sanhita, 2023, the Protection of Children from Sexual Offences Act, 2012, and the Indecent Representation of Women (Prohibition) Act, 1986. The Information Technology Rules, 2021, supplement those laws.",
+      "Taken together, these provisions cover identity theft, voyeurism, stalking, defamation, deepfakes, online harassment and child sexual abuse material. The committee observed that dividing responsibility among different laws often leads to overlapping mandates, uncertain interpretation, uneven enforcement and procedural delays.",
+      "The committee wants the government to examine whether existing laws are adequate and whether a comprehensive, gender-sensitive cybercrime law is feasible. It said any such law should contain clear provisions on the accountability of online intermediaries and adequate mechanisms to support victims.",
+      "It also stressed that the review should extend beyond the administration of the Information Technology Act. The proposed examination would cover fragmented and overlapping provisions, enforcement gaps and emerging forms of cybercrime. The committee envisaged that a comprehensive law would complement existing statutes.",
+      "Under its latest demand, the Home Ministry should carry out the assessment in consultation with MeitY, the Ministry of Law and Justice and other concerned ministries. The committee also wants MeitY to provide its specific views, details of consultations undertaken or proposed, the legislative gaps identified, the proposed course of action and a definite timeline for completing the exercise.",
+      "The concern about deepfakes connects the parliamentary recommendation to the spread of generative AI tools, which can be used to create or alter images and video. Detecting and removing harmful synthetic content, identifying those responsible and helping the affected person can involve both platform operators and law-enforcement agencies. A review spanning several ministries would allow the government to consider those responsibilities together.",
+      "The recommendation does not itself change the obligations of internet platforms or the rights available to complainants. The existing laws remain in place. The committee’s emphasis on victim support adds a user-focused element to the proposal, which concerns not only how platforms respond but also the assistance available to people after an incident. What to watch next is whether the ministries conduct the requested joint assessment and disclose a timeline, and whether that process eventually leads to amendments or a draft bill."
+    ],
+    "tags": [
+      "AI Policy",
+      "Online Safety",
+      "Deepfakes",
+      "Parliament"
+    ],
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/parliamentary-committee-asks-govt-to-consider-new-law-for-womens-online-safety/article71880369.ece",
+    "image": "assets/images/parliamentary-panel-seeks-comprehensive-law-women-online-safety.jpg",
+    "imageAlt": "Side view of the new and old Parliament buildings in New Delhi",
+    "imageCredit": "Photo: HCP Architecture & Urbanism · CC0, via Wikimedia Commons (File:Side view of the New & Old Parliament.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T06:23:25+05:30",
+    "verifiedAt": "2027-01-02T06:23:25+05:30"
+  },
+  {
+    "slug": "india-tech-hiring-ai-demand-december-2026-outlook-2027",
+    "title": "India’s Active Tech Job Openings Rise 29% in December as AI Skills Drive Demand",
+    "summary": "India’s technology sector had an estimated 1,34,000 active job openings in December 2026, according to Xpheno data. Hiring experts expect technology recruitment to grow 15% in 2027, although much of the current demand is for replacing existing employees.",
+    "keyTakeaways": [
+      "Xpheno estimated 1,34,000 active tech openings in December, up 3% from November and 29% from a year earlier.",
+      "IT services accounted for 77,000 openings, while global capability centres accounted for 20,000.",
+      "Neeti Sharma of TeamLease Digital said nearly two-thirds of current openings are replacement hires."
+    ],
+    "body": [
+      "India’s technology hiring market ended 2026 with more active openings than a year earlier, led by demand for artificial intelligence, cloud computing, cybersecurity and data engineering skills. The Hindu BusinessLine reported on 30 December 2026 that technology hiring is projected to grow by 15% in 2027, with global capability centres leading the increase.",
+      "According to Xpheno’s India’s Tech Sector Active Talent Demand Report, cited by the newspaper, the market had an outlook of 1,34,000 active openings in December. That was 3% higher than in November and 29% higher than in December 2025.",
+      "IT services remained the largest source of vacancies, with 77,000 openings, an increase of 88% year on year. Global capability centres, or GCCs, which multinational companies operate for their own technology and business functions, recorded 20,000 openings, up 33%. Software product companies had 13,000, down 43% from a year earlier, and funded technology startups had 12,000, down 20%.",
+      "Consulting firms’ technology functions and technology roles outside the technology industry each accounted for 6,000 openings. The figures suggest that the recovery is uneven: overall growth has been accompanied by a decline at product companies and startups compared with the previous year.",
+      "Sanketh Chengappa, director of professional staffing and business head at Adecco India, described the December increase as an early sign of a sustained recovery rather than only a seasonal rise. He estimated that the talent deficit in AI and generative AI was between 45% and 50%.",
+      "Chengappa said professionals with specialised AI skills command a compensation premium of 20% to 35%. For niche roles such as AI architects, large language model engineers and AI product professionals, the premium can reach 40% to 60%. Nearly 65% of new GCC positions require AI capabilities, according to the report.",
+      "Fresher hiring for AI and machine learning roles in IT services grew 19% year on year, compared with 1% growth in overall fresher hiring. That difference points to a preference for applicants who can apply AI tools and help deploy systems, even at the beginning of their careers.",
+      "Employers nevertheless remain selective. Neeti Sharma, chief executive of TeamLease Digital, said nearly two-thirds of current openings are replacement hires and one-third are for expansion. She said India’s five largest IT services companies added 16,055 employees in the first half of FY27, compared with 3,097 in the same period a year earlier, with hiring focused on AI, cloud and data capabilities.",
+      "Varun Sachdeva, chief executive for India at NLB Services, expects positive momentum to continue through the first half of 2027. He also said that a revival among software product companies and funded startups would indicate that the recovery is spreading beyond IT services and GCCs.",
+      "For job seekers, the data favours a combination of software engineering, business knowledge and experience putting AI applications into use. Overall IT services hiring itself is expected to grow by only 5% to 7%, as those companies balance building new capabilities with productivity and utilisation priorities. The next indicators will be whether companies begin creating more entirely new positions and whether product companies and startups reverse their year-on-year declines."
+    ],
+    "tags": [
+      "AI Careers",
+      "Tech Hiring",
+      "India",
+      "GCC"
+    ],
+    "sourceName": "The Hindu BusinessLine",
+    "sourceUrl": "https://www.thehindubusinessline.com/info-tech/indias-tech-hiring-outlook-brightens-2027-growth-pegged-at-15/article71873173.ece",
+    "image": "assets/images/india-tech-hiring-ai-demand-december-2026-outlook-2027.jpg",
+    "imageAlt": "International Tech Park Bangalore office buildings in Whitefield, Bengaluru",
+    "imageCredit": "Photo: PageImp · CC BY-SA 4.0, via Wikimedia Commons (File:ITPL-Whitefield-Bangalore1.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T06:23:25+05:30",
+    "verifiedAt": "2027-01-02T06:23:25+05:30"
+  },
+  {
+    "slug": "river-ai-releases-river-1-base-open-weight-model",
+    "title": "River AI Releases River-1-Base, a 2.66-Trillion-Parameter Open-Weight AI Model",
+    "summary": "River AI has released the weights of River-1-Base, a large foundation model that uses only a small fraction of its parameters for each token. The company says a four-person team built the model in about 60 days.",
+    "keyTakeaways": [
+      "River-1-Base has 2.66 trillion parameters and activates 52.8 billion parameters per token.",
+      "The model supports a native context window of one million tokens and was pretrained on 15.42 trillion tokens.",
+      "The weights are available on Hugging Face under a permissive licence that requires downstream models to retain “River” in their name."
+    ],
+    "body": [
+      "River AI on 31 December 2026 released River-1-Base, an open-weight foundation model with 2.66 trillion parameters. The US company has made the complete weights available on Hugging Face for developers and organisations that want to adapt the model to their own needs.",
+      "Although the model is extremely large, it does not use every parameter for every piece of text. It activates 52.8 billion parameters per token, a ratio River describes as roughly 50-fold sparsity. Each transformer layer can route information to 1,536 specialised components, known as experts, while using 16 of them for a given token, alongside shared experts.",
+      "This design is intended to increase the model’s capacity without a corresponding increase in the computation required for each token. River says previous public open-weight mixture-of-experts models generally operated at lower levels of sparsity, because increasing sparsity can make graphics processors less efficient and increase communication between them.",
+      "The company says a team of four built River-1-Base in about 60 days using NVIDIA GB300 GPUs. It was pretrained on 15.42 trillion tokens, and the training run consumed roughly 1.38 million GB300 GPU-hours. River reports that the process sustained about 57% model floating-point utilisation, a measure of how effectively training uses the available computing capacity.",
+      "River-1-Base supports a native context window of one million tokens. A context window determines how much input a model can consider at once, such as a large collection of documents or a software project with many files. To manage the cost of long inputs, most layers use local attention, while 16 layers use global attention across the full context.",
+      "The company claims that its model outperforms base and post-trained models built with two to ten times more pretraining compute. Its published comparisons use a private evaluation set containing code, scientific papers and other material. These performance claims come from River’s own testing.",
+      "The release uses a permissive licence whose stated condition is that downstream models keep “River” in their name. River says its broader goal is to let organisations fully own the models they use and improve those models themselves. It is also inviting teams to collaborate on post-training using their own data and tools.",
+      "The distinction between a base model and a finished assistant matters for potential users. A base model provides general language and coding capabilities learned during pretraining, and developers typically carry out further training to make it follow instructions or perform a particular task reliably. River-1-Base is therefore aimed primarily at developers and research teams rather than presented as a ready-made consumer chatbot.",
+      "Open weights also do not remove the hardware requirements of running a model of this size. Activating a fraction of the parameters reduces computation, but storing a model with trillions of parameters still requires substantial memory and infrastructure. Smaller organisations may therefore encounter the technology through services or adapted versions rather than by hosting the complete model themselves.",
+      "Independent evaluations on coding, reasoning and long-context tasks will help establish how the released model compares with competing systems outside the company’s own tests. The versions that other teams build from it will show whether its efficiency claims translate into practical products."
+    ],
+    "tags": [
+      "River AI",
+      "Open-Weight AI",
+      "AI Models",
+      "AI Launch"
+    ],
+    "sourceName": "River AI",
+    "sourceUrl": "https://river.ai/river-1-base",
+    "image": "assets/images/river-ai-releases-river-1-base-open-weight-model.jpg",
+    "imageAlt": "Server equipment inside the CERN data centre",
+    "imageCredit": "Photo: Hugovanmeijeren · CC BY-SA 3.0, via Wikimedia Commons (File:Cern datacenter.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T06:23:25+05:30",
+    "verifiedAt": "2027-01-02T06:23:25+05:30"
+  },
+  {
+    "slug": "grok-5-beta-launch-coding-engineering-knowledge-work",
+    "title": "Grok 5 Enters Beta With Focus on Coding, Engineering and Knowledge Work",
+    "summary": "SpaceX Super Intelligence has launched Grok 5 in beta and opened applications for users who want to test it. API access is offered at half price during the beta period.",
+    "keyTakeaways": [
+      "Grok 5 is designed for coding, engineering, mathematics, science and professional knowledge work.",
+      "On the Artificial Analysis index published by the company, Grok 5 Beta scores 60, compared with 34 for Grok 4.7.",
+      "Standard API pricing is $2 per million input tokens and $6 per million output tokens, with a 50% discount during the beta."
+    ],
+    "body": [
+      "SpaceX Super Intelligence has launched a beta version of Grok 5, describing it as a model for coding, engineering and knowledge work. Users can apply to join the beta, and enterprise customers are being asked to contact their account teams about access.",
+      "The launch announcement says the model is intended for difficult problems in engineering, mathematics and science, including chip design, flight software and vehicle simulation. The company also says it has trained the model to refuse requests involving serious harm while still assisting with legitimate work in areas such as cybersecurity and machine learning.",
+      "In benchmark figures published with the announcement, Grok 5 Beta scored 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7. In the same table, Claude Opus 5.6 scored 65 and GPT-6.3 Astra scored 61. On CodeBench 4.1, Grok 5 Beta recorded 67.5%, compared with 48.6% for its predecessor and 67.7% for GPT-6.3 Astra.",
+      "The company highlighted stronger results on its own engineering evaluations. It reported a score of 85.3% on TeslaBench, which tests whether a model can work on embedded vehicle and Optimus software within a large production codebase. It also said Grok 5 performed best among the models it tested on guidance, navigation and control problems encountered by SpaceX engineers.",
+      "Several demonstrations involved coordinating many software agents. In one, the company said Grok 5 rebuilt more than 45,000 Manhattan buildings using photographs, lidar and city data, running 29,000 agents in a single session. Another demonstration created a browser-based simulation of San Francisco for a racing game using more than 350 agents.",
+      "The announcement also describes early results from using Grok 5 within the company’s assistant product. It says the model was about 25% to 40% faster per turn, and that the first response after a user message arrived about 60% faster. User satisfaction was described as comparable to other frontier models.",
+      "For developers, the listed API price is $2 per million input tokens, $6 per million output tokens and $0.20 per million cached tokens. During the beta, API pricing is discounted by 50% and usage limits are substantially higher. A context option of one million tokens will cost three times the standard price after the beta ends.",
+      "The company says changes to its serving infrastructure allow it to deliver five times more tokens per GPU than with Grok 4.7. The system also retains and reuses previously processed context, which can reduce repeated work during long sessions in which an AI agent performs multiple steps.",
+      "Before releasing the beta, the company conducted safety testing covering biological risk, cybersecurity, child safety and self-harm, with independent external evaluators involved in some high-risk areas. It plans to publish more details in an upcoming Grok 5 model card.",
+      "Many of the most striking demonstrations and engineering results were selected and reported by the company itself. Because the release remains a beta with application-based access, broader testing by developers will be needed to judge its reliability on ordinary coding and business tasks. The end of the beta will also reveal how customers respond to the full pricing, particularly for applications that process very long inputs."
+    ],
+    "tags": [
+      "Grok",
+      "AI Models",
+      "AI Coding",
+      "AI Launch"
+    ],
+    "sourceName": "SpaceX Super Intelligence",
+    "sourceUrl": "https://spacexsi.com/news/grok-5",
+    "image": "assets/images/grok-5-beta-launch-coding-engineering-knowledge-work.jpg",
+    "imageAlt": "A software programmer writing code on a computer",
+    "imageCredit": "Photo: Joonspoon · CC BY-SA 4.0, via Wikimedia Commons (File:Programmer writing code with Unit Tests.jpg)",
+    "category": "ai",
+    "categoryLabel": "AI & Tech",
+    "date": "02 Jan 2027",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
+    "featured": false,
+    "readTime": "3 min read",
+    "publishedIso": "2027-01-02T06:23:25+05:30",
+    "verifiedAt": "2027-01-02T06:23:25+05:30"
+  },
+  {
     "slug": "andhra-pradesh-ai-living-labs-shared-compute-data-skills",
     "title": "Andhra Pradesh Launches AI Living Labs to Share Computing Power, Data and AI Skills",
     "summary": "Andhra Pradesh has launched AI Living Labs, a state-led platform that brings together GPU computing, government data, AI models and training. Several features are available, while others are still listed as coming soon.",
@@ -35,7 +240,7 @@
     "categoryLabel": "AI & Tech",
     "date": "02 Jan 2027",
     "verifiedLabel": "Verified on 02 Jan 2027 (IST)",
-    "featured": true,
+    "featured": false,
     "readTime": "3 min read",
     "publishedIso": "2027-01-02T00:25:29+05:30",
     "verifiedAt": "2027-01-02T00:25:29+05:30"

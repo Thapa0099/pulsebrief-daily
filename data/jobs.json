@@ -3,6 +3,1240 @@
     "sector": "govt",
     "country": "IN",
     "official": true,
+    "slug": "incois-hyderabad-administrative-officer-project-scientist-recruitment-2027",
+    "title": "INCOIS Hyderabad Administrative Officer and Project Scientist-I Recruitment 2027 - 2 Posts",
+    "company": "Indian National Centre for Ocean Information Services (INCOIS)",
+    "category": "All India Govt Jobs",
+    "advtNo": "INCOIS/RMT/01/2027",
+    "location": "Hyderabad, Telangana",
+    "state": "Telangana",
+    "vacancies": "2",
+    "qualification": "Master’s degree and 8 years of relevant experience for Administrative Officer; Bachelor’s degree in Computer Science/IT engineering or technology or Master’s degree in Computer Science/Application with first class for Project Scientist-I",
+    "shortQualification": "a Master’s degree with 8 years of relevant experience, or a computer science or IT degree, depending on the post",
+    "type": "CONTRACTOR",
+    "applyMode": "Online",
+    "lastDate": "01 February 2027",
+    "orgSite": "https://www.incois.gov.in/",
+    "applyUrl": "https://vacancies.incois.gov.in/",
+    "summary": "INCOIS invites online applications from Indian nationals for one Administrative Officer and one Project Scientist-I on contract in Hyderabad. Applications close on 1 February 2027.",
+    "about": [
+      "INCOIS, an autonomous body under the Ministry of Earth Sciences, has issued advertisement INCOIS/RMT/01/2027 for two contractual posts.",
+      "The Administrative Officer will handle public financial management, payments, procurement and administration. The Project Scientist-I will work on numerical models in a high-performance computing environment, workflow automation and data analysis. Selected candidates may serve anywhere in India and work shift duties."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Administrative Officer (Post Code 01)",
+          "1",
+          "Hyderabad"
+        ],
+        [
+          "Project Scientist-I (Post Code 02)",
+          "1",
+          "Hyderabad"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Applicants must be Indian nationals. Qualifications and experience are assessed as on the last date of application.",
+      "Administrative Officer: Master’s degree from a recognised university and at least 8 years of experience in Finance, Accounts, Budget, Audit or related areas in Central Government departments, autonomous bodies, PSUs, universities, research institutions or similar organisations. The candidate needs hands-on government accounting experience and knowledge of PFMS, GFR 2017 and procurement through GeM.",
+      "Administrative Officer: Preference is given to professional qualifications in Commerce, Finance, Accounting, Business Administration, Public Administration or equivalent disciplines.",
+      "Project Scientist-I: Bachelor’s degree in Engineering/Technology in Computer Science or IT, or Master’s degree in Computer Science/Application, with first class (60% or above) from a recognised university. Experience with Python, C, Pandas and data visualisation is desirable."
+    ],
+    "ageLimit": [
+      "Administrative Officer: 40 years as on the last date of application.",
+      "Project Scientist-I: 35 years as on the last date of application."
+    ],
+    "payAndTenure": [
+      "Both posts: ₹56,000 consolidated remuneration, plus HRA.",
+      "Initial contract of one year; no right to regular or permanent employment."
+    ],
+    "selectionProcess": [
+      "Screening of applications by a Screening Committee",
+      "Interview of shortlisted candidates at INCOIS, Hyderabad",
+      "Verification of original documents"
+    ],
+    "howToApply": [
+      "Complete the online application at https://vacancies.incois.gov.in/ by 1 February 2027.",
+      "Upload educational, date of birth, experience and NOC certificates, as applicable, in PDF format. Upload photograph and signature in JPG format.",
+      "Do not send hard copies by post or email; carry the documents if called for interview.",
+      "Government, PSU and autonomous-body employees must produce an NOC specific to this advertisement at the interview."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Last Date to Apply",
+          "01 February 2027"
+        ],
+        [
+          "Interview",
+          "To be communicated to shortlisted candidates"
+        ]
+      ]
+    },
+    "lastDateIso": "2027-02-01",
+    "validThroughIso": "2027-02-01T23:59:00+05:30",
+    "jobCategory": "All India Govt Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://vacancies.incois.gov.in/jobs/incois0127/docs/incois0127.pdf"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "Official application link",
+        "url": "https://vacancies.incois.gov.in/"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Indian National Centre for Ocean Information Services (INCOIS)",
+        "url": "https://www.incois.gov.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T06:23:25+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "csir-cecri-karaikudi-research-associate-project-associate-assistant-recruitment-2027",
+    "title": "CSIR-CECRI Karaikudi Research Associate, Project Associate and Project Assistant Recruitment 2027 - 6 Posts",
+    "company": "CSIR-Central Electrochemical Research Institute (CSIR-CECRI)",
+    "category": "Engineering Jobs",
+    "advtNo": "PS – 01/2027",
+    "location": "Karaikudi and Mandapam, Tamil Nadu",
+    "state": "Tamil Nadu",
+    "vacancies": "6",
+    "qualification": "Ph.D., M.Sc. or engineering diploma, depending on the project post",
+    "shortQualification": "a Ph.D., an M.Sc. or an engineering diploma, depending on the post",
+    "type": "TEMPORARY",
+    "applyMode": "Walk-in",
+    "lastDate": "13 January 2027",
+    "orgSite": "https://www.cecri.res.in/",
+    "summary": "CSIR-CECRI will hold a walk-in interview on 13 January 2027 in Karaikudi for six temporary research and project positions. One of the positions is based at its Mandapam unit.",
+    "about": [
+      "Notification PS – 01/2027, dated 1 January 2027, covers project work in electrocatalysis, marine biology, physics and nanoscience, and electrolyser development.",
+      "CSIR-CECRI says the number of positions is indicative and may increase or decrease depending on requirements."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Project",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Research Associate-I",
+          "GAP-11/2026",
+          "1",
+          "Karaikudi"
+        ],
+        [
+          "Project Associate-I",
+          "HCP0024",
+          "1",
+          "CECRI Mandapam Unit"
+        ],
+        [
+          "Project Associate-I",
+          "FBR060401",
+          "1",
+          "Karaikudi"
+        ],
+        [
+          "Project Associate-I",
+          "HCP002502",
+          "1",
+          "Karaikudi"
+        ],
+        [
+          "Project Assistant-II",
+          "GAP-14/2026",
+          "2",
+          "Karaikudi"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Research Associate-I: Ph.D. in Chemistry or Materials Science. Desirable experience includes electrocatalyst synthesis, characterisation and water-splitting applications.",
+      "Project Associate-I (HCP0024): M.Sc. in Marine Biology, Biochemistry, Marine Science (Biology specialisation) or Marine Biotechnology.",
+      "Project Associate-I (FBR060401): M.Sc. in Chemistry or Physics.",
+      "Project Associate-I (HCP002502): M.Sc. in Physics or Nanoscience and Technology.",
+      "Project Assistant-II: Diploma in Mechanical or Chemical Engineering.",
+      "Final semester or final year students awaiting results are not eligible. Candidates who have completed six years as CSIR project staff are not eligible."
+    ],
+    "ageLimit": [
+      "Maximum 35 years on the date of interview.",
+      "Relaxation of 5 years for SC/ST/PwBD/Women candidates and 3 years for OBC candidates, or as per Government of India instructions."
+    ],
+    "payAndTenure": [
+      "Research Associate-I: ₹58,000 per month plus HRA, as per DST guidelines.",
+      "Project Associate-I (HCP0024 and FBR060401): ₹25,000 per month plus HRA.",
+      "Project Associate-I (HCP002502): ₹31,000 per month plus HRA for candidates qualified in the specified national examinations, such as CSIR-UGC/ICAR/ICMR NET or GATE; ₹25,000 per month plus HRA for others.",
+      "Project Assistant-II: ₹20,000 per month plus HRA.",
+      "Temporary engagement tied to the project. Institute accommodation may be provided if available, or HRA paid as applicable."
+    ],
+    "selectionProcess": [
+      "Shortlisting if a large number of candidates attend",
+      "Offline walk-in interview",
+      "Verification of certificates"
+    ],
+    "howToApply": [
+      "Download the application form from https://www.cecri.res.in/cecri/Opportunities.aspx.",
+      "Attend the walk-in interview at CSIR-CECRI, Karaikudi on 13 January 2027. Report at 8:30 AM; entry closes after 9:30 AM.",
+      "Bring the filled application, originals and one set of photocopies of qualification, age, caste (if applicable) and experience certificates, and a recent passport-size photograph.",
+      "Current CSIR project personnel must submit an NOC. No travel or daily allowance is paid."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "01 January 2027"
+        ],
+        [
+          "Walk-in Interview",
+          "13 January 2027, reporting at 8:30 AM"
+        ]
+      ]
+    },
+    "lastDateIso": "2027-01-13",
+    "validThroughIso": "2027-01-13T23:59:00+05:30",
+    "jobCategory": "Engineering Jobs",
+    "typeLabel": "Temporary",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://cecri.res.in/portals/0/careers/PS-01-2027_AdvtCopy.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://cecri.res.in/portals/0/careers/PS-01-2027_AdvtCopy.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "CSIR-Central Electrochemical Research Institute (CSIR-CECRI)",
+        "url": "https://www.cecri.res.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T06:23:25+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "nit-calicut-registrar-deputation-recruitment-2027",
+    "title": "NIT Calicut Registrar on Deputation Recruitment 2027 - 1 Post",
+    "company": "National Institute of Technology Calicut",
+    "category": "All India Govt Jobs",
+    "advtNo": "NITC/NT/2027/01",
+    "location": "Kozhikode, Kerala",
+    "state": "Kerala",
+    "vacancies": "1",
+    "qualification": "Master’s degree with at least 55% marks and qualifying service or administrative experience as an officer of an eligible organisation",
+    "shortQualification": "a Master’s degree and the prescribed service or administrative experience",
+    "type": "CONTRACTOR",
+    "typeLabel": "Deputation / Short-Term Contract",
+    "applyMode": "Online",
+    "lastDate": "28 February 2027",
+    "orgSite": "https://nitc.ac.in/",
+    "applyUrl": "https://staff-recruit.nitc.ac.in/",
+    "summary": "NIT Calicut invites online applications from Indian nationals for one unreserved Registrar post, to be filled on deputation including short-term contract. The deadline is 28 February 2027.",
+    "about": [
+      "NIT Calicut published advertisement NITC/NT/2027/01 on 1 January 2027.",
+      "The appointment begins with a one-year term, extendable for a further four years subject to performance review and approval by the Board of Governors."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Registrar (Group A, Unreserved)",
+          "1",
+          "Kozhikode, Kerala"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Applicants must be Indian nationals and officers under Central/State Governments, universities, recognised research institutes, institutes of national importance, government laboratories or PSUs.",
+      "Master’s degree with at least 55% marks or equivalent grade B on the UGC 7-point scale from a recognised university or institute.",
+      "Must hold an analogous regular post in the parent organisation; or have at least 15 years as Assistant Professor at Pay Level 11 or above, or 8 years of service at Pay Level 12 or above including the specified educational administration experience; or have comparable experience in a research establishment or higher education institution; or have 15 years of administrative experience, including 8 years as Deputy Registrar or equivalent at Pay Level 12 or above.",
+      "A qualification in Management, Engineering or Law is desirable. Qualifications, experience and age are determined on the closing date."
+    ],
+    "ageLimit": [
+      "Age limit: 58 years.",
+      "The appointment ends after 5 years or on attaining 62 years, whichever is earlier."
+    ],
+    "payAndTenure": [
+      "Pay Level 14 (₹1,44,200 – ₹2,18,200) as per 7th CPC.",
+      "Deputation including short-term contract for 5 years or until age 62, whichever is earlier."
+    ],
+    "selectionProcess": [
+      "Scrutiny and shortlisting",
+      "Written test for shortlisted candidates",
+      "Personal interview for a maximum of 10 candidates",
+      "Document verification and medical fitness"
+    ],
+    "applicationFee": [
+      "UR / OBC-NCL: ₹2,000",
+      "EWS / SC / ST / Women: ₹1,000",
+      "PwBD: Nil",
+      "Non-refundable processing fee; bank or transaction charges are extra."
+    ],
+    "howToApply": [
+      "Apply online at https://staff-recruit.nitc.ac.in/ by 5:00 PM on 28 February 2027.",
+      "Upload supporting documents, photograph and signature, and provide details of two referees.",
+      "Serving government and eligible institution employees must upload an NOC and vigilance clearance certificate.",
+      "Pay the prescribed fee online. Hard copies are not required. If multiple applications are submitted, only the latest is considered."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Date",
+          "01 January 2027"
+        ],
+        [
+          "Last Date to Apply",
+          "28 February 2027, 5:00 PM"
+        ]
+      ]
+    },
+    "lastDateIso": "2027-02-28",
+    "validThroughIso": "2027-02-28T23:59:00+05:30",
+    "jobCategory": "All India Govt Jobs",
+    "postedDate": "2027-01-02",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__6914cb40-6e53-4ce0-8ab1-967e5b87522e_.pdf"
+      },
+      {
+        "label": "Apply Online (Official Portal)",
+        "detail": "Official application link",
+        "url": "https://staff-recruit.nitc.ac.in/"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "National Institute of Technology Calicut",
+        "url": "https://nitc.ac.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T06:23:25+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "iiit-kottayam-guest-faculty-economics-recruitment-2027",
+    "title": "IIIT Kottayam Guest Faculty in Economics Recruitment 2027 - 1 Post",
+    "company": "Indian Institute of Information Technology Kottayam (IIIT Kottayam)",
+    "category": "Teaching Jobs",
+    "advtNo": "IIITK/01/12/2026/3175",
+    "location": "Pala, Kottayam, Kerala",
+    "state": "Kerala",
+    "vacancies": "1",
+    "qualification": "Ph.D. in a relevant area of Economics, or a submitted Ph.D. thesis",
+    "shortQualification": "a Ph.D. in a relevant area of Economics or a submitted Ph.D. thesis",
+    "type": "PART_TIME",
+    "typeLabel": "Part-Time",
+    "applyMode": "Offline",
+    "lastDate": "08 January 2027",
+    "orgSite": "https://www.iiitkottayam.ac.in/",
+    "summary": "IIIT Kottayam is empanelling guest faculty in Economics for part-time teaching over one semester. Indian nationals can email their applications by 8 January 2027.",
+    "about": [
+      "The institute issued this notice on 31 December 2026 to engage a Guest Faculty member in Economics. The engagement is for one semester and may be extended if the vacancy exists.",
+      "Shortlisted candidates join a panel and receive coursework as needed. Empanelment does not guarantee assignment of work or lead to a permanent position."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Guest Faculty in Economics",
+          "1",
+          "Pala, Kottayam, Kerala"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Applicants must be Indian nationals.",
+      "Essential: Ph.D. in relevant areas of Economics. Candidates who have submitted their Ph.D. thesis may also apply.",
+      "Desirable: Post-doctoral experience, undergraduate or postgraduate teaching experience, or retired faculty status in the relevant subject or field."
+    ],
+    "payAndTenure": [
+      "₹4,000 per session, after deduction of applicable TDS, paid on completion of the semester’s sessions.",
+      "Part-time, session-based engagement for one semester, extendable if the vacancy exists."
+    ],
+    "selectionProcess": [
+      "Shortlisting of applications",
+      "Online interview"
+    ],
+    "howToApply": [
+      "Prepare the complete application and CV as a single PDF file of up to 8 MB.",
+      "Email it to fachr@iiitkottayam.ac.in by 5:00 PM on 8 January 2027."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "31 December 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "08 January 2027, 5:00 PM"
+        ],
+        [
+          "Online Interview",
+          "11 January 2027, from 10:00 AM"
+        ]
+      ]
+    },
+    "lastDateIso": "2027-01-08",
+    "validThroughIso": "2027-01-08T23:59:00+05:30",
+    "jobCategory": "Teaching Jobs",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://www.iiitkottayam.ac.in/files/notices/131/attachment.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://www.iiitkottayam.ac.in/files/notices/131/attachment.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Indian Institute of Information Technology Kottayam (IIIT Kottayam)",
+        "url": "https://www.iiitkottayam.ac.in/"
+      }
+    ],
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-02T06:23:25+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "icar-iior-hyderabad-young-professional-1-crop-protection-recruitment-2027",
+    "title": "ICAR-IIOR Hyderabad Young Professional-I (Crop Protection) Recruitment 2027 - 1 Post",
+    "company": "ICAR-Indian Institute of Oilseeds Research (ICAR-IIOR)",
+    "category": "All India Govt Jobs",
+    "advtNo": "2(1)/2026-27-Estt.",
+    "location": "Hyderabad, Telangana",
+    "state": "Telangana",
+    "vacancies": "1",
+    "qualification": "B.Sc. in Agriculture or Basic Sciences",
+    "shortQualification": "a B.Sc. in Agriculture or Basic Sciences",
+    "type": "CONTRACTOR",
+    "applyMode": "Walk-in",
+    "lastDate": "12 January 2027",
+    "orgSite": "https://icar-iior.org.in/",
+    "summary": "ICAR-Indian Institute of Oilseeds Research will hold a walk-in interview in Hyderabad on 12 January 2027 for one contractual Young Professional-I position in its Crop Protection section.",
+    "about": [
+      "The notice dated 1 January 2027 invites candidates for a temporary, time-bound research post.",
+      "The work includes collecting samples, isolating and maintaining pathogen cultures, conducting pot and field experiments, and molecular characterisation."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Young Professional-I (Crop Protection)",
+          "1",
+          "Hyderabad, Telangana"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Essential: B.Sc. in Agriculture or Basic Sciences.",
+      "Desirable: M.Sc. in Plant Pathology and experience with pathogen isolation, culture maintenance and molecular work."
+    ],
+    "ageLimit": [
+      "Minimum 21 years and maximum 45 years as on 12 January 2027, with relaxation as per rules."
+    ],
+    "payAndTenure": [
+      "Consolidated pay of ₹30,000 per month.",
+      "Initial engagement of one year, extendable for two more years, one year at a time, up to a maximum of three years."
+    ],
+    "selectionProcess": [
+      "Verification of certificates",
+      "Written test may be held if many candidates attend",
+      "Walk-in interview"
+    ],
+    "howToApply": [
+      "Fill in the application form included in the official notification.",
+      "Report by 9:30 AM on 12 January 2027 at ICAR-IIOR, Rajendranagar, Hyderabad. Candidates arriving after 10:30 AM will not be entertained.",
+      "Carry original documents, caste certificates, a set of attested copies and a photograph with the application. Employed candidates must produce an NOC.",
+      "No travel, daily allowance or accommodation is provided for the interview."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "01 January 2027"
+        ],
+        [
+          "Walk-in Interview",
+          "12 January 2027, reporting by 9:30 AM"
+        ]
+      ]
+    },
+    "lastDateIso": "2027-01-12",
+    "validThroughIso": "2027-01-12T23:59:00+05:30",
+    "jobCategory": "All India Govt Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://api.icar-iior.org.in/uploads/image-1798804308679-597383846.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://api.icar-iior.org.in/uploads/image-1798804308679-597383846.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "ICAR-Indian Institute of Oilseeds Research (ICAR-IIOR)",
+        "url": "https://icar-iior.org.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T06:23:25+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "pjtau-hyderabad-teaching-associate-environmental-science-recruitment-2027",
+    "title": "PJTAU Hyderabad Teaching Associate (Environmental Science) Recruitment 2027 - 1 Post",
+    "company": "Professor Jayashankar Telangana Agricultural University (PJTAU)",
+    "category": "Teaching Jobs",
+    "advtNo": "594/WMU/C-NARE/Walk-in-Interview/2026",
+    "location": "Rajendranagar, Hyderabad, Telangana",
+    "state": "Telangana",
+    "vacancies": "1",
+    "qualification": "M.Sc. (Ag.), M.Tech. or M.Sc. in Environmental Science, M.Sc. (Ag.) Soil Science or M.Sc. (Ag.) Crop Physiology",
+    "shortQualification": "an M.Sc. or M.Tech. in Environmental Science or an M.Sc. (Ag.) in Soil Science or Crop Physiology",
+    "type": "TEMPORARY",
+    "applyMode": "Walk-in",
+    "lastDate": "11 January 2027",
+    "orgSite": "https://pjtau.edu.in/",
+    "summary": "Professor Jayashankar Telangana Agricultural University will conduct a walk-in interview on 11 January 2027 for one temporary Teaching Associate at its Centre for Natural Resource and Environment in Hyderabad.",
+    "about": [
+      "The university’s Centre for Natural Resource and Environment (C-NARE) issued this notification on 31 December 2026.",
+      "The Teaching Associate will take theory and practical classes for postgraduate Environmental Science students and help monitor research experiments, collect data and analyse plants and soil."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Teaching Associate",
+          "1",
+          "C-NARE, Rajendranagar, Hyderabad"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Essential: M.Sc. (Ag.), M.Tech. or M.Sc. in Environmental Science; M.Sc. (Ag.) Soil Science; or M.Sc. (Ag.) Crop Physiology.",
+      "Desirable: Ph.D. in Environmental Science, Soil Science or Crop Physiology, and one to two years of teaching or research experience in universities, affiliated colleges or recognised government institutes.",
+      "Preference will be given first to Environmental Science candidates, followed by Soil Science and then Crop Physiology."
+    ],
+    "ageLimit": [
+      "Below 35 years for men and below 40 years for women, as on the date of notification."
+    ],
+    "payAndTenure": [
+      "Consolidated salary of ₹54,000 per month with Ph.D.",
+      "Consolidated salary of ₹49,000 per month without Ph.D.",
+      "Temporary appointment for 11 months from the date of appointment."
+    ],
+    "selectionProcess": [
+      "Walk-in interview",
+      "Verification of documents"
+    ],
+    "howToApply": [
+      "Attend the walk-in interview at 11:00 AM on 11 January 2027 at the Office of the Director, C-NARE, Diamond Jubilee Block, College of Agriculture, Rajendranagar, Hyderabad.",
+      "Bring an updated CV and copies of academic certificates, thesis, experience certificates, publications and testimonials, along with original certificates and transcripts.",
+      "Employed candidates should bring an NOC. No travel or daily allowance is paid for the interview."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Notification Date",
+          "31 December 2026"
+        ],
+        [
+          "Walk-in Interview",
+          "11 January 2027, 11:00 AM"
+        ]
+      ]
+    },
+    "lastDateIso": "2027-01-11",
+    "validThroughIso": "2027-01-11T23:59:00+05:30",
+    "jobCategory": "Teaching Jobs",
+    "typeLabel": "Temporary",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://pjtau.edu.in/wp-content/uploads/2027/01/TA-notification.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://pjtau.edu.in/wp-content/uploads/2027/01/TA-notification.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Professor Jayashankar Telangana Agricultural University (PJTAU)",
+        "url": "https://pjtau.edu.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T06:23:25+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "vbspu-jaunpur-professor-of-practice-recruitment-2026",
+    "title": "VBSPU Jaunpur Professor of Practice Recruitment 2026 - 2 Posts",
+    "company": "Veer Bahadur Singh Purvanchal University (VBSPU), Jaunpur",
+    "category": "Teaching Jobs",
+    "advtNo": "10/2026",
+    "location": "Jaunpur, Uttar Pradesh",
+    "state": "Uttar Pradesh",
+    "vacancies": "2",
+    "qualification": "Distinguished professional experts with at least 15 years of service or experience",
+    "shortQualification": "distinguished professional expertise with at least 15 years of experience",
+    "type": "CONTRACTOR",
+    "applyMode": "Offline",
+    "lastDate": "09 January 2027",
+    "orgSite": "https://www.vbspu.ac.in/",
+    "summary": "Veer Bahadur Singh Purvanchal University invites experienced professionals to apply for two Professor of Practice positions, one in computer science and engineering and one covering cyber law and digital forensics. Email applications by 9 January 2027.",
+    "about": [
+      "The university issued advertisement 10/2026 on 24 December 2026 for fixed-term Professor of Practice engagements.",
+      "Selected experts will help design courses, deliver lectures, mentor innovation and entrepreneurship projects, and build collaborations with industry."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Professor of Practice – Computer Science and Engineering",
+          "1",
+          "Jaunpur, Uttar Pradesh"
+        ],
+        [
+          "Professor of Practice – Cyber Law and Cyber Security",
+          "1",
+          "Jaunpur, Uttar Pradesh"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Distinguished experts with at least 15 years of service or experience in their profession, preferably at a senior level.",
+      "A formal academic qualification is not essential for experts with exemplary professional practice.",
+      "Computer science and engineering areas include reinforcement learning, generative AI and large language models, quantum computing, MLOps, cloud computing, cyber security, and augmented and virtual reality.",
+      "The second position covers cyber law, cyber security, digital forensics, electronic evidence and cyber crime litigation.",
+      "Not open to serving or retired members of the teaching profession."
+    ],
+    "payAndTenure": [
+      "The university will decide the honorarium for positions funded from its own resources. Engagements may also be industry-funded or honorary.",
+      "Fixed term, initially up to one year, with extension subject to assessment. Total service cannot exceed four years."
+    ],
+    "selectionProcess": [
+      "Screening of applications",
+      "Interview"
+    ],
+    "howToApply": [
+      "Download the application form and detailed advertisement from the VBSPU website.",
+      "Email the completed application form with relevant documents to recruitmentpop@vbspu.ac.in by 5:00 PM on 9 January 2027."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Date",
+          "24 December 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "09 January 2027, 5:00 PM"
+        ]
+      ]
+    },
+    "lastDateIso": "2027-01-09",
+    "validThroughIso": "2027-01-09T23:59:00+05:30",
+    "jobCategory": "Teaching Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://vbspu.ac.in/site/writereaddata/siteContent/202612241800552891Advertisement%20for%20Professor%20of%20Practice_VBSPU.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://vbspu.ac.in/site/writereaddata/siteContent/202612241800552891Advertisement%20for%20Professor%20of%20Practice_VBSPU.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Veer Bahadur Singh Purvanchal University (VBSPU), Jaunpur",
+        "url": "https://www.vbspu.ac.in/"
+      }
+    ],
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-02T06:23:25+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "goa-department-of-ayush-medical-officer-consultants-recruitment-2027",
+    "title": "Goa Department of Ayush Medical Officer, Consultants and Other Posts Recruitment 2027 - 72 Posts",
+    "company": "Department of Ayush, Government of Goa",
+    "category": "State Govt Jobs",
+    "location": "Panaji and Bambolim, Goa",
+    "state": "Goa",
+    "vacancies": "72",
+    "qualification": "Medical degree, nursing qualification, graduation or higher secondary with diploma, depending on the post, and knowledge of Konkani",
+    "shortQualification": "a medical degree, nursing qualification, graduation or higher secondary education, depending on the post, and knowledge of Konkani",
+    "type": "CONTRACTOR",
+    "applyMode": "Walk-in",
+    "lastDate": "06 January 2027",
+    "orgSite": "https://ayush.goa.gov.in/",
+    "summary": "The Department of Ayush, Government of Goa, will hold walk-in interviews from 4 to 6 January 2027 for 72 contractual medical and support positions. Each post has its own interview date.",
+    "about": [
+      "The department is recruiting for Ayurveda, Homoeopathy, and Yoga and Naturopathy services, along with administrative, nursing and therapy posts.",
+      "Interviews will take place at the Directorate of Health Services, Panaji, except for Ayurveda and Homoeopathy Medical Officers, whose interviews are at the Institute of Nursing Education, Bambolim."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Interview",
+        "Venue"
+      ],
+      "rows": [
+        [
+          "Senior Ayurvedic Consultant – Kayachikitsa",
+          "2",
+          "05 January 2027, 9:30 AM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Senior Ayurvedic Consultant – Shalya Tantra",
+          "2",
+          "05 January 2027, 9:30 AM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Senior Ayurvedic Consultant – Panchakarma",
+          "2",
+          "05 January 2027, 9:30 AM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Senior Ayurvedic Consultant – Kaumarabhritya",
+          "2",
+          "05 January 2027, 9:30 AM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Senior Homoeopathic Medicine Consultant",
+          "2",
+          "05 January 2027, 9:30 AM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Senior Homoeopathic Paediatric Consultant",
+          "2",
+          "05 January 2027, 9:30 AM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Senior Homoeopathic Psychiatric Consultant",
+          "2",
+          "05 January 2027, 9:30 AM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Medical Superintendent",
+          "2",
+          "04 January 2027, 2:30 PM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Medical Officer – Ayurveda",
+          "21",
+          "06 January 2027, 9:30 AM",
+          "Institute of Nursing Education, Bambolim"
+        ],
+        [
+          "Medical Officer – Homoeopathic",
+          "21",
+          "06 January 2027, 9:30 AM",
+          "Institute of Nursing Education, Bambolim"
+        ],
+        [
+          "Medical Officer – Yoga and Naturopathy",
+          "2",
+          "06 January 2027, 2:30 PM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Assistant Matron",
+          "2",
+          "06 January 2027, 2:30 PM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Accountant",
+          "2",
+          "06 January 2027, 9:30 AM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Panchakarma Therapist (Male)",
+          "4",
+          "06 January 2027, 2:30 PM",
+          "Directorate of Health Services, Panaji"
+        ],
+        [
+          "Panchakarma Therapist (Female)",
+          "4",
+          "06 January 2027, 2:30 PM",
+          "Directorate of Health Services, Panaji"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Knowledge of Konkani is essential for all posts; knowledge of Marathi is desirable.",
+      "Senior Ayurvedic Consultant: Recognised degree in Ayurveda, Master’s degree in the concerned specialty and registration with the State or Central Medical Council or Board of Ayurveda.",
+      "Senior Homoeopathic Consultant: Recognised Bachelor’s degree in Homoeopathy, postgraduate degree in the concerned specialty and registration with the State Medical Council or Board of Homoeopathy.",
+      "Medical Superintendent: Recognised degree in Ayurveda or Homoeopathy, full-time Master’s in Hospital Administration, and three years of professional experience in a government or private hospital.",
+      "Medical Officer – Ayurveda: Recognised medical degree and enrolment on the Central or State Register of Indian Medicine.",
+      "Medical Officer – Homoeopathic: Recognised Homoeopathy degree of at least four years and enrolment on a State or Central register of Homoeopathy.",
+      "Medical Officer – Yoga and Naturopathy: Bachelor of Naturopathy and Yogic Sciences from a UGC-recognised university and enrolment on the Central or State Register of Indian Medicine.",
+      "Assistant Matron: B.Sc. in Nursing or equivalent, three years of relevant experience and registration as a registered nurse with the Goa Nursing Council.",
+      "Accountant: B.A. with Economics or B.Com. with Advanced Accountancy, and three years of experience in accounts or audit.",
+      "Panchakarma Therapist: Higher secondary education with a diploma in Panchakarma Therapy from a recognised government institution."
+    ],
+    "ageLimit": [
+      "Not exceeding 45 years, relaxable as per government instructions or orders."
+    ],
+    "payAndTenure": [
+      "Senior Ayurvedic and Senior Homoeopathic Consultants: ₹80,370 per month.",
+      "Medical Superintendent: ₹76,000 per month.",
+      "Medical Officers: ₹65,000 per month.",
+      "Assistant Matron: ₹50,000 per month.",
+      "Accountant: ₹48,800 per month.",
+      "Panchakarma Therapist: ₹25,700 per month.",
+      "All appointments are on contract with consolidated remuneration."
+    ],
+    "selectionProcess": [
+      "Document verification",
+      "Walk-in interview"
+    ],
+    "howToApply": [
+      "Report for document verification on the date assigned to the post, carrying the application and original and photocopied certificates and testimonials.",
+      "Bring self-attested copies of birth certificate, educational qualifications, proof of 15 years of residence in Goa, council certificate or employment card as applicable, and experience certificate wherever applicable.",
+      "Morning candidates report at 9:30 AM and afternoon candidates at 2:00 PM. Candidates reporting after 10:00 AM or 2:30 PM, respectively, will not be considered.",
+      "No travel or daily allowance is paid."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Medical Superintendent Interview",
+          "04 January 2027"
+        ],
+        [
+          "Senior Consultant Interviews",
+          "05 January 2027"
+        ],
+        [
+          "Medical Officer and Other Post Interviews",
+          "06 January 2027"
+        ]
+      ]
+    },
+    "lastDateIso": "2027-01-06",
+    "validThroughIso": "2027-01-06T23:59:00+05:30",
+    "jobCategory": "State Govt Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://dhs.goa.gov.in/cms-gov-be/storage/app/public/uploads/newsNotices/SXxNGheZe0bf8P6gH9A8ilOMfJW8TGyUw51QnYy3.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://dhs.goa.gov.in/cms-gov-be/storage/app/public/uploads/newsNotices/SXxNGheZe0bf8P6gH9A8ilOMfJW8TGyUw51QnYy3.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Department of Ayush, Government of Goa",
+        "url": "https://ayush.goa.gov.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T06:23:25+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "iica-manesar-consultant-resident-engineer-recruitment-2027",
+    "title": "IICA Manesar Consultant – Resident Engineer Recruitment 2027 - 1 Post",
+    "company": "Indian Institute of Corporate Affairs (IICA)",
+    "category": "Engineering Jobs",
+    "advtNo": "VC/11/12/2026",
+    "location": "Manesar, Gurugram, Haryana",
+    "state": "Haryana",
+    "vacancies": "1",
+    "qualification": "B.Tech./B.E. in Computer Science, Computer Engineering, Electronics or Information Technology, or BCA; one-year computer hardware certification and relevant experience",
+    "shortQualification": "a computer science or electronics engineering degree or BCA, a computer hardware certification and relevant experience",
+    "type": "CONTRACTOR",
+    "applyMode": "Online",
+    "lastDate": "22 January 2027",
+    "orgSite": "https://iica.nic.in/",
+    "applyUrl": "https://iica.nic.in/Images/Vacancy-2026/Vacancy-Circular-31.12.2026-Consultant-Resident-Engineer.pdf",
+    "summary": "The Indian Institute of Corporate Affairs in Manesar invites online applications for one contractual Consultant – Resident Engineer in its IT Division. The last date is 22 January 2027.",
+    "about": [
+      "IICA, an autonomous institution under the Ministry of Corporate Affairs, issued vacancy circular VC/11/12/2026 on 31 December 2026.",
+      "The Resident Engineer will maintain computer hardware, networking equipment and audio-visual systems, and must live on the campus. The institute provides rent-free accommodation or a suitable stay arrangement within the campus."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Consultant – Resident Engineer (IT Division)",
+          "1",
+          "Manesar, Gurugram, Haryana"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "B.Tech./B.E. in Computer Science, Computer Engineering, Electronics, Electronics and Telecommunications, Electronics and Communication, Electronics and Instrumentation or Information Technology; or Bachelor in Computer Applications.",
+      "Mandatory one-year certification in computer hardware from a government-recognised institute.",
+      "At least 3 years of relevant experience managing, maintaining, operating and troubleshooting audio-visual infrastructure and systems.",
+      "Experience in complex diagnostics, system upgrades and cross-functional collaboration, and hands-on hardware or technical support experience.",
+      "Key skills include networking, hardware troubleshooting, Windows and hardware engineering."
+    ],
+    "ageLimit": [
+      "Below 63 years as on the closing date."
+    ],
+    "payAndTenure": [
+      "Consolidated remuneration of ₹40,000 per month.",
+      "Contractual engagement, extendable based on performance and the institute’s requirements."
+    ],
+    "selectionProcess": [
+      "Screening against minimum educational qualifications and experience",
+      "Presentation and/or interview before a selection committee"
+    ],
+    "howToApply": [
+      "Open the official vacancy circular and use the application form link provided for Consultant – Resident Engineer: https://forms.gle/uegQ86fwkkGZuP748.",
+      "Mention all relevant qualifications and experience in the application.",
+      "Submit the application by 22 January 2027."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Vacancy Circular Date",
+          "31 December 2026"
+        ],
+        [
+          "Last Date to Apply",
+          "22 January 2027"
+        ]
+      ]
+    },
+    "lastDateIso": "2027-01-22",
+    "validThroughIso": "2027-01-22T23:59:00+05:30",
+    "jobCategory": "Engineering Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement containing the application link",
+        "url": "https://iica.nic.in/Images/Vacancy-2026/Vacancy-Circular-31.12.2026-Consultant-Resident-Engineer.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Indian Institute of Corporate Affairs (IICA)",
+        "url": "https://iica.nic.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T06:23:25+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
+    "slug": "sidbi-mumbai-assistant-communication-officer-market-risk-manager-recruitment-2027",
+    "title": "SIDBI Mumbai Assistant Communication Officer and Market Risk Manager Recruitment 2027 - 3 Posts",
+    "company": "Small Industries Development Bank of India (SIDBI)",
+    "category": "Bank Jobs",
+    "advtNo": "09/2026-27",
+    "location": "Mumbai, Maharashtra",
+    "state": "Maharashtra",
+    "vacancies": "3",
+    "qualification": "Postgraduate qualification or graduation in a relevant field and at least 3 years of relevant post-qualification experience, depending on the post",
+    "shortQualification": "a relevant graduate or postgraduate degree and at least 3 years of relevant experience, depending on the post",
+    "type": "CONTRACTOR",
+    "applyMode": "Offline",
+    "lastDate": "21 January 2027",
+    "orgSite": "https://www.sidbi.in/",
+    "summary": "SIDBI invites Indian citizens to apply for three full-time contractual specialist positions in Mumbai: two Assistant Communication Officers and one Market Risk Manager. Signed applications must be emailed by 21 January 2027.",
+    "about": [
+      "SIDBI, the principal financial institution for India’s micro, small and medium enterprise sector, published advertisement 09/2026-27 on 1 January 2027.",
+      "The communication officers will work on brand and content marketing or on the bank’s website and marketing technology. The Market Risk Manager will work on market and liquidity risk."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Assistant Communication Officer – Brand, Content and Marketing (Post Code 01)",
+          "1 (Unreserved)",
+          "Mumbai"
+        ],
+        [
+          "Assistant Communication Officer – Website and Martech (Post Code 02)",
+          "1 (OBC; horizontal PwBD-VI vacancy)",
+          "Mumbai"
+        ],
+        [
+          "Market Risk Manager (Post Code 03)",
+          "1 (Unreserved; horizontal PwBD-VI vacancy)",
+          "Mumbai"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "Applicants must be Indian citizens. Qualifications and experience are assessed as on 31 December 2026.",
+      "ACO – Brand, Content and Marketing: Postgraduate degree in Mass Communication, Mass Media, Media Science, Public Relations, Advertising, Corporate Communication, Digital Media or a related communication discipline, or equivalent; or MBA/PGDM in Marketing, Communications, Digital Marketing or equivalent. Minimum 3 years of post-qualification experience in brand management, content marketing, social media, campaign management and paid media.",
+      "ACO – Website and Martech: Graduate degree in Engineering or Computer Science, or MBA in Marketing Analytics or Digital Marketing, or equivalent. Minimum 3 years of post-qualification experience in website management, SEO, analytics, digital experience and Martech.",
+      "Market Risk Manager: Graduate degree in Economics, Statistics, Mathematics, Engineering, Finance, Data Science or a related field. Minimum 3 years of relevant post-qualification experience in the mid-office department and/or ALM desk of a bank, financial institution or NBFC."
+    ],
+    "ageLimit": [
+      "Not more than 35 years as on 31 December 2026 for all three posts.",
+      "Relaxations for SC/ST/OBC/EWS/PwBD candidates as per Government of India guidelines, wherever applicable."
+    ],
+    "payAndTenure": [
+      "Maximum CTC or remuneration of around ₹20 lakh per annum for each post, plus other facilities such as group insurance; includes a variable component.",
+      "ACO – Brand, Content and Marketing: Initial contract of three years, subject to interim review, extendable by up to two years."
+    ],
+    "selectionProcess": [
+      "Shortlisting of applications",
+      "Online personal interview",
+      "Merit list based on interview scores"
+    ],
+    "howToApply": [
+      "Complete and sign the prescribed application form in English or Hindi, attach a recent passport-size photograph, and prepare a signed and dated CV. Handwritten applications or CVs are rejected.",
+      "Attach self-attested copies of documents supporting identity, address, age, education and work experience.",
+      "Email the application to recruitment@sidbi.in by 21 January 2027, with the subject: Application for the post of <<Post Code>>, <<Name of the Post>> <<Candidate Name>>."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Advertisement Date",
+          "01 January 2027"
+        ],
+        [
+          "Last Date to Apply",
+          "21 January 2027"
+        ],
+        [
+          "Online Interview",
+          "To be communicated"
+        ]
+      ]
+    },
+    "lastDateIso": "2027-01-21",
+    "validThroughIso": "2027-01-21T23:59:00+05:30",
+    "jobCategory": "Bank Jobs",
+    "typeLabel": "Contractual",
+    "postedDate": "2027-01-02",
+    "applyUrl": "https://www.sidbi.in/head/uploads/career_document/WEBAD-01-01-2027.pdf",
+    "officialLinks": [
+      {
+        "label": "Official Notification PDF",
+        "detail": "Detailed official advertisement",
+        "url": "https://www.sidbi.in/head/uploads/career_document/WEBAD-01-01-2027.pdf"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "Small Industries Development Bank of India (SIDBI)",
+        "url": "https://www.sidbi.in/"
+      }
+    ],
+    "verifiedAt": "2027-01-02T06:23:25+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "private",
+    "country": "IN",
+    "official": true,
+    "slug": "mongodb-software-engineer-3-atlas-clusters-gurugram",
+    "title": "MongoDB — Software Engineer 3, Atlas Clusters (Gurugram)",
+    "company": "MongoDB",
+    "category": "IT Jobs",
+    "location": "Gurugram, Haryana",
+    "state": "Haryana",
+    "vacancies": "",
+    "qualification": "At least 3 years of professional software development experience and experience with a major cloud provider",
+    "type": "OTHER",
+    "applyMode": "Online",
+    "lastDate": "Rolling (Apply Early)",
+    "orgSite": "https://www.mongodb.com/",
+    "applyUrl": "https://job-boards.greenhouse.io/mongodb/jobs/8415284",
+    "summary": "MongoDB is hiring a Software Engineer 3 in Gurugram to build and maintain MongoDB Atlas, its cloud database service. The hybrid or in-office role is open to candidates based in India.",
+    "about": [
+      "MongoDB’s Atlas Clusters organisation builds MongoDB Atlas, which lets users deploy distributed database clusters across AWS, Azure and Google Cloud.",
+      "The selected engineer will help develop a new India-based Atlas Clusters team working on provisioning, scaling and managing clusters."
+    ],
+    "vacancyTable": {
+      "headers": [
+        "Post Name",
+        "Vacancies",
+        "Location"
+      ],
+      "rows": [
+        [
+          "Software Engineer 3 – Atlas Clusters",
+          "Not disclosed in official listing",
+          "Gurugram, Haryana"
+        ]
+      ]
+    },
+    "eligibilityNotes": [
+      "At least 3 years of professional software development experience.",
+      "Skill in writing large-scale distributed backend systems in a compiled language such as Go, Java or C#.",
+      "Experience with at least one major cloud provider: AWS, Azure or GCP.",
+      "Has launched and maintained a critical feature in production.",
+      "Excellent communication skills. Candidates should be based in India and interested in hybrid or in-office work."
+    ],
+    "selectionProcess": [
+      "Not disclosed in official listing"
+    ],
+    "howToApply": [
+      "Open MongoDB’s official job posting for requisition 4273631652.",
+      "Submit the application online through the posting."
+    ],
+    "importantDatesTable": {
+      "headers": [
+        "Event",
+        "Date"
+      ],
+      "rows": [
+        [
+          "Job First Published",
+          "09 December 2026"
+        ],
+        [
+          "Application Deadline",
+          "Not disclosed in official listing"
+        ]
+      ]
+    },
+    "officialLinks": [
+      {
+        "label": "MongoDB Official Job Posting",
+        "detail": "Apply directly via MongoDB Careers",
+        "url": "https://job-boards.greenhouse.io/mongodb/jobs/8415284"
+      },
+      {
+        "label": "Official Organisation Website",
+        "detail": "MongoDB",
+        "url": "https://www.mongodb.com/"
+      }
+    ],
+    "jobCategory": "IT Jobs",
+    "typeLabel": "Not disclosed in official listing",
+    "postedDate": "2027-01-02",
+    "ageLimit": [
+      "Not disclosed in official listing"
+    ],
+    "verifiedAt": "2027-01-02T06:23:25+05:30",
+    "verifiedLabel": "Verified on 02 Jan 2027 (IST)"
+  },
+  {
+    "sector": "govt",
+    "country": "IN",
+    "official": true,
     "slug": "rbi-cto-chief-ai-fintech-ciso-recruitment-2027",
     "title": "RBI Chief Technology Officer, Chief AI Officer, Chief FinTech Officer and CISO Recruitment 2027 - 4 Posts",
     "company": "Reserve Bank of India (RBI)",

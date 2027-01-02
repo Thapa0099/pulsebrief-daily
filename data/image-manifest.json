@@ -1469,6 +1469,27 @@
       }
     ]
   },
+  "assets/images/grok-5-beta-launch-coding-engineering-knowledge-work.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/grok-5-beta-launch-coding-engineering-knowledge-work-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/grok-5-beta-launch-coding-engineering-knowledge-work-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/grok-5-beta-launch-coding-engineering-knowledge-work-1200w.webp"
+      }
+    ]
+  },
   "assets/images/hcltech-amd-ai-factory-hub-chennai-enterprise-ai.jpg": {
     "width": 1280,
     "height": 720,
@@ -1889,6 +1910,27 @@
       }
     ]
   },
+  "assets/images/india-government-details-deep-tech-ai-startup-support-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-government-details-deep-tech-ai-startup-support-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-government-details-deep-tech-ai-startup-support-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-government-details-deep-tech-ai-startup-support-2027-1200w.webp"
+      }
+    ]
+  },
   "assets/images/india-it-sector-2027-inflection-ai-disruption-h1b-costs-low-single-digit-growth.jpg": {
     "width": 1280,
     "height": 720,
@@ -2117,6 +2159,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/india-tech-funding-holds-11-9-billion-2026-deal-count-falls-38-percent-tracxn-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/india-tech-hiring-ai-demand-december-2026-outlook-2027.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/india-tech-hiring-ai-demand-december-2026-outlook-2027-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/india-tech-hiring-ai-demand-december-2026-outlook-2027-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/india-tech-hiring-ai-demand-december-2026-outlook-2027-1200w.webp"
       }
     ]
   },
@@ -3863,6 +3926,27 @@
       }
     ]
   },
+  "assets/images/parliamentary-panel-seeks-comprehensive-law-women-online-safety.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/parliamentary-panel-seeks-comprehensive-law-women-online-safety-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/parliamentary-panel-seeks-comprehensive-law-women-online-safety-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/parliamentary-panel-seeks-comprehensive-law-women-online-safety-1200w.webp"
+      }
+    ]
+  },
   "assets/images/patriots-tommy-devito-beat-chiefs-23-20-last-second-touchdown-arrowhead.jpg": {
     "width": 1280,
     "height": 720,
@@ -4070,6 +4154,27 @@
         "w": 1200,
         "h": 675,
         "path": "assets/images/opt/rigetti-108-qubit-quantum-computer-cdac-bengaluru-2026-1200w.webp"
+      }
+    ]
+  },
+  "assets/images/river-ai-releases-river-1-base-open-weight-model.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "h": 270,
+        "path": "assets/images/opt/river-ai-releases-river-1-base-open-weight-model-480w.webp"
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "path": "assets/images/opt/river-ai-releases-river-1-base-open-weight-model-800w.webp"
+      },
+      {
+        "w": 1200,
+        "h": 675,
+        "path": "assets/images/opt/river-ai-releases-river-1-base-open-weight-model-1200w.webp"
       }
     ]
   },
